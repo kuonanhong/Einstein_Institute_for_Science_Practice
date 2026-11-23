@@ -1,0 +1,2309 @@
+[
+  {
+    "id": "M01",
+    "slug": "calculus-analysis",
+    "name": "微積分與數學分析",
+    "nameEn": "Calculus & Analysis",
+    "group": "數學",
+    "tagline": "理解連續、變化與極限。",
+    "description": "從函數與極限建立微積分，再以嚴謹論證檢查收斂、連續與積分的條件，成為物理模型和進階數學的共同語言。",
+    "prerequisites": [
+      "高中代數",
+      "三角函數"
+    ],
+    "topics": [
+      "極限與連續",
+      "微分與近似",
+      "定積分與基本定理",
+      "級數與收斂",
+      "多變數與實分析"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "函數的局部變化",
+        "outcome": "能以導數解釋速度與切線"
+      },
+      {
+        "level": "進階",
+        "title": "積分與收斂判準",
+        "outcome": "能比較數值積分並說明誤差來源"
+      },
+      {
+        "level": "研究實作",
+        "title": "從計算走向證明",
+        "outcome": "為一個收斂命題寫出假設、證明與反例"
+      }
+    ],
+    "practice": {
+      "title": "看見積分誤差",
+      "question": "梯形法和辛普森法何時有不同的收斂速度？",
+      "method": "選擇光滑與非光滑函數，逐次減半步長，對照可計算的真值。",
+      "deliverable": "誤差雙對數圖、重現程式與適用條件說明"
+    },
+    "keywords": [
+      "calculus",
+      "analysis",
+      "極限",
+      "微分",
+      "積分"
+    ],
+    "relatedDisciplineIds": [
+      "M02",
+      "M07",
+      "P01"
+    ],
+    "resourceIds": [
+      "R-M01"
+    ]
+  },
+  {
+    "id": "M02",
+    "slug": "linear-algebra",
+    "name": "線性代數與矩陣理論",
+    "nameEn": "Linear Algebra & Matrix Theory",
+    "group": "數學",
+    "tagline": "用向量空間連結方程、資料與量子態。",
+    "description": "研究線性映射、基底及內積；將矩陣分解轉為可解釋的幾何與計算工具，並注意秩、條件數與數值穩定性。",
+    "prerequisites": [
+      "高中代數",
+      "向量概念"
+    ],
+    "topics": [
+      "線性方程組與秩",
+      "向量空間與基底",
+      "正交投影與最小平方",
+      "特徵值與對角化",
+      "奇異值分解"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "矩陣的幾何",
+        "outcome": "能用列空間和零空間判斷解的存在性"
+      },
+      {
+        "level": "進階",
+        "title": "分解與投影",
+        "outcome": "完成最小平方擬合並檢查殘差"
+      },
+      {
+        "level": "研究實作",
+        "title": "資料的低秩結構",
+        "outcome": "用奇異值分解量化壓縮誤差與保留資訊"
+      }
+    ],
+    "practice": {
+      "title": "一張影像需要多少秩？",
+      "question": "低秩近似如何改變儲存量和重建誤差？",
+      "method": "對自製灰階矩陣進行 SVD，掃描保留秩並計算 Frobenius 誤差。",
+      "deliverable": "秩與誤差曲線、重建圖及可重跑筆記本"
+    },
+    "keywords": [
+      "linear algebra",
+      "matrix",
+      "SVD",
+      "特徵值"
+    ],
+    "relatedDisciplineIds": [
+      "M03",
+      "P05",
+      "X02"
+    ],
+    "resourceIds": [
+      "R-M02"
+    ]
+  },
+  {
+    "id": "M03",
+    "slug": "abstract-algebra",
+    "name": "抽象代數與對稱",
+    "nameEn": "Abstract Algebra & Symmetry",
+    "group": "數學",
+    "tagline": "從運算規則辨認共同結構。",
+    "description": "以群、環、域與同態整理對稱和代數運算，將具體例子、反例與公理證明連接到晶體、數論及編碼問題。",
+    "prerequisites": [
+      "線性代數",
+      "基本證明技巧"
+    ],
+    "topics": [
+      "群與子群",
+      "同態與商結構",
+      "環與理想",
+      "域與多項式",
+      "群作用與表示"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "對稱群的例子",
+        "outcome": "列出正多邊形的對稱並驗證群公理"
+      },
+      {
+        "level": "進階",
+        "title": "商結構與同態",
+        "outcome": "能運用同態定理分析有限例子"
+      },
+      {
+        "level": "研究實作",
+        "title": "代數結構的應用",
+        "outcome": "比較不同群作用如何分類等價圖樣"
+      }
+    ],
+    "practice": {
+      "title": "計算多邊形的對稱",
+      "question": "正方形的旋轉與反射為何不能任意交換？",
+      "method": "用頂點置換表示 D4 元素，建立乘法表並找出共軛類。",
+      "deliverable": "可互動乘法表、非交換例子與群作用解說"
+    },
+    "keywords": [
+      "group theory",
+      "algebra",
+      "對稱",
+      "群論"
+    ],
+    "relatedDisciplineIds": [
+      "M02",
+      "M05",
+      "P07"
+    ],
+    "resourceIds": [
+      "R-M03"
+    ]
+  },
+  {
+    "id": "M04",
+    "slug": "geometry-topology",
+    "name": "幾何與拓樸",
+    "nameEn": "Geometry & Topology",
+    "group": "數學",
+    "tagline": "區分形狀的度量與不變性。",
+    "description": "從曲線、曲面和拓樸空間出發，探索連通、緊緻與曲率。以可視化支持直覺，同時明確區分圖像觀察與數學證明。",
+    "prerequisites": [
+      "微積分",
+      "線性代數",
+      "集合與證明"
+    ],
+    "topics": [
+      "度量與拓樸空間",
+      "連通性與緊緻性",
+      "曲線曲率與曲面",
+      "基本群與覆蓋",
+      "流形與微分形式"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "空間與連續映射",
+        "outcome": "能用開集合描述連續及連通"
+      },
+      {
+        "level": "進階",
+        "title": "曲面與不變量",
+        "outcome": "比較三角剖分的歐拉示性數"
+      },
+      {
+        "level": "研究實作",
+        "title": "幾何模型的限制",
+        "outcome": "建立曲面模型並說明所用不變量能區分哪些情況"
+      }
+    ],
+    "practice": {
+      "title": "從網格辨認曲面",
+      "question": "不同三角剖分會改變球面與環面的歐拉示性數嗎？",
+      "method": "建立封閉網格，計算頂點、邊與面，檢查邊界和重複邊。",
+      "deliverable": "網格檔、V−E+F 驗證表與限制討論"
+    },
+    "keywords": [
+      "geometry",
+      "topology",
+      "流形",
+      "曲率"
+    ],
+    "relatedDisciplineIds": [
+      "M01",
+      "M03",
+      "P06"
+    ],
+    "resourceIds": [
+      "R-M04"
+    ]
+  },
+  {
+    "id": "M05",
+    "slug": "number-theory",
+    "name": "數論與算術結構",
+    "nameEn": "Number Theory & Arithmetic",
+    "group": "數學",
+    "tagline": "從整數問題走向深層結構。",
+    "description": "以整除、同餘與質數建立初等數論，再接觸代數數域與解析工具；所有計算猜想均保留證明或未證明的狀態。",
+    "prerequisites": [
+      "高中代數",
+      "基本證明技巧",
+      "進階階段需抽象代數"
+    ],
+    "topics": [
+      "整除與歐幾里得算法",
+      "模算術與同餘",
+      "質數與乘法函數",
+      "代數整數與數域",
+      "解析數論入門"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "整數的運算規律",
+        "outcome": "能證明基本同餘性質並計算最大公因數"
+      },
+      {
+        "level": "進階",
+        "title": "質數與數域",
+        "outcome": "比較唯一分解在不同環中的表現"
+      },
+      {
+        "level": "研究實作",
+        "title": "計算與猜想",
+        "outcome": "用可重現實驗提出數論猜想並清楚標註未證明部分"
+      }
+    ],
+    "practice": {
+      "title": "質數的統計輪廓",
+      "question": "有限範圍的質數計數與 x/log(x) 差多少？",
+      "method": "以篩法計算質數計數函數，使用多種尺度繪圖，避免把數值吻合當證明。",
+      "deliverable": "計數資料、誤差圖與猜想／定理對照"
+    },
+    "keywords": [
+      "number theory",
+      "prime",
+      "同餘",
+      "質數"
+    ],
+    "relatedDisciplineIds": [
+      "M03",
+      "M08",
+      "X01"
+    ],
+    "resourceIds": [
+      "R-M05-START",
+      "R-M05"
+    ]
+  },
+  {
+    "id": "M06",
+    "slug": "probability-statistics",
+    "name": "機率與統計",
+    "nameEn": "Probability & Statistics",
+    "group": "數學",
+    "tagline": "讓不確定性成為可檢驗的量。",
+    "description": "由隨機變數與分布走向估計和推論，重視抽樣設計、模型假設、效應大小與不確定性，支援各學門的證據判讀。",
+    "prerequisites": [
+      "微積分",
+      "基礎代數"
+    ],
+    "topics": [
+      "隨機變數與分布",
+      "條件機率與貝氏推論",
+      "大數法則與中央極限定理",
+      "估計與信賴區間",
+      "檢定與迴歸"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "機率模型",
+        "outcome": "能用條件機率區分基準率與證據"
+      },
+      {
+        "level": "進階",
+        "title": "統計推論",
+        "outcome": "能解釋信賴區間並檢查迴歸殘差"
+      },
+      {
+        "level": "研究實作",
+        "title": "模擬檢驗",
+        "outcome": "以蒙地卡羅評估估計程序的偏差和涵蓋率"
+      }
+    ],
+    "practice": {
+      "title": "信賴區間真的有95%嗎？",
+      "question": "樣本量和分布形狀如何影響區間涵蓋率？",
+      "method": "從常態與偏態分布重複抽樣，比較常態近似及 bootstrap 區間。",
+      "deliverable": "涵蓋率表、隨機種子與假設說明"
+    },
+    "keywords": [
+      "probability",
+      "statistics",
+      "貝氏",
+      "推論"
+    ],
+    "relatedDisciplineIds": [
+      "M02",
+      "X02",
+      "X06"
+    ],
+    "resourceIds": [
+      "R-M06"
+    ]
+  },
+  {
+    "id": "M07",
+    "slug": "differential-equations",
+    "name": "微分方程與動力系統",
+    "nameEn": "Differential Equations & Dynamical Systems",
+    "group": "數學",
+    "tagline": "把變化規律寫成可演化的模型。",
+    "description": "連結常微分方程、偏微分方程與非線性動力，分析平衡點、穩定性和邊界條件，並比較解析方法與數值模擬。",
+    "prerequisites": [
+      "微積分",
+      "線性代數"
+    ],
+    "topics": [
+      "一階與高階常微分方程",
+      "線性系統與特徵模態",
+      "相平面與穩定性",
+      "熱方程與波動方程",
+      "分岔與混沌"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "方程與初始條件",
+        "outcome": "能建立並求解簡單衰減與振盪模型"
+      },
+      {
+        "level": "進階",
+        "title": "穩定性與邊界問題",
+        "outcome": "能分類平衡點並說明邊界條件的作用"
+      },
+      {
+        "level": "研究實作",
+        "title": "非線性數值實驗",
+        "outcome": "比較參數改變和步長誤差對軌跡的影響"
+      }
+    ],
+    "practice": {
+      "title": "捕食者與獵物的相圖",
+      "question": "相同初始條件在不同成長率下如何演化？",
+      "method": "積分 Lotka–Volterra 模型，掃描參數並以步長收斂檢查排除數值假象。",
+      "deliverable": "相圖、時間序列與模型假設清單"
+    },
+    "keywords": [
+      "ODE",
+      "PDE",
+      "dynamical systems",
+      "混沌"
+    ],
+    "relatedDisciplineIds": [
+      "M01",
+      "P01",
+      "L04"
+    ],
+    "resourceIds": [
+      "R-M07"
+    ]
+  },
+  {
+    "id": "M08",
+    "slug": "discrete-mathematics",
+    "name": "離散數學與組合",
+    "nameEn": "Discrete Mathematics & Combinatorics",
+    "group": "數學",
+    "tagline": "研究可數結構、網路與演算法的邏輯。",
+    "description": "整合邏輯、組合計數、圖論及遞迴，培養嚴謹證明與離散建模能力，支援資訊、網絡和計算科學。",
+    "prerequisites": [
+      "高中代數",
+      "集合概念"
+    ],
+    "topics": [
+      "邏輯與歸納證明",
+      "組合計數與生成函數",
+      "圖與網路",
+      "遞迴與漸近分析",
+      "離散機率"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "證明與計數",
+        "outcome": "能選擇歸納、反證或雙重計數完成論證"
+      },
+      {
+        "level": "進階",
+        "title": "圖的結構",
+        "outcome": "能判斷連通性並分析基本遍歷方法"
+      },
+      {
+        "level": "研究實作",
+        "title": "網路建模",
+        "outcome": "以離散模型比較不同網路的可達性與脆弱點"
+      }
+    ],
+    "practice": {
+      "title": "一條邊能改變什麼？",
+      "question": "移除哪些連線最容易使網路斷裂？",
+      "method": "對自製圖計算橋與連通分量，逐步移除邊並比較隨機失效。",
+      "deliverable": "網路視覺化、演算法說明與反例"
+    },
+    "keywords": [
+      "discrete mathematics",
+      "graph",
+      "組合",
+      "圖論"
+    ],
+    "relatedDisciplineIds": [
+      "M03",
+      "M05",
+      "X02"
+    ],
+    "resourceIds": [
+      "R-M08"
+    ]
+  },
+  {
+    "id": "P01",
+    "slug": "classical-mechanics",
+    "name": "古典力學",
+    "nameEn": "Classical Mechanics",
+    "group": "物理",
+    "tagline": "從運動觀察走向守恆與變分。",
+    "description": "以牛頓定律、能量及動量建立力學模型，再銜接拉格朗日與哈密頓觀點，理解近似、約束和尺度分析。",
+    "prerequisites": [
+      "微積分",
+      "向量"
+    ],
+    "topics": [
+      "牛頓運動定律",
+      "能量與動量守恆",
+      "剛體與角動量",
+      "振盪與中心力",
+      "拉格朗日力學"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "運動與受力",
+        "outcome": "能畫受力圖並建立運動方程"
+      },
+      {
+        "level": "進階",
+        "title": "守恆與廣義座標",
+        "outcome": "能用能量和約束簡化系統"
+      },
+      {
+        "level": "研究實作",
+        "title": "模型與量測",
+        "outcome": "以數值模型對照擺動資料並評估近似範圍"
+      }
+    ],
+    "practice": {
+      "title": "小角度近似何時失效？",
+      "question": "單擺週期在振幅變大時如何偏離線性結果？",
+      "method": "比較非線性方程積分、橢圓積分或量測週期，記錄初始角度。",
+      "deliverable": "振幅—週期圖、誤差估計與模型說明"
+    },
+    "keywords": [
+      "mechanics",
+      "Newton",
+      "守恆",
+      "振盪"
+    ],
+    "relatedDisciplineIds": [
+      "M01",
+      "M07",
+      "P06"
+    ],
+    "resourceIds": [
+      "R-P01"
+    ]
+  },
+  {
+    "id": "P02",
+    "slug": "electromagnetism",
+    "name": "電磁學",
+    "nameEn": "Electromagnetism",
+    "group": "物理",
+    "tagline": "用場的語言理解電、磁與光。",
+    "description": "從靜電與靜磁建立場的概念，透過馬克士威方程連結感應和電磁波，並以邊界條件分析物理系統。",
+    "prerequisites": [
+      "向量微積分",
+      "古典力學"
+    ],
+    "topics": [
+      "靜電場與電位",
+      "高斯定律與邊界",
+      "磁場與安培定律",
+      "電磁感應",
+      "馬克士威方程與電磁波"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "電場與位能",
+        "outcome": "能由對稱性和高斯定律求解電場"
+      },
+      {
+        "level": "進階",
+        "title": "感應與場方程",
+        "outcome": "解釋能量如何在電磁場中傳遞"
+      },
+      {
+        "level": "研究實作",
+        "title": "場的數值解",
+        "outcome": "比較有限區域的邊界條件與解析極限"
+      }
+    ],
+    "practice": {
+      "title": "畫出看不見的電位",
+      "question": "電極形狀如何改變等電位線和場強？",
+      "method": "以有限差分解二維拉普拉斯方程，對照平行板的中心區域結果。",
+      "deliverable": "等電位圖、收斂檢查與邊界說明"
+    },
+    "keywords": [
+      "electromagnetism",
+      "Maxwell",
+      "電場",
+      "磁場"
+    ],
+    "relatedDisciplineIds": [
+      "M01",
+      "P03",
+      "P07"
+    ],
+    "resourceIds": [
+      "R-P02"
+    ]
+  },
+  {
+    "id": "P03",
+    "slug": "waves-optics",
+    "name": "波動與光學",
+    "nameEn": "Waves & Optics",
+    "group": "物理",
+    "tagline": "從疊加與干涉讀懂訊號。",
+    "description": "研究振動、波傳播、干涉與繞射，連接幾何光學、傅立葉光學及量測，區分相位、振幅和強度。",
+    "prerequisites": [
+      "微積分",
+      "古典力學"
+    ],
+    "topics": [
+      "簡諧振動與共振",
+      "行波與駐波",
+      "干涉與相干性",
+      "繞射與傅立葉光學",
+      "偏振與成像"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "波的表示法",
+        "outcome": "能區分相位速度、頻率與波長"
+      },
+      {
+        "level": "進階",
+        "title": "疊加與成像",
+        "outcome": "預測雙狹縫和單狹縫強度分布"
+      },
+      {
+        "level": "研究實作",
+        "title": "訊號與逆問題",
+        "outcome": "由模擬繞射資料估計狹縫參數並討論解析度"
+      }
+    ],
+    "practice": {
+      "title": "狹縫寬度如何留下指紋？",
+      "question": "單狹縫寬度改變時暗紋位置如何移動？",
+      "method": "模擬夫朗和斐繞射，加入可控雜訊並反推狹縫寬度。",
+      "deliverable": "強度剖面、擬合參數和不確定度"
+    },
+    "keywords": [
+      "waves",
+      "optics",
+      "diffraction",
+      "干涉"
+    ],
+    "relatedDisciplineIds": [
+      "P02",
+      "M07",
+      "X06"
+    ],
+    "resourceIds": [
+      "R-P03"
+    ]
+  },
+  {
+    "id": "P04",
+    "slug": "thermal-statistical-physics",
+    "name": "熱力學與統計物理",
+    "nameEn": "Thermodynamics & Statistical Physics",
+    "group": "物理",
+    "tagline": "從微觀機率理解宏觀熱現象。",
+    "description": "以熱力學定律與統計系綜連結溫度、熵和自由能，探索相變、漲落與不可逆過程的條件。",
+    "prerequisites": [
+      "微積分",
+      "機率統計",
+      "古典力學"
+    ],
+    "topics": [
+      "熱力學定律與狀態量",
+      "熵與自由能",
+      "微正則與正則系綜",
+      "配分函數與量子統計",
+      "相變與臨界現象"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "宏觀熱力學",
+        "outcome": "能辨認狀態函數並計算簡單循環"
+      },
+      {
+        "level": "進階",
+        "title": "微觀統計",
+        "outcome": "能由配分函數推導平均能量"
+      },
+      {
+        "level": "研究實作",
+        "title": "集體現象",
+        "outcome": "用有限系統模擬分析相變訊號及尺寸效應"
+      }
+    ],
+    "practice": {
+      "title": "磁性如何從互動出現？",
+      "question": "二維 Ising 模型的磁化與熱容如何隨溫度變化？",
+      "method": "使用 Metropolis 抽樣，測量平衡後統計量並比較不同晶格尺寸。",
+      "deliverable": "磁化曲線、自相關檢查與有限尺寸討論"
+    },
+    "keywords": [
+      "thermodynamics",
+      "statistical physics",
+      "entropy",
+      "相變"
+    ],
+    "relatedDisciplineIds": [
+      "M06",
+      "C03",
+      "X03"
+    ],
+    "resourceIds": [
+      "R-P04"
+    ]
+  },
+  {
+    "id": "P05",
+    "slug": "quantum-mechanics",
+    "name": "量子力學",
+    "nameEn": "Quantum Mechanics",
+    "group": "物理",
+    "tagline": "以機率振幅描述微觀世界。",
+    "description": "建立波函數、算符與量測的數學框架，分析束縛態、穿隧和角動量；將計算結果與可觀測量對應。",
+    "prerequisites": [
+      "線性代數",
+      "微分方程",
+      "波動光學"
+    ],
+    "topics": [
+      "波函數與機率詮釋",
+      "薛丁格方程",
+      "算符與量測",
+      "一維位勢與穿隧",
+      "角動量與自旋"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "量子態與觀測量",
+        "outcome": "能正規化波函數並計算期望值"
+      },
+      {
+        "level": "進階",
+        "title": "束縛與散射",
+        "outcome": "求解簡單位勢的能譜和穿隧率"
+      },
+      {
+        "level": "研究實作",
+        "title": "數值量子模型",
+        "outcome": "比較離散化方法對能量本徵值的收斂"
+      }
+    ],
+    "practice": {
+      "title": "粒子在盒子之外",
+      "question": "有限深位阱的能階與無限深位阱差在哪？",
+      "method": "離散化一維哈密頓矩陣，逐步加密網格並比較解析極限。",
+      "deliverable": "能階圖、波函數與邊界誤差檢查"
+    },
+    "keywords": [
+      "quantum mechanics",
+      "wavefunction",
+      "穿隧",
+      "自旋"
+    ],
+    "relatedDisciplineIds": [
+      "M02",
+      "P03",
+      "X05"
+    ],
+    "resourceIds": [
+      "R-P05"
+    ]
+  },
+  {
+    "id": "P06",
+    "slug": "relativity-gravitation",
+    "name": "相對論與重力",
+    "nameEn": "Relativity & Gravitation",
+    "group": "物理",
+    "tagline": "以時空幾何重新理解運動與重力。",
+    "description": "從洛侖茲變換和等效原理進入時空度量、測地線與愛因斯坦方程，建立黑洞及宇宙模型的理論基礎。",
+    "prerequisites": [
+      "古典力學",
+      "線性代數",
+      "幾何與拓樸"
+    ],
+    "topics": [
+      "狹義相對論與四向量",
+      "等效原理與度量",
+      "測地線與曲率",
+      "愛因斯坦場方程",
+      "黑洞與重力波"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "相對論運動學",
+        "outcome": "能計算固有時並辨認參考系"
+      },
+      {
+        "level": "進階",
+        "title": "彎曲時空",
+        "outcome": "能用度量描述測地線與引力紅移"
+      },
+      {
+        "level": "研究實作",
+        "title": "重力模型",
+        "outcome": "比較牛頓近似與相對論軌道的差異"
+      }
+    ],
+    "practice": {
+      "title": "時間如何依路徑累積？",
+      "question": "不同速度歷程的旅程會累積多少固有時？",
+      "method": "指定分段平滑速度曲線，積分固有時並比較低速展開。",
+      "deliverable": "時空圖、積分程式與近似誤差"
+    },
+    "keywords": [
+      "relativity",
+      "gravitation",
+      "spacetime",
+      "重力"
+    ],
+    "relatedDisciplineIds": [
+      "M04",
+      "P01",
+      "E05"
+    ],
+    "resourceIds": [
+      "R-P06"
+    ]
+  },
+  {
+    "id": "P07",
+    "slug": "condensed-matter",
+    "name": "凝態與固態物理",
+    "nameEn": "Condensed Matter & Solid State Physics",
+    "group": "物理",
+    "tagline": "從原子排列理解材料的集體性質。",
+    "description": "以晶格、能帶與多體觀點研究固體，連結對稱性、電子態與量測，為半導體、磁性和量子材料奠基。",
+    "prerequisites": [
+      "量子力學",
+      "統計物理",
+      "線性代數"
+    ],
+    "topics": [
+      "晶格與倒晶格",
+      "聲子與晶格振動",
+      "自由電子與能帶",
+      "半導體與輸運",
+      "磁性與超導概念"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "晶體中的週期",
+        "outcome": "能辨認晶格與倒空間的角色"
+      },
+      {
+        "level": "進階",
+        "title": "電子與能帶",
+        "outcome": "以簡單模型解釋能隙與載子"
+      },
+      {
+        "level": "研究實作",
+        "title": "模型材料",
+        "outcome": "計算緊束縛能帶並分析參數與對稱性"
+      }
+    ],
+    "practice": {
+      "title": "一維鏈為何開啟能隙？",
+      "question": "交替鍵結如何改變一維鏈的能譜？",
+      "method": "建立二聚化緊束縛模型，比較週期及開放邊界的本徵值。",
+      "deliverable": "能帶圖、邊界態分布與參數掃描"
+    },
+    "keywords": [
+      "condensed matter",
+      "band structure",
+      "phonon",
+      "晶格"
+    ],
+    "relatedDisciplineIds": [
+      "P05",
+      "P04",
+      "C05"
+    ],
+    "resourceIds": [
+      "R-P07"
+    ]
+  },
+  {
+    "id": "P08",
+    "slug": "particle-nuclear-physics",
+    "name": "粒子與核物理",
+    "nameEn": "Particle & Nuclear Physics",
+    "group": "物理",
+    "tagline": "從事件與守恆律探查物質組成。",
+    "description": "整理原子核、基本粒子和交互作用的核心概念，學習從偵測器觀測量重建事件，並以統計方法區分訊號與背景。",
+    "prerequisites": [
+      "量子力學",
+      "相對論",
+      "機率統計"
+    ],
+    "topics": [
+      "核結構與束縛能",
+      "衰變與散射",
+      "基本粒子與對稱",
+      "粒子偵測與事件重建",
+      "訊號與背景統計"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "核與粒子語言",
+        "outcome": "能使用守恆律檢查反應是否允許"
+      },
+      {
+        "level": "進階",
+        "title": "偵測器與觀測量",
+        "outcome": "由四動量計算不變質量"
+      },
+      {
+        "level": "研究實作",
+        "title": "公開資料分析",
+        "outcome": "對教育資料製作質量分布並記錄事件篩選"
+      }
+    ],
+    "practice": {
+      "title": "重建一個粒子峰",
+      "question": "不同事件篩選會如何改變雙輕子不變質量圖？",
+      "method": "使用 CERN 教育資料，計算四動量總和並比較篩選前後分布。",
+      "deliverable": "事件選擇表、質量直方圖與背景討論"
+    },
+    "keywords": [
+      "particle physics",
+      "nuclear physics",
+      "CERN",
+      "invariant mass"
+    ],
+    "relatedDisciplineIds": [
+      "P05",
+      "P06",
+      "M06"
+    ],
+    "resourceIds": [
+      "R-P08"
+    ]
+  },
+  {
+    "id": "C01",
+    "slug": "general-inorganic-chemistry",
+    "name": "普通與無機化學",
+    "nameEn": "General & Inorganic Chemistry",
+    "group": "化學",
+    "tagline": "從週期性理解元素與鍵結。",
+    "description": "建立原子、分子、酸鹼與氧化還原的共同基礎，延伸至配位化學和主族元素，將結構、反應性與證據相連。",
+    "prerequisites": [
+      "高中化學",
+      "基礎代數"
+    ],
+    "topics": [
+      "原子結構與週期表",
+      "化學鍵與分子幾何",
+      "酸鹼與化學平衡",
+      "氧化還原與電化學",
+      "配位化合物"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "原子到分子",
+        "outcome": "能用電子結構解釋週期趨勢"
+      },
+      {
+        "level": "進階",
+        "title": "反應與平衡",
+        "outcome": "能建立物料平衡並計算酸鹼分布"
+      },
+      {
+        "level": "研究實作",
+        "title": "無機結構判讀",
+        "outcome": "比較配位幾何與光譜證據的關係"
+      }
+    ],
+    "practice": {
+      "title": "酸鹼平衡地圖",
+      "question": "弱酸的解離比例如何隨 pH 改變？",
+      "method": "依酸解離常數繪製分布曲線，對照質量平衡與極限情況。",
+      "deliverable": "物種分布圖、平衡方程與參數來源"
+    },
+    "keywords": [
+      "chemistry",
+      "inorganic",
+      "bonding",
+      "週期表"
+    ],
+    "relatedDisciplineIds": [
+      "C02",
+      "C03",
+      "P05"
+    ],
+    "resourceIds": [
+      "R-C01"
+    ]
+  },
+  {
+    "id": "C02",
+    "slug": "organic-chemistry",
+    "name": "有機化學",
+    "nameEn": "Organic Chemistry",
+    "group": "化學",
+    "tagline": "以電子流與立體結構解讀反應。",
+    "description": "從官能基、立體化學及反應機構組織有機化學，重視選擇性與證據，建立從分子結構到合成規劃的推理。",
+    "prerequisites": [
+      "普通化學",
+      "酸鹼與鍵結"
+    ],
+    "topics": [
+      "官能基與命名",
+      "立體化學",
+      "親核取代與消去",
+      "羰基與芳香反應",
+      "逆合成與光譜判讀"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "結構與立體",
+        "outcome": "能辨認官能基、手性中心和構象"
+      },
+      {
+        "level": "進階",
+        "title": "機構與選擇性",
+        "outcome": "用電子箭推比較競爭反應途徑"
+      },
+      {
+        "level": "研究實作",
+        "title": "結構證據整合",
+        "outcome": "以公開譜圖提出候選結構並排除不符者"
+      }
+    ],
+    "practice": {
+      "title": "分子結構的偵探",
+      "question": "僅靠分子式、紅外與質譜能排除哪些異構物？",
+      "method": "選擇已知安全小分子的公開資料，遮住名稱後比較官能基和碎片資訊。",
+      "deliverable": "候選結構表、證據鏈與仍存歧義"
+    },
+    "keywords": [
+      "organic chemistry",
+      "stereochemistry",
+      "mechanism",
+      "官能基"
+    ],
+    "relatedDisciplineIds": [
+      "C01",
+      "C04",
+      "C06"
+    ],
+    "resourceIds": [
+      "R-C02"
+    ]
+  },
+  {
+    "id": "C03",
+    "slug": "physical-chemistry",
+    "name": "物理化學",
+    "nameEn": "Physical Chemistry",
+    "group": "化學",
+    "tagline": "用能量、機率與速率連結分子行為。",
+    "description": "結合熱力學、動力學與量子化學，解釋反應方向、速率及分子能階；強調模型的假設與參數可辨識性。",
+    "prerequisites": [
+      "微積分",
+      "普通化學",
+      "基礎物理"
+    ],
+    "topics": [
+      "化學熱力學",
+      "相平衡與化學勢",
+      "反應動力學",
+      "量子化學入門",
+      "分子光譜"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "能量與平衡",
+        "outcome": "能用自由能判斷平衡方向"
+      },
+      {
+        "level": "進階",
+        "title": "速率與機構",
+        "outcome": "能由濃度資料辨認候選速率律"
+      },
+      {
+        "level": "研究實作",
+        "title": "模型比較",
+        "outcome": "比較反應模型的擬合品質和可辨識參數"
+      }
+    ],
+    "practice": {
+      "title": "反應級數可被看出嗎？",
+      "question": "含雜訊的濃度時間序列足以分辨一級和二級反應嗎？",
+      "method": "用模擬資料比較非線性擬合、殘差與留出驗證，避免只比 R²。",
+      "deliverable": "模型比較表、參數區間與殘差圖"
+    },
+    "keywords": [
+      "physical chemistry",
+      "kinetics",
+      "free energy",
+      "化學勢"
+    ],
+    "relatedDisciplineIds": [
+      "P04",
+      "M07",
+      "C01"
+    ],
+    "resourceIds": [
+      "R-C03"
+    ]
+  },
+  {
+    "id": "C04",
+    "slug": "analytical-chemistry",
+    "name": "分析化學與光譜",
+    "nameEn": "Analytical Chemistry & Spectroscopy",
+    "group": "化學",
+    "tagline": "把化學訊號轉成可信的定量證據。",
+    "description": "以取樣、校正、分離與光譜辨識建立分析流程，評估選擇性、檢出極限和量測不確定度，保留可追溯紀錄。",
+    "prerequisites": [
+      "普通化學",
+      "機率統計"
+    ],
+    "topics": [
+      "取樣與品質控制",
+      "校正與檢出極限",
+      "色譜與分離",
+      "質譜與振動光譜",
+      "誤差與量測溯源"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "訊號與濃度",
+        "outcome": "能建立校正線並辨認空白與基質效應"
+      },
+      {
+        "level": "進階",
+        "title": "方法評估",
+        "outcome": "能區分準確度、精密度及檢出能力"
+      },
+      {
+        "level": "研究實作",
+        "title": "標準資料判讀",
+        "outcome": "以參考光譜檢查候選分子的辨識依據"
+      }
+    ],
+    "practice": {
+      "title": "校正線也有不確定性",
+      "question": "校正點數與濃度範圍如何影響未知樣品估計？",
+      "method": "建立合成吸收度資料，改變雜訊和校正設計，計算反推濃度區間。",
+      "deliverable": "校正圖、未知樣品區間與品質控制表"
+    },
+    "keywords": [
+      "analytical chemistry",
+      "spectroscopy",
+      "calibration",
+      "質譜"
+    ],
+    "relatedDisciplineIds": [
+      "C02",
+      "M06",
+      "X06"
+    ],
+    "resourceIds": [
+      "R-C04"
+    ]
+  },
+  {
+    "id": "C05",
+    "slug": "materials-polymer-chemistry",
+    "name": "材料與高分子化學",
+    "nameEn": "Materials & Polymer Chemistry",
+    "group": "化學",
+    "tagline": "從鍵結與微結構設計材料性質。",
+    "description": "研究晶體、非晶體、高分子與界面，連接組成、製程、結構和性質，讓材料比較建立在可測量指標之上。",
+    "prerequisites": [
+      "普通化學",
+      "熱力學概念"
+    ],
+    "topics": [
+      "晶體與缺陷",
+      "固態化學與相圖",
+      "高分子鏈與聚合",
+      "界面與奈米結構",
+      "結構—性質關係"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "固體的鍵結與結構",
+        "outcome": "能以鍵結類型解釋基本材料差異"
+      },
+      {
+        "level": "進階",
+        "title": "相圖與鏈結構",
+        "outcome": "能閱讀二元相圖並比較高分子構形"
+      },
+      {
+        "level": "研究實作",
+        "title": "材料資料研究",
+        "outcome": "建立有單位和測試條件的材料比較表"
+      }
+    ],
+    "practice": {
+      "title": "高分子鏈有多大？",
+      "question": "自由隨機鏈的尺寸如何隨鏈節數增加？",
+      "method": "模擬不同鏈長的隨機步行，計算端到端距離與回轉半徑的統計分布。",
+      "deliverable": "尺度關係圖、模擬程式與理想鏈限制"
+    },
+    "keywords": [
+      "materials chemistry",
+      "polymer",
+      "phase diagram",
+      "高分子"
+    ],
+    "relatedDisciplineIds": [
+      "P07",
+      "C03",
+      "X03"
+    ],
+    "resourceIds": [
+      "R-C05"
+    ]
+  },
+  {
+    "id": "C06",
+    "slug": "biochemistry",
+    "name": "生物化學與結構生物學",
+    "nameEn": "Biochemistry & Structural Biology",
+    "group": "化學",
+    "tagline": "從分子結構理解生命反應。",
+    "description": "以蛋白質、核酸、酵素及代謝建立生物化學主軸，連結分子作用和結構資料，區分實驗結構與計算模型。",
+    "prerequisites": [
+      "有機化學",
+      "細胞生物學概念"
+    ],
+    "topics": [
+      "蛋白質結構與摺疊",
+      "酵素動力學",
+      "核酸與分子辨識",
+      "代謝與能量耦合",
+      "結構測定與資料品質"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "生命分子的組成",
+        "outcome": "能描述非共價作用如何穩定結構"
+      },
+      {
+        "level": "進階",
+        "title": "酵素與代謝",
+        "outcome": "能解釋速率參數及能量耦合"
+      },
+      {
+        "level": "研究實作",
+        "title": "結構資料閱讀",
+        "outcome": "能從 PDB 條目辨認方法、解析度及配體資訊"
+      }
+    ],
+    "practice": {
+      "title": "讀懂一個蛋白質結構",
+      "question": "同一蛋白質有配體和無配體時哪些區域不同？",
+      "method": "在 RCSB 選兩個可比較的實驗結構，檢查序列、方法與配體，再疊合觀察。",
+      "deliverable": "條目來源表、結構對照圖與比較限制"
+    },
+    "keywords": [
+      "biochemistry",
+      "protein",
+      "enzyme",
+      "PDB"
+    ],
+    "relatedDisciplineIds": [
+      "C02",
+      "L01",
+      "X03"
+    ],
+    "resourceIds": [
+      "R-C06",
+      "R-C06-EDU"
+    ]
+  },
+  {
+    "id": "E01",
+    "slug": "geology",
+    "name": "地質與地球歷史",
+    "nameEn": "Geology & Earth History",
+    "group": "地球與行星",
+    "tagline": "以岩石與地層重建深時間。",
+    "description": "從礦物、岩石循環和板塊構造建立地球演化框架，運用地層與定年證據推論歷史，區分觀察與地質解釋。",
+    "prerequisites": [
+      "普通化學",
+      "基礎物理"
+    ],
+    "topics": [
+      "礦物與岩石",
+      "岩石循環",
+      "板塊構造",
+      "地層與地質年代",
+      "沉積與地表作用"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "辨認地質材料",
+        "outcome": "能以組織與成分區分主要岩石類型"
+      },
+      {
+        "level": "進階",
+        "title": "建立事件順序",
+        "outcome": "以切割關係和地層原則重建歷史"
+      },
+      {
+        "level": "研究實作",
+        "title": "地質證據整合",
+        "outcome": "以公開地圖建立區域地質解說並標出不確定處"
+      }
+    ],
+    "practice": {
+      "title": "一張剖面藏了多少事件？",
+      "question": "褶皺、斷層和侵入作用的先後順序如何判斷？",
+      "method": "使用自繪或授權剖面，逐一列出觀察、相對年代及可替代解釋。",
+      "deliverable": "事件年表、剖面註記與證據表"
+    },
+    "keywords": [
+      "geology",
+      "stratigraphy",
+      "tectonics",
+      "岩石"
+    ],
+    "relatedDisciplineIds": [
+      "E02",
+      "E06",
+      "C01"
+    ],
+    "resourceIds": [
+      "R-E01"
+    ]
+  },
+  {
+    "id": "E02",
+    "slug": "geophysics",
+    "name": "地球物理與地震學",
+    "nameEn": "Geophysics & Seismology",
+    "group": "地球與行星",
+    "tagline": "用波、場與反演探索地球內部。",
+    "description": "整合地震波、重力、磁場和熱流，從觀測反推內部結構；強調空間尺度、資料缺漏與反演非唯一性。",
+    "prerequisites": [
+      "古典力學",
+      "波動",
+      "線性代數"
+    ],
+    "topics": [
+      "彈性波與地震波",
+      "震源與震級",
+      "地球內部結構",
+      "重力與地磁",
+      "反演與不確定度"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "波與事件資料",
+        "outcome": "能區分 P 波、S 波和震級指標"
+      },
+      {
+        "level": "進階",
+        "title": "地球物理反演",
+        "outcome": "能說明觀測如何約束內部模型"
+      },
+      {
+        "level": "研究實作",
+        "title": "地震目錄分析",
+        "outcome": "分析公開目錄的時空分布並檢查偵測門檻"
+      }
+    ],
+    "practice": {
+      "title": "地震目錄的盲點",
+      "question": "不同震級門檻會如何改變地震次數統計？",
+      "method": "從 USGS 匯出固定區域和時間資料，繪製頻率—震級分布並討論完整性。",
+      "deliverable": "來源查詢條件、分布圖與資料限制"
+    },
+    "keywords": [
+      "geophysics",
+      "seismology",
+      "earthquake",
+      "反演"
+    ],
+    "relatedDisciplineIds": [
+      "E01",
+      "P03",
+      "M06"
+    ],
+    "resourceIds": [
+      "R-E02"
+    ]
+  },
+  {
+    "id": "E03",
+    "slug": "atmospheric-science",
+    "name": "大氣科學與氣候",
+    "nameEn": "Atmospheric Science & Climate",
+    "group": "地球與行星",
+    "tagline": "連結每日天氣與長期能量收支。",
+    "description": "由輻射、熱力學及流體運動理解大氣，區分天氣變動與氣候統計，學習觀測、再分析和模式的不同角色。",
+    "prerequisites": [
+      "微積分",
+      "熱力學",
+      "基礎統計"
+    ],
+    "topics": [
+      "大氣結構與輻射",
+      "濕空氣熱力學",
+      "大氣環流",
+      "雲與降水",
+      "氣候變異與回饋"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "天氣的物理量",
+        "outcome": "能解釋溫度、濕度和氣壓的觀測意義"
+      },
+      {
+        "level": "進階",
+        "title": "能量與環流",
+        "outcome": "建立簡化能量收支並比較回饋"
+      },
+      {
+        "level": "研究實作",
+        "title": "氣候資料判讀",
+        "outcome": "分辨趨勢、季節週期和資料品質影響"
+      }
+    ],
+    "practice": {
+      "title": "季節週期如何遮住趨勢？",
+      "question": "移除月平均週期前後的溫度時間序列有何差別？",
+      "method": "使用公開長期資料，記錄基準期、缺值處理並比較異常值趨勢。",
+      "deliverable": "月異常圖、處理紀錄與趨勢不確定度"
+    },
+    "keywords": [
+      "atmosphere",
+      "climate",
+      "radiation",
+      "氣候"
+    ],
+    "relatedDisciplineIds": [
+      "E04",
+      "X04",
+      "P04"
+    ],
+    "resourceIds": [
+      "R-E03",
+      "R-E03-DATA"
+    ]
+  },
+  {
+    "id": "E04",
+    "slug": "ocean-science",
+    "name": "海洋科學",
+    "nameEn": "Ocean Science",
+    "group": "地球與行星",
+    "tagline": "觀察海水、環流與海洋生命的交互作用。",
+    "description": "連結海水物理、海洋化學、環流與生態，理解海洋在能量和碳循環中的角色，建立剖面和時空資料的判讀能力。",
+    "prerequisites": [
+      "基礎物理",
+      "普通化學",
+      "統計概念"
+    ],
+    "topics": [
+      "海水性質與分層",
+      "海流與海氣交換",
+      "波浪與潮汐",
+      "海洋生地化循環",
+      "海洋觀測方法"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "海水的狀態",
+        "outcome": "能用溫度、鹽度與壓力解釋密度差異"
+      },
+      {
+        "level": "進階",
+        "title": "環流與化學",
+        "outcome": "能連結分層、混合和養分分布"
+      },
+      {
+        "level": "研究實作",
+        "title": "剖面資料實作",
+        "outcome": "比較公開溫鹽剖面並保留品質旗標"
+      }
+    ],
+    "practice": {
+      "title": "海洋為何分層？",
+      "question": "兩個不同地點的溫鹽剖面如何形成密度差異？",
+      "method": "選擇具品質資訊的公開剖面，用適當海水狀態方程計算並比較。",
+      "deliverable": "溫鹽與密度圖、資料旗標和解釋"
+    },
+    "keywords": [
+      "oceanography",
+      "salinity",
+      "circulation",
+      "海洋"
+    ],
+    "relatedDisciplineIds": [
+      "E03",
+      "L04",
+      "X04"
+    ],
+    "resourceIds": [
+      "R-E04",
+      "R-E04-DATA"
+    ]
+  },
+  {
+    "id": "E05",
+    "slug": "astronomy-cosmology",
+    "name": "天文與宇宙學",
+    "nameEn": "Astronomy & Cosmology",
+    "group": "地球與行星",
+    "tagline": "從接收到的光重建宇宙尺度。",
+    "description": "以恆星、星系和宇宙演化串起觀測天文，將亮度、光譜和距離連結到物理模型，保留選樣與校正的限制。",
+    "prerequisites": [
+      "古典力學",
+      "光學",
+      "統計概念"
+    ],
+    "topics": [
+      "天球與觀測",
+      "恆星結構與演化",
+      "星系與星際介質",
+      "宇宙距離與膨脹",
+      "暗物質與宇宙模型"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "光與天體性質",
+        "outcome": "能區分視亮度、本質光度與距離"
+      },
+      {
+        "level": "進階",
+        "title": "恆星與星系",
+        "outcome": "以光譜和測光資料解釋天體分類"
+      },
+      {
+        "level": "研究實作",
+        "title": "觀測資料研究",
+        "outcome": "建構赫羅圖並檢查距離及選樣效應"
+      }
+    ],
+    "practice": {
+      "title": "星星在圖上如何演化？",
+      "question": "色指數和絕對星等的分布透露哪些恆星族群？",
+      "method": "選取具有距離品質資料的公開恆星樣本，繪製赫羅圖並比較篩選條件。",
+      "deliverable": "赫羅圖、選樣準則與觀測偏差說明"
+    },
+    "keywords": [
+      "astronomy",
+      "cosmology",
+      "stars",
+      "宇宙"
+    ],
+    "relatedDisciplineIds": [
+      "P06",
+      "P03",
+      "E06"
+    ],
+    "resourceIds": [
+      "R-E05",
+      "R-E05-DATA"
+    ]
+  },
+  {
+    "id": "E06",
+    "slug": "planetary-science",
+    "name": "行星與太陽系科學",
+    "nameEn": "Planetary & Solar System Science",
+    "group": "地球與行星",
+    "tagline": "以比較行星學追問世界如何形成。",
+    "description": "從軌道、表面、內部和大氣比較太陽系天體，結合探測任務資料與地質過程，辨別儀器限制與行星差異。",
+    "prerequisites": [
+      "古典力學",
+      "地質概念",
+      "普通化學"
+    ],
+    "topics": [
+      "軌道與天體力學",
+      "行星形成與分化",
+      "撞擊與表面年代",
+      "行星大氣",
+      "探測任務與資料標準"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "比較行星特徵",
+        "outcome": "能用尺度和能量來源比較行星環境"
+      },
+      {
+        "level": "進階",
+        "title": "表面與演化",
+        "outcome": "能從影像辨認撞擊及火山等地貌"
+      },
+      {
+        "level": "研究實作",
+        "title": "任務資料閱讀",
+        "outcome": "從 PDS 查明儀器、時間、座標與校正層級"
+      }
+    ],
+    "practice": {
+      "title": "月面坑洞如何被計數？",
+      "question": "照明與影像解析度如何影響撞擊坑辨識？",
+      "method": "選取附中繼資料的公開月面影像，設定相同判讀規則並做重複計數。",
+      "deliverable": "標註影像、直徑分布與完整性界限"
+    },
+    "keywords": [
+      "planetary science",
+      "solar system",
+      "PDS",
+      "行星"
+    ],
+    "relatedDisciplineIds": [
+      "E01",
+      "E05",
+      "P01"
+    ],
+    "resourceIds": [
+      "R-E06"
+    ]
+  },
+  {
+    "id": "L01",
+    "slug": "cell-molecular-biology",
+    "name": "細胞與分子生物學",
+    "nameEn": "Cell & Molecular Biology",
+    "group": "生命科學",
+    "tagline": "由細胞結構追問生命如何運作。",
+    "description": "串起細胞膜、胞器、資訊流和訊號傳遞，重視結構與功能的證據以及對照實驗設計，形成生命科學的共通基礎。",
+    "prerequisites": [
+      "普通化學",
+      "生物學概念"
+    ],
+    "topics": [
+      "細胞膜與胞器",
+      "DNA到RNA與蛋白質",
+      "細胞訊號傳遞",
+      "細胞週期與分裂",
+      "分子實驗與對照"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "細胞的組織",
+        "outcome": "能將胞器結構對應主要功能"
+      },
+      {
+        "level": "進階",
+        "title": "資訊與調控",
+        "outcome": "能解釋基因表現和訊號網路的層級"
+      },
+      {
+        "level": "研究實作",
+        "title": "證據與實驗設計",
+        "outcome": "為一項功能假說設計正負對照與可測量結果"
+      }
+    ],
+    "practice": {
+      "title": "細胞影像如何變成數字？",
+      "question": "影像分割門檻如何改變細胞面積估計？",
+      "method": "用公開教學影像比較不同分割門檻，手動標註一小部分作為參照。",
+      "deliverable": "標註與分割圖、面積分布和誤差說明"
+    },
+    "keywords": [
+      "cell biology",
+      "molecular biology",
+      "signaling",
+      "細胞"
+    ],
+    "relatedDisciplineIds": [
+      "C06",
+      "L02",
+      "L05"
+    ],
+    "resourceIds": [
+      "R-L01"
+    ]
+  },
+  {
+    "id": "L02",
+    "slug": "genetics-genomics",
+    "name": "遺傳與基因體學",
+    "nameEn": "Genetics & Genomics",
+    "group": "生命科學",
+    "tagline": "把遺傳規律與序列證據接起來。",
+    "description": "從孟德爾遺傳、重組與基因調控走向基因體，學習序列註解、變異和比較分析，區分關聯、功能證據與因果。",
+    "prerequisites": [
+      "細胞生物學",
+      "機率統計"
+    ],
+    "topics": [
+      "孟德爾與族群遺傳",
+      "連鎖與重組",
+      "基因調控",
+      "定序與組裝",
+      "比較基因體與變異"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "遺傳規律",
+        "outcome": "能用機率模型解釋分離和連鎖"
+      },
+      {
+        "level": "進階",
+        "title": "序列與註解",
+        "outcome": "辨認基因體版本、基因模型和組裝品質"
+      },
+      {
+        "level": "研究實作",
+        "title": "公開序列比較",
+        "outcome": "比較同源序列並保留版本與分析參數"
+      }
+    ],
+    "practice": {
+      "title": "同一基因有多少保守片段？",
+      "question": "不同物種的同源蛋白序列哪些位置較保守？",
+      "method": "由 NCBI 取得附版本的公開參考序列，進行比對並檢查旁系同源混入。",
+      "deliverable": "序列來源表、比對圖及同源判定依據"
+    },
+    "keywords": [
+      "genetics",
+      "genomics",
+      "sequence",
+      "基因體"
+    ],
+    "relatedDisciplineIds": [
+      "L01",
+      "L03",
+      "X02"
+    ],
+    "resourceIds": [
+      "R-L02"
+    ]
+  },
+  {
+    "id": "L03",
+    "slug": "evolutionary-biology",
+    "name": "演化生物學",
+    "nameEn": "Evolutionary Biology",
+    "group": "生命科學",
+    "tagline": "用共同祖先與族群變化解釋多樣性。",
+    "description": "整合自然選擇、遺傳漂變、物種形成與系統發育，以族群和歷史證據建立可檢驗的演化解釋。",
+    "prerequisites": [
+      "遺傳學",
+      "機率概念"
+    ],
+    "topics": [
+      "自然選擇與適應",
+      "遺傳漂變與基因流",
+      "物種形成",
+      "系統發育與祖先重建",
+      "演化證據與尺度"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "演化機制",
+        "outcome": "能分辨選擇、漂變和基因流的作用"
+      },
+      {
+        "level": "進階",
+        "title": "族群與譜系",
+        "outcome": "能閱讀系統樹而不把現生物種當祖先"
+      },
+      {
+        "level": "研究實作",
+        "title": "可檢驗模型",
+        "outcome": "以模擬比較族群大小與選擇強度的影響"
+      }
+    ],
+    "practice": {
+      "title": "隨機性會改變演化嗎？",
+      "question": "小族群中的等位基因是否更容易固定或消失？",
+      "method": "模擬 Wright–Fisher 抽樣，跨族群大小重複試驗並比較固定機率。",
+      "deliverable": "軌跡圖、重複試驗統計與假設清單"
+    },
+    "keywords": [
+      "evolution",
+      "phylogeny",
+      "genetic drift",
+      "演化"
+    ],
+    "relatedDisciplineIds": [
+      "L02",
+      "M06",
+      "L04"
+    ],
+    "resourceIds": [
+      "R-L03"
+    ]
+  },
+  {
+    "id": "L04",
+    "slug": "ecology-biodiversity",
+    "name": "生態與生物多樣性",
+    "nameEn": "Ecology & Biodiversity",
+    "group": "生命科學",
+    "tagline": "從個體互動追蹤生態系變化。",
+    "description": "研究族群、群落與生態系，連結取樣、物種互動和物質循環；以資料品質和尺度問題支撐保育及環境解釋。",
+    "prerequisites": [
+      "生物學概念",
+      "機率統計"
+    ],
+    "topics": [
+      "族群動態",
+      "物種互動與食物網",
+      "群落與多樣性",
+      "生態系能量和物質循環",
+      "野外取樣與尺度"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "族群與樣區",
+        "outcome": "能區分豐度、密度與取樣努力"
+      },
+      {
+        "level": "進階",
+        "title": "群落與生態系",
+        "outcome": "比較多樣性指標與環境梯度"
+      },
+      {
+        "level": "研究實作",
+        "title": "開放生態資料",
+        "outcome": "用公開監測資料檢查時間及空間尺度影響"
+      }
+    ],
+    "practice": {
+      "title": "多樣性指標會說不同故事嗎？",
+      "question": "物種豐富度相同的兩個群落為何多樣性不同？",
+      "method": "比較模擬群落及 NEON 公開資料，控制取樣努力後計算多種指標。",
+      "deliverable": "多樣性比較圖、取樣條件與解釋"
+    },
+    "keywords": [
+      "ecology",
+      "biodiversity",
+      "ecosystem",
+      "群落"
+    ],
+    "relatedDisciplineIds": [
+      "L03",
+      "E04",
+      "M07"
+    ],
+    "resourceIds": [
+      "R-L04"
+    ]
+  },
+  {
+    "id": "L05",
+    "slug": "microbiology",
+    "name": "微生物學",
+    "nameEn": "Microbiology",
+    "group": "生命科學",
+    "tagline": "探索微小生命的代謝與生態角色。",
+    "description": "整理細菌、古菌及微生物真核生物的多樣性，連結生長、代謝與環境功能；首期實作採公開資料和計算模型。",
+    "prerequisites": [
+      "細胞生物學",
+      "普通化學"
+    ],
+    "topics": [
+      "微生物分類與結構",
+      "生長與代謝",
+      "微生物遺傳",
+      "微生物群落",
+      "環境與工業微生物"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "微生物的多樣性",
+        "outcome": "能區分主要微生物類群及代謝策略"
+      },
+      {
+        "level": "進階",
+        "title": "生長與群落",
+        "outcome": "能解釋生長曲線及環境限制"
+      },
+      {
+        "level": "研究實作",
+        "title": "資料模型比較",
+        "outcome": "由公開教學生長資料比較指數和限制生長模型"
+      }
+    ],
+    "practice": {
+      "title": "微生物為何停止指數生長？",
+      "question": "資源限制如何改變生長曲線的形狀？",
+      "method": "分析公開教學或合成資料，擬合指數與 logistic 模型並比較殘差。",
+      "deliverable": "生長曲線、參數區間與模型限制"
+    },
+    "keywords": [
+      "microbiology",
+      "microbiome",
+      "metabolism",
+      "微生物"
+    ],
+    "relatedDisciplineIds": [
+      "L01",
+      "C06",
+      "L04"
+    ],
+    "resourceIds": [
+      "R-L05"
+    ]
+  },
+  {
+    "id": "L06",
+    "slug": "neuroscience",
+    "name": "神經科學",
+    "nameEn": "Neuroscience",
+    "group": "生命科學",
+    "tagline": "從神經元訊號到神經迴路。",
+    "description": "連結神經膜電位、突觸、迴路與行為，介紹電生理和腦圖譜資料，注意物種、量測技術與因果推論的界線。",
+    "prerequisites": [
+      "細胞生物學",
+      "基礎電學",
+      "統計"
+    ],
+    "topics": [
+      "膜電位與動作電位",
+      "突觸與可塑性",
+      "神經迴路",
+      "感覺與運動編碼",
+      "腦圖譜與神經資料"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "神經元的訊號",
+        "outcome": "能描述膜電位及動作電位的機制"
+      },
+      {
+        "level": "進階",
+        "title": "迴路與編碼",
+        "outcome": "能區分放電率、時序及群體編碼"
+      },
+      {
+        "level": "研究實作",
+        "title": "開放腦資料",
+        "outcome": "閱讀腦圖譜的物種、區域、實驗和版本資訊"
+      }
+    ],
+    "practice": {
+      "title": "刺激強度如何轉成放電？",
+      "question": "整合放電模型在不同電流下產生何種放電率？",
+      "method": "模擬 leaky integrate-and-fire 模型，掃描輸入並檢查步長影響。",
+      "deliverable": "電位軌跡、f-I 曲線與模型適用範圍"
+    },
+    "keywords": [
+      "neuroscience",
+      "neuron",
+      "brain atlas",
+      "神經"
+    ],
+    "relatedDisciplineIds": [
+      "L01",
+      "P02",
+      "M07"
+    ],
+    "resourceIds": [
+      "R-L06"
+    ]
+  },
+  {
+    "id": "X01",
+    "slug": "computational-science",
+    "name": "計算科學與數值方法",
+    "nameEn": "Computational Science & Numerical Methods",
+    "group": "交叉理學",
+    "tagline": "讓電腦實驗具備誤差與重現性。",
+    "description": "以浮點運算、線性求解、數值積分與最佳化支援理科研究，將模型誤差、離散誤差和實作錯誤分開追蹤。",
+    "prerequisites": [
+      "微積分",
+      "線性代數",
+      "基礎程式設計"
+    ],
+    "topics": [
+      "浮點數與條件數",
+      "數值線性代數",
+      "插值與數值積分",
+      "微分方程數值解",
+      "最佳化與重現性"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "誤差的來源",
+        "outcome": "能區分捨入誤差、截斷誤差與模型誤差"
+      },
+      {
+        "level": "進階",
+        "title": "可靠的求解器",
+        "outcome": "能依問題結構選方法並檢查收斂"
+      },
+      {
+        "level": "研究實作",
+        "title": "可重現計算",
+        "outcome": "交付含環境、資料與誤差驗證的計算筆記本"
+      }
+    ],
+    "practice": {
+      "title": "更小步長總是更準嗎？",
+      "question": "數值微分何時因浮點誤差而變差？",
+      "method": "以不同差分公式和步長計算已知導數，分離截斷及捨入誤差。",
+      "deliverable": "誤差曲線、最佳步長觀察與重現環境"
+    },
+    "keywords": [
+      "numerical methods",
+      "simulation",
+      "floating point",
+      "計算"
+    ],
+    "relatedDisciplineIds": [
+      "M02",
+      "M07",
+      "X06"
+    ],
+    "resourceIds": [
+      "R-X01"
+    ]
+  },
+  {
+    "id": "X02",
+    "slug": "scientific-data-ai",
+    "name": "科學資料與人工智慧",
+    "nameEn": "Scientific Data & Artificial Intelligence",
+    "group": "交叉理學",
+    "tagline": "讓模型預測接受科學證據檢驗。",
+    "description": "將資料處理、統計學習和物理知識結合，處理科學資料的品質、偏差、洩漏與外推問題，重視可解釋性和基準比較。",
+    "prerequisites": [
+      "線性代數",
+      "機率統計",
+      "程式設計"
+    ],
+    "topics": [
+      "科學資料治理",
+      "降維與特徵表示",
+      "監督與非監督學習",
+      "不確定性與外推",
+      "可解釋及物理約束模型"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "資料到基準",
+        "outcome": "能建立資料字典並完成簡單基準模型"
+      },
+      {
+        "level": "進階",
+        "title": "評估與偏差",
+        "outcome": "能使用合適切分避免時間和群組洩漏"
+      },
+      {
+        "level": "研究實作",
+        "title": "科學問題建模",
+        "outcome": "比較模型與科學基準並公開失敗案例"
+      }
+    ],
+    "practice": {
+      "title": "隨機切分會高估表現嗎？",
+      "question": "同一實驗批次同時進入訓練與測試會帶來什麼影響？",
+      "method": "用合成批次效應資料比較隨機切分和群組切分，固定模型與評分方法。",
+      "deliverable": "切分圖、評估表和資料洩漏檢查"
+    },
+    "keywords": [
+      "AI for science",
+      "data science",
+      "machine learning",
+      "資料"
+    ],
+    "relatedDisciplineIds": [
+      "M02",
+      "M06",
+      "L02"
+    ],
+    "resourceIds": [
+      "R-X02"
+    ]
+  },
+  {
+    "id": "X03",
+    "slug": "biophysics",
+    "name": "生物物理與複雜系統",
+    "nameEn": "Biophysics & Complex Systems",
+    "group": "交叉理學",
+    "tagline": "以尺度、能量與隨機性理解生命。",
+    "description": "運用力學、統計物理和非線性模型研究分子與細胞系統，探索擴散、輸運、自組織及集體行為。",
+    "prerequisites": [
+      "統計物理",
+      "微分方程",
+      "細胞生物學"
+    ],
+    "topics": [
+      "布朗運動與擴散",
+      "生物分子力學",
+      "膜與自組裝",
+      "反應擴散與圖樣",
+      "群體與複雜網路"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "尺度與熱擾動",
+        "outcome": "能比較小尺度系統中的擴散和對流"
+      },
+      {
+        "level": "進階",
+        "title": "分子到細胞模型",
+        "outcome": "能由簡化模型連結能量與可觀測行為"
+      },
+      {
+        "level": "研究實作",
+        "title": "隨機系統實作",
+        "outcome": "以多次模擬驗證均方位移和參數關係"
+      }
+    ],
+    "practice": {
+      "title": "擴散可以測量嗎？",
+      "question": "粒子的均方位移如何隨時間與擴散係數變化？",
+      "method": "模擬二維布朗軌跡，加入定位誤差，再估計擴散係數。",
+      "deliverable": "軌跡圖、MSD 曲線與估計偏差"
+    },
+    "keywords": [
+      "biophysics",
+      "complex systems",
+      "diffusion",
+      "擴散"
+    ],
+    "relatedDisciplineIds": [
+      "P04",
+      "C06",
+      "L01"
+    ],
+    "resourceIds": [
+      "R-X03",
+      "R-C06-EDU"
+    ]
+  },
+  {
+    "id": "X04",
+    "slug": "environmental-earth-systems",
+    "name": "環境科學與地球系統",
+    "nameEn": "Environmental Science & Earth Systems",
+    "group": "交叉理學",
+    "tagline": "把環境問題放回物質與能量循環。",
+    "description": "以大氣、水、土壤和生命的相互作用整理環境科學，學習遙測、監測與系統模型，避免用單一指標代表整個生態系。",
+    "prerequisites": [
+      "普通化學",
+      "生態學",
+      "統計概念"
+    ],
+    "topics": [
+      "碳氮與水循環",
+      "污染物傳輸與歸趨",
+      "遙測與地理資料",
+      "生態系與環境變遷",
+      "系統邊界與不確定性"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "系統與收支",
+        "outcome": "能定義系統邊界並建立物質收支"
+      },
+      {
+        "level": "進階",
+        "title": "觀測與尺度",
+        "outcome": "能比較地面量測和遙測資料的空間尺度"
+      },
+      {
+        "level": "研究實作",
+        "title": "環境資料專題",
+        "outcome": "以多來源資料檢查關聯並保留混雜因素"
+      }
+    ],
+    "practice": {
+      "title": "綠度就是生態健康嗎？",
+      "question": "同一地區的植被指數與降雨會呈現什麼時滯關係？",
+      "method": "選公開衛星與氣象資料，統一尺度並比較季節性和時滯相關。",
+      "deliverable": "地圖、時間序列與不可推論因果的限制"
+    },
+    "keywords": [
+      "environmental science",
+      "earth system",
+      "remote sensing",
+      "環境"
+    ],
+    "relatedDisciplineIds": [
+      "E03",
+      "E04",
+      "L04"
+    ],
+    "resourceIds": [
+      "R-X04",
+      "R-E03-DATA"
+    ]
+  },
+  {
+    "id": "X05",
+    "slug": "quantum-information",
+    "name": "量子資訊科學",
+    "nameEn": "Quantum Information Science",
+    "group": "交叉理學",
+    "tagline": "以量子態、糾纏與量測研究資訊。",
+    "description": "從量子位元與量子閘建立電路模型，進入糾纏、量子演算法和雜訊，明確區分模擬結果與實體裝置執行。",
+    "prerequisites": [
+      "線性代數",
+      "量子力學",
+      "機率"
+    ],
+    "topics": [
+      "量子位元與測量",
+      "量子閘與電路",
+      "糾纏與資訊",
+      "量子演算法",
+      "雜訊與錯誤更正概念"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "量子電路語言",
+        "outcome": "能計算單量子位元閘作用及量測機率"
+      },
+      {
+        "level": "進階",
+        "title": "糾纏與協定",
+        "outcome": "能解釋 Bell 態與量子傳態的資訊流程"
+      },
+      {
+        "level": "研究實作",
+        "title": "雜訊模擬",
+        "outcome": "比較理想與含雜訊電路的輸出分布"
+      }
+    ],
+    "practice": {
+      "title": "糾纏遇到雜訊",
+      "question": "退相干參數如何影響 Bell 態的相關性？",
+      "method": "先以本地模擬建立 Bell 電路，再加入明確定義的雜訊通道並重複抽樣。",
+      "deliverable": "電路圖、機率分布與抽樣不確定度"
+    },
+    "keywords": [
+      "quantum information",
+      "qubit",
+      "entanglement",
+      "Qiskit"
+    ],
+    "relatedDisciplineIds": [
+      "P05",
+      "M02",
+      "M06"
+    ],
+    "resourceIds": [
+      "R-X05"
+    ]
+  },
+  {
+    "id": "X06",
+    "slug": "scientific-method-metrology",
+    "name": "科學方法與精密量測",
+    "nameEn": "Scientific Method & Metrology",
+    "group": "交叉理學",
+    "tagline": "把好問題變成可追溯、可反駁的證據。",
+    "description": "整合研究問題、實驗設計、計量與資料呈現，建立從假說到結論的可稽核流程，讓重現與不確定性成為知識的一部分。",
+    "prerequisites": [
+      "基礎統計",
+      "任一理科學門入門"
+    ],
+    "topics": [
+      "假說與可反駁性",
+      "對照與實驗設計",
+      "校正與量測溯源",
+      "不確定度與誤差傳播",
+      "重現、資料與研究紀錄"
+    ],
+    "learningPath": [
+      {
+        "level": "基礎",
+        "title": "問題到觀測",
+        "outcome": "能定義變數、對照及可反駁預測"
+      },
+      {
+        "level": "進階",
+        "title": "量測與推論",
+        "outcome": "能建立誤差預算並區分隨機與系統效應"
+      },
+      {
+        "level": "研究實作",
+        "title": "可稽核研究包",
+        "outcome": "交付資料、方法、版本及限制俱全的研究紀錄"
+      }
+    ],
+    "practice": {
+      "title": "測量的差異有意義嗎？",
+      "question": "兩種測量方法的偏差是否超出各自的不確定度？",
+      "method": "使用公開或合成校正資料，畫差異圖、評估重複性並建立誤差預算。",
+      "deliverable": "校正紀錄、誤差預算與可重現分析"
+    },
+    "keywords": [
+      "scientific method",
+      "metrology",
+      "uncertainty",
+      "重現性"
+    ],
+    "relatedDisciplineIds": [
+      "M06",
+      "C04",
+      "X01"
+    ],
+    "resourceIds": [
+      "R-X06"
+    ]
+  }
+]

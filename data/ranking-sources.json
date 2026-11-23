@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "sources": [
+    {
+      "id": "nature-index-2026-natural-sciences-global-all",
+      "title": "Nature Index 2026 Research Leaders: Leading institutions in natural sciences",
+      "publisher": "Springer Nature",
+      "url": "https://www.nature.com/nature-index/research-leaders/2026/institution/all/natural-sciences/global",
+      "rankingYear": 2026,
+      "dataPeriod": {
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "subject": "natural-sciences",
+      "sector": "all",
+      "territory": "global",
+      "sortMetric": "Share",
+      "recordCount": 500,
+      "rankRange": [
+        1,
+        500
+      ],
+      "retrievedAt": "2026-11-15",
+      "methodologyUrl": "https://www.nature.com/nature-index/faq",
+      "numericDataLicense": "CC BY-NC-SA 4.0",
+      "numericDataLicenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attribution": "Ranking data: Nature Index 2026 Research Leaders, Springer Nature. Names and countries retained from the source; Chinese labels and institution types added editorially. Retrieved 2026-11-15.",
+      "modifications": "Extracted ranks 1–500, names and country/territory labels; omitted Share and Count values. Added local IDs, selected Chinese labels, editorial type classifications and research workflow status.",
+      "limitations": [
+        "本榜以精選期刊的自然科學研究產出為依據，並非全球大學綜合排名。",
+        "所有機構類別含大學、研究單位及少量政府、醫療、企業組織。",
+        "排名收錄狀態不代表已完成對該機構課程、實驗室或論文的研究。",
+        "機構類型為編輯初分，尚待逐一檢查；官方網站未查證者為 null。",
+        "保留來源國家／地區標籤作溯源；不據此判斷政治地位。",
+        "數學與統計等學門應另增專門學科來源，避免只用此榜建構完整理學知識。"
+      ]
+    }
+  ]
+}

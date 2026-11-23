@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "executedAt": "2026-11-23T00:42:56.935993+00:00",
+  "records": [
+    {
+      "id": "OR-BERKELEY-2023-PPI-ATTEMPT",
+      "title": "Berkeley：真實森林資料的 PPI 校正估計與區間重跑，原表尚未完全一致",
+      "paper": {
+        "title": "Prediction-powered inference",
+        "url": "https://doi.org/10.1126/science.adi6000",
+        "doi": "10.1126/science.adi6000",
+        "year": 2023
+      },
+      "institutionIds": [
+        "ni2026-025"
+      ],
+      "sourceCode": {
+        "url": "https://github.com/aangelopoulos/ppi_py",
+        "revision": "18e80dc1a46474deb4076c0fcbe65f85733fd0f1",
+        "license": "MIT",
+        "role": "author-implementation",
+        "note": "2023-11-04 官方快照，執行未修改 ppi_mean_pointestimate/ppi_mean_ci/classical_mean_ci 函式。明確 lhat=1 固定原始 PPI，不使用預設 PPI++。使用論文互斥抽樣設計修正該快照 Notebook 的未標註索引問題；不是原Notebook逐格無修改重播。"
+      },
+      "dataSources": [
+        {
+          "path": "reproductions/ppi/data/forest.npz",
+          "url": "https://drive.google.com/uc?export=download&id=1Vqi1wSmVnWh_2lLQuDwrhkGcipvoWBc0",
+          "sha256": "9708f3be14850a55d03f88dad235c87b4a3b6c6e8cb81173cc580de8f7386ade"
+        },
+        {
+          "path": "reproductions/ppi/vendor/science/examples/plots/forest.pdf",
+          "url": "https://raw.githubusercontent.com/aangelopoulos/ppi_py/18e80dc1a46474deb4076c0fcbe65f85733fd0f1/examples/plots/forest.pdf",
+          "sha256": "02957401da8fb5206506f4448459b36bbb04c36da508769cc881e0591e2e8d4f"
+        }
+      ],
+      "localCode": [
+        {
+          "path": "reproductions/ppi/scripts/reproduce_ppi_forest.py",
+          "sha256": "94ea00f1a2e4abf32fc1f2bd344f9cb48fedadfd222064fd4b0522df3b2126b7"
+        },
+        {
+          "path": "reproductions/ppi/vendor/science/ppi_py/ppi.py",
+          "sha256": "05878ad9e02cf00b984f2216908cf5dfb4d1599ed4b1e6378f33475a9dc3ab89"
+        },
+        {
+          "path": "reproductions/ppi/vendor/science/ppi_py/baselines.py",
+          "sha256": "87b97d4c452a11592ff22b9de35b11e1d9953065c64df2a8ce9363942bf6f163"
+        }
+      ],
+      "target": {
+        "locator": "arXiv:2301.09633v4 Table 2 row D、Section 3.4；作者 examples/forest.ipynb 的 power experiment",
+        "description": "以原始 λ=1 PPI 校正均值／信賴區間，對 H0: deforestation≤0 取得80%經驗檢定力所需的標籤數；原表 PPI 21、classical 35。",
+        "expected": {
+          "PPI_sample_size": 21,
+          "Classical_sample_size": 35
+        },
+        "tolerance": {
+          "exactIntegerMatch": 0
+        },
+        "toleranceReason": "目標是特定已刊登整數結果，未以任意容差把新隨機切分的差異包成成功；原抽樣種子未保存，故方法運算正確也不等於原結果精確重現。"
+      },
+      "method": "在1596筆公開真實Y/Yhat上，AST載入已閱讀的官方統計函式，以lhat=1計算校正均值與95% CI。先做10種n各100次獨立記錄的抽樣，再以另一固定種子產生100個共同排列、同一排列互斥前後段，照作者brentq流程求80%檢定力門檻。每個PPI區間與論文公式獨立實作核對；另外核對原PDF確定性真值及imputed baseline，後兩項不當作PPI結果通過依據。",
+      "commands": [
+        "OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 reproductions/ppi/scripts/reproduce_ppi_forest.py"
+      ],
+      "environment": {
+        "python": "3.9.12",
+        "system": "Darwin",
+        "machine": "x86_64",
+        "numpy": "1.26.1",
+        "scipy": "1.11.3",
+        "statsmodels": "0.13.2",
+        "matplotlib": "3.5.1",
+        "pypdf": "6.21.4",
+        "device": "CPU",
+        "networkDuringExecution": false
+      },
+      "observed": {
+        "datasetN": 1596,
+        "deforestationEvents": 242,
+        "finiteDataMean": 0.15162907268170425,
+        "predictionMean": 0.15410409631808944,
+        "imputed95PercentCI": [
+          0.06513944558558496,
+          0.0915021584244401
+        ],
+        "imputedBaselineDefinition": "classical_mean_ci(Yhat > 0.5, alpha=0.05); hard-label mean, not mean(Yhat)",
+        "imputedHardLabelMean": 0.07832080200501253,
+        "authorVectorFigureDiagnostics": {
+          "truth": 0.15162907351924082,
+          "imputedCI": [
+            0.06513944647299255,
+            0.09150215876141338
+          ],
+          "coordinatePrecisionAbsoluteTolerance": 1e-08,
+          "scope": "僅核對作者圖的確定性真值／imputed baseline；不代表 PPI 校正區間已重現。"
+        },
+        "powerRootSampleSizes": {
+          "PPI_lambda1": 26,
+          "Classical": 35
+        },
+        "empiricalPowerAtOriginalPPIN21": 0.76,
+        "empiricalPowerAtOriginalClassicalN35": 0.8,
+        "maxAuthorFunctionVsOriginalEquationCIErr": 8.326672684688674e-17,
+        "resamplingSummary": [
+          {
+            "method": "PPI_lambda1",
+            "n": 50,
+            "meanWidth": 0.16738779823721375,
+            "empiricalCoverage": 0.94
+          },
+          {
+            "method": "Classical",
+            "n": 50,
+            "meanWidth": 0.194779021714292,
+            "empiricalCoverage": 0.93
+          },
+          {
+            "method": "PPI_lambda1",
+            "n": 100,
+            "meanWidth": 0.11859169156443543,
+            "empiricalCoverage": 0.94
+          },
+          {
+            "method": "Classical",
+            "n": 100,
+            "meanWidth": 0.1373490345287229,
+            "empiricalCoverage": 0.94
+          },
+          {
+            "method": "PPI_lambda1",
+            "n": 150,
+            "meanWidth": 0.0969930573507235,
+            "empiricalCoverage": 0.93
+          },
+          {
+            "method": "Classical",
+            "n": 150,
+            "meanWidth": 0.11313354601297934,
+            "empiricalCoverage": 0.93
+          },
+          {
+            "method": "PPI_lambda1",
+            "n": 200,
+            "meanWidth": 0.08620121515262821,
+            "empiricalCoverage": 0.96
+          },
+          {
+            "method": "Classical",
+            "n": 200,
+            "meanWidth": 0.09787469737182324,
+            "empiricalCoverage": 0.94
+          },
+          {
+            "method": "PPI_lambda1",
+            "n": 250,
+            "meanWidth": 0.07838174150669902,
+            "empiricalCoverage": 0.99
+          },
+          {
+            "method": "Classical",
+            "n": 250,
+            "meanWidth": 0.08839269386755735,
+            "empiricalCoverage": 0.97
+          },
+          {
+            "method": "PPI_lambda1",
+            "n": 300,
+            "meanWidth": 0.07179565097048173,
+            "empiricalCoverage": 0.96
+          },
+          {
+            "method": "Classical",
+            "n": 300,
+            "meanWidth": 0.0809690128928392,
+            "empiricalCoverage": 0.95
+          },
+          {
+            "method": "PPI_lambda1",
+            "n": 350,
+            "meanWidth": 0.06753888057866543,
+            "empiricalCoverage": 0.98
+          },
+          {
+            "method": "Classical",
+            "n": 350,
+            "meanWidth": 0.07489395319766745,
+            "empiricalCoverage": 0.95
+          },
+          {
+            "method": "PPI_lambda1",
+            "n": 400,
+            "meanWidth": 0.06391762117340899,
+            "empiricalCoverage": 0.98
+          },
+          {
+            "method": "Classical",
+            "n": 400,
+            "meanWidth": 0.06999546188915468,
+            "empiricalCoverage": 0.97
+          },
+          {
+            "method": "PPI_lambda1",
+            "n": 450,
+            "meanWidth": 0.061201067220667114,
+            "empiricalCoverage": 0.99
+          },
+          {
+            "method": "Classical",
+            "n": 450,
+            "meanWidth": 0.06629764478629116,
+            "empiricalCoverage": 0.97
+          },
+          {
+            "method": "PPI_lambda1",
+            "n": 500,
+            "meanWidth": 0.05883892006291375,
+            "empiricalCoverage": 1.0
+          },
+          {
+            "method": "Classical",
+            "n": 500,
+            "meanWidth": 0.0629627639126539,
+            "empiricalCoverage": 0.98
+          }
+        ],
+        "parameters": {
+          "alpha": 0.05,
+          "trials": 100,
+          "lambda": 1,
+          "powerSeed": 20261123,
+          "intervalSeed": 20261124,
+          "unlabeledSelection": "same permutation complement",
+          "brentqXtol": 1
+        }
+      },
+      "checks": {
+        "source_hashes_verified": true,
+        "real_author_labels_and_predictions_not_synthetic": true,
+        "labeled_and_unlabeled_are_disjoint": true,
+        "original_lambda1_equations_match_author_function": true,
+        "finite_data_mean_matches_author_vector_figure": true,
+        "imputed_baseline_matches_author_vector_figure": true,
+        "ppi_sample_size_matches_original_table2": false,
+        "classical_sample_size_matches_original_table2": true,
+        "original_random_split_state_available": false
+      },
+      "unresolvedComparisons": [
+        {
+          "expected": {
+            "PPI_n": 21
+          },
+          "observed": {
+            "PPI_n": 26
+          },
+          "status": "not-reproduced",
+          "reason": "沒有原抽樣RNG state，公開Notebook本身保存22/32而非論文21/35；此快照又已採PPI++預設且舊未標註索引未套rand_idx。本次依原論文固定λ=1與互斥split，不能據此判定論文理論錯誤，也不能宣稱重現原表。"
+        }
+      ],
+      "scope": "已實際重跑原PPI校正估計與CI方法的真實資料實驗；通過數值公式一致性與資料/基線核對，但未精確重現原表的PPI標籤數，不列為已重現論文。",
+      "limitations": "新固定種子不是原作者種子。100次經驗檢定力有Monte Carlo誤差，brentq作用於離散非單調函數不保證全域最小n。未重訓森林模型、未重新蒐集衛星/實地標籤；覆蓋率是對此有限資料平均的再抽樣診斷，不能當作新母體覆蓋保證。",
+      "status": "not-reproduced",
+      "executedAt": "2026-11-23T00:42:56.935993+00:00",
+      "artifacts": [
+        "reproductions/ppi/results/intervals.csv",
+        "reproductions/ppi/results/width-coverage-summary.csv",
+        "reproductions/ppi/results/power-curve.csv",
+        "reproductions/ppi/results/ppi-forest-attempt.png"
+      ]
+    }
+  ]
+}

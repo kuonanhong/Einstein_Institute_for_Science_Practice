@@ -1,0 +1,17 @@
+{
+  "kind": "author-function-unit-check",
+  "paperResultReproduced": false,
+  "method": "AST-isolated unmodified logits_to_logprobs on artificial logits; no DNA, model weights or biological outcome.",
+  "torch": "1.10.2",
+  "observed": [
+    [
+      -1.4401896985611953,
+      -0.44018969856119533
+    ]
+  ],
+  "maxAbsError": 5.551115123125783e-17,
+  "checks": {
+    "bos_shift_and_logsoftmax": true
+  },
+  "sourceSha256": "e29b0c394c6ef65fe0c7e983f1eb1eb905dd2a96291f25ab5023c38412b44940"
+}

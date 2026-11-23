@@ -1,0 +1,23 @@
+{
+  "dossierId": "G01-010",
+  "checkedOn": "2026-11-23",
+  "files": [
+    {
+      "path": "sources/global-frontier/G01-010/model.py",
+      "url": "https://raw.githubusercontent.com/Yuhan-Fei/SMRTnet/3bb10428207cafcefa860defdd8e72cd5ea47988/model.py",
+      "license": "MIT",
+      "sha256": "fe3a07c107e40ae511bce4b6863416dd3a408572100a02997333b36ee2fac028",
+      "description": "SMRTnet 作者模型定義，固定 commit，未修改未執行。"
+    },
+    {
+      "path": "sources/global-frontier/G01-010/LICENSE",
+      "url": "https://raw.githubusercontent.com/Yuhan-Fei/SMRTnet/3bb10428207cafcefa860defdd8e72cd5ea47988/LICENSE",
+      "license": "MIT",
+      "sha256": "86a81ab83ebe9dc73f4b657a13c2d330880461b3943d06f288bf0dc8ff3e3cce",
+      "description": "原程式授權與作者署名，與 model.py 同 commit。"
+    }
+  ],
+  "notes": [
+    "僅保存明確開放的資料／程式；沒有歸檔期刊全文。"
+  ]
+}

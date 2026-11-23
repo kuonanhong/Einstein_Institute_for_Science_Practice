@@ -1,0 +1,8 @@
+# Versions actually used on Python 3.9.12; see the execution report.
+numpy==1.26.1
+scipy==1.11.3
+pandas==1.4.2
+openpyxl==3.0.9
+matplotlib==3.5.1
+statsmodels==0.13.2
+pypdf==6.21.4

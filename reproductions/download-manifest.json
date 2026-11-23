@@ -1,0 +1,352 @@
+[
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS5a.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS5a.xlsx/content",
+    "sha256": "29d3ac6a387b4ebcf2e640609315c915d843b15abd4a5bf74530dd5c891c33b3",
+    "bytes": 7132,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS5b.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS5b.xlsx/content",
+    "sha256": "50ffdb05eb7534608f22ea05db4cc85c4660ecdafa3718b6144cbe8ca6ea7194",
+    "bytes": 37397,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS5c.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS5c.xlsx/content",
+    "sha256": "841af5a37d3e0de604abe1075b120af9d0dbac8d35f1d995fb674151004664a5",
+    "bytes": 10599,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/simulation_code_links.txt",
+    "url": "https://zenodo.org/api/records/15203442/files/simulation_code_links.txt/content",
+    "sha256": "81485cfb8280cc9304e05a5ab46e3546f230e77690a391006172dd9c81df2d2f",
+    "bytes": 1252,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS8c.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS8c.xlsx/content",
+    "sha256": "5bf28f414d7ce8002e5ba7b2789aebc0cdeba70edf271c50c72b00dbc74b29ab",
+    "bytes": 19242,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS8b.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS8b.xlsx/content",
+    "sha256": "b34322957f63b778a045474b2e7d3c9826746fa1e74056a3a32f4d2f041046c1",
+    "bytes": 21998,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS9.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS9.xlsx/content",
+    "sha256": "ef036f8fb9535246c98251e7bc755f160f217ad8d26f84db07847d4dfba593b9",
+    "bytes": 16064,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS8a.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS8a.xlsx/content",
+    "sha256": "95452b77f3207cccf2f75f4a112c9129ad2b482e93c5c51b0c3ceaffbefd681f",
+    "bytes": 13817,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG2a.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG2a.xlsx/content",
+    "sha256": "8c025b4321a972a4ece8bbb9bd1196be8003f63f3ac374504e9ee40597f9f82e",
+    "bytes": 10843,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS3b.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS3b.xlsx/content",
+    "sha256": "d723f6dec9d0c613f3762c216ea986f6bf1f62e98938742e152484f460bde79c",
+    "bytes": 7053,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS10a.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS10a.xlsx/content",
+    "sha256": "91ee16526da8076527eb4a2fd409c8f606de1988a911d3452931c18bc07ac5de",
+    "bytes": 10801,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS4d.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS4d.xlsx/content",
+    "sha256": "7e51af8b5f6091c6e0cd1b2806a65f523a429c2897baaf52fa0ac09555f5e414",
+    "bytes": 5693,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG2f.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG2f.xlsx/content",
+    "sha256": "703981e32f024152b6a091c1029d54adebc59648c27ae954b0f3dd6481802b5f",
+    "bytes": 12023,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG2d.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG2d.xlsx/content",
+    "sha256": "a0ede06b05e3ca1487105e52384f0018089abbb7ac6d393995fe85ad1963cd05",
+    "bytes": 8450,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG4c.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG4c.xlsx/content",
+    "sha256": "9ed8a0d88aedf357eaeceffd40d725d65bdb3793af9c3c6643e21cd110580856",
+    "bytes": 5202,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS7b.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS7b.xlsx/content",
+    "sha256": "ac847860161004a24f6ec412acfd382e6c8cd774753a53d859c7d95b4d25b147",
+    "bytes": 8138,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS7c.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS7c.xlsx/content",
+    "sha256": "a3922e1d5082c47478432995f27c87d34820c93a45ad4a19461c83cbd23462f1",
+    "bytes": 5814,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG4h.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG4h.xlsx/content",
+    "sha256": "b05ca49109640786972b5947da4fe48d8ab4221dac69843d27615cef15a5f799",
+    "bytes": 5715,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG3c.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG3c.xlsx/content",
+    "sha256": "0162262025e59c811e2ef143c45c4806f0ac4f9b8150c276dfceb6a29fd95165",
+    "bytes": 8931,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG4g.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG4g.xlsx/content",
+    "sha256": "041a647eeb751dac994ac00720dd248b126148d8f1974baa1559dbc4bf768c3b",
+    "bytes": 5708,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG4b.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG4b.xlsx/content",
+    "sha256": "1b2e93b21b9193b1f95cacd21d22cbbff301a6e314a01290dda44766f8ac3130",
+    "bytes": 9915,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG4d.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG4d.xlsx/content",
+    "sha256": "3f459a99784c6bddb03fc55bac764cfac4f8dcf9a21a0b050bc38ca66ef6c205",
+    "bytes": 8592,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG4f.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG4f.xlsx/content",
+    "sha256": "8d77be817b61a8151934302975da14d75ab000ae830206813ec6cbd126a5a4bb",
+    "bytes": 8958,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG4e.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG4e.xlsx/content",
+    "sha256": "d3eeef85d70b9c83b47c27bb3c53de3b1da0b2e25c2e51145f46c4affe526834",
+    "bytes": 5530,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS6a.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS6a.xlsx/content",
+    "sha256": "e34ab989529925c82dd9cafe9318e058594c4dc38516409dc8ea97138cd768c5",
+    "bytes": 5849,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG2e.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG2e.xlsx/content",
+    "sha256": "b9773daee1606b75f9d7e187078036b4225e6b2dbbd5ffaf027c8a64e132b2d4",
+    "bytes": 13703,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS7d.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS7d.xlsx/content",
+    "sha256": "d5138c76af5aaf0708a96db7128362ebbbd62337914e9f3020968a83b5643029",
+    "bytes": 6023,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG2c.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG2c.xlsx/content",
+    "sha256": "7b291a559d06da3e91e3ad67361d0a05f7c8f69f3362b3c7ce34d6ac0138c144",
+    "bytes": 9463,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG3b.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG3b.xlsx/content",
+    "sha256": "eaf5969c092dfb1ce4eb502a5442fb6ec20438f4c514cf79da9a4f671bbdc44a",
+    "bytes": 11645,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS6b.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS6b.xlsx/content",
+    "sha256": "f9a1e4f8ccf5c0d86d73a70d3a37bd58b7f04629fc47b56acd5f179fd5af8e19",
+    "bytes": 5643,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS10b.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS10b.xlsx/content",
+    "sha256": "3bc0a6aafba03940027a84d6aa4c7d3ef7d503118dfc02989dae926d2cb3c602",
+    "bytes": 7570,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS6c.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS6c.xlsx/content",
+    "sha256": "b0c997daeedd9f91ae194cf94a9853e4657bba0d4a337611ff4bf4d911325acf",
+    "bytes": 5924,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS7a.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS7a.xlsx/content",
+    "sha256": "32f9dea7688fdcb7feeffae624ddcc4ff7bdb18de8b8e87faaf7dd2112f7bb52",
+    "bytes": 7798,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG2b.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG2b.xlsx/content",
+    "sha256": "8aca9df5b9e0e2c9cbf326578a86e0e9bdc8bdfc3cc5ad9c9204f2a2497f2933",
+    "bytes": 5852,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIG3a.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIG3a.xlsx/content",
+    "sha256": "94e0dc3f8e6df7fe33c2ac2ca3814699369f29157d92ca4cc04a81f3c7f3b783",
+    "bytes": 9256,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS4c.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS4c.xlsx/content",
+    "sha256": "c96bd2c2ff39ed5cfe0012201b0acafbf73e2045a2d7a2e951ff26e9999caec9",
+    "bytes": 14415,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/FIGS3c.xlsx",
+    "url": "https://zenodo.org/api/records/15203442/files/FIGS3c.xlsx/content",
+    "sha256": "4832a99c7fcd2abfce34aadce2b8207a548e95ebf9bad612ed3106ba5f2e2f9c",
+    "bytes": 7042,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/data/open-quantum-15203442/record-metadata.json",
+    "url": "https://zenodo.org/api/records/15203442",
+    "sha256": "22474562d7ea338af9738d7f0250b0c24424e72ba413c28fec7f5b278b7c1ad0",
+    "bytes": 13878,
+    "license": "CC0 metadata; data CC-BY-4.0"
+  },
+  {
+    "path": "reproductions/vendor/sevtras/LICENSE",
+    "url": "https://raw.githubusercontent.com/bioinfo-biols/SEVtras/dfd2c7f2db3bfdf9b47e9a7592920dc1269c4313/LICENSE",
+    "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+    "bytes": 34523,
+    "license": "AGPL-3.0"
+  },
+  {
+    "path": "reproductions/vendor/sevtras/README.md",
+    "url": "https://raw.githubusercontent.com/bioinfo-biols/SEVtras/dfd2c7f2db3bfdf9b47e9a7592920dc1269c4313/README.md",
+    "sha256": "632c117471fed00a5f65943bd9d0bf68594ab6493359b0ed5375d1dd1328fd5e",
+    "bytes": 1662,
+    "license": "AGPL-3.0"
+  },
+  {
+    "path": "reproductions/vendor/sevtras/SEVtras/functional.py",
+    "url": "https://raw.githubusercontent.com/bioinfo-biols/SEVtras/dfd2c7f2db3bfdf9b47e9a7592920dc1269c4313/SEVtras/functional.py",
+    "sha256": "d5506d062000d0fbe4be8b3f5987571cfe7467f854d46e91b082ad06450d38d4",
+    "bytes": 13419,
+    "license": "AGPL-3.0"
+  },
+  {
+    "path": "reproductions/vendor/sevtras/SEVtras/main.py",
+    "url": "https://raw.githubusercontent.com/bioinfo-biols/SEVtras/dfd2c7f2db3bfdf9b47e9a7592920dc1269c4313/SEVtras/main.py",
+    "sha256": "367283981dac7488f5c75ed6837f23ea40b6879cef00279f17d9c6dd4bfeb7b2",
+    "bytes": 10762,
+    "license": "AGPL-3.0"
+  },
+  {
+    "path": "reproductions/vendor/sevtras/SEVtras/utils.py",
+    "url": "https://raw.githubusercontent.com/bioinfo-biols/SEVtras/dfd2c7f2db3bfdf9b47e9a7592920dc1269c4313/SEVtras/utils.py",
+    "sha256": "f953afd5b27ad84fb9e2026ac2497a1ffe9d2a8f99e74c5253d5b7c49ccd4f3e",
+    "bytes": 9201,
+    "license": "AGPL-3.0"
+  },
+  {
+    "path": "reproductions/vendor/sevtras/commit.json",
+    "url": "https://api.github.com/repos/bioinfo-biols/SEVtras/commits/dfd2c7f2db3bfdf9b47e9a7592920dc1269c4313",
+    "sha256": "cb8e92c5b801f467ccbc7c73bc28f32899336d750fee7414b92a829ed57baa0c",
+    "bytes": 6365,
+    "license": "AGPL-3.0"
+  },
+  {
+    "path": "reproductions/vendor/sevtras/docs/Part II ESAI calculating.rst",
+    "url": "https://raw.githubusercontent.com/bioinfo-biols/SEVtras/dfd2c7f2db3bfdf9b47e9a7592920dc1269c4313/docs/Part II ESAI calculating.rst",
+    "sha256": "fe12bb59922a950fbc431eb005d1006759d20b4f3668eb224d9e6484b07f5c02",
+    "bytes": 3469,
+    "license": "AGPL-3.0"
+  },
+  {
+    "path": "reproductions/vendor/tenpy/LICENSE",
+    "url": "https://raw.githubusercontent.com/tenpy/tenpy/b5408eaf11d3f3ed8fc71de96a8b681c8e4c7c04/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "reproductions/vendor/tenpy/commit.json",
+    "url": "https://api.github.com/repos/tenpy/tenpy/commits/b5408eaf11d3f3ed8fc71de96a8b681c8e4c7c04",
+    "sha256": "999653e48d9208c2f249a7afbc307d48f7ba82dcabd500e847818d54f153c1b5",
+    "bytes": 8251,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "reproductions/vendor/tenpy/tenpy/algorithms/dmrg.py",
+    "url": "https://raw.githubusercontent.com/tenpy/tenpy/b5408eaf11d3f3ed8fc71de96a8b681c8e4c7c04/tenpy/algorithms/dmrg.py",
+    "sha256": "f2225e4553b1bdd496e7220ec138b7860d917d3c4122493bd224bf9ea9bfd05a",
+    "bytes": 53235,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "reproductions/vendor/tenpy/tenpy/algorithms/tdvp.py",
+    "url": "https://raw.githubusercontent.com/tenpy/tenpy/b5408eaf11d3f3ed8fc71de96a8b681c8e4c7c04/tenpy/algorithms/tdvp.py",
+    "sha256": "43874de115b4ad0f4fbe808bc4955e8a33ecf4d01b6bd36534c00af834edfa54",
+    "bytes": 13733,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "reproductions/data/sevtras/41592_2023_2117_MOESM6_ESM.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-023-02117-1/MediaObjects/41592_2023_2117_MOESM6_ESM.xlsx",
+    "sha256": "29021c588d4f125bb45ee9656823c83eb1170705a85a2ed4cb14400cb76ac79a",
+    "bytes": 9478158,
+    "license": "CC-BY-4.0 (article/source data)"
+  }
+]

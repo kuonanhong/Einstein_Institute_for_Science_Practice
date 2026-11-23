@@ -1,0 +1,125 @@
+{
+  "created": "2023-03-02T22:05:15.536333+00:00",
+  "modified": "2023-03-03T02:26:38.300259+00:00",
+  "id": 7693696,
+  "conceptrecid": "7693695",
+  "doi": "10.5281/zenodo.7693696",
+  "conceptdoi": "10.5281/zenodo.7693695",
+  "doi_url": "https://doi.org/10.5281/zenodo.7693696",
+  "metadata": {
+    "title": "Engineering Graph States of Atomic Ensembles by Photon-Mediated Entanglement",
+    "doi": "10.5281/zenodo.7693696",
+    "publication_date": "2023-03-02",
+    "description": "<p>This is data associated with the paper &quot;Engineering Graph States of Atomic Ensembles by Photon-Mediated Entanglement&quot; (<a href=\"https://arxiv.org/abs/2212.11961\">arXiv</a>).</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Cooper, Eric S",
+        "affiliation": "Stanford Univeristy",
+        "orcid": "0000-0002-8620-4252"
+      },
+      {
+        "name": "Kunkel, Philipp",
+        "affiliation": "Stanford University",
+        "orcid": "0000-0002-8145-9184"
+      },
+      {
+        "name": "Periwal, Avikar",
+        "affiliation": "Stanford University",
+        "orcid": "0000-0001-7601-0932"
+      },
+      {
+        "name": "Schleier-Smith, Monika",
+        "affiliation": "Stanford University",
+        "orcid": "0000-0002-4686-3528"
+      }
+    ],
+    "version": "1.0.0",
+    "language": "eng",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "7693695"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Engineering Graph States of Atomic Ensembles by Photon-Mediated Entanglement",
+  "links": {
+    "self": "https://zenodo.org/api/records/7693696",
+    "self_html": "https://zenodo.org/records/7693696",
+    "preview_html": "https://zenodo.org/records/7693696?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.7693696",
+    "self_doi": "https://doi.org/10.5281/zenodo.7693696",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7693696",
+    "reserve_doi": "https://zenodo.org/api/records/7693696/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/7693695",
+    "parent_html": "https://zenodo.org/records/7693695",
+    "parent_doi": "https://doi.org/10.5281/zenodo.7693695",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7693695",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:7693696/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:7693696/sequence/default",
+    "files": "https://zenodo.org/api/records/7693696/files",
+    "media_files": "https://zenodo.org/api/records/7693696/media-files",
+    "latest": "https://zenodo.org/api/records/7693696/versions/latest",
+    "latest_html": "https://zenodo.org/records/7693696/latest",
+    "versions": "https://zenodo.org/api/records/7693696/versions",
+    "draft": "https://zenodo.org/api/records/7693696/draft",
+    "access_links": "https://zenodo.org/api/records/7693696/access/links",
+    "access_grants": "https://zenodo.org/api/records/7693696/access/grants",
+    "access_users": "https://zenodo.org/api/records/7693696/access/users",
+    "access_request": "https://zenodo.org/api/records/7693696/access/request",
+    "access": "https://zenodo.org/api/records/7693696/access",
+    "communities": "https://zenodo.org/api/records/7693696/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/7693696/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/7693696/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/7693696/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/7693696/quota-increase",
+    "requests": "https://zenodo.org/api/records/7693696/requests"
+  },
+  "updated": "2023-03-03T02:26:38.300259+00:00",
+  "recid": "7693696",
+  "revision": 2,
+  "files": [
+    {
+      "id": "f2887ca4-b2aa-4c6b-8ff5-5793135831a3",
+      "key": "engineering_graph_states_data.zip",
+      "size": 357407,
+      "checksum": "md5:eb6d984c2b42ce6152dd42396a5462c6",
+      "links": {
+        "self": "https://zenodo.org/api/records/7693696/files/engineering_graph_states_data.zip/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "503129"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 33,
+    "unique_downloads": 33,
+    "views": 296,
+    "unique_views": 287,
+    "version_downloads": 33,
+    "version_unique_downloads": 33,
+    "version_unique_views": 286,
+    "version_views": 295
+  },
+  "state": "done",
+  "submitted": true
+}

@@ -1,0 +1,1140 @@
+[
+  {
+    "id": "F-HAR-01",
+    "title": "可重組中性原子陣列：邏輯量子運算的錯誤偵測與資源代價",
+    "titleEn": "Logical processing and the cost of postselection in reconfigurable atom arrays",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X05",
+      "P05",
+      "M08",
+      "X06"
+    ],
+    "institutionKey": "harvard",
+    "institutionName": "Harvard University｜哈佛大學",
+    "institutionRelation": "Harvard 的 Mikhail Lukin 團隊主導，Dolev Bluvstein 為第一作者；與 Harvard 的 Markus Greiner、MIT、QuEra 等共同完成。論文 2023-12-06 線上發表、2024 年 Nature 卷期出版。",
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "研究導讀，尚未重現",
+    "summary": "從實體閘保真度跨到演算法層級，需要同時核算邏輯錯誤、偵測後保留率及控制成本。本題研讀 48 個邏輯量子位元的原子陣列實驗，重點是區分錯誤偵測後的條件式改善與可長時間運作的容錯電腦，並將結果轉成可檢驗的資源比較。",
+    "researchQuestion": "在包含原子遺失、相關閘錯誤及量測錯誤的模型中，編碼加後選擇何時仍能比同等實體資源的未編碼取樣獲得較低估計誤差？",
+    "whyFrontier": "這項實驗把可搬移原子、橫向邏輯閘與中途讀出組成可程式化架構。博士級問題不只是能否增加邏輯位元，而是控制分區、編碼選擇與後選擇如何共同影響總成本；不能用成功樣本的漂亮曲線取代所有實驗次數的核算。",
+    "prerequisites": [
+      "穩定子碼、邏輯算符與碼距",
+      "Clifford／非 Clifford 閘與橫向操作",
+      "量子通道、Pauli 噪音與相關錯誤",
+      "Monte Carlo 估計、條件機率與信賴區間"
+    ],
+    "formalism": {
+      "equation": "p_L,cond = P(L ∩ A) / P(A)；N_attempt ≈ N_accepted / P(A)",
+      "notation": [
+        "L：指定邏輯觀測量發生錯誤的事件",
+        "A：通過事先定義之症候篩選的事件",
+        "P(A)：保留率，必須與條件式錯誤率一同報告"
+      ],
+      "assumptions": [
+        "公式是本導讀的資源核算框架，不是原文宣稱的通用閾值定律。",
+        "對不同碼與解碼器使用相同目標觀測量；每次實驗成本可先等權，進階版再加入時間。",
+        "後選擇規則須在分析前固定，且不能用答案本身選樣。"
+      ],
+      "interpretation": "即使條件式 p_L 很低，若 P(A) 隨電路深度快速下降，產生足夠有效樣本仍可能昂貴。比較必須同時畫出錯誤率、保留率及達到固定精度所需總次數。"
+    },
+    "results": [
+      {
+        "claim": "論文使用最多 280 個實體量子位元；不同編碼實驗包含表面碼碼距 3 至 7 的邏輯閘測試，以及 [[8,3,2]] 區塊支援的最多 48 個邏輯位元取樣。",
+        "sourceIds": [
+          "HAR1-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "不同碼與位元數來自不同實驗設定，不能拼成同一次 48 位元碼距 7 的持續糾錯。"
+      },
+      {
+        "claim": "取樣電路以錯誤偵測改善交叉熵等指標；架構分為儲存、糾纏與讀出區，利用原子重排實作邏輯操作。",
+        "sourceIds": [
+          "HAR1-F",
+          "HAR1-I"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "讀取了架構與結果段落；不等於逐項重現補充材料。後選擇的改善不是任意演算法的無條件量子優勢證明。"
+      }
+    ],
+    "methods": [
+      "由穩定子生成元推導可偵測錯誤集合，分開檢查碼距與實際電路距離。",
+      "將搬移、雙位元閘、讀出與原子遺失分成獨立噪音通道，再加入一項相關錯誤作模型敏感度分析。",
+      "同時以邏輯觀測量、交叉熵與有效樣本數評估；非 Clifford 電路避免套用不適用的純穩定子模擬。"
+    ],
+    "openQuestions": [
+      {
+        "question": "對固定總運行時間，後選擇的收益在何種相關噪音下消失？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "HAR1-P"
+        ]
+      },
+      {
+        "question": "如何擴展操作種類，並從手動循環推進到持續運作？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "HAR1-I"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "縮小編碼電路的保留率—邏輯誤差資源圖",
+      "inputs": "原文碼與閘序列說明；明示為教學假設的閘錯誤／遺失機率網格；固定亂數種子與解碼規則。",
+      "steps": [
+        "先驗證無噪音編碼與邏輯算符作用，確認每個症候可解釋。",
+        "用一至兩個小碼區塊建立可精確驗證的電路，不直接模擬 48 邏輯位元。",
+        "在相同總嘗試次數下比較未編碼、編碼不篩選及編碼篩選三組。",
+        "逐一掃描噪音、深度和症候接受條件，為錯誤率及保留率計算區間。",
+        "加入共同模式錯誤並重算排序，公開原始計數與不確定度。"
+      ],
+      "baseline": "相同目標電路及總嘗試次數的未編碼模型；另列理想無噪音結果。",
+      "diagnostics": [
+        "零噪音邏輯真值表",
+        "保留率及零成功樣本處理",
+        "相關噪音敏感度",
+        "固定精度的總運算代價"
+      ],
+      "deliverables": [
+        "可執行小電路與噪音設定",
+        "三組比較圖及原始計數",
+        "與原實驗不可直接對比之條件清單"
+      ],
+      "compute": "小型 Clifford 模型可用一般電腦；含非 Clifford 的精確模擬限制在少量區塊。",
+      "scope": "重現資源核算方法；不重製冷原子裝置，也不宣稱重現 48 邏輯位元實驗。",
+      "expectedOutcome": "預期得到條件式精度與保留率的取捨圖；本次尚未執行，結果不能預設。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "HAR1-I",
+        "purpose": "先確認團隊、實驗範圍與後續挑戰。"
+      },
+      {
+        "sourceId": "HAR1-P",
+        "purpose": "核對不同編碼實驗，避免混用位元數與碼距。"
+      },
+      {
+        "sourceId": "HAR1-F",
+        "purpose": "研讀分區架構、控制方法與後選擇分析。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "HAR1-P",
+        "title": "Logical quantum processor based on reconfigurable atom arrays",
+        "authors": [
+          "Dolev Bluvstein",
+          "Simon J. Evered",
+          "Alexandra A. Geim",
+          "Mikhail D. Lukin",
+          "et al."
+        ],
+        "year": 2024,
+        "date": "2023-12-06",
+        "type": "paper",
+        "url": "https://arxiv.org/abs/2312.03982",
+        "doi": "10.1038/s41586-023-06927-3",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "以作者 arXiv 摘要與期刊書目核對；2023 online、Nature 626 (2024)。"
+      },
+      {
+        "id": "HAR1-F",
+        "title": "Logical quantum processor based on reconfigurable atom arrays — open full text",
+        "authors": [
+          "Dolev Bluvstein",
+          "et al."
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10830422/",
+        "doi": "10.1038/s41586-023-06927-3",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "檢視可檢索的全文架構與結果段落；直接開啟時偶遇驗證頁。同一論文，不當作獨立驗證。"
+      },
+      {
+        "id": "HAR1-I",
+        "title": "Researchers create first logical quantum processor",
+        "authors": [
+          "Anne J. Manning"
+        ],
+        "year": 2023,
+        "date": "2023-12-08",
+        "type": "institution",
+        "url": "https://news.harvard.edu/gazette/story/2023/12/researchers-create-first-logical-quantum-processor/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對 Harvard 團隊及合作機構；新聞中的前景不等於已完成能力。"
+      }
+    ],
+    "tags": [
+      "量子糾錯",
+      "neutral atoms",
+      "postselection",
+      "logical qubits"
+    ]
+  },
+  {
+    "id": "F-HAR-02",
+    "title": "三粒子 Pfaffian 態：從多體關聯到非阿貝爾物態的證據界線",
+    "titleEn": "A three-particle Pfaffian state: correlations, finite size and evidence limits",
+    "group": "物理",
+    "disciplineIds": [
+      "P05",
+      "P07",
+      "M04",
+      "X01"
+    ],
+    "institutionKey": "harvard",
+    "institutionName": "Harvard University｜哈佛大學",
+    "institutionRelation": "Harvard Greiner 實驗室研究，Joyce Kwan、Perrin Segura 等與理論合作者共同完成；2026-06-10 arXiv v1，所查頁面未列期刊接收資訊，依預印本處理。",
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "研究導讀，尚未重現",
+    "summary": "2026 年預印本以三個超冷銣原子實作最小 Pfaffian 配對結構。研究將單原子成像、Floquet 合成磁場與 Bayesian 最佳化結合，但小粒子數態的關聯特徵不直接等於已完成非阿貝爾編織。本題釐清哈密頓量、有限尺寸修正與可證偽的實驗指標。",
+    "researchQuestion": "在 5×5 有界晶格的三粒子系統中，哪些二體、三體與輸運觀測能區分 Pfaffian 配對、普通態及 Laughlin 型態？這種區分對溫度、無序與測量後選擇是否穩健？",
+    "whyFrontier": "工作把原本難以直接接近的配對結構化為可測的多點密度關聯。前沿價值在於逐粒子建構拓樸量子物質的方法；下一步仍需粒子數擴展、準粒子控制與編織，不能從三粒子波函數重疊直接推出宏觀拓樸保護。",
+    "prerequisites": [
+      "第二量子化與玻色 Hubbard 模型",
+      "量子霍爾態、Laughlin／Moore–Read 波函數",
+      "Floquet 有效哈密頓量及旋轉波近似",
+      "稀疏精確對角化與 Bayesian 最佳化"
+    ],
+    "formalism": {
+      "equation": "H = −Σ⟨ij⟩(J_ij e^{iA_ij} a†_i a_j + h.c.) + (U/2)Σ_i n_i(n_i−1) + Σ_i V_i n_i；Σ□ A_ij = φ",
+      "notation": [
+        "a†_i：第 i 格點的玻色創生算符；n_i 為佔據數",
+        "J_ij：方向相關穿隧；U：在位排斥",
+        "A_ij：Peierls 相位；φ：每格磁通相位；V_i：傾斜與無序"
+      ],
+      "assumptions": [
+        "使用單能帶、有限 5×5 晶格與固定三粒子數；邊界不可替換成週期邊界後仍稱相同模型。",
+        "有效 Floquet 描述忽略部分高階加熱效應，需以驅動頻率與時間檢查。",
+        "一般偶粒子 Pfaffian 表達式不能直接套三粒子；必須使用文中未配對粒子與有限尺寸修正。"
+      ],
+      "interpretation": "公式給出可重建的模型，而不是實驗結果。應比較基態與熱混合態的完整關聯，並明確分開理論波函數重疊、準備保真度及拓樸性證據。"
+    },
+    "results": [
+      {
+        "claim": "作者在三原子、5×5 晶格實驗中以多點關聯觀察短距離三體重合受抑制，並量測 Hall 漂移。",
+        "sourceIds": [
+          "HAR2-P",
+          "HAR2-I"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "2026 預印本；資料支持最小系統的配對特徵，未實作任意子編織。"
+      },
+      {
+        "claim": "選定哈密頓量的理論基態與有限尺寸 Pfaffian 試探態重疊為 93.9%；實驗準備使用 Bayesian 最佳化路徑。",
+        "sourceIds": [
+          "HAR2-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "93.9% 是理論態之間的重疊，不是直接量得的實驗製備保真度。"
+      }
+    ],
+    "methods": [
+      "以帶合成磁通的 Harper–Hofstadter 模型求能譜，並檢查波函數的規範一致性。",
+      "比較連通三體關聯與普通二體聚束，避免只憑影像外形判讀量子態。",
+      "最佳化穿隧與傾斜的聯合路徑，權衡小能隙絕熱條件、Floquet 加熱與無序敏感性。"
+    ],
+    "openQuestions": [
+      {
+        "question": "如何在此平台進一步控制並編織任意子？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "HAR2-P",
+          "HAR2-I"
+        ]
+      },
+      {
+        "question": "當固定量測次數且加入已知粒子遺失時，最有效的 Pfaffian 判別統計量是什麼？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "HAR2-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "三玻色子有限晶格的配對關聯與無序敏感度",
+      "inputs": "arXiv v1 的哈密頓量、有限尺寸試探態及參數；固定 N=3、25 格點的 Fock 基底；明示的溫度與靜態無序掃描設定。",
+      "steps": [
+        "建立允許多重佔據的基底及稀疏哈密頓量，核對粒子數守恆與厄米性。",
+        "在無序為零時掃描磁通與 U/J，求最低能態及能隙。",
+        "依原文公式離散化三粒子試探態，統一規範並正規化後計算重疊。",
+        "求二體與連通三體關聯，與零磁通及 Laughlin 型參照比較。",
+        "加入溫度及無序，重抽樣有限次數量測並評估誤判率。"
+      ],
+      "baseline": "零磁通普通態、同一晶格的 Laughlin 型試探態及理想 Pfaffian 參照。",
+      "diagnostics": [
+        "基底大小與粒子數",
+        "規範轉換後不變的觀測量",
+        "三體連通項是否正確扣除低階項",
+        "熱／無序下之判別信賴區間"
+      ],
+      "deliverables": [
+        "稀疏模型與參數掃描",
+        "重疊、能隙與關聯圖",
+        "有限尺寸及未證明事項的研究備忘錄"
+      ],
+      "compute": "三粒子 25 格點允許多重佔據時基底 2925 維；稀疏低能求解可在一般研究工作站完成，完整熱譜成本另估。",
+      "scope": "計算重現與證據評估；不聲稱重新製備原子態或驗證非阿貝爾統計。",
+      "expectedOutcome": "預計得到可重算的有限系統相似度與穩健性結果；尚未執行，不能預先保證重現原數值。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "HAR2-I",
+        "purpose": "辨識實驗室與2026研究版本。"
+      },
+      {
+        "sourceId": "HAR2-B",
+        "purpose": "讀2023兩粒子Laughlin前作，理解最小系統的證據設計。"
+      },
+      {
+        "sourceId": "HAR2-P",
+        "purpose": "逐式研讀三粒子修正、Floquet參數與關聯分析。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "HAR2-P",
+        "title": "A Pfaffian quantum Hall state of ultracold bosons",
+        "authors": [
+          "Joyce Kwan",
+          "Perrin Segura",
+          "Yanfei Li",
+          "Tizian Blatz",
+          "Annie Zhi",
+          "Brice Bakkali-Hassani",
+          "Annabelle Bohrdt",
+          "Martin Greiter",
+          "Fabian Grusdt",
+          "Markus Greiner"
+        ],
+        "year": 2026,
+        "date": "2026-06-10",
+        "type": "preprint",
+        "url": "https://arxiv.org/html/2606.12409v1",
+        "doi": "10.48550/arXiv.2606.12409",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀正文、哈密頓量與有限尺寸附錄；未發現所查頁面列有期刊版本。"
+      },
+      {
+        "id": "HAR2-I",
+        "title": "A Pfaffian quantum Hall state of ultracold bosons — Greiner Lab",
+        "authors": [
+          "Greiner Lab"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "institution",
+        "url": "https://greiner.physics.harvard.edu/papers/20260703-rb_pfaffian.html",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "實驗室專頁確認作者與預印本連結；頁尾舊模板日期不作發表日期。"
+      },
+      {
+        "id": "HAR2-B",
+        "title": "Realization of a fractional quantum Hall state with ultracold atoms",
+        "authors": [
+          "Julian Léonard",
+          "Sooshin Kim",
+          "Joyce Kwan",
+          "Perrin Segura",
+          "Fabian Grusdt",
+          "Cécile Repellin",
+          "Nathan Goldman",
+          "Markus Greiner"
+        ],
+        "year": 2023,
+        "date": "2023-06-21",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41586-023-06122-4",
+        "doi": "10.1038/s41586-023-06122-4",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原作摘要與書目；作為兩粒子Laughlin前作，不混成2026結果。"
+      }
+    ],
+    "tags": [
+      "2026預印本",
+      "Pfaffian",
+      "Floquet",
+      "拓樸量子物質",
+      "有限尺寸"
+    ]
+  },
+  {
+    "id": "F-HAR-03",
+    "title": "人類皮質 H01 連接體：分割誤差如何改變神經網路結論",
+    "titleEn": "Human H01 connectomics: inference under segmentation and sampling error",
+    "group": "生命科學",
+    "disciplineIds": [
+      "L06",
+      "X02",
+      "M06",
+      "X03"
+    ],
+    "institutionKey": "harvard",
+    "institutionName": "Harvard University｜哈佛大學",
+    "institutionRelation": "Harvard 的 Jeff Lichtman 團隊與 Google 的 Viren Jain 團隊共同完成；Alexander Shapson-Coe、Michal Januszewski、Daniel R. Berger 等為主要作者。資料來自一位患者手術取得的皮質樣本，非全腦或族群代表樣本。",
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "研究導讀，尚未重現",
+    "summary": "H01 以奈米尺度序列電子顯微影像重建約一立方毫米人類皮質，產生可研究多重突觸與細胞形態的資料。博士級分析必須把影像分割、突觸辨識及取樣邊界視為推論模型的一部分，避免將自動重建圖當作無誤的生物真相。",
+    "researchQuestion": "在已知分割合併／斷裂、突觸漏檢及體積截斷下，少數神經元間強多重連接的富集程度，是否仍高於保留空間與細胞類型的零假設？",
+    "whyFrontier": "資料的價值不僅是規模，而是同時保留微觀形態與網路結構，使「偶然接觸」與特異連接可以被統計區分。困難在於演算法錯誤可能集中在細小神經突或特定類型，造成非隨機偏差；單一患者的一小塊組織也不能代表所有人腦。",
+    "prerequisites": [
+      "序列電顯成像與神經突觸形態",
+      "圖模型、隨機網路與空間統計",
+      "機器學習分割及精確率／召回率",
+      "階層式重抽樣與測量誤差模型"
+    ],
+    "formalism": {
+      "equation": "A_ij = Σ_s 1(pre(s)=i, post(s)=j)；E[A_obs,ij | A_true,ij] = r_ij A_true,ij + λ_ij",
+      "notation": [
+        "A_ij：由 i 到 j 的突觸計數，不是生理突觸效能",
+        "r_ij：辨識召回率；λ_ij：錯誤連接期望數",
+        "pre／post：突觸前後分割物件識別碼"
+      ],
+      "assumptions": [
+        "第二式是本導讀的簡化誤差模型；真實合併／斷裂造成的相關偏差需另建模。",
+        "同一神經元的多個突觸不視為完全獨立樣本。",
+        "只在已選體積、可辨識細胞與既定版本中比較，明示邊界截斷。"
+      ],
+      "interpretation": "計數網路必須帶有品質與可觀測性資訊。若高連接度細胞更容易被完整追蹤，觀察到的尾部分布可能同時反映生物結構與重建選樣。"
+    },
+    "results": [
+      {
+        "claim": "2024 論文公開約一立方毫米人類顳葉皮質的重建，包含約 57,000 個細胞及約 1.5 億個自動辨識突觸。",
+        "sourceIds": [
+          "HAR3-P",
+          "HAR3-I"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這是細胞數而非全為神經元；突觸辨識存在錯誤，資料亦非所有結構均完成逐一人工校對。"
+      },
+      {
+        "claim": "作者指出稀有的多重突觸連接與其他形態特徵，並公開瀏覽、資料及校對工具。",
+        "sourceIds": [
+          "HAR3-P",
+          "HAR3-D",
+          "HAR3-C"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "結構連接不直接提供動態、記憶內容或因果功能；部分作者腳本需要未公開 BigQuery 資料庫，需改讀公開下載資料。"
+      }
+    ],
+    "methods": [
+      "使用公開版本的分割與突觸表建立有向多重圖，保留每個節點的細胞類型與體積邊界標記。",
+      "採分層人工校對評估誤差，避免僅校對容易辨識的粗大神經突。",
+      "以距離、層位、細胞類型與可觀測神經突長度建立約束零模型；以細胞或區塊重抽樣。"
+    ],
+    "openQuestions": [
+      {
+        "question": "多重突觸的富集可否在不同校對層級及邊界排除範圍下維持？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "HAR3-P"
+        ]
+      },
+      {
+        "question": "在不取得新樣本前，哪些結論能跨患者泛化，哪些只能列作待驗假說？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "HAR3-P",
+          "HAR3-D"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "小體積多重連接分析與誤差敏感度審計",
+      "inputs": "H01官方發布的突觸／分割資料或可下載子集；作者程式版本與公開資料說明；預先指定ROI及校對抽樣方案。",
+      "steps": [
+        "選定有限ROI，記錄體素尺度、版本、邊界及資料雜湊。",
+        "把突觸表映射為神經元對計數；去除自連與重複辨識時保留處理記錄。",
+        "分層抽取連接對檢視影像，估計誤差並記錄不可判讀項目。",
+        "生成保留距離與細胞類型的零模型，計算多重連接富集及區間。",
+        "改變邊界範圍、漏檢率與合併情境，報告結論何時不再穩健。"
+      ],
+      "baseline": "先用保留度分布的網路重排，再用加入空間與類型約束的更嚴格零模型。",
+      "diagnostics": [
+        "版本與座標對齊",
+        "突觸ID唯一性",
+        "邊界偏差",
+        "以細胞分組的區間",
+        "負控制及校對者一致度"
+      ],
+      "deliverables": [
+        "ROI清單與資料處理腳本",
+        "觀測／零模型比較",
+        "誤差敏感度與不可泛化事項"
+      ],
+      "compute": "只下載小ROI或彙整表可用工作站；完整petascale影像不適合一般筆電。本方案不要求下載全資料。",
+      "scope": "重做特定結構統計分析；不重建完整H01，不推定神經功能或疾病診斷。",
+      "expectedOutcome": "可得到多重連接富集對重建誤差的敏感度報告；未執行，不保證支持原研究的所有觀察。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "HAR3-P",
+        "purpose": "先讀樣本來源、重建與錯誤評估，查更正版本。"
+      },
+      {
+        "sourceId": "HAR3-D",
+        "purpose": "理解公開資料分層與可下載範圍。"
+      },
+      {
+        "sourceId": "HAR3-C",
+        "purpose": "檢查腳本依賴及不可公開的資料庫，再設計替代流程。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "HAR3-P",
+        "title": "A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution",
+        "authors": [
+          "Alexander Shapson-Coe",
+          "Michal Januszewski",
+          "Daniel R. Berger",
+          "Viren Jain",
+          "Jeff W. Lichtman",
+          "et al."
+        ],
+        "year": 2024,
+        "date": "2024-05-09",
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11718559/",
+        "doi": "10.1126/science.adk4858",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "檢視可檢索全文之樣本、成像及分類錯誤段落；直接頁偶遇驗證。以更正後版本為準。"
+      },
+      {
+        "id": "HAR3-I",
+        "title": "Epic science inside a cubic millimeter of brain",
+        "authors": [
+          "Anne J. Manning"
+        ],
+        "year": 2024,
+        "date": "2024-05-09",
+        "type": "institution",
+        "url": "https://news.harvard.edu/gazette/story/2024/05/the-brain-as-weve-never-seen-it/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "Harvard官方成果說明及合作關係。"
+      },
+      {
+        "id": "HAR3-D",
+        "title": "H01 Release — A Browsable Petascale Reconstruction of the Human Cortex",
+        "authors": [
+          "Google Research",
+          "Lichtman Lab"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "data",
+        "url": "https://h01-release.storage.googleapis.com/landing.html",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對官方發布入口與資料／程式連結；未下載整個資料集。"
+      },
+      {
+        "id": "HAR3-C",
+        "title": "H01 paper code and releases",
+        "authors": [
+          "Alexander Shapson-Coe",
+          "contributors"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "code",
+        "url": "https://github.com/ashapsoncoe/h01/releases",
+        "doi": null,
+        "status": "author-released",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對作者程式與資料存取限制；release年份不代表全部檔案最後更新年份。"
+      }
+    ],
+    "tags": [
+      "connectomics",
+      "電子顯微鏡",
+      "H01",
+      "測量誤差",
+      "神經網路"
+    ]
+  },
+  {
+    "id": "F-AS-01",
+    "title": "銀河系中心黑洞偏振成像：磁場結構的可識別性",
+    "titleEn": "Polarimetric imaging of Sagittarius A*: identifying magnetic geometry",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P06",
+      "P02",
+      "X06"
+    ],
+    "institutionKey": "sinica",
+    "institutionName": "Academia Sinica｜中央研究院",
+    "institutionRelation": "2024 年 EHT Collaboration 國際合作成果，中研院天文及天文物理研究所（ASIAA）人員參與且列入官方年度論文清單；並非中研院單獨完成。資料來自 2017 年觀測，2024 年發表偏振分析。",
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "研究導讀，尚未重現",
+    "summary": "EHT 的銀河系中心黑洞偏振影像讓事件視界尺度的磁場研究進入可約束模型的階段。影像上的偏振線段不是直接拍到的磁力線，而是干涉儀資料、儀器校準、偏振輻射傳輸與模型比較共同推導的結果。本題著重逆問題與參數退化。",
+    "researchQuestion": "在稀疏基線、時間變動與偏振洩漏共同存在時，有序線偏振能限制哪些吸積流磁場特性？哪些電子加熱、Faraday旋轉與幾何組合仍無法被現有資料區分？",
+    "whyFrontier": "總強度形狀相近的模型可能給出不同偏振，因此新增觀測維度能排除部分物理解釋。真正難題是成像、校準與輻射模型的不確定度互相耦合；單一最佳影像不代表唯一磁場解，也不能把偏振環當成已直接看到噴流。",
+    "prerequisites": [
+      "電磁波Stokes參數與同步輻射",
+      "VLBI可見度與傅立葉逆問題",
+      "廣義相對論磁流體及偏振輻射傳輸",
+      "Bayesian推論、模型比較與校準誤差"
+    ],
+    "formalism": {
+      "equation": "P = Q + iU；m = |P|/I；χ = ½ atan2(U,Q)；V_obs,ab = J_a V_sky,ab J_b† + N_ab",
+      "notation": [
+        "I、Q、U：總強度及線偏振Stokes量；χ為電向量位置角",
+        "V_ab：兩測站之複數相干可見度矩陣",
+        "J_a、J_b：包含增益與偏振洩漏的Jones矩陣；N為量測雜訊"
+      ],
+      "assumptions": [
+        "偏振角只在模π意義下定義；低信噪比下的m存在正偏差。",
+        "磁場方向與觀測χ的關係需考慮光學厚度、Faraday效應與相對論傳播。",
+        "簡式僅表觀測模型；Sgr A*時間變動不能無條件當成整夜靜態源。"
+      ],
+      "interpretation": "應在可見度空間傳播校準不確定度，並對多組圖像與物理模型比較；直接對圖上的箭頭套磁力線會忽略逆問題及傳輸效應。"
+    },
+    "results": [
+      {
+        "claim": "2024年第VII篇呈現Sgr A*的視界尺度偏振環，線偏振位置角有螺旋排列，局部峰值偏振比例約40%。",
+        "sourceIds": [
+          "AS1-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "使用2017觀測；不同區域與積分偏振不可混用。圓偏振結果的演算法一致性較弱。"
+      },
+      {
+        "claim": "第VIII篇以解析模型與GRMHD模擬解釋結果，較高空間解析線偏振排斥過度Faraday去偏振的模型。",
+        "sourceIds": [
+          "AS1-T"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "結論依賴電子分布與輻射傳輸假設；不是對磁場強度、自旋或噴流的唯一量測。"
+      }
+    ],
+    "methods": [
+      "先做儀器偏振洩漏及站點增益校準，再比較多個成像方法的共通結構。",
+      "以與觀測相同基線採樣及雜訊處理合成影像，避免拿理想模型直接比較觀測圖。",
+      "在GRMHD影像庫中比較Stokes觀測量，分開磁場拓樸、視角與電子熱分布的影響。"
+    ],
+    "openQuestions": [
+      {
+        "question": "時間變動的偏振環能否打破靜態影像中電子溫度與Faraday去偏振的退化？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "AS1-P",
+          "AS1-T"
+        ]
+      },
+      {
+        "question": "移除一個關鍵測站或改變洩漏先驗後，哪些磁場推論仍穩定？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "AS1-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "偏振環逆問題的合成資料壓力測試",
+      "inputs": "原論文的成像／偏振定義、公開可取得的基線資訊；自行建立且明示為合成的環形Stokes影像、站點洩漏與雜訊設定。",
+      "steps": [
+        "先生成具有已知I、Q、U的環形模型，確保|P|≤I並固定角度慣例。",
+        "傅立葉取樣成可見度，加入增益、洩漏、散射近似與時間變動。",
+        "比較固定校準與聯合校準兩種重建，保留多個合理正則化解。",
+        "對弱偏振及位置角旋轉的替代模型做同一資料流程。",
+        "逐站刪除並改變先驗，量化形態及偏振比例的可信範圍。"
+      ],
+      "baseline": "理想完全採樣、無洩漏且靜態的同一環形模型。",
+      "diagnostics": [
+        "偏振角模π比較",
+        "Rice型低信噪比偏差",
+        "殘差與站點結構",
+        "留一測站敏感度",
+        "先驗與正則化依賴"
+      ],
+      "deliverables": [
+        "合成真值與可見度",
+        "重建集合及校準敏感度圖",
+        "可識別與不可識別物理量表"
+      ],
+      "compute": "小圖像及簡化可見度可在工作站執行；完整GRMHD模擬與EHT管線另需大型資源。",
+      "scope": "模擬方法學複核，合成資料不得標為EHT實際觀測；本次未執行原始EHT重分析。",
+      "expectedOutcome": "預計辨識校準、採樣及時間變動對偏振推論的影響；不預設能重現官方影像或得到唯一磁場。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "AS1-I",
+        "purpose": "核對ASIAA合著關係及年度書目。"
+      },
+      {
+        "sourceId": "AS1-P",
+        "purpose": "閱讀偏振觀測、成像一致性與限制。"
+      },
+      {
+        "sourceId": "AS1-T",
+        "purpose": "區分觀測結果與GRMHD物理解釋。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "AS1-P",
+        "title": "First Sagittarius A* Event Horizon Telescope Results. VII. Polarization of the Ring",
+        "authors": [
+          "Event Horizon Telescope Collaboration"
+        ],
+        "year": 2024,
+        "date": "2024-03-27",
+        "type": "paper",
+        "url": "https://doi.org/10.3847/2041-8213/ad2df0",
+        "doi": "10.3847/2041-8213/ad2df0",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原始論文摘要及出版書目；未完成所有校準附錄的逐項驗算。"
+      },
+      {
+        "id": "AS1-T",
+        "title": "First Sagittarius A* Event Horizon Telescope Results. VIII. Physical Interpretation of the Polarized Ring",
+        "authors": [
+          "Event Horizon Telescope Collaboration"
+        ],
+        "year": 2024,
+        "date": "2024-03-27",
+        "type": "paper",
+        "url": "https://doi.org/10.3847/2041-8213/ad2df1",
+        "doi": "10.3847/2041-8213/ad2df1",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對期刊摘要，另讀ESO釋出的作者稿；該PDF標示2024-02-01 draft，不取代期刊最終版。"
+      },
+      {
+        "id": "AS1-I",
+        "title": "ASIAA Journal Papers — 2024",
+        "authors": [
+          "Academia Sinica Institute of Astronomy and Astrophysics"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "url": "https://www.asiaa.sinica.edu.tw/publication/journal.php?i=2024",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對年度清單收錄EHT第VII、VIII篇與作者；清單不證明每位作者的具體貢獻。"
+      }
+    ],
+    "tags": [
+      "EHT",
+      "Sgr A*",
+      "VLBI",
+      "偏振",
+      "GRMHD"
+    ]
+  },
+  {
+    "id": "F-AS-02",
+    "title": "近紅外聚合物光催化：帶隙、載子壽命與產氫效率的取捨",
+    "titleEn": "NIR polymer photocatalysis: bandgap, carrier kinetics and fair efficiency comparisons",
+    "group": "化學",
+    "disciplineIds": [
+      "C03",
+      "C04",
+      "C05",
+      "X06"
+    ],
+    "institutionKey": "sinica",
+    "institutionName": "Academia Sinica｜中央研究院",
+    "institutionRelation": "2024論文由清華大學Ho-Hsiu Chou（周鶴修）為通訊作者；中研院原分所Kuei-Hsien Chen與化學所Chen-Hsiung Hung等合著，另有臺大及國際團隊。2025比較讀物由KAUST等主導，不列作中研院成果。",
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "研究導讀，尚未重現",
+    "summary": "縮小共軛聚合物帶隙能擴展近紅外吸收，卻常加速載子復合。本題研究2024年以π連接基調控聚合物點的電荷分離策略，並與2025年雙纜聚合物機制比較，練習把光譜、理論計算與產氫數據串成可被質疑的證據鏈。",
+    "researchQuestion": "改變連接基後提升的產氫量，主要由吸光、激子分離、長程輸運還是界面電荷轉移造成？在吸收光子數、粒徑及助催化劑負載一致時，排序是否維持？",
+    "whyFrontier": "材料設計正從單純延伸吸收波段，走向控制電子耦合與載子動力學。難題是瞬態吸收的長壽命成分未必都能參與反應，質量正規化速率也可能受光遮蔽或懸浮狀態影響；機制論證必須跨多種量測一致。",
+    "prerequisites": [
+      "激子、電荷轉移態及Marcus電子轉移理論",
+      "飛秒瞬態吸收與全域動力學擬合",
+      "DFT／TD-DFT及電子耦合",
+      "光子通量、量子產率與反應速率不確定度"
+    ],
+    "formalism": {
+      "equation": "AQY = 2N(H₂)/N(incident photons) ×100%；dN_CT/dt = k_sep N_ex − (k_rec+k_use)N_CT",
+      "notation": [
+        "N_ex：激發態數量；N_CT：可轉移電荷族群",
+        "k_sep、k_rec、k_use：分離、復合與有效利用速率",
+        "AQY使用入射光子；吸收光子的內量子產率是另一指標"
+      ],
+      "assumptions": [
+        "動力學式是本導讀的最小機制模型，不能只靠單波長衰減曲線唯一辨認所有速率。",
+        "單色光近似與有效照射面積必須清楚；寬頻實驗應積分光譜光子通量。",
+        "每個H₂需兩個電子；產氫半反應使用犧牲劑，不等於整體水分解。"
+      ],
+      "interpretation": "應同時校正吸收、散射與反應條件，並報告參數可識別性。較長壽命、較高AQY與較高總產量回答的是不同問題。"
+    },
+    "results": [
+      {
+        "claim": "2024研究以ITIC／BTIC系列及不同π連接基比較，PITIC-ThF在指定條件下報告可見光279 μmol/h、近紅外20.5 μmol/h，700 nm AQY為4.76%。",
+        "sourceIds": [
+          "AS2-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "不同波段光源及照度不同，不能直接以兩個速率相除當光譜效率；也不能將μmol/h誤寫成每克速率。"
+      },
+      {
+        "claim": "實驗使用抗壞血酸犧牲劑及Pt助催化條件；作者以瞬態吸收、電子耦合計算等討論ThF促進電荷分離。",
+        "sourceIds": [
+          "AS2-P",
+          "AS2-I"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "不是完全不含金屬的反應系統，也未證明無犧牲劑的整體水分解。"
+      },
+      {
+        "claim": "2025比較讀物提出雙纜聚合物兼顧近紅外吸收與長壽命自由載子的另一條設計路徑。",
+        "sourceIds": [
+          "AS2-C"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "不同研究的光源、介質與負載需先對齊，不能直接以報告速率建立優劣排行榜。"
+      }
+    ],
+    "methods": [
+      "以系列分子結構及電子耦合計算提出機制，再以多波長瞬態吸收交叉核對。",
+      "同時比較粒徑、吸收光譜、助催化劑及表面活性劑條件，排除形態與界面的混淆。",
+      "將產氫校準、照射面積與光子通量的不確定度傳入AQY，區分裝置產量與材料內在效率。"
+    ],
+    "openQuestions": [
+      {
+        "question": "在同等吸收光子與Pt負載下，ThF連接基與雙纜側鏈設計的機制差異能否被唯一辨認？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "AS2-P",
+          "AS2-C"
+        ]
+      },
+      {
+        "question": "如何從犧牲劑產氫推進到整體水分解並維持穩定性？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "AS2-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "原始圖表的效率單位與載子動力學再分析",
+      "inputs": "2024論文及其Source Data／補充資訊；取得後記錄版本。另整理2025比較論文的條件表，不混併原始資料。",
+      "steps": [
+        "建立每組樣品的材料量、光源、濾光、照射面積、介質及助催化劑欄位。",
+        "將總產量、質量速率與AQY分開計算，重建量綱並傳播校準誤差。",
+        "若取得瞬態吸收原始數據，以共同儀器響應函數比較少參數與多參數模型。",
+        "檢查殘差、參數區間及替代模型，避免為每個指數項指定唯一物種。",
+        "對光子通量與吸收比例作敏感度分析，報告材料排名是否改變。"
+      ],
+      "baseline": "同系列Ph／Th連接基與不同界面條件；跨論文比較先列不可比條件。",
+      "diagnostics": [
+        "μmol/h與μmol g⁻¹ h⁻¹不混用",
+        "入射／吸收光子區別",
+        "儀器響應與時間零點",
+        "參數共線性",
+        "犧牲劑及Pt條件標記"
+      ],
+      "deliverables": [
+        "條件與單位對照表",
+        "重算AQY及誤差傳播",
+        "動力學模型比較與機制證據矩陣"
+      ],
+      "compute": "表格與光譜再擬合可用一般電腦；完整DFT需研究軟體與工作站，未列為此次已執行項目。",
+      "scope": "公開數據再分析；不宣稱已合成材料、測得產氫或完成整體水分解。",
+      "expectedOutcome": "預計分辨可重算的效率與依模型推論的機制；若原始數據不可取得，停在圖表層級並標示限制。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "AS2-I",
+        "purpose": "核對中研院合著線索；書目數字以原始論文為準。"
+      },
+      {
+        "sourceId": "AS2-P",
+        "purpose": "精讀圖3、瞬態吸收、方法與犧牲劑限制。"
+      },
+      {
+        "sourceId": "AS2-C",
+        "purpose": "比較2025另一路徑，提出公平機制對照而非跨條件排名。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "AS2-P",
+        "title": "Overcoming small-bandgap charge recombination in visible and NIR-light-driven hydrogen evolution by engineering the polymer photocatalyst structure",
+        "authors": [
+          "Mohamed Hammad Elsayed",
+          "Mohamed Abdellah",
+          "Ahmed Zaki Alhakemy",
+          "Chen-Hsiung Hung",
+          "Kuei-Hsien Chen",
+          "Ho-Hsiu Chou",
+          "et al."
+        ],
+        "year": 2024,
+        "date": "2024-01-24",
+        "type": "paper",
+        "url": "https://tpsbl.nsrrc.org.tw/userdata/upload/13A/pub/13.pdf",
+        "doi": "10.1038/s41467-024-45085-6",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "NSRRC官方站所存原論文全文：讀摘要、圖3、方法、計算與資料聲明。"
+      },
+      {
+        "id": "AS2-I",
+        "title": "Institute of Chemistry, Academia Sinica — Research Results",
+        "authors": [
+          "Institute of Chemistry, Academia Sinica"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "url": "https://www.chem.sinica.edu.tw/result_list.php",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對Hung合著及論文DOI；清單誤列文章號4032，原刊為15:707，採原刊。"
+      },
+      {
+        "id": "AS2-C",
+        "title": "Intrinsically charge-generating polymers with long-lived free carriers for efficient photon-to-hydrogen conversion",
+        "authors": [
+          "Yunzhi Wang",
+          "Partha Maity",
+          "Yinglu Jia",
+          "Huabin Zhang",
+          "et al."
+        ],
+        "year": 2025,
+        "date": "2025-11-05",
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12588297/",
+        "doi": "10.1126/sciadv.aea4191",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對摘要、書目及作者機構；KAUST等合作研究，非中研院成果。頁面直接存取偶遇驗證。"
+      }
+    ],
+    "tags": [
+      "光催化",
+      "near-infrared",
+      "瞬態吸收",
+      "電荷轉移",
+      "量子產率"
+    ]
+  },
+  {
+    "id": "F-AS-03",
+    "title": "光控 FUS 凝聚體：液液相分離、纖維化與細胞效應的因果辨識",
+    "titleEn": "Photocontrolled FUS condensates: phase behavior, fibrillization and causality",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X03",
+      "C06",
+      "L01",
+      "L06"
+    ],
+    "institutionKey": "sinica",
+    "institutionName": "Academia Sinica｜中央研究院",
+    "institutionRelation": "中研院化學所Joseph Jen-Tse Huang（黃人則）團隊主導，Hao-Yu Chuang等與院內物理所、分生所及合作單位完成；2024-07-06發表，2024-08-22發布圖2b更正。",
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "研究導讀，尚未重現",
+    "summary": "JSF1胜肽把光可裂解連接基、FUS片段與聚精胺酸組合，用來調控FUS凝聚體狀態。本題將相分離、流動性與纖維化視為可分別量測的物理性質，探討如何用干預與控制組判斷細胞效應，而非把所有凝聚斑點都稱作病理聚集。",
+    "researchQuestion": "JSF1光啟動後造成的FUS流動性降低與細胞存活差異，如何與光毒性、胜肽濃度、表達量及不可逆纖維化分離？FRAP本身能支持多強的相態判斷？",
+    "whyFrontier": "凝聚體研究正在從觀察關聯轉向可控制的相態干預。研究工具同時改變多種交互作用，因而需要材料表徵、細胞控制組與動力學量測共同支持因果解釋；液滴、凝膠及類澱粉纖維不可只憑外觀或單一恢復曲線互換名稱。",
+    "prerequisites": [
+      "聚合物統計物理與多組分相平衡",
+      "蛋白質無序區與多價相互作用",
+      "FRAP擴散／交換模型及光物理",
+      "細胞影像定量與因果實驗設計"
+    ],
+    "formalism": {
+      "equation": "f(t) = f₀ + M(1−e^(−t/τ))；K_p = c_dense / c_dilute",
+      "notation": [
+        "f(t)：扣背景並校正整體漂白後的相對螢光",
+        "M：此模型中的可恢復幅度；τ：表觀恢復時間",
+        "K_p：濃相／稀相分配係數，不直接等於擴散係數"
+      ],
+      "assumptions": [
+        "單指數為導讀擬合起點，不是所有凝聚體皆適用的機制模型。",
+        "漂白範圍、觀測窗、整體漂白及表達量需一致，M才可比較。",
+        "無恢復可能來自緩慢交換、光損傷或不可逆聚集，需其他量測判別。"
+      ],
+      "interpretation": "K_p描述分配，FRAP描述動力學；兩者不能互相替代。需加入結構與溶解性證據，才能把液態樣行為改變連到纖維化。"
+    },
+    "results": [
+      {
+        "claim": "2024研究報告JSF1在暗中形成液滴，光啟動後轉為類澱粉纖維，並能調節純化FUS及細胞中FUS凝聚體。",
+        "sourceIds": [
+          "AS3-P",
+          "AS3-I"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這是特定胜肽、濃度與模型系統的研究工具，不能推論所有FUS相關疾病皆有同一機制。"
+      },
+      {
+        "claim": "在表達FUS R522G的N2a細胞中，光啟動JSF1降低FRAP恢復並增加不溶性FUS；細胞效應與凝聚體狀態相關。",
+        "sourceIds": [
+          "AS3-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "細胞模型與過度表達可能影響結果；不能從此直接推出人類療效或臨床因果。"
+      },
+      {
+        "claim": "作者於2024-08-22更正圖2b的24小時Eppendorf照片。",
+        "sourceIds": [
+          "AS3-E"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "閱讀及重分析應使用更正後圖；更正不等於已獨立驗證其他數據。"
+      }
+    ],
+    "methods": [
+      "將相分配、FRAP流動性、AFM／TEM形態及光譜結構證據並列，避免單指標定相。",
+      "以有無JSF1及有無光照的二因子設計，加上未轉染與序列對照，分離光及胜肽效應。",
+      "區分細胞、獨立培養批次及影像視野，統計時避免把每個液滴當作獨立生物重複。"
+    ],
+    "openQuestions": [
+      {
+        "question": "改變漂白半徑時恢復時間如何縮放，能否區分內部擴散與跨界面交換？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "AS3-P"
+        ]
+      },
+      {
+        "question": "在內源性表達與不同RNA環境下，相態干預能否保持相同方向及可逆性？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "AS3-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "FUS光干預資料的FRAP與控制組再分析",
+      "inputs": "2024主文、更正、Source Data及補充影片；以可取得資料範圍為限，記錄細胞與批次識別碼。",
+      "steps": [
+        "確認使用更正後資料，建立光照×JSF1分組與實驗單位表。",
+        "對可用FRAP原始曲線做背景、整體漂白及時間零點校正。",
+        "比較單指數與替代交換模型，報告M、τ與其可識別區間。",
+        "以細胞／培養批次分層估計干預差異，不將同一細胞內多滴視為獨立重複。",
+        "將動力學結果與不溶性分率、影像及存活率對照，列出支持和不足的因果鏈。"
+      ],
+      "baseline": "無JSF1無光、無JSF1有光、有JSF1無光，與有JSF1有光完整比較。",
+      "diagnostics": [
+        "更正版本",
+        "光漂白正規化",
+        "恢復窗長短敏感度",
+        "細胞／液滴偽重複",
+        "序列與未轉染控制組"
+      ],
+      "deliverables": [
+        "資料分組與版本表",
+        "FRAP模型及分層區間",
+        "相分離—動力學—結構—細胞效應證據圖"
+      ],
+      "compute": "公開曲線與影片子集分析可用一般電腦；新細胞及胜肽實驗需具備相應實驗室條件，不屬本次重現。",
+      "scope": "公開數據的方法學再分析，不生成或聲稱取得新的生物實驗證據。",
+      "expectedOutcome": "預計取得各控制組的動力學差異及可支持的因果範圍；尚未執行，原始資料不足時保留限制。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "AS3-E",
+        "purpose": "先確認圖像更正，避免沿用舊版。"
+      },
+      {
+        "sourceId": "AS3-P",
+        "purpose": "研讀分子設計、相態量測與N2a細胞控制組。"
+      },
+      {
+        "sourceId": "AS3-I",
+        "purpose": "核對中研院研究團隊及成果歸屬。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "AS3-P",
+        "title": "Engineered droplet-forming peptide as photocontrollable phase modulator for fused in sarcoma protein",
+        "authors": [
+          "Hao-Yu Chuang",
+          "Ruei-Yu He",
+          "Yung-An Huang",
+          "Wan-Ting Hsu",
+          "Ya-Jen Cheng",
+          "Zheng-Rong Guo",
+          "Niaz Wali",
+          "Ing-Shouh Hwang",
+          "Jiun-Jie Shie",
+          "Joseph Jen-Tse Huang"
+        ],
+        "year": 2024,
+        "date": "2024-07-06",
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11227587/",
+        "doi": "10.1038/s41467-024-50025-5",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀主文結果、FRAP方法、細胞控制與資料聲明；補充資料入口已核對，未下載重分析。"
+      },
+      {
+        "id": "AS3-I",
+        "title": "Institute of Chemistry, Academia Sinica — Research Results",
+        "authors": [
+          "Institute of Chemistry, Academia Sinica"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "url": "https://www.chem.sinica.edu.tw/result_list.php",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對Jiun-Jie Shie與Joseph Jen-Tse Huang之成果收錄；機構關係另由原文作者單位核對。"
+      },
+      {
+        "id": "AS3-E",
+        "title": "Author Correction: Engineered droplet-forming peptide as photocontrollable phase modulator for fused in sarcoma protein",
+        "authors": [
+          "Hao-Yu Chuang",
+          "Joseph Jen-Tse Huang",
+          "et al."
+        ],
+        "year": 2024,
+        "date": "2024-08-22",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41467-024-51665-3.pdf",
+        "doi": "10.1038/s41467-024-51665-3",
+        "status": "published-correction",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "讀取正式更正：圖2b的24h Eppendorf照片誤植，已更正。"
+      }
+    ],
+    "tags": [
+      "FUS",
+      "液液相分離",
+      "FRAP",
+      "光控胜肽",
+      "蛋白質凝聚體"
+    ]
+  }
+]

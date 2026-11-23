@@ -1,0 +1,3387 @@
+[
+  {
+    "id": "D-P07",
+    "title": "零磁場分數量子霍爾：交互作用如何重建五層石墨烯的拓樸能帶",
+    "titleEn": "Interaction-Induced Chern Bands and Fractional Quantum Anomalous Hall States in Pentalayer Graphene",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P05",
+      "X05",
+      "M04"
+    ],
+    "institutionKey": "ni2026-019",
+    "institutionName": "Massachusetts Institute of Technology (MIT)",
+    "institutionRelation": "2024 實驗由 MIT Long Ju 團隊與 MIT Liang Fu、日本 NIMS 合著；配套微觀理論由當時均署名 MIT 物理系的 Zhihuan Dong、Adarsh S. Patri、T. Senthil 提出。",
+    "level": "博士／研究",
+    "summary": "五層菱方石墨烯與 hBN 的弱莫爾勢提供一個研究交互作用與拓樸共同生成的模型系統。本題以 2024 年實驗及理論為主線，追問單粒子能帶、平均場重整化與真正多體拓樸序各能解釋什麼；核心成果是可被反駁的診斷流程，而非把分數霍爾訊號直接等同於非阿貝爾量子計算。",
+    "researchQuestion": "在固定 hBN 對準幾何下，屏蔽庫倫作用如何產生孤立的 |C|=1 能帶？部分填充後，哪些有限尺寸診斷足以把分數 Chern 絕緣體候選態與電荷密度波、極化金屬區分？",
+    "whyFrontier": "難點不是把自由電子放進既有平帶，而是先解釋交互作用如何改寫能帶的拓樸，再檢查投影後的多體相。若只展示霍爾平臺或一組近簡併能階，仍無法確定激發的交換統計；研究必須同時面對能帶混合、屏蔽模型、自旋與有限尺寸。",
+    "prerequisites": [
+      "二次量子化、Hartree–Fock 與變分原理",
+      "Berry 曲率、Chern 數與規範協變離散化",
+      "量子霍爾多體態、磁通插入與拓樸簡併",
+      "動量分區精確對角化、Lanczos 方法及糾纏譜"
+    ],
+    "formalism": {
+      "equation": "H = H₀ + H_M + (1/2A) Σ_q V_sc(q) :ρ_q ρ_−q:；C = (1/2π) ∫_BZ Ω(k) d²k；理想分數霍爾極限 R_xy = h/(νe²)",
+      "notation": [
+        "H₀：五層石墨烯單粒子模型；H_M：hBN 引入的莫爾勢",
+        "ρ_q：密度算符；A：樣品面積；V_sc：閘極屏蔽作用",
+        "Ω(k)：孤立能帶 Berry 曲率；ν：莫爾能帶填充數",
+        "u_d：相鄰層位能差，不能不經電容與屏蔽模型便等同實驗位移場 D"
+      ],
+      "assumptions": [
+        "能帶投影前需確認目標帶與遠端帶分離；帶接觸時不應替單一能帶指定 Chern 數。",
+        "單自旋、單谷計算是受限基線；理論附錄在 ν=2/3 允許自旋單態，不能把全極化當成已確立事實。",
+        "R_xy 理想值要求適當量測幾何與低耗散；有限 R_xx、接點混合與磁滯分支需另處理。"
+      ],
+      "interpretation": "這是本導讀整理的模型框架。C 是單粒子能帶不變量，分數態則需多體證據；兩者的物理層次不可互換。"
+    },
+    "results": [
+      {
+        "claim": "實驗在零外加磁場報告 ν=2/3、3/5、4/7、4/9、3/7、2/5 的分數霍爾平臺及縱向電阻谷值。",
+        "sourceIds": [
+          "MIT01-P1"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "已查摘要和延伸圖說，未逐圖審核全部原始量測；不構成非阿貝爾編織證明。"
+      },
+      {
+        "claim": "理論在 u_d=−36 meV、相對介電常數 8 的示例中得到約 4 meV 帶寬、17 meV 全域帶隙及 |C|=1。",
+        "sourceIds": [
+          "MIT01-P2"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這是特定截斷模型的數值結果，不是實驗直接量到的能帶參數；本文與圖說的保留帶數須逐項核對。"
+      },
+      {
+        "claim": "理論以低能簡併、磁通譜流及粒子糾纏譜支持分數態辨識。",
+        "sourceIds": [
+          "MIT01-P2"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "有限系統與能帶投影仍有限制，不能據此聲稱所有填充分數都已在熱力學極限確證。"
+      }
+    ],
+    "methods": [
+      "先分別求無交互作用與自洽 Hartree–Fock 能帶，再以離散 Berry 相位計算 Chern 數，掃描 u_d 和介電常數。",
+      "將相互作用投影到重整化帶，按粒子數與晶格動量分區進行精確對角化，追蹤低能態。",
+      "插入扭轉邊界相位並比較能譜、粒子糾纏譜與密度結構因子；將候選態同電荷有序替代模型對照。"
+    ],
+    "openQuestions": [
+      {
+        "question": "傾斜磁場能否辨識不同分數態的自旋極化？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "MIT01-P2"
+        ]
+      },
+      {
+        "question": "若同時放寬能帶截斷、自旋限制與屏蔽長度，原先的分數態參數區是否仍連通？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "MIT01-P2"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "QWZ 離散 Berry 通量基準",
+      "inputs": "m=−1、3；18×18 與36×36週期網格；低能單粒子本徵態。",
+      "steps": [
+        "解析組成每個 k 點的兩分量下帶本徵向量並歸一化。",
+        "計算相鄰內積的單位複數鏈結，在週期邊界封閉。",
+        "對每格取相位並累加 C，避免先將相位平均。",
+        "比較粗細網格及平庸參數，保存誤差後列出升級至 ED/DMRG 所需輸入。"
+      ],
+      "baseline": "m=−1 得 |C|=1、m=3 得 C=0；網格間差異 <10⁻⁹。",
+      "diagnostics": [
+        "整數誤差與粗細網格差。",
+        "內積零點、閉隙參數與符號慣例的敏感度。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "只驗證單粒子拓樸的必要前置工具；不是 FQAH 實驗、多體理論或非阿貝爾態的重現。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/P07.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "MIT01-I1",
+        "purpose": "確認實驗團隊、材料系統與新聞敘事邊界。"
+      },
+      {
+        "sourceId": "MIT01-P1",
+        "purpose": "辨認實際量測的霍爾與縱向訊號，不將展望當成果。"
+      },
+      {
+        "sourceId": "MIT01-P2",
+        "purpose": "依模型、Hartree–Fock、投影、精確對角化與自旋附錄的順序閱讀。"
+      },
+      {
+        "sourceId": "MIT01-I2",
+        "purpose": "交叉核對理論工作與實驗的關係。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "MIT01-P1",
+        "title": "Fractional quantum anomalous Hall effect in multilayer graphene",
+        "authors": [
+          "Zhengguang Lu",
+          "Tonghang Han",
+          "Yuxuan Yao",
+          "Aidan P. Reddy",
+          "Jixiang Yang",
+          "Junseok Seo",
+          "Kenji Watanabe",
+          "Takashi Taniguchi",
+          "Liang Fu",
+          "Long Ju"
+        ],
+        "year": 2024,
+        "date": "2024-02-21",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41586-023-07010-7",
+        "doi": "10.1038/s41586-023-07010-7",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "查驗 Nature 索引摘要、作者、DOI與延伸圖說；直接頁面遇存取重新導向，未完成主文及全部原始資料審查。"
+      },
+      {
+        "id": "MIT01-P2",
+        "title": "Theory of Quantum Anomalous Hall Phases in Pentalayer Rhombohedral Graphene Moiré Structures",
+        "authors": [
+          "Zhihuan Dong",
+          "Adarsh S. Patri",
+          "T. Senthil"
+        ],
+        "year": 2024,
+        "date": "2024-11-12",
+        "type": "paper",
+        "url": "https://arxiv.org/html/2311.03445v3",
+        "doi": "10.1103/PhysRevLett.133.206502",
+        "status": "peer-reviewed（PRL 期刊版；連結為作者 v3 稿）",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀作者 v3 全文中模型、Hartree–Fock、精確對角化、自旋與譜流附錄；期刊日期及 DOI 經 APS 與 MIT DSpace 查證。v3 修訂日為2024-09-14，HTML生成日期不作出版日。"
+      },
+      {
+        "id": "MIT01-I1",
+        "title": "Electrons become fractions of themselves in graphene, study finds",
+        "authors": [
+          "Jennifer Chu"
+        ],
+        "year": 2024,
+        "date": "2024-02-21",
+        "type": "institution",
+        "url": "https://news.mit.edu/2024/electrons-become-fractions-graphene-study-finds-0221",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀 MIT News 官方報導，僅用於研究背景與機構關係。"
+      },
+      {
+        "id": "MIT01-I2",
+        "title": "How can electrons split into fractions of themselves?",
+        "authors": [
+          "Jennifer Chu"
+        ],
+        "year": 2024,
+        "date": "2024-11-18",
+        "type": "institution",
+        "url": "https://news.mit.edu/2024/how-can-electrons-can-split-into-fractions-1118",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀 MIT News 官方報導並追蹤至 PRL 與 MIT DSpace 原始論文。"
+      }
+    ],
+    "tags": [
+      "FQAH",
+      "強關聯電子",
+      "Chern band",
+      "Hartree–Fock",
+      "精確對角化",
+      "2024"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "derivation": [
+      {
+        "title": "從微觀結構建立連續能帶",
+        "equation": "h_sp=H_R5G(k,u_D)+V_hBN(r)=H₀+H_M",
+        "reason": "五層菱方石墨烯的層間躍遷、位移場與對齊hBN勢共同決定低能態；先固定幾何與截斷，才能判斷交互作用改變了什麼。",
+        "assumptions": "這是原理框架而非原文矩陣逐項抄錄；需依原文選定參數及倒晶格截斷。",
+        "sourceIds": [
+          "MIT01-P1",
+          "MIT01-P2"
+        ]
+      },
+      {
+        "title": "自洽生成交互作用能帶",
+        "equation": "h_HF[ρ;h_sp]=h_sp+Σ_H[ρ]−Σ_F[ρ]；ρ_new=Σ_occ |ψ⟩⟨ψ|",
+        "reason": "Hartree與交換項依賴佔據密度矩陣；多種初態與能量比較可避免將一個收斂解當成唯一基態。",
+        "assumptions": "Hartree–Fock是平均場；屏蔽與截斷影響結果，不涵蓋所有量子漲落。",
+        "sourceIds": [
+          "MIT01-P1",
+          "MIT01-P2"
+        ]
+      },
+      {
+        "title": "投影後保留幾何形狀因子",
+        "equation": "ρ̄_q=ΣₖΛₖ(q)c†ₖ₊q cₖ，Λₖ(q)=⟨uₖ₊q|uₖ⟩",
+        "reason": "部分填充的交互作用取決於能帶波函數及量子幾何，不能只看帶寬或整數Chern數。",
+        "assumptions": "投影能帶與遠處能帶分離；強混合時需擴大Hilbert空間。",
+        "sourceIds": [
+          "MIT01-P1",
+          "MIT01-P2"
+        ]
+      },
+      {
+        "title": "以多體通量與譜確認分數相",
+        "equation": "C_MB=(1/2π)∫dθₓdθᵧ Ω_MB；σₓᵧ=(e²/h)C_MB/q",
+        "reason": "扭轉邊界下需追蹤q重近簡併子空間、能隙與譜流，再與輸運分數量子化比較；QWZ程式只校準幾何演算法。",
+        "assumptions": "分母q為被隔離的基態多重態數；需非阿貝爾Berry聯絡處理簡併，且不能由此直接判任意子統計。",
+        "sourceIds": [
+          "MIT01-P1",
+          "MIT01-P2"
+        ]
+      }
+    ],
+    "primaryDisciplineId": "P07",
+    "institutionIds": [
+      "ni2026-019"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-019",
+        "relation": "2024 實驗由 MIT Long Ju 團隊與 MIT Liang Fu、日本 NIMS 合著；配套微觀理論由當時均署名 MIT 物理系的 Zhihuan Dong、Adarsh S. Patri、T. Senthil 提出。",
+        "sourceIds": [
+          "MIT01-P1",
+          "MIT01-I1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D-P08",
+    "title": "曲面切割方程：以組合幾何重建散射振幅的迴圈被積函數",
+    "titleEn": "The Cut Equation: Surface Recursion for Scattering Integrands",
+    "group": "物理",
+    "disciplineIds": [
+      "P08",
+      "P05",
+      "M04",
+      "M08",
+      "X01"
+    ],
+    "institutionKey": "ni2026-005",
+    "institutionName": "Max Planck Society",
+    "institutionRelation": "The Cut Equation 2026 期刊作者 Giulio Salvatori 同列 IAS 與 Max Planck Institute for Physics；MPP 官方頁確認為 Max Planck Society 所屬研究所。因此連結排名第5的母機構，不能稱整個學會主導，亦不能將 IAS 冒列在此排名。",
+    "level": "博士／研究",
+    "summary": "高迴圈散射計算的困難之一，是大量費曼圖、重複計數與高階極點交纏。Cut Equation 把圖改寫為曲面分割的生成函數，對反傳播子變數微分即對應切開一條曲線。本題追問這個局部操作如何保持全域計數，並在哪些條件下還原場論被積函數。",
+    "researchQuestion": "給定平面 Tr φ³ 理論，能否只使用曲面切割與邊界條件，重建指定外腿數／迴圈數的被積函數，且同時通過圖計數、因子化與係數檢查？",
+    "whyFrontier": "2024 預印本在 2026 年形成 JHEP 論文與補充程式。它把遞迴的核心從動量變數中的留數改為逆變數多項式微分，避免計算中間出現假極點，但仍須正確處理分數係數與曲線等價類。這是振幅方法的進展，不能據此宣稱量子重力已被建立。",
+    "prerequisites": [
+      "研究所量子場論：色序振幅、迴圈被積函數與正則化",
+      "複分析、因子化與 BCFW／Berends–Giele 遞迴",
+      "曲面拓樸、同倫曲線與 mapping class group",
+      "組合生成函數、fatgraph 與圖的自同構",
+      "符號計算與精確有理數運算"
+    ],
+    "formalism": {
+      "equation": "x_C = 1/X_C;   ∂G_S/∂x_C = G_{S\\C};   G_{S₁ ⊔ S₂} = G_{S₁} G_{S₂}",
+      "notation": [
+        "S：帶標記邊界或穿孔的曲面；C：允許的曲線類。",
+        "X_C：曲線的運動學變數；x_C 是其倒數，不是外部粒子的座標。",
+        "G_S：以曲面分割編碼圖的生成函數；S\\C 表示沿 C 切開後的曲面。",
+        "曲線在 mapping class group 下的等價及必要對稱因子，必須沿用選定定義。"
+      ],
+      "assumptions": [
+        "從單一色標量與指定拓樸展開開始；將曲面變數專門化為一般動量之前，保留足夠獨立變數。",
+        "微分式須搭配 x_C→0 的邊界資料；切割關係本身不能唯一決定任意積分常數。",
+        "平面極限具有場論迴圈被積函數詮釋；一般拓樸的 surface function 不能一概當成唯一的通常動量被積函數。"
+      ],
+      "interpretation": "對某個傳播子倒數微分，就是選出含該曲線的分割並把它切開；若切成兩塊，生成函數相乘。遞迴求和中的有理係數補償重複選取，而非各步都對應互不重疊的一組圖。"
+    },
+    "results": [
+      {
+        "claim": "原文定義的 surface functions 滿足切割微分式；在指定平面專門化下可計算一般色標量理論的迴圈被積函數。",
+        "sourceIds": [
+          "IAS-CUT-1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "核對 §1 的切割式與 §7 的適用範圍；未檢查所有一般拓樸推導，也未執行附錄程式。"
+      },
+      {
+        "claim": "論文將「不引入假極點」與「中途可出現分數係數」分開；後者必須在完整求和後得到正確圖權重。",
+        "sourceIds": [
+          "IAS-CUT-1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "無假極點不表示積分無紫外／紅外發散，更不等同得到可直接比較實驗的截面。"
+      },
+      {
+        "claim": "2026 JHEP 出版頁確認三位作者的 IAS affiliation，並提供電子補充程式；摘要說明包含 NLSM 直到四迴圈的示例。",
+        "sourceIds": [
+          "IAS-CUT-2"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "已確認補充檔入口存在，尚未下載、執行或獨立驗證四迴圈輸出。"
+      }
+    ],
+    "methods": [
+      "以帶循環序的半邊資料結構建立 fatgraph，透過曲面邊界與穿孔標籤去重，保留每條曲線的 canonical key。",
+      "使用精確有理係數建立 G_S，對每個 x_C 做符號微分，與較簡單曲面的乘積逐項比對。",
+      "在低外腿數以獨立的平面三價樹枚舉／Berends–Giele 程式作基準；只有通過符號比對後才做合法運動學代入。"
+    ],
+    "openQuestions": [
+      {
+        "question": "原文指出有限 α′ 的 stringy surface functions 值得後續研究；哪些邊界資料足以控制超出 leading low-energy limit 的修正？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "IAS-CUT-1"
+        ]
+      },
+      {
+        "question": "不同合法 shift set 對符號項數、係數合併成本與記憶體峰值有何影響？可否找到對固定曲面家族更有效的選取策略？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "IAS-CUT-1"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "五點 φ³ 樹級切割與極點留數",
+      "inputs": "五個傳播子倒數 xᵢ=1/(i+2)，Fraction 有理數；極點 X₀=10⁻⁸。",
+      "steps": [
+        "列出五個相容對角線集合並獨立寫下切割因子。",
+        "對每個單項式移除指定變數，計算精確偏導。",
+        "檢查相容雙切為1、相交雙切為0。",
+        "令 X₀ 趨近零，比較 X₀G₅ 與因子化答案，將有限極點誤差保留。"
+      ],
+      "baseline": "單切精確等於0.45；極點誤差 <10⁻⁷；雙切精確整數驗證。",
+      "diagnostics": [
+        "使用精確分數避免浮點取消。",
+        "分別記錄相容性、因子化與有限極點誤差。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "本頁實作只涵蓋樹級五點代數；原論文一般曲面、迴圈、邊界資料及 mapping class group 尚未實作。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/P08.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "IAS-CUT-3",
+        "purpose": "理解 IAS 正幾何計畫的目標與 toy-model 限制。"
+      },
+      {
+        "sourceId": "IAS-CUT-1",
+        "purpose": "先讀 §1、§3–4 與 §7，再依附錄 C 實作低階案例。"
+      },
+      {
+        "sourceId": "IAS-CUT-2",
+        "purpose": "核對正式出版資料與補充程式入口，記錄與預印本版本差異。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IAS-CUT-1",
+        "title": "The Cut Equation (arXiv v2)",
+        "authors": [
+          "Nima Arkani-Hamed",
+          "Hadleigh Frost",
+          "Giulio Salvatori"
+        ],
+        "year": 2026,
+        "date": "2026-04-06",
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2412.21027v2",
+        "doi": "10.48550/arXiv.2412.21027",
+        "status": "preprint version; first submitted 2024-12-30",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對版本史；閱讀 v2 HTML 摘要、§1 的式(2)、§4目錄定位、§6.3例子與§7討論；不宣稱已閱讀全部推導或執行程式。"
+      },
+      {
+        "id": "IAS-CUT-2",
+        "title": "The cut equation — Journal of High Energy Physics 2026, 102",
+        "authors": [
+          "Nima Arkani-Hamed",
+          "Hadleigh Frost",
+          "Giulio Salvatori"
+        ],
+        "year": 2026,
+        "date": "2026-06-10",
+        "type": "paper",
+        "url": "https://link.springer.com/article/10.1007/JHEP06(2026)102",
+        "doi": "10.1007/JHEP06(2026)102",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對出版日、DOI、摘要、作者機構及 Supplementary Information ZIP 入口；期刊完整PDF與程式尚未重現。"
+      },
+      {
+        "id": "IAS-CUT-3",
+        "title": "ERC Synergy Grant for UNIVERSE+",
+        "authors": [
+          "Institute for Advanced Study"
+        ],
+        "year": 2023,
+        "date": "2023-10-26",
+        "type": "institution",
+        "url": "https://www.ias.edu/news/erc-synergy-grant-universe",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對 IAS 公告日期、Arkani-Hamed 的 IAS 身分及正幾何研究計畫；公告為背景，不作 Cut Equation 定理證據。"
+      },
+      {
+        "id": "MPP-I",
+        "title": "Organization — Max Planck Institute for Physics",
+        "authors": [
+          "Max Planck Institute for Physics"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "url": "https://www.mpp.mpg.de/en/about-us/organization",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方組織頁明載 MPP 屬 Max Planck Society；未將單一研究所與整個學會等同。"
+      }
+    ],
+    "tags": [
+      "散射振幅",
+      "正幾何",
+      "Cut Equation",
+      "迴圈被積函數",
+      "曲面拓樸",
+      "符號重現"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "derivation": [
+      {
+        "title": "由曲面分割定義生成函數",
+        "equation": "G_S(x)=Σ_T w(T)∏_{C∈T}x_C，x_C=1/X_C",
+        "reason": "先固定允許曲線、mapping class群等價與圖權重，曲面函數才有清楚組合意義。",
+        "assumptions": "不得把不同拓樸、邊界標記或重複繞行曲線混為同一變數。",
+        "sourceIds": [
+          "IAS-CUT-1",
+          "IAS-CUT-2"
+        ]
+      },
+      {
+        "title": "導出局部切割方程",
+        "equation": "∂G_S/∂x_C=G_{S\\C}",
+        "reason": "微分選出包含C的分割並去掉該因子，剩餘分割對應切開曲面；這是連結圖枚舉與幾何的核心。",
+        "assumptions": "須使用原文允許的權重與等價定義；任意圖類未必滿足相同簡式。",
+        "sourceIds": [
+          "IAS-CUT-1",
+          "IAS-CUT-2"
+        ]
+      },
+      {
+        "title": "把局部方程整合為遞迴",
+        "equation": "G_S(x)−G_S(0)=∫₀¹dt Σ_C x_C G_{S\\C}(tx)",
+        "reason": "沿徑向路徑積分梯度，可從較簡單切面重建函數；邊界常數不能從微分關係憑空取得。",
+        "assumptions": "有限變數截斷或可合法交換求和與積分；同質度E項的積分給1/E以避免重複計數。",
+        "sourceIds": [
+          "IAS-CUT-1",
+          "IAS-CUT-2"
+        ]
+      },
+      {
+        "title": "檢查分離切與物理極點",
+        "equation": "G_{S₁⊔S₂}=G_{S₁}G_{S₂}；Res_{X_C=0}G_S=G_{S\\C}",
+        "reason": "分離切帶來乘法因子化，物理運動學專門化後還須檢查局域性及迴圈被積函數詮釋。",
+        "assumptions": "留數等式限樹級分離曲線的簡單極點；一般迴圈與非平面拓樸須另依原文的變數及邊界定義處理。",
+        "sourceIds": [
+          "IAS-CUT-1",
+          "IAS-CUT-2"
+        ]
+      }
+    ],
+    "primaryDisciplineId": "P08",
+    "institutionIds": [
+      "ni2026-005"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-005",
+        "relation": "The Cut Equation 2026 期刊作者 Giulio Salvatori 同列 IAS 與 Max Planck Institute for Physics；MPP 官方頁確認為 Max Planck Society 所屬研究所。因此連結排名第5的母機構，不能稱整個學會主導，亦不能將 IAS 冒列在此排名。",
+        "sourceIds": [
+          "IAS-CUT-2",
+          "MPP-I"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D-C01",
+    "title": "近紅外聚合物光催化：帶隙、載子壽命與產氫效率的取捨",
+    "titleEn": "NIR polymer photocatalysis: bandgap, carrier kinetics and fair efficiency comparisons",
+    "group": "化學",
+    "disciplineIds": [
+      "C01",
+      "C03",
+      "C04",
+      "C05",
+      "X06"
+    ],
+    "institutionKey": "ni2026-232",
+    "institutionName": "Academia Sinica",
+    "institutionRelation": "2024論文由清華大學Ho-Hsiu Chou（周鶴修）為通訊作者；中研院原分所Kuei-Hsien Chen與化學所Chen-Hsiung Hung等合著，另有臺大及國際團隊。2025比較讀物由KAUST等主導，不列作中研院成果。",
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "summary": "縮小共軛聚合物帶隙能擴展近紅外吸收，卻常加速載子復合。本題研究2024年以π連接基調控聚合物點的電荷分離策略，並與2025年雙纜聚合物機制比較，練習把光譜、理論計算與產氫數據串成可被質疑的證據鏈。",
+    "researchQuestion": "改變連接基後提升的產氫量，主要由吸光、激子分離、長程輸運還是界面電荷轉移造成？在吸收光子數、粒徑及助催化劑負載一致時，排序是否維持？",
+    "whyFrontier": "材料設計正從單純延伸吸收波段，走向控制電子耦合與載子動力學。難題是瞬態吸收的長壽命成分未必都能參與反應，質量正規化速率也可能受光遮蔽或懸浮狀態影響；機制論證必須跨多種量測一致。",
+    "prerequisites": [
+      "激子、電荷轉移態及Marcus電子轉移理論",
+      "飛秒瞬態吸收與全域動力學擬合",
+      "DFT／TD-DFT及電子耦合",
+      "光子通量、量子產率與反應速率不確定度"
+    ],
+    "formalism": {
+      "equation": "AQY = 2N(H₂)/N(incident photons) ×100%；dN_CT/dt = k_sep N_ex − (k_rec+k_use)N_CT",
+      "notation": [
+        "N_ex：激發態數量；N_CT：可轉移電荷族群",
+        "k_sep、k_rec、k_use：分離、復合與有效利用速率",
+        "AQY使用入射光子；吸收光子的內量子產率是另一指標"
+      ],
+      "assumptions": [
+        "動力學式是本導讀的最小機制模型，不能只靠單波長衰減曲線唯一辨認所有速率。",
+        "單色光近似與有效照射面積必須清楚；寬頻實驗應積分光譜光子通量。",
+        "每個H₂需兩個電子；產氫半反應使用犧牲劑，不等於整體水分解。"
+      ],
+      "interpretation": "應同時校正吸收、散射與反應條件，並報告參數可識別性。較長壽命、較高AQY與較高總產量回答的是不同問題。"
+    },
+    "results": [
+      {
+        "claim": "2024研究以ITIC／BTIC系列及不同π連接基比較，PITIC-ThF在指定條件下報告可見光279 μmol/h、近紅外20.5 μmol/h，700 nm AQY為4.76%。",
+        "sourceIds": [
+          "AS2-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "不同波段光源及照度不同，不能直接以兩個速率相除當光譜效率；也不能將μmol/h誤寫成每克速率。"
+      },
+      {
+        "claim": "實驗使用抗壞血酸犧牲劑及Pt助催化條件；作者以瞬態吸收、電子耦合計算等討論ThF促進電荷分離。",
+        "sourceIds": [
+          "AS2-P",
+          "AS2-I"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "不是完全不含金屬的反應系統，也未證明無犧牲劑的整體水分解。"
+      },
+      {
+        "claim": "2025比較讀物提出雙纜聚合物兼顧近紅外吸收與長壽命自由載子的另一條設計路徑。",
+        "sourceIds": [
+          "AS2-C"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "不同研究的光源、介質與負載需先對齊，不能直接以報告速率建立優劣排行榜。"
+      }
+    ],
+    "methods": [
+      "以系列分子結構及電子耦合計算提出機制，再以多波長瞬態吸收交叉核對。",
+      "同時比較粒徑、吸收光譜、助催化劑及表面活性劑條件，排除形態與界面的混淆。",
+      "將產氫校準、照射面積與光子通量的不確定度傳入AQY，區分裝置產量與材料內在效率。"
+    ],
+    "openQuestions": [
+      {
+        "question": "在同等吸收光子與Pt負載下，ThF連接基與雙纜側鏈設計的機制差異能否被唯一辨認？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "AS2-P",
+          "AS2-C"
+        ]
+      },
+      {
+        "question": "如何從犧牲劑產氫推進到整體水分解並維持穩定性？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "AS2-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "光催化載子穩態與光強淬熄",
+      "inputs": "無因次 G=2、k₁=0.7、k₂=0.3、k_use=0.2；光強提高100倍作對照。",
+      "steps": [
+        "從零載子用 RK4 積分至時間30。",
+        "另解穩態正根，檢查動力學與代數解獨立相符。",
+        "把產氫電子計量寫入 AQY，檢查落在0與1之間。",
+        "增加光強而固定速率，記錄復合所造成的產率下降。"
+      ],
+      "baseline": "n*=5/3；穩態殘差及解誤差 <10⁻¹⁰。",
+      "diagnostics": [
+        "電荷生成等於各耗盡通道的守恆。",
+        "表觀量子產率定義及光強反應級數。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "僅最小載子動力學；未擬合聚合物或催化劑表面，未進行產氫實驗，也不代表整體水分解。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/C01.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "AS2-I",
+        "purpose": "核對中研院合著線索；書目數字以原始論文為準。"
+      },
+      {
+        "sourceId": "AS2-P",
+        "purpose": "精讀圖3、瞬態吸收、方法與犧牲劑限制。"
+      },
+      {
+        "sourceId": "AS2-C",
+        "purpose": "比較2025另一路徑，提出公平機制對照而非跨條件排名。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "AS2-P",
+        "title": "Overcoming small-bandgap charge recombination in visible and NIR-light-driven hydrogen evolution by engineering the polymer photocatalyst structure",
+        "authors": [
+          "Mohamed Hammad Elsayed",
+          "Mohamed Abdellah",
+          "Ahmed Zaki Alhakemy",
+          "Chen-Hsiung Hung",
+          "Kuei-Hsien Chen",
+          "Ho-Hsiu Chou",
+          "et al."
+        ],
+        "year": 2024,
+        "date": "2024-01-24",
+        "type": "paper",
+        "url": "https://tpsbl.nsrrc.org.tw/userdata/upload/13A/pub/13.pdf",
+        "doi": "10.1038/s41467-024-45085-6",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "NSRRC官方站所存原論文全文：讀摘要、圖3、方法、計算與資料聲明。"
+      },
+      {
+        "id": "AS2-I",
+        "title": "Institute of Chemistry, Academia Sinica — Research Results",
+        "authors": [
+          "Institute of Chemistry, Academia Sinica"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "url": "https://www.chem.sinica.edu.tw/result_list.php",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對Hung合著及論文DOI；清單誤列文章號4032，原刊為15:707，採原刊。"
+      },
+      {
+        "id": "AS2-C",
+        "title": "Intrinsically charge-generating polymers with long-lived free carriers for efficient photon-to-hydrogen conversion",
+        "authors": [
+          "Yunzhi Wang",
+          "Partha Maity",
+          "Yinglu Jia",
+          "Huabin Zhang",
+          "et al."
+        ],
+        "year": 2025,
+        "date": "2025-11-05",
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12588297/",
+        "doi": "10.1126/sciadv.aea4191",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對摘要、書目及作者機構；KAUST等合作研究，非中研院成果。頁面直接存取偶遇驗證。"
+      }
+    ],
+    "tags": [
+      "光催化",
+      "near-infrared",
+      "瞬態吸收",
+      "電荷轉移",
+      "量子產率"
+    ],
+    "derivation": [
+      {
+        "title": "分離吸光與電荷分離",
+        "equation": "G_ex=∫Φ_inc(λ)A(λ)dλ；G_CT=k_sep N_ex",
+        "reason": "縮小帶隙增加可吸收波段，卻可能增加復合；研究聚合物結構時須把生成激子與產生自由電荷分開。",
+        "assumptions": "A須含實際吸收校正；電子結構計算的能隙不能直接替代材料吸收光譜。",
+        "sourceIds": [
+          "AS2-P",
+          "AS2-C"
+        ]
+      },
+      {
+        "title": "由多通道速率建構觀測",
+        "equation": "dN_ex/dt=G_ex−(k_sep+k_ex)N_ex；dN_CT/dt=k_sepN_ex−(k_rec+k_use)N_CT",
+        "reason": "時間解析訊號是多族群加權，不同衰減常數未必各自就是單一微觀速率。",
+        "assumptions": "本導讀提出最小分支模型；要依原光譜與訊號響應選定能辨識的參數。",
+        "sourceIds": [
+          "AS2-P",
+          "AS2-C"
+        ]
+      },
+      {
+        "title": "把載子利用連到電子計量",
+        "equation": "r_H₂=k_useN_CT/2；AQY=2N_H₂/N_photon,inc",
+        "reason": "每產生一分子H₂需兩個電子；比較不同材料需把光子數、波長、照射面積及犧牲劑條件統一。",
+        "assumptions": "產氫半反應不代表整體水分解；AQY與吸收光子內量子產率不同。",
+        "sourceIds": [
+          "AS2-P",
+          "AS2-C"
+        ]
+      },
+      {
+        "title": "以高光強擾動測試機理可識別性",
+        "equation": "dN_CT/dt=G_CT−k₁N_CT−k₂N_CT²；r_H₂∝G_CT^β",
+        "reason": "若雙分子復合占優勢，理想穩態β趨近1/2；結合光強與時間解析比只看一條長壽命曲線更能區分機理。",
+        "assumptions": "β也會受傳質、散射和飽和影響；需以獨立實驗排除，不能把縮小模型擬合當原文證明。",
+        "sourceIds": [
+          "AS2-P",
+          "AS2-C"
+        ]
+      }
+    ],
+    "primaryDisciplineId": "C01",
+    "institutionIds": [
+      "ni2026-232"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-232",
+        "relation": "2024論文由清華大學Ho-Hsiu Chou（周鶴修）為通訊作者；中研院原分所Kuei-Hsien Chen與化學所Chen-Hsiung Hung等合著，另有臺大及國際團隊。2025比較讀物由KAUST等主導，不列作中研院成果。",
+        "sourceIds": [
+          "AS2-P",
+          "AS2-I"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "鈷光催化的 Marcus 反轉區：強驅動力為何能延長可反應壽命",
+    "titleEn": "Marcus-inverted cobalt photocatalysis and productive quenching",
+    "group": "化學",
+    "disciplineIds": [
+      "C02"
+    ],
+    "summary": "2023 年研究把鈷配位化合物的激發態衰減與電子轉移理論連結，開拓常見第一列過渡金屬的光氧化還原用途。本題把有機偶聯能否發生，拆成激發態能量、失活與雙分子淬熄三個可檢驗環節；不把可持續性或便宜直接當成催化性能。",
+    "researchQuestion": "當配體場改變驅動自由能時，能否降低非輻射衰減而保留足夠氧化力，使底物淬熄勝過失活？",
+    "whyFrontier": "前沿在於用動力學逆轉傳統能量與壽命的取捨，並連到立體阻礙底物的 C(sp²)–N 偶聯；機理仍須排除耦合、溶劑與配體重組同時改變的混雜。",
+    "prerequisites": [
+      "非絕熱電子轉移與黃金法則",
+      "激發態配位化學及自旋態",
+      "有機光氧化還原循環與反應級數",
+      "瞬態吸收與Stern–Volmer分析"
+    ],
+    "formalism": {
+      "equation": "k_nr=A exp[−(ΔG°+λ)²/(4λkBT)]；η_q=kq[S]/(kq[S]+k_nr+k_other)",
+      "notation": [
+        "λ：重組能；ΔG°：對失活通道定義的自由能差。",
+        "A含電子耦合與溫度前因子；η_q是競爭通道機率，非分離產率。"
+      ],
+      "assumptions": [
+        "經典高溫、弱電子耦合與拋物自由能面近似。",
+        "變更ΔG時固定λ及A是本頁教學控制，真實配體系列必須量測其變動。"
+      ],
+      "interpretation": "先確定討論的是激發態回復基態的速率，再討論底物電子轉移；不同通道的驅動力不可共用一個符號而混為一談。"
+    },
+    "results": [
+      {
+        "claim": "原文報告鈷(III)配合物的Marcus反轉行為可支持光催化有機C–N偶聯。",
+        "sourceIds": [
+          "C02-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "只讀選定機理段落；本頁沒有核對全部底物範圍或實驗重複性。"
+      },
+      {
+        "claim": "原文將鈷(III)配體場激發態較高能量與較長壽命連結至Marcus反轉區，並以此支持雙分子光氧化還原反應。",
+        "sourceIds": [
+          "C02-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "閱讀原文機理段落；尚未重新擬合瞬態數據，不能排除所有配體系列的共變參數。"
+      }
+    ],
+    "methods": [
+      "從瞬態吸收衰減取壽命，分開單指數適用區及額外通道。",
+      "對配體系列聯合擬合能量、壽命及電子耦合敏感度，避免只取兩點斜率。",
+      "改變底物濃度做淬熄競爭，將光子產率與化學分離收率分開報告。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若λ與電子耦合同時隨配體改變，何種溫度及溶劑掃描能區分真正反轉區與其他失活機制？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "C02-P"
+        ]
+      },
+      {
+        "question": "強氧化底物的淬熄提高後，選擇性或回電子轉移是否成為新的瓶頸？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "C02-P"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "把配體場能量與反應通道分開",
+        "equation": "ΔG_relax=G_ground−G_excited；ΔG_ET=G_products−G_reactants",
+        "reason": "原研究關注高能配體場激發態能否兼具強氧化力與足夠壽命；回到基態與氧化底物是不同自由能通道。",
+        "assumptions": "不同配體系列可能改變重組能、自旋與電子耦合，不能只調一個能量。",
+        "sourceIds": [
+          "C02-P"
+        ]
+      },
+      {
+        "title": "以非絕熱速率推導反轉條件",
+        "equation": "k_nr∝|H_ab|²(λkBT)^−1/2 exp[−(λ+ΔG_relax)²/(4λkBT)]",
+        "reason": "由重組能與兩態交叉障壁得到正常／反轉區；當−ΔG_relax>λ，繼續增能可使失活變慢。",
+        "assumptions": "經典低頻模式與弱耦合近似；高頻振動及其他失活通道可能破壞簡單關係。",
+        "sourceIds": [
+          "C02-P"
+        ]
+      },
+      {
+        "title": "把壽命轉成底物反應分支",
+        "equation": "τ⁻¹=k_nr+k_r+kq[S]；η_ET=kq[S]τ",
+        "reason": "瞬態壽命與濃度淬熄聯合量測可分開本徵失活及生產性電子轉移，補上能量優勢與有機反應之間的鏈。",
+        "assumptions": "淬熄不一定產物有效；需排除能量轉移或非生產性相遇。",
+        "sourceIds": [
+          "C02-P"
+        ]
+      },
+      {
+        "title": "連結催化循環與產物選擇",
+        "equation": "Φ_product=Φ_excitation η_ET η_escape η_cycle",
+        "reason": "光子到產物還經歷電荷逃逸與後續偶聯；Marcus曲線只處理其中一步，不能直接把較長壽命寫成高收率。",
+        "assumptions": "各分支概率的分解是研究設計框架；須由量子產率及動力學實驗獨立約束。",
+        "sourceIds": [
+          "C02-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "Marcus 曲線峰值與競爭淬熄",
+      "inputs": "λ=1eV、kBT=0.02585eV、相對淬熄速率q=0.01；ΔG從0掃到−2eV。",
+      "steps": [
+        "計算整個驅動力掃描的相對失活速率。",
+        "找出峰值並與−λ比較。",
+        "以中央差分對照解析對數斜率。",
+        "比較正常區及反轉區的競爭淬熄機率，保留假設固定的參數表。"
+      ],
+      "baseline": "峰值−1eV；斜率誤差<10⁻⁷；示例反轉區失活更慢。",
+      "diagnostics": [
+        "正常區／反轉區符號與能量單位。",
+        "淬熄機率和有機分離收率不得混用。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "經典Marcus縮小模型；未預測真實鈷催化劑的壽命、收率或底物選擇性。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/C02.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "sources": [
+      {
+        "id": "C02-P",
+        "title": "Exploiting the Marcus inverted region for first-row transition metal–based photoredox catalysis",
+        "authors": [
+          "Amy Y. Chan",
+          "Atanu Ghosh",
+          "Jonathan T. Yarranton",
+          "Jack Twilton",
+          "Jian Jin",
+          "Daniela M. Arias-Rotondo",
+          "Holt A. Sakai",
+          "James K. McCusker",
+          "David W. C. MacMillan"
+        ],
+        "year": 2023,
+        "date": "2023-10-13",
+        "type": "paper",
+        "url": "https://macmillan.princeton.edu/wp-content/uploads/science.adj0612.pdf",
+        "doi": "10.1126/science.adj0612",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀作者官方所存原文摘要及 Marcus 理論段落，核對作者與2023-10-13卷期；未逐項重算補充實驗。"
+      },
+      {
+        "id": "C02-I",
+        "title": "Brushing aside “dogma,” MacMillan Lab uses Marcus Theory to drive cobalt photocatalysis",
+        "authors": [
+          "Wendy Plump",
+          "Princeton University"
+        ],
+        "year": 2023,
+        "date": "2023-10-19",
+        "type": "institution",
+        "url": "https://research.princeton.edu/news/brushing-aside-%E2%80%9Cdogma%E2%80%9D-macmillan-lab-uses-marcus-theory-drive-cobalt-photocatalysis",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對2023-10-19機構公告與Chan、MacMillan團隊關係；新聞非定量驗證。"
+      },
+      {
+        "id": "C02-L",
+        "title": "MacMillan Group — Publications",
+        "authors": [
+          "MacMillan Group"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "url": "https://macmillan.princeton.edu/publications/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對2023條目及原文連結；動態頁2026條目不作本題最新性主張。"
+      }
+    ],
+    "tags": [
+      "光氧化還原",
+      "Marcus反轉區",
+      "鈷配位",
+      "競爭動力學"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "C02-P",
+        "purpose": "先讀研究設計、適用條件與原始結果；對照本頁推導時辨別教學近似。"
+      },
+      {
+        "sourceId": "C02-I",
+        "purpose": "核對作者機構、工具或資料取得方式，勿當成額外實驗證據。"
+      },
+      {
+        "sourceId": "C02-L",
+        "purpose": "核對作者機構、工具或資料取得方式，勿當成額外實驗證據。"
+      }
+    ],
+    "id": "D-C02",
+    "primaryDisciplineId": "C02",
+    "institutionKey": "ni2026-034",
+    "institutionName": "Princeton University",
+    "institutionIds": [
+      "ni2026-034"
+    ],
+    "institutionRelation": "Chan、MacMillan等作者隸屬Princeton；原文由Princeton與Michigan State等合作。此條只連結已核對的Princeton排名機構，不宣稱單一機構完成。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-034",
+        "relation": "Chan、MacMillan等作者隸屬Princeton；原文由Princeton與Michigan State等合作。此條只連結已核對的Princeton排名機構，不宣稱單一機構完成。",
+        "sourceIds": [
+          "C02-P",
+          "C02-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "title": "錐形交叉的幾何相位：從兩態模型到離子量子模擬的證據",
+    "titleEn": "Geometric-phase interference at a conical intersection",
+    "group": "化學",
+    "disciplineIds": [
+      "C03"
+    ],
+    "summary": "Sydney 團隊以可控制的囚禁離子系統觀察繞行工程化錐形交叉的波包干涉。博士層次的問題不只是知道 Born–Oppenheimer 近似失效，而是分清電子本徵態的規範、核波函數邊界條件與實際可見干涉。本頁用閉合參數迴圈檢驗幾何相位，作為讀原實驗的數學前置。",
+    "researchQuestion": "電子能帶在交叉附近的相位結構，如何在不依賴本徵向量任意相位的方式下，被轉成可觀測的核波包干涉？",
+    "whyFrontier": "類比量子模擬將極快的分子問題映射至較慢且可測量的量子自由度；但映射正確、波包重建可信與真實分子適用性是三個不同驗證層次。",
+    "prerequisites": [
+      "Born–Oppenheimer與絕熱／非絕熱耦合",
+      "二能級Hamiltonian與Berry聯絡",
+      "振動量子力學及波包干涉",
+      "囚禁離子自旋與運動耦合"
+    ],
+    "formalism": {
+      "equation": "H(q)=d(q)·σ；A=i⟨u₋|∇_q u₋⟩；γ=∮A·dq=−arg∏ⱼ⟨u₋(qⱼ)|u₋(qⱼ₊₁)⟩ mod2π",
+      "notation": [
+        "q：閉合參數路徑；d為兩態能量向量。",
+        "γ：採A=i⟨u₋|∇u₋⟩的Berry相位，因此是相鄰正向重疊乘積相位的負值；反轉迴圈方向會變號。"
+      ],
+      "assumptions": [
+        "路徑上開隙，中心可有簡併點。",
+        "採絕熱本徵態幾何，不包含真實的非絕熱跳躍機率。"
+      ],
+      "interpretation": "先計算規範不變holonomy，再考慮兩條核路徑如何相干疊加；只有一個π結果不能代替完整波包干涉量測。"
+    },
+    "results": [
+      {
+        "claim": "2023原文在囚禁離子類比系統觀察繞交叉波包的幾何相位干涉。",
+        "sourceIds": [
+          "C03-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "是工程化量子模擬；不是直接將真實反應分子減速。"
+      },
+      {
+        "claim": "原文發展囚禁離子兩維波包密度重建，並以量測分布和理論模型比較幾何相位干涉。",
+        "sourceIds": [
+          "C03-P",
+          "C03-A"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "核對摘要方法主張；未審核全部讀出誤差、模式截斷或補充控制實驗。"
+      }
+    ],
+    "methods": [
+      "從雙態線性振電耦合找分岔空間，檢查交叉是否因參數擾動開隙。",
+      "用相鄰本徵態內積計算閉合相位，另加隨機局部規範作反證測試。",
+      "在進階計畫中重建兩維核密度，對有／無幾何相位的動力學作同條件對照。"
+    ],
+    "openQuestions": [
+      {
+        "question": "加入退相干後，π相位的幾何穩健性與干涉條紋能見度會如何分離？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "C03-P"
+        ]
+      },
+      {
+        "question": "若模擬高維多交叉分子，需要哪些耦合項才能避免把幾何拓樸保留誤當成動力學精確？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "C03-P"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "從振電耦合模型定位交叉",
+        "equation": "H=T_n I+V₀(q)I+κq₁σ_z+λq₂σ_x",
+        "reason": "在兩個分岔方向線性展開，絕熱能面差為2√[(κq₁)²+(λq₂)²]，交叉附近不能忽略電子與核運動耦合。",
+        "assumptions": "線性振電耦合為局部近似；原離子映射須使用其特定耦合及單位。",
+        "sourceIds": [
+          "C03-P",
+          "C03-A"
+        ]
+      },
+      {
+        "title": "將電子規範帶入核動量",
+        "equation": "A(q)=i⟨u₋|∇_q u₋⟩；T_eff≈(−i∇_q−A)²/(2M)",
+        "reason": "消去電子態後，核動力學保留幾何向量勢；即使沿路徑能面光滑，也可能有非平凡holonomy。",
+        "assumptions": "單面絕熱投影只在路徑離開簡併點時有效；近交叉躍遷需雙面處理。",
+        "sourceIds": [
+          "C03-P",
+          "C03-A"
+        ]
+      },
+      {
+        "title": "由環繞相位推得干涉條件",
+        "equation": "γ=∮A·dq=π mod2π；I∝|ψ₁+eⁱγψ₂|²",
+        "reason": "兩條包圍交叉的路徑具有相對幾何相位，因而改變核波包密度；密度差需分離動力學相位及不對稱振幅。",
+        "assumptions": "相干疊加與可比較路徑；退相干會降低可見度而不等於拓樸相位消失。",
+        "sourceIds": [
+          "C03-P",
+          "C03-A"
+        ]
+      },
+      {
+        "title": "把理論映射至可量測模擬器",
+        "equation": "qⱼ∝aⱼ+aⱼ†；H_int∝σ_μ(aⱼ+aⱼ†)",
+        "reason": "離子內態承載電子自由度、運動模式承載核座標，並重建兩維波包密度；須核對縮放、截斷及量測響應。",
+        "assumptions": "本頁程式僅驗證Berry閉合相位，不含原實驗波包、量子硬體或全部控制誤差。",
+        "sourceIds": [
+          "C03-P",
+          "C03-A"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "規範不變 Berry 相位與開隙對照",
+      "inputs": "200／400點圓形迴圈、m=0或0.5、seed生成隨機局部相位。",
+      "steps": [
+        "解析求兩態下能帶並歸一化。",
+        "用閉合內積乘積累積相位並取負號，與A=i⟨u|∇u⟩慣例一致。",
+        "對每個點乘隨機相位再計算，檢查複數單位圓距離。",
+        "比較m=0的模2π之π相位；m=0.5正向路徑須為正的立體角答案，再反向迴圈驗證符號反轉。"
+      ],
+      "baseline": "π的模2π誤差<10⁻¹⁰；m=0.5正向有號相位約+1.73663、反向約−1.73663，誤差<3×10⁻⁵；規範與反向檢查<10⁻¹⁰。",
+      "diagnostics": [
+        "離散誤差、相位分支與有號慣例；不得只比較絕對值掩蓋方向錯誤。",
+        "區別幾何相位、動力學相位及可見度。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "本徵態閉合路徑基準；沒有量子硬體或核波包密度重建。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/C03.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "sources": [
+      {
+        "id": "C03-P",
+        "title": "Direct observation of geometric-phase interference in dynamics around a conical intersection",
+        "authors": [
+          "C. H. Valahu",
+          "V. C. Olaya-Agudelo",
+          "R. J. MacDonell",
+          "T. Navickas",
+          "A. D. Rao",
+          "M. J. Millican",
+          "J. B. Pérez-Sánchez",
+          "J. Yuen-Zhou",
+          "M. J. Biercuk",
+          "C. Hempel",
+          "T. R. Tan",
+          "I. Kassal"
+        ],
+        "year": 2023,
+        "date": "2023-08-28",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41557-023-01300-3",
+        "doi": "10.1038/s41557-023-01300-3",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原刊摘要、出版日、作者隸屬與貢獻；直接開啟偶遇Nature授權跳轉，利用原刊索引內容核對，未讀完整補充資料。"
+      },
+      {
+        "id": "C03-I",
+        "title": "Scientists use quantum device to slow chemical process by factor of 100bn",
+        "authors": [
+          "The University of Sydney"
+        ],
+        "year": 2023,
+        "date": "2023-08-29",
+        "type": "institution",
+        "url": "https://www.sydney.edu.au/news-opinion/news/2023/08/29/conical-intersection-simulation-slowed-by-quantum-computer-100-billion-times.html",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀官方公告，核對物理、化學學院、Kassal與Tan團隊，以及類比模擬而非真實分子的界線。"
+      },
+      {
+        "id": "C03-A",
+        "title": "Direct observation of geometric phase in dynamics around a conical intersection",
+        "authors": [
+          "Christophe H. Valahu",
+          "Vanessa C. Olaya-Agudelo",
+          "Ryan J. MacDonell",
+          "et al."
+        ],
+        "year": 2022,
+        "date": "2022-11-14",
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2211.07320",
+        "doi": "10.48550/arXiv.2211.07320",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對2022初稿摘要、作者及與2023期刊題名差異；非另一個獨立實驗。"
+      }
+    ],
+    "tags": [
+      "錐形交叉",
+      "Berry相位",
+      "量子化學",
+      "類比模擬"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "C03-P",
+        "purpose": "先讀研究設計、適用條件與原始結果；對照本頁推導時辨別教學近似。"
+      },
+      {
+        "sourceId": "C03-I",
+        "purpose": "核對作者機構、工具或資料取得方式，勿當成額外實驗證據。"
+      },
+      {
+        "sourceId": "C03-A",
+        "purpose": "先讀研究設計、適用條件與原始結果；對照本頁推導時辨別教學近似。"
+      }
+    ],
+    "id": "D-C03",
+    "primaryDisciplineId": "C03",
+    "institutionKey": "ni2026-291",
+    "institutionName": "The University of Sydney (USYD)",
+    "institutionIds": [
+      "ni2026-291"
+    ],
+    "institutionRelation": "原刊作者Valahu、Olaya-Agudelo、Tan、Kassal等列The University of Sydney之物理／化學學院及量子中心；另有UC San Diego與ETH合著。本篇採Sydney為主要名冊映射。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-291",
+        "relation": "原刊作者Valahu、Olaya-Agudelo、Tan、Kassal等列The University of Sydney之物理／化學學院及量子中心；另有UC San Diego與ETH合著。本篇採Sydney為主要名冊映射。",
+        "sourceIds": [
+          "C03-P",
+          "C03-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "title": "單分子 FRET 的快慢交換：時間解析度如何製造或隱藏構形態",
+    "titleEn": "Exchange-aware single-molecule FRET inference",
+    "group": "化學",
+    "disciplineIds": [
+      "C04"
+    ],
+    "summary": "同一個中間FRET峰，可能是單一構形，也可能是兩個構形在曝光期間快速交換。2024研究把模擬與量測時間平均連結，提醒分析化學不能只從峰的數目數出態的數目。本題用光子計數觀測模型、隱狀態轉移與誤差傳播建立可辨識性檢驗。",
+    "researchQuestion": "給定有限光子與曝光窗，哪些轉移率、構形距離與族群能從FRET序列分別辨認，哪些只能得到平均？",
+    "whyFrontier": "前沿在將分子模擬動力學與測量算子一起比較；錯誤可能來自力場、取樣、染劑或時間窗，不能把不一致全部歸因於結構預測。",
+    "prerequisites": [
+      "機率觀測模型及隱馬可夫鏈",
+      "Förster能量轉移與光子統計",
+      "Markov state models及詳細平衡",
+      "最大似然與模型選擇"
+    ],
+    "formalism": {
+      "equation": "E(r)=1/[1+(r/R₀)⁶]；P(k|s)=Binomial(k;n,E_s)；αₜ(s)=P(kₜ|s)ΣᵣTᵣₛαₜ₋₁(r)",
+      "notation": [
+        "R₀：Förster尺度；k：受體光子數；n：本頁固定的總光子數。",
+        "s是隱構形；α是未歸一化前向機率。"
+      ],
+      "assumptions": [
+        "示例每曝光窗內單態且染劑理想；快交換另以極限分布作比較。",
+        "真實量測必須校正串色、直接激發、背景與亮暗態。"
+      ],
+      "interpretation": "非線性E(r)不能用平均距離代入；動力學推論還依賴轉移時間與曝光窗的相對大小。"
+    },
+    "results": [
+      {
+        "claim": "原研究對ApoE4、T4 lysozyme與Aβ40說明時間平均會影響模擬與smFRET分布比較。",
+        "sourceIds": [
+          "C04-P",
+          "C04-F"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "本頁未重跑MD或擬合原始染劑資料。"
+      },
+      {
+        "claim": "研究討論殘留差異可能來自鄰近殘基淬熄，以及標記突變或染劑改變構形景觀。",
+        "sourceIds": [
+          "C04-F"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "是作者列出的可能機制，不是已確定每個誤差的來源。"
+      }
+    ],
+    "methods": [
+      "從受體／供體計數建立發射機率，先校正儀器而非直接平滑效率曲線。",
+      "以前向演算法算似然、Viterbi算最可能路徑；兩者不可互換作同一統計量。",
+      "掃描曝光時間與光子預算，測量可回收態數與轉移率的範圍。"
+    ],
+    "openQuestions": [
+      {
+        "question": "如何把殘基淬熄或染劑標記改變構形的效應納入模型，解釋仍然存在的模擬與實驗差異？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "C04-F"
+        ]
+      },
+      {
+        "question": "若用多種曝光窗聯合推論，是否能分開快交換雙態與真正中間態，並以留出分子軌跡檢驗？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "C04-R"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "建立構形與染劑的動態表示",
+        "equation": "p(t+τ)=p(t)T(τ)；T_ij=P[s(t+τ)=j|s(t)=i]",
+        "reason": "MSM提供哪些蛋白構形能在量測時間內互換的資訊；靜態結構分布不足以決定觀測峰形。",
+        "assumptions": "選定lag time與狀態分割後需檢查Markov性及取樣充分性。",
+        "sourceIds": [
+          "C04-P",
+          "C04-F",
+          "C04-R"
+        ]
+      },
+      {
+        "title": "將距離與方向映射為能量競爭",
+        "equation": "k_ET∝κ²r⁻⁶；E=k_ET/(k_ET+k_D)",
+        "reason": "染劑與蛋白運動改變距離及方向；轉移和供體衰減的競爭必須在適當時間尺度平均。",
+        "assumptions": "不能先把平均r代入r⁻⁶；非FRET淬熄是另一通道。",
+        "sourceIds": [
+          "C04-P",
+          "C04-F",
+          "C04-R"
+        ]
+      },
+      {
+        "title": "在量測窗內累積狀態佔據",
+        "equation": "Ē_Δ=(1/Δ)∫₀^ΔE[s(t),dye(t)]dt",
+        "reason": "把MSM動力學經觀測算子投影成效率分布，區分快交換、慢交換及中間情形；這是原研究與純結構直方圖的差異。",
+        "assumptions": "螢光壽命、曝光窗與交換時間不相同；具體平均方式需依原模型。",
+        "sourceIds": [
+          "C04-P",
+          "C04-F",
+          "C04-R"
+        ]
+      },
+      {
+        "title": "以後驗預測定位缺失機制",
+        "equation": "P(k)=Σ_paths P(path|T)P(k|path,photophysics)",
+        "reason": "比較多標記位點和留出資料的效率分布，持續不一致可指向未取樣構形、染劑擾動或額外淬熄。",
+        "assumptions": "本頁HMM只校準路徑求和與光子統計，未實作原MD/MSM與染劑模型。",
+        "sourceIds": [
+          "C04-P",
+          "C04-F",
+          "C04-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "光子受限FRET二態HMM基準",
+      "inputs": "700窗、每窗12光子、E=[0.2,0.8]、交換機率0.04；固定seed合成軌跡。",
+      "steps": [
+        "產生隱態與二項光子計數，不把隱態提供給解碼器。",
+        "用Viterbi解碼後才與真值比較。",
+        "對前8窗枚舉全部256條路徑核對前向似然。",
+        "比較相同平均效率下快／慢交換方差，記錄單一峰判讀的限制。"
+      ],
+      "baseline": "狀態回收率>90%；前向與枚舉差<10⁻¹⁵；慢交換方差超過快交換3倍。",
+      "diagnostics": [
+        "狀態準確率與整體似然分開。",
+        "曝光、光子數與時間平均是否符合模型。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "無原始smFRET軌跡或MD；只驗收可辨識性的最小光子模型。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/C04.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "sources": [
+      {
+        "id": "C04-P",
+        "title": "Accounting for Fast vs Slow Exchange in Single Molecule FRET Experiments Reveals Hidden Conformational States",
+        "authors": [
+          "Justin J. Miller",
+          "Upasana L. Mallimadugula",
+          "Maxwell I. Zimmerman",
+          "Melissa D. Stuchell-Brereton",
+          "Andrea Soranno",
+          "Gregory R. Bowman"
+        ],
+        "year": 2024,
+        "date": "2024-11-26",
+        "type": "paper",
+        "url": "https://pubs.acs.org/doi/10.1021/acs.jctc.4c01068",
+        "doi": "10.1021/acs.jctc.4c01068",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原刊作者、Penn隸屬、摘要與2024-11-26線上出版；PMC原文索引另提供討論段。"
+      },
+      {
+        "id": "C04-I",
+        "title": "Gregory R. Bowman — Biomedical Graduate Studies Faculty",
+        "authors": [
+          "University of Pennsylvania"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "url": "https://www.med.upenn.edu/apps/faculty/index.php/g20003525/p9637314",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對Penn生化及生物物理職務與聯絡機構；頁面標示2023更新，不據此聲稱2026新職務。"
+      },
+      {
+        "id": "C04-R",
+        "title": "Single-molecule FRET for probing nanoscale biomolecular dynamics",
+        "authors": [
+          "Daniel Nettels",
+          "Nicola Galvanetto",
+          "Miloš T. Ivanović",
+          "Mark Nüesch",
+          "Tianjin Yang",
+          "Benjamin Schuler"
+        ],
+        "year": 2024,
+        "date": "2024-09-12",
+        "type": "review",
+        "url": "https://www.nature.com/articles/s42254-024-00748-7",
+        "doi": "10.1038/s42254-024-00748-7",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對摘要、key points、時間平均詞彙與作者；是UZH綜述，不列作Penn原始成果。"
+      },
+      {
+        "id": "C04-F",
+        "title": "Accounting for fast vs slow exchange in single molecule FRET experiments reveals hidden conformational states",
+        "authors": [
+          "Justin J. Miller",
+          "et al."
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11886876/",
+        "doi": "10.1021/acs.jctc.4c01068",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "讀PMC索引的研究系統與Discussion/Conclusion段，直接頁面偶遇reCAPTCHA；未逐頁讀取所有方法和補充資料。"
+      }
+    ],
+    "tags": [
+      "單分子",
+      "光譜",
+      "HMM",
+      "時間平均"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "C04-P",
+        "purpose": "先讀研究設計、適用條件與原始結果；對照本頁推導時辨別教學近似。"
+      },
+      {
+        "sourceId": "C04-I",
+        "purpose": "核對作者機構、工具或資料取得方式，勿當成額外實驗證據。"
+      },
+      {
+        "sourceId": "C04-R",
+        "purpose": "核對作者機構、工具或資料取得方式，勿當成額外實驗證據。"
+      }
+    ],
+    "id": "D-C04",
+    "primaryDisciplineId": "C04",
+    "institutionKey": "ni2026-068",
+    "institutionName": "University of Pennsylvania (Penn)",
+    "institutionIds": [
+      "ni2026-068"
+    ],
+    "institutionRelation": "2024原刊列Justin J. Miller與Gregory R. Bowman於University of Pennsylvania生化／生物物理與生物工程部門；其餘多位合作者列Washington University。Penn官方教師頁提供交叉機構證據。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-068",
+        "relation": "2024原刊列Justin J. Miller與Gregory R. Bowman於University of Pennsylvania生化／生物物理與生物工程部門；其餘多位合作者列Washington University。Penn官方教師頁提供交叉機構證據。",
+        "sourceIds": [
+          "C04-P",
+          "C04-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-C05",
+    "title": "TAQ有機全固態正極：離子滲流、界面與能量密度的分母",
+    "titleEn": "TAQ Organic Solid-State Cathodes: Transport Percolation and Energy-Density Accounting",
+    "group": "化學",
+    "disciplineIds": [
+      "C05",
+      "C03",
+      "C04",
+      "P07"
+    ],
+    "institutionKey": "ni2026-019",
+    "institutionName": "Massachusetts Institute of Technology (MIT)",
+    "institutionRelation": "2024 TAQ正極工作主要出自MIT化學系，與Bologna研究者合作；2026全固態續篇由MIT的Junyong Mo、Jiande Wang及已署名Princeton的Mircea Dincă合著，屬跨機構研究。",
+    "level": "博士／研究",
+    "summary": "TAQ把多電子氧化還原、層狀分子晶體與電荷傳輸結合。2026年的全固態續篇把研究焦點從單一活性材料容量移到複合電極的離子通道與質量利用率。本題要求同時分析材料化學、阻抗模型和能量分母：活性物質的高比能量，不等於整個正極或電池包的比能量。",
+    "researchQuestion": "當TAQ質量比例提高時，為何每克活性物質的容量下降，而每克複合電極的能量可能先上升後下降？現有阻抗和間歇滴定資料，能否把離子滲流限制與界面電荷轉移區分？",
+    "whyFrontier": "有機分子的可設計性只有在電極結構中形成連通的離子與電子通路，才可能轉成實際能量。博士層級的問題是把晶格變化、電極配方、載量、壓力和量測模型串成可檢驗因果鏈，而非只比較單一最高容量數字。",
+    "prerequisites": [
+      "電化學熱力學、電極電位與多電子氧化還原",
+      "固態離子傳輸、滲流與有效介質理論",
+      "電化學阻抗、分布時間常數與等效電路辨識",
+      "擴散方程、GITT近似與參數可辨識性",
+      "晶體繞射、分子堆積與結構—性質關係"
+    ],
+    "formalism": {
+      "equation": "q_comp = w_TAQ q_TAQ；E_m = (1/m) ∫ V(Q) dQ；Z_W(ω) = σ_W(1−i)/√ω",
+      "notation": [
+        "w_TAQ：複合正極中TAQ的質量分率；q_comp與q_TAQ須用同一充放電區間",
+        "E_m：以指定質量m正規化的能量，V與Q也須取自同一曲線",
+        "σ_W：Warburg係數；ω：角頻率；此式採e^(iωt)慣例"
+      ],
+      "assumptions": [
+        "q_comp關係假設其他組分無顯著可逆容量，需用空白對照檢查。",
+        "Warburg式只適用所選頻段的近似半無限線性擴散；固態複合電極不一定滿足。",
+        "從阻抗估得的是模型依賴的表觀傳輸量；電極面積、濃度、接觸與溫度誤差會傳入推定擴散係數。",
+        "比較整電池能量還需納入負極、電解質、集流體及封裝，不可沿用活性物質分母。"
+      ],
+      "interpretation": "本導讀用守恆與單位一致性先檢查性能宣稱，再進入模型擬合；能量高低必須連同材料比例、電流、溫度和壓力一起解讀。"
+    },
+    "results": [
+      {
+        "claim": "2024原始論文摘要報告優化液態系統正極306 mAh/g_cathode、765 Wh/kg_cathode及最低6分鐘充放電條件。",
+        "sourceIds": [
+          "MIT03-P1"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "不同指標不必在同一速率達成；正極層級數值不能當整電池數值。本次未完整讀取該篇期刊主文。"
+      },
+      {
+        "claim": "2026全文中，TAQ:LPSCl:碳黑=2:7:1，在25 mA/g、室溫約5 MPa下達310 mAh/g_TAQ；100圈後保持率96.4%。",
+        "sourceIds": [
+          "MIT03-P2"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "TAQ只占20%；這不是每克複合電極的容量，循環條件也不能直接外推車用壽命。"
+      },
+      {
+        "claim": "2026比較中，4:5:1配方在複合正極層級達91 mAh/g_cathode與231 Wh/kg_cathode；增加活性比例未保證更佳輸運。",
+        "sourceIds": [
+          "MIT03-P2"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "638 Wh/kg的另一數字屬活性材料層級，不能與231直接作優劣比較；實際面容量和整電池仍需另算。"
+      }
+    ],
+    "methods": [
+      "以配方系列控制活性材料與固態電解質比例，用恆電流曲線追蹤容量及極化，同時重算不同質量分母。",
+      "結合EIS與GITT檢查動力學；比較多個等效電路、擬合頻窗與殘差，避免將一條近直線視為唯一機制證明。",
+      "把循環前後及原位結構資訊與電化學狀態對齊，檢查晶格演變、接觸變化和傳輸量的共同變化。"
+    ],
+    "openQuestions": [
+      {
+        "question": "改變製程與複合方式，能否改善高TAQ載量下的容量損失？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "MIT03-P2"
+        ]
+      },
+      {
+        "question": "在固定面容量、厚度和外加壓力下，奈米碳添加與電解質比例哪一項真正改善離子通路，而非僅改變接觸面積？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "MIT03-P2"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "擴散收斂與正極質量分母",
+      "inputs": "D=L=1、初始sin(πx)、固定端點0、終止t=0.05、20及40格；20%活性質量示例。",
+      "steps": [
+        "以穩定 r≈0.2 積分擴散。",
+        "與解析衰減正弦比較最大誤差。",
+        "加密一倍檢查誤差縮小約4倍。",
+        "把310 mAh/g 活性物質換成62 mAh/g複合正極，分列示例電壓下的能量。"
+      ],
+      "baseline": "解析擴散誤差收斂比 >3；複合正極容量=62 mAh/g。",
+      "diagnostics": [
+        "顯式穩定界限與收斂比。",
+        "活性物質、複合正極與整電池的質量定義。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "理想擴散及分母核算；沒有重現 TAQ/LPSCl 固態界面、循環或完整電池。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/C05.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "MIT03-I1",
+        "purpose": "確認2024研究的MIT來源與有機正極設計動機。"
+      },
+      {
+        "sourceId": "MIT03-P1",
+        "purpose": "讀2024摘要並記錄正極層級性能，不跨測試條件拼接數字。"
+      },
+      {
+        "sourceId": "MIT03-P2",
+        "purpose": "詳讀2026配方系列、EIS、GITT及能量分母，建立後續重分析表。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "MIT03-P1",
+        "title": "A Layered Organic Cathode for High-Energy, Fast-Charging, and Long-Lasting Li-Ion Batteries",
+        "authors": [
+          "Tianyang Chen",
+          "Harish Banda",
+          "Jiande Wang",
+          "Julius J. Oppenheim",
+          "Alessandro Franceschi",
+          "Mircea Dincă"
+        ],
+        "year": 2024,
+        "date": "2024-01-18",
+        "type": "paper",
+        "url": "https://pubs.acs.org/doi/10.1021/acscentsci.3c01478",
+        "doi": "10.1021/acscentsci.3c01478",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "查驗ACS索引摘要、作者、出版日期及DOI；直接全文受403限制，未把摘要查驗稱為全文審查。"
+      },
+      {
+        "id": "MIT03-P2",
+        "title": "Single-Crystalline, Semiconductive Layered Organic Cathode Powers High-Energy All-Solid-State Batteries",
+        "authors": [
+          "Junyong Mo",
+          "Jiande Wang",
+          "Mircea Dincă"
+        ],
+        "year": 2026,
+        "date": "2026-05-06",
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13220202/",
+        "doi": "10.1021/acscentsci.6c00267",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀PMC全文之作者隸屬、配方、容量、倍率、EIS及GITT結果段落；未下載補充PDF、原始曲線或獨立重算。"
+      },
+      {
+        "id": "MIT03-I1",
+        "title": "Cobalt-free batteries could power cars of the future",
+        "authors": [
+          "Anne Trafton"
+        ],
+        "year": 2024,
+        "date": "2024-01-18",
+        "type": "institution",
+        "url": "https://news.mit.edu/2024/cobalt-free-batteries-could-power-future-cars-0118",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀MIT News報導；僅用於機構關係、設計背景，未把產業展望當商業化或壽命證明。"
+      }
+    ],
+    "tags": [
+      "TAQ",
+      "有機電極",
+      "全固態電池",
+      "離子滲流",
+      "EIS",
+      "2026"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "derivation": [
+      {
+        "title": "以可逆氧化還原電子數建立上限",
+        "equation": "Q_theory=nF/(3.6M) mAh g⁻¹",
+        "reason": "材料的多電子氧化還原決定活性物質容量上限，實測利用率還受結構及傳輸約束。",
+        "assumptions": "n及M需用指定化學式與可逆位點；不從單次最大容量倒推已證實所有位點可逆。",
+        "sourceIds": [
+          "MIT03-P1",
+          "MIT03-P2"
+        ]
+      },
+      {
+        "title": "把固態正極視為雙傳輸網路",
+        "equation": "σ_ion,eff∝(φ_ion−φ_c)^t；σ_e,eff∝(φ_e−φ_c,e)^s",
+        "reason": "TAQ、固態電解質與導電碳需同時形成離子和電子通路；增加活性比例可能打斷其中一種連通性。",
+        "assumptions": "冪律為本導讀的滲流框架，非原文已擬合指數；實際接觸與壓力亦影響傳輸。",
+        "sourceIds": [
+          "MIT03-P1",
+          "MIT03-P2"
+        ]
+      },
+      {
+        "title": "把傳輸與界面損失連到可用容量",
+        "equation": "η≈I(R_ion+R_e+R_ct)；τ_D≈L²/D",
+        "reason": "在截止電壓下，極化可能使可逆位點未充分利用，需用倍率、厚度、阻抗及溫度拆開來源。",
+        "assumptions": "小訊號串聯近似；大電流或非均勻反應需耦合電化學傳輸模型。",
+        "sourceIds": [
+          "MIT03-P1",
+          "MIT03-P2"
+        ]
+      },
+      {
+        "title": "以一致質量分母比較設計",
+        "equation": "E_cath=(∫V dQ_active)f_active；E_cell=∫V_cell dQ/m_cell",
+        "reason": "電解質與碳提升利用率但稀釋質量，最佳複合電極不必有最高活性物質容量；原文不同配方數字不得混用。",
+        "assumptions": "全電池需計入負極、集流體等；本頁擴散基準只是校準傳輸與分母計算。",
+        "sourceIds": [
+          "MIT03-P1",
+          "MIT03-P2"
+        ]
+      }
+    ],
+    "primaryDisciplineId": "C05",
+    "institutionIds": [
+      "ni2026-019"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-019",
+        "relation": "2024 TAQ正極工作主要出自MIT化學系，與Bologna研究者合作；2026全固態續篇由MIT的Junyong Mo、Jiande Wang及已署名Princeton的Mircea Dincă合著，屬跨機構研究。",
+        "sourceIds": [
+          "MIT03-P1",
+          "MIT03-P2",
+          "MIT03-I1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D-C06",
+    "title": "結構預測之後：Boltz-2 親和力標籤與構形選擇的熱力學邊界",
+    "titleEn": "Beyond predicted structures: affinity labels and conformational selection",
+    "group": "化學",
+    "disciplineIds": [
+      "C06",
+      "X02",
+      "X03",
+      "M06"
+    ],
+    "institutionKey": "ni2026-019",
+    "institutionName": "Massachusetts Institute of Technology (MIT)",
+    "institutionRelation": "Boltz-2 原始論文主要作者來自 MIT CSAIL 與 Jameel Clinic，並與 Valence Labs／Recursion、ETH Zurich 合作；模型與評估並非 MIT 單一機構獨立完成。",
+    "level": "博士／研究",
+    "summary": "Boltz-2 把分子複合體結構生成與小分子親和力預測放入同一模型。本題採 2025 年預印本與作者官方程式為研究對象，將問題從「預測形狀像不像」推進至「在未知化學系列上能否排出可信的活性順序」。重點是資料切分、輸出語義、量化誤差與外推邊界。",
+    "researchQuestion": "當稀少但高親和的蛋白構形支配結合時，構形族群如何決定有效結合自由能，而單一預測結構與IC50標籤各自還缺哪些資訊，才能識別平衡Kd？",
+    "whyFrontier": "結合自由能取決於溶劑、構象族群與熵，單一漂亮結構不保證能估計它。這類模型讓大規模候選排序變得可行，也把核心研究難題移到哪些資料分布可信、哪些錯誤能被診斷，以及何時需要物理計算與實驗補證。",
+    "prerequisites": [
+      "統計力學的標準結合自由能與配分函數",
+      "分數匹配、擴散模型與分子幾何表示",
+      "蛋白質結構、配體質子化與構象取樣",
+      "分群驗證、資料洩漏、校正與階層式統計"
+    ],
+    "formalism": {
+      "equation": "ΔG°_bind = RT ln(Kd/c°)；y_IC50 = log₁₀(IC50 / 1 μM)；r_assay = Corr(y_pred, y_obs)",
+      "notation": [
+        "Kd：解離常數；c°=1 mol/L：標準濃度；R：氣體常數；T：絕對溫度",
+        "y_IC50：官方連續輸出的標示尺度，數值越低代表較低的預測 IC50",
+        "r_assay：在同一測定或靶點內計算的 Pearson 相關，而非全部樣本直接混合"
+      ],
+      "assumptions": [
+        "Kd、Ki 與 IC50 的實驗意義不同；沒有反應機構與測定條件，不得直接互換或全部轉成自由能。",
+        "結合者機率與連續親和力輸出是不同任務；模型信心分數也不是實驗親和力。",
+        "結構資料時間切分與序列去重仍不足以保證新骨架泛化，須另檢查相似配體及相同測定洩漏。"
+      ],
+      "interpretation": "熱力學等式是研究比較基準，不是宣稱模型直接計算了配分函數。正式評估須先統一分數方向與單位，再比較排序和絕對誤差。"
+    },
+    "results": [
+      {
+        "claim": "預印本表11中，OpenFE 子集的平均相關為 Boltz-2 0.62、OpenFE 0.63、FEP+ 0.72；四靶點子集 Boltz-2 為0.66。",
+        "sourceIds": [
+          "MIT02-P1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "為作者基準報告，非本學院獨立重跑；不同子集、平均方式及誤差指標不可混用。"
+      },
+      {
+        "claim": "八個內部測定的平均相關降至0.39，作者亦指出錯誤口袋、大構象改變及必要輔因子會限制親和力判斷。",
+        "sourceIds": [
+          "MIT02-P1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "內部資料無法由本導讀獨立稽核；不能將公開基準成績當所有靶點的保證。"
+      },
+      {
+        "claim": "官方程式把 affinity_probability_binary 與 affinity_pred_value 分別用於結合者辨識和連續親和力排序。",
+        "sourceIds": [
+          "MIT02-C1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "查驗的是當日 README；預設版本會更新，重現時必須固定 commit、權重及設定。"
+      }
+    ],
+    "methods": [
+      "以結構生成與親和力模組的資料流程追蹤訊號，分開檢查姿態品質、二元辨識和連續排序。",
+      "依靶點與測定分層評估，再按配體骨架和資料時間重切分；用無結構基準檢查是否僅靠化學相似性。",
+      "對重複取樣、口袋約束與輸入構象進行敏感度分析，同步記錄失敗樣本而不是只留下高信心結果。"
+    ],
+    "openQuestions": [
+      {
+        "question": "跨測定性能差異主要源自結構錯誤、蛋白家族泛化，還是分布外配體？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "MIT02-P1"
+        ]
+      },
+      {
+        "question": "在同一靶點內按骨架與時間嚴格留出後，加入結構資訊相對於配體指紋究竟貢獻多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "MIT02-P1",
+          "MIT02-C1"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "稀少構形主導結合的配分函數",
+      "inputs": "兩構形G=[0,2]kcal/mol、RT=0.6kcal/mol、Kd=[100,0.01]μM；一位點平衡。",
+      "steps": [
+        "計算歸一化 Boltzmann 族群，保留低族群強結合態。",
+        "直接由完整配分函數計算多個配體濃度的結合率。",
+        "以二分法求半飽和濃度，與有效 Kd 解析式比較。",
+        "與只取主構形100μM比較，另示範1μM IC50的對數標籤為0。"
+      ],
+      "baseline": "分配函數曲線與有效Kd曲線差 <10⁻¹²；半飽和解誤差 <10⁻¹⁰。",
+      "diagnostics": [
+        "族群歸一化與濃度單位。",
+        "稀少態敏感度及IC50/Kd不可互換。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "未執行 Boltz-2 模型或下載權重；這是閱讀其預測結果前的獨立生化熱力學驗收。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/C06.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "MIT02-I1",
+        "purpose": "確認 MIT CSAIL／Jameel 與開源模型的研究脈絡。"
+      },
+      {
+        "sourceId": "MIT02-P1",
+        "purpose": "先讀資料整理和架構，再讀表11–12與限制章，辨認比較單位。"
+      },
+      {
+        "sourceId": "MIT02-C1",
+        "purpose": "查驗輸入、兩類輸出與版本控制需求，避免把發布宣傳當成完整重現套件。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "MIT02-P1",
+        "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+        "authors": [
+          "Saro Passaro",
+          "Gabriele Corso",
+          "Jeremy Wohlwend",
+          "Mateo Reveiz",
+          "Stephan Thaler",
+          "Vignesh Ram Somnath",
+          "Noah Getz",
+          "Tally Portnoi",
+          "Julien Roy",
+          "Hannes Stark",
+          "David Kwabi-Addo",
+          "Dominique Beaini",
+          "Tommi Jaakkola",
+          "Regina Barzilay"
+        ],
+        "year": 2025,
+        "date": "2025-06-18",
+        "type": "preprint",
+        "url": "https://jeremywohlwend.com/assets/boltz2.pdf",
+        "doi": "10.1101/2025.06.14.659707",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀作者提供的55頁PDF之資料、架構、評估、限制章及表11–12；作者、日期與DOI由PubMed交叉確認。本次來源仍按預印本標示，未查得足以變更狀態的期刊紀錄。"
+      },
+      {
+        "id": "MIT02-C1",
+        "title": "Official repository for the Boltz biomolecular interaction models",
+        "authors": [
+          "Boltz team"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "code",
+        "url": "https://github.com/jwohlwend/boltz",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀官方README、推論用法與親和力輸出說明；未安裝或執行模型。README仍有Boltz-2訓練／評估更新待發布提示，不能聲稱已取得完整重訓管線。"
+      },
+      {
+        "id": "MIT02-I1",
+        "title": "Jameel Clinic Research Affiliate Gabriele Corso Named to MIT Technology Review’s 2026 Innovators Under 35",
+        "authors": [
+          "MIT Jameel Clinic"
+        ],
+        "year": 2026,
+        "date": "2026-09-08",
+        "type": "institution",
+        "url": "https://jclinic.mit.edu/gabriele-corso-2026-innovators-under-35/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀機構報導並確認Boltz系列與MIT研究人員關係；不以採用率或獎項作為模型準確性證據。"
+      }
+    ],
+    "tags": [
+      "AI for science",
+      "Boltz-2",
+      "結合親和力",
+      "擴散模型",
+      "資料洩漏",
+      "2025"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "derivation": [
+      {
+        "title": "分離條件結構與平衡資訊",
+        "equation": "pθ(x|sequence,ligand,context) ≠ p_equilibrium(x)",
+        "reason": "結構生成模型回答條件構形問題；高confidence或好的pose不自動給出構形族群或自由能。",
+        "assumptions": "此符號表達模型類型，不聲稱模型分數已是歸一化物理配分函數。",
+        "sourceIds": [
+          "MIT02-P1",
+          "MIT02-C1"
+        ]
+      },
+      {
+        "title": "核對親和力頭與實驗量",
+        "equation": "y=log₁₀(IC50/μM)；p_bind=P(binding|inputs)",
+        "reason": "連續親和力與二元結合分數需要分開校準；IC50隨實驗機制和條件而變，不能直接當成Kd。",
+        "assumptions": "使用作者版本及輸出定義；不同assay的標籤分布與刪截值可能不同。",
+        "sourceIds": [
+          "MIT02-P1",
+          "MIT02-C1"
+        ]
+      },
+      {
+        "title": "用構形配分指出靜態推論缺口",
+        "equation": "Ka,eff=ΣᵢpᵢKa,ᵢ；pᵢ∝exp(−Gᵢ/RT)",
+        "reason": "少量高親和構形能主導表觀結合；熱力學框架說明為何需要檢驗蛋白柔性、配體濃度與實驗條件。",
+        "assumptions": "單位點、平衡及理想溶液；本頁二態計算是獨立機理反例，不是Boltz-2內部算法。",
+        "sourceIds": [
+          "MIT02-P1",
+          "MIT02-C1"
+        ]
+      },
+      {
+        "title": "設計真正外部的親和力驗證",
+        "equation": "ΔMAE=MAE_model−MAE_baseline；CI=cluster-bootstrap(target,scaffold)",
+        "reason": "固定靶點與骨架分割後，對照簡單標籤基準並按群抽樣誤差，才能評估結構生成之外的可轉移預測能力。",
+        "assumptions": "本導讀提出驗證設計；尚未執行模型、資料清理或外部盲測，不能報告新性能。",
+        "sourceIds": [
+          "MIT02-P1",
+          "MIT02-C1"
+        ]
+      }
+    ],
+    "primaryDisciplineId": "C06",
+    "institutionIds": [
+      "ni2026-019"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-019",
+        "relation": "Boltz-2 原始論文主要作者來自 MIT CSAIL 與 Jameel Clinic，並與 Valence Labs／Recursion、ETH Zurich 合作；模型與評估並非 MIT 單一機構獨立完成。",
+        "sourceIds": [
+          "MIT02-P1",
+          "MIT02-I1"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "PhanDA 古氣候同化：地質代理如何約束四億八千五百萬年的溫度",
+    "titleEn": "Paleoclimate data assimilation and Phanerozoic temperature uncertainty",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E01"
+    ],
+    "summary": "PhanDA把地質代理資料與氣候模式先驗結合，提供跨地質時段的全球均溫重建。本題重點是反問題：局部海表訊號如何轉成全球平均、缺測地區如何借用模式共變異，以及校準與年代誤差會否製造過度精確。歷史範圍廣不等於每個地質時刻都有直接測量。",
+    "researchQuestion": "代理校準、海水組成及模式先驗同時不確定時，全球均溫後驗有多少資訊真正來自資料，而非預設的空間關係？",
+    "whyFrontier": "前沿在資料、古地理及多情境模式的整合；需要同時評估不確定度與模型偏差，不能把古地球長時間尺度的表觀敏感度直接等同現代短期ECS。",
+    "prerequisites": [
+      "貝葉斯逆問題及高斯條件分布",
+      "穩定同位素古溫度計與成岩作用",
+      "古地理重建與氣候模式",
+      "集合資料同化及共變異正則化"
+    ],
+    "formalism": {
+      "equation": "y=Hx+ε；K=PHᵀ(HPHᵀ+R)⁻¹；xₐ=x_b+K(y−Hx_b)",
+      "notation": [
+        "x_b、P：模式先驗均值及共變異。",
+        "H：由全球氣候狀態到代理位置之觀測算子；R含量測與校準誤差。"
+      ],
+      "assumptions": [
+        "本頁縮小為單一時片、H=1、獨立高斯代理。",
+        "真實年代偏移、空間相關與代理非線性未包含在此公式的最小版本。"
+      ],
+      "interpretation": "誤差矩陣不是可任意調小的權重；省略共同校準偏差會讓增加代理數看似無限提升精度。"
+    },
+    "results": [
+      {
+        "claim": "原文以代理與模式整合重建過去485百萬年，摘要報告全球均溫範圍約11–36°C。",
+        "sourceIds": [
+          "E01-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "這是重建而非全球同步直接量測；未重算年代分箱或百分位。"
+      },
+      {
+        "claim": "原文摘要報告全球均溫與CO2有強關聯，並提出約8°C的表觀地球系統敏感度。",
+        "sourceIds": [
+          "E01-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "屬跨地質時間的重建關係，不可直接當作現代短期平衡氣候敏感度；本頁未重算相關及敏感度。"
+      }
+    ],
+    "methods": [
+      "建立代理的前向校準與誤差分解，將海水同位素情境分開。",
+      "使用集合先驗做同化，以留出位置或整類代理檢驗外推。",
+      "比較不同先驗、R與年代擾動的後驗區間，報告共同偏差而非只列標準誤。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若把同區域代理誤差設為相關，哪些時段的後驗會最明顯變寬？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "E01-C"
+        ]
+      },
+      {
+        "question": "留出一整類代理後仍可重建的溫度訊號，是否比隨機留出單筆更能檢驗模式依賴？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "E01-P"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "把古代理寫成前向觀測",
+        "equation": "yᵢ=hᵢ[T(rᵢ,tᵢ),δ¹⁸O_sw,pH,…]+εᵢ",
+        "reason": "海水組成、位置與年代都影響代理；先定義校準，再把局部訊號投影至氣候狀態。",
+        "assumptions": "代理誤差含校準與成岩效應；非線性可用集合觀測算子而非硬套H=1。",
+        "sourceIds": [
+          "E01-P",
+          "E01-C",
+          "E01-D"
+        ]
+      },
+      {
+        "title": "由模式集合建立可借用的共變異",
+        "equation": "P=(N−1)⁻¹Σₖ(xₖ−x̄)(xₖ−x̄)ᵀ",
+        "reason": "模式先驗提供缺測地區與代理位置之間的空間關聯，這也是全球平均重建依賴先驗的來源。",
+        "assumptions": "集合涵蓋足夠古地理與CO2情境；有限樣本共變異可能需正則化。",
+        "sourceIds": [
+          "E01-P",
+          "E01-C",
+          "E01-D"
+        ]
+      },
+      {
+        "title": "以代理更新氣候集合",
+        "equation": "K=PHᵀ(HPHᵀ+R)⁻¹；xₐ=x_b+K(y−Hx_b)",
+        "reason": "更新幅度由模式不確定與代理誤差共同決定；把R設過小會讓局部訊號過度支配全球場。",
+        "assumptions": "線性式是高斯更新的解說；原流程使用具體集合及代理處理設定。",
+        "sourceIds": [
+          "E01-P",
+          "E01-C",
+          "E01-D"
+        ]
+      },
+      {
+        "title": "把情境與全球平均一起傳播",
+        "equation": "GMSTₖ=Σ_r w_rTₖ(r)；p(GMST)=Σ_s p(GMST|s)p(s)",
+        "reason": "先面積加權，再跨海水同位素、pH與誤差情境形成分布；不可先平均情境再忽略其差異。",
+        "assumptions": "情境權重需明示，年代與模型結構誤差未必被集合百分位完整涵蓋。",
+        "sourceIds": [
+          "E01-P",
+          "E01-C",
+          "E01-D"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "古溫度代理的高斯同化驗收",
+      "inputs": "30筆合成代理、真溫22°C、先驗15°C與變異25、代理標準差2°C。",
+      "steps": [
+        "固定seed生成代理，隱藏真值作估計。",
+        "按序列同化取得平均與變異。",
+        "獨立用精度加權批次公式比較。",
+        "增加9°C²校準變異，確認不確定度不會反而縮小。"
+      ],
+      "baseline": "序列與批次差<10⁻¹²；後驗誤差低於先驗；增加校準誤差會擴大區間。",
+      "diagnostics": [
+        "後驗收縮是否來自錯誤獨立假設。",
+        "先驗敏感度與真值回收只適用此合成設定。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "無古地理、真代理或485百萬年重建；只檢驗同化數學與誤差傳播。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/E01.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "sources": [
+      {
+        "id": "E01-P",
+        "title": "A 485-million-year history of Earth’s surface temperature",
+        "authors": [
+          "Emily J. Judd",
+          "Jessica E. Tierney",
+          "Daniel J. Lunt",
+          "Isabel P. Montañez",
+          "Brian T. Huber",
+          "Scott L. Wing",
+          "Paul J. Valdes"
+        ],
+        "year": 2024,
+        "date": "2024-09-20",
+        "type": "paper",
+        "url": "https://doi.org/10.1126/science.adk3705",
+        "doi": "10.1126/science.adk3705",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原文摘要、PubMed PMID39298603作者隸屬及Arizona官方書目；未逐頁審讀Science補充資料。"
+      },
+      {
+        "id": "E01-I",
+        "title": "A 485-million-year history of Earth’s surface temperature — Research output",
+        "authors": [
+          "University of Arizona"
+        ],
+        "year": 2024,
+        "date": "2024-09-20",
+        "type": "institution",
+        "url": "https://experts.arizona.edu/en/publications/a-485-million-year-history-of-earths-surface-temperature/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對校方研究紀錄、Tierney、卷期、DOI與正式出版日。"
+      },
+      {
+        "id": "E01-C",
+        "title": "PhanDA — author data-assimilation repository",
+        "authors": [
+          "Emily J. Judd"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "code",
+        "url": "https://github.com/EJJudd/PhanDA",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀README：HadCM3L先驗、PhanSST、DASH及GMST百分位輸出；未下載約20GB先驗或執行MATLAB。"
+      },
+      {
+        "id": "E01-D",
+        "title": "PhanDA HadCM3L Model Priors",
+        "authors": [
+          "Emily J. Judd",
+          "Jessica E. Tierney",
+          "Daniel J. Lunt",
+          "et al."
+        ],
+        "year": 2023,
+        "date": "2023-08-11",
+        "type": "data",
+        "url": "https://zenodo.org/records/8237751",
+        "doi": "10.5281/zenodo.8237751",
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對資料說明及2023-08-11版本，Bristol模型先驗來源；未驗證每個NetCDF。"
+      }
+    ],
+    "tags": [
+      "古氣候",
+      "代理資料",
+      "PhanDA",
+      "貝葉斯同化"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "E01-P",
+        "purpose": "先讀研究設計、適用條件與原始結果；對照本頁推導時辨別教學近似。"
+      },
+      {
+        "sourceId": "E01-I",
+        "purpose": "核對作者機構、工具或資料取得方式，勿當成額外實驗證據。"
+      },
+      {
+        "sourceId": "E01-C",
+        "purpose": "核對作者機構、工具或資料取得方式，勿當成額外實驗證據。"
+      }
+    ],
+    "id": "D-E01",
+    "primaryDisciplineId": "E01",
+    "institutionKey": "ni2026-199",
+    "institutionName": "The University of Arizona (Arizona)",
+    "institutionIds": [
+      "ni2026-199"
+    ],
+    "institutionRelation": "原論文作者隸屬及Arizona官方研究紀錄確認Jessica E. Tierney與University of Arizona參與；研究亦含Smithsonian、Bristol等合作。此條僅計入已核對的Arizona名冊映射。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-199",
+        "relation": "原論文作者隸屬及Arizona官方研究紀錄確認Jessica E. Tierney與University of Arizona參與；研究亦含Smithsonian、Bristol等合作。此條僅計入已核對的Arizona名冊映射。",
+        "sourceIds": [
+          "E01-P",
+          "E01-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "title": "多斷層地震破裂：從土耳其雙震資料到滑移反演的解析度",
+    "titleEn": "Multi-fault rupture and resolution in the 2023 Türkiye doublet",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E02"
+    ],
+    "summary": "2023年土耳其雙震提供跨斷層幾何、地震波與地表變形的聯合研究案例。2024論文提出部分斷層段的超剪切破裂及動態觸發解釋。本題先拆開資料約束的滑移、時間參數與依賴摩擦模型的應力推論，避免把一張最佳擬合圖當成唯一真實破裂。",
+    "researchQuestion": "有限站網與不同資料解析度之下，何種斷層幾何及正則化會使超剪切時序、滑移集中區或觸發位置看似確定？",
+    "whyFrontier": "前沿是多資料聯合反演與動態模型的對照；地表位移對最終滑移有力，卻不能單獨識別破裂速度，需要不同測量算子共同約束。",
+    "prerequisites": [
+      "彈性波傳播與Green函數",
+      "有限斷層運動學及地震矩",
+      "加權最小平方法與正則化",
+      "動態摩擦、應力轉移與破裂速度"
+    ],
+    "formalism": {
+      "equation": "d=Gm+ε；m̂=(GᵀC⁻¹G+λLᵀL)⁻¹GᵀC⁻¹d",
+      "notation": [
+        "m：子斷層滑移或時間基底係數；G：介質與幾何決定的響應。",
+        "C：資料誤差；L：平滑約束；λ不能被當成觀測本身。"
+      ],
+      "assumptions": [
+        "本頁實作只取兩子斷層靜態線性模型。",
+        "真實速度模型、斷層幾何及資料相關性也有誤差。"
+      ],
+      "interpretation": "低殘差只表示模型能解釋所選資料；若G的兩欄接近共線，滑移分配可極不穩定而預測仍然相似。"
+    },
+    "results": [
+      {
+        "claim": "原文以地震與大地測量資料分析多段斷層，提出部分超剪切與其他次剪切段。",
+        "sourceIds": [
+          "E02-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "此結果依賴資料融合與破裂模型；本頁靜態程式不能驗證速度結論。"
+      },
+      {
+        "claim": "原文提出分支斷層的動態應力在與主斷層交會點以西約9公里促發Pazarcık段初始破裂，並強調幾何與預應力的影響。",
+        "sourceIds": [
+          "E02-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "這是基於該資料及動態模型的解釋；靜態滑移不獨自驗證觸發位置。重現需採2024-02-02已補齊滑移檔的版本。"
+      }
+    ],
+    "methods": [
+      "先對每種資料的單位與噪音共變異加權，避免點數最多的雷達資料支配全部。",
+      "使用棋盤或局部脈衝回收評估解析度，並改變站網與斷層幾何。",
+      "將運動學反演與動態觸發模擬分開驗證，報告兩者共享假設及不確定度。"
+    ],
+    "openQuestions": [
+      {
+        "question": "移除一個關鍵方位的近場站後，超剪切起始位置是否仍在相近可信區間？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "E02-P"
+        ]
+      },
+      {
+        "question": "若Green函數的速度模型有共同偏差，最小殘差與真實滑移誤差的關係會如何改變？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "E02-P"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "建立多資料的有限斷層前向算子",
+        "equation": "d_wave=G_wave(m,vr,t₀)；d_geo=G_geo m",
+        "reason": "波形對破裂時序敏感，GPS與SAR主要約束最終滑移及幾何；兩者共同縮小非唯一解空間。",
+        "assumptions": "Green函數依賴速度模型、斷層位置與響應，需保留系統誤差。",
+        "sourceIds": [
+          "E02-P",
+          "E02-F"
+        ]
+      },
+      {
+        "title": "以加權目標聯合反演",
+        "equation": "J=Σ_k||C_k^−1/2(d_k−G_km)||²+λ||Lm||²",
+        "reason": "不同儀器的單位、噪音與點數不能任意相加；平滑正則化與資料權重須分別調查。",
+        "assumptions": "此式是局部線性說明，速度與幾何通常使完整問題非線性。",
+        "sourceIds": [
+          "E02-P",
+          "E02-F"
+        ]
+      },
+      {
+        "title": "量化解析度而非只最小殘差",
+        "equation": "R_m=(GᵀC⁻¹G+λLᵀL)⁻¹GᵀC⁻¹G",
+        "reason": "解析度矩陣與合成回收揭示子斷層間的洩漏；留出站、改變速度模型可測試超剪切解的穩健性。",
+        "assumptions": "單一線性化協方差不涵蓋離散斷層幾何多解。",
+        "sourceIds": [
+          "E02-P",
+          "E02-F"
+        ]
+      },
+      {
+        "title": "將運動學結果交給動態觸發檢查",
+        "equation": "v_r=Δs/Δt；supershear:v_r>v_s；ΔCFS=Δτ+μ′Δσ_unclamp",
+        "reason": "先由時序得到破裂速度，再檢查分支斷層應力是否在正確時空促發主斷層；不是由地表滑移獨自推導觸發。",
+        "assumptions": "應力符號與摩擦律需固定；本頁二子斷層程式只驗收靜態反演。",
+        "sourceIds": [
+          "E02-P",
+          "E02-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "兩子斷層滑移反演與幾何退化",
+      "inputs": "六筆合成位移、真滑移[2,4]m、0.02m高斯噪音；另建近共線Green矩陣。",
+      "steps": [
+        "先用無噪音位移求解2×2正規方程。",
+        "固定seed加噪音後估計滑移與殘差。",
+        "改用近共線觀測幾何比較正規矩陣行列式。",
+        "保存參數、滑移誤差與殘差，寫出未處理的時間與速度參數。"
+      ],
+      "baseline": "無噪音誤差<10⁻¹²；含噪滑移誤差<0.1m；劣幾何行列式下降>1000倍。",
+      "diagnostics": [
+        "殘差與參數誤差分列。",
+        "矩陣尺度及觀測方位敏感度。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "教學Green矩陣的靜態合成反演；未處理真實土耳其波形、雷達或超剪切觸發。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/E02.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "sources": [
+      {
+        "id": "E02-P",
+        "title": "Supershear triggering and cascading fault ruptures of the 2023 Kahramanmaraş, Türkiye, earthquake doublet",
+        "authors": [
+          "Chunmei Ren",
+          "Zexin Wang",
+          "Tuncay Taymaz",
+          "Han Yue",
+          "Xiaodong Song",
+          "et al."
+        ],
+        "year": 2024,
+        "date": "2024-01-18",
+        "type": "paper",
+        "url": "https://www.science.org/doi/10.1126/science.adi1519",
+        "doi": "10.1126/science.adi1519",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對期刊摘要、2024-01-18線上出版、2024-01-19卷期，以及2024-02-02補充滑移檔更正說明；未重做完整動態破裂。"
+      },
+      {
+        "id": "E02-I",
+        "title": "PKU scientists reveal rupture process of 2023 Türkiye earthquakes",
+        "authors": [
+          "Peking University"
+        ],
+        "year": 2024,
+        "date": "2024-01-26",
+        "type": "institution",
+        "url": "https://newsen.pku.edu.cn/news_events/news/research/13957.html",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對校方刊載研究介紹、岳漢與宋曉東團隊，以及地震波／GPS／雷達資料類別。"
+      },
+      {
+        "id": "E02-F",
+        "title": "Supershear triggering and cascading fault ruptures of the 2023 Kahramanmaraş, Türkiye, earthquake doublet",
+        "authors": [
+          "Chunmei Ren",
+          "Zexin Wang",
+          "et al."
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "paper",
+        "url": "https://scec.ess.ucla.edu/~zshen/publ/science24ren.pdf",
+        "doi": "10.1126/science.adi1519",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "讀作者UCLA官方站PDF索引之首頁機構、事件及地表位移段；直接PDF存取逾時，未完整讀取補充資料。"
+      }
+    ],
+    "tags": [
+      "地震反演",
+      "超剪切",
+      "斷層滑移",
+      "解析度"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "E02-P",
+        "purpose": "先讀研究設計、適用條件與原始結果；對照本頁推導時辨別教學近似。"
+      },
+      {
+        "sourceId": "E02-I",
+        "purpose": "核對作者機構、工具或資料取得方式，勿當成額外實驗證據。"
+      },
+      {
+        "sourceId": "E02-F",
+        "purpose": "先讀研究設計、適用條件與原始結果；對照本頁推導時辨別教學近似。"
+      }
+    ],
+    "id": "D-E02",
+    "primaryDisciplineId": "E02",
+    "institutionKey": "ni2026-006",
+    "institutionName": "Peking University (PKU)",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionRelation": "原文機構頁列Ren、Wang、Han Yue、Xiaodong Song等之Peking University地球與空間科學學院／SinoProbe實驗室；北大公告確認岳漢及宋曉東領導與土耳其、美國團隊合作。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "原文機構頁列Ren、Wang、Han Yue、Xiaodong Song等之Peking University地球與空間科學學院／SinoProbe實驗室；北大公告確認岳漢及宋曉東領導與土耳其、美國團隊合作。",
+        "sourceIds": [
+          "E02-F",
+          "E02-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "title": "低雲與行星反照率：如何檢驗2023異常暖化的能量收支",
+    "titleEn": "Low clouds, planetary albedo, and the 2023 warming anomaly",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E03"
+    ],
+    "summary": "2024線上發表的研究把衛星輻射與再分析連結，提出低反照率可解釋2023部分異常暖化。博士研究應先分清短波能量收支、雲量的觀測變化與造成雲變化的原因；把殘差補上並不等於已將氣膠、內部變率與氣候回饋完整分離。",
+    "researchQuestion": "反照率變化所增加的吸收能量，能否在一致的時間窗及儲熱假設下解釋溫度異常，而不把結果反過來當成雲變化的成因？",
+    "whyFrontier": "低雲、氣膠與海溫相互作用使歸因困難；需要量測穩定度與跨資料產品的一致性，也要區分暫態升溫及平衡氣候敏感度。",
+    "prerequisites": [
+      "輻射傳輸與頂層大氣能量平衡",
+      "氣候回饋及能量平衡模型",
+      "再分析與衛星資料不確定度",
+      "時間序列、自相關與歸因方法"
+    ],
+    "formalism": {
+      "equation": "ΔF_SW=−S₀Δα/4；C dT/dt=ΔF−λT",
+      "notation": [
+        "α：行星反照率；S₀：太陽常數；四分之一來自截面與球面面積比。",
+        "C為有效熱容量；λ>0為回復輻射係數，本頁不以它推定真實雲回饋。"
+      ],
+      "assumptions": [
+        "全球平均零維與固定λ；忽略多層海洋及空間結構。",
+        "用階躍反照率作合成基準，並非把2023觀測當成持續階躍。"
+      ],
+      "interpretation": "反照率降低帶來正的吸收強迫，但溫度變化需要積分儲熱與輻射回復；不能用平衡公式直接解讀某一年的異常。"
+    },
+    "results": [
+      {
+        "claim": "原文以衛星和再分析指出紀錄低的反照率，與北半球中緯度及熱帶低雲減少相關。",
+        "sourceIds": [
+          "E03-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "觀測關聯不直接辨認氣膠、內部變率及雲回饋的各自比例。"
+      },
+      {
+        "claim": "原文將已知驅動對2023升溫解釋約少0.2K的差額，與反照率下降造成的額外吸收能量聯繫。",
+        "sourceIds": [
+          "E03-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "差額依賴所採已知驅動估計及時間尺度；仍不能唯一決定低雲變化的因果來源或未來趨勢。"
+      }
+    ],
+    "methods": [
+      "對CERES短波反射與入射通量採同樣基準期及面積權重，保留校準漂移範圍。",
+      "以能量平衡時間響應檢查反照率異常的幅度、持續時間和熱慣性。",
+      "將不同高度雲、海冰與氣膠的訊號分離，跨衛星和再分析產品測試敏感度。"
+    ],
+    "openQuestions": [
+      {
+        "question": "低雲減少中，內部變率、氣膠改變與新興雲回饋各占多少？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "E03-P"
+        ]
+      },
+      {
+        "question": "更換基準期與有效熱容量，是否仍能在未調參的留出年份預測吸收能量及溫度變化？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "E03-P"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "由衛星通量定義行星反照率",
+        "equation": "α=R_SW/S_in；ΔN_SW≈−S_inΔα+(1−α)ΔS_in",
+        "reason": "先用頂層反射與入射短波的同一空間時間平均，分開太陽輸入與反照率變化。",
+        "assumptions": "不可混用地表反照率與行星反照率；量測漂移需納入。",
+        "sourceIds": [
+          "E03-P",
+          "E03-A"
+        ]
+      },
+      {
+        "title": "分解雲與晴空的貢獻",
+        "equation": "R_all=f_cR_cloud+(1−f_c)R_clear",
+        "reason": "雲量與雲光學性質都會改變反射，還有晴空氣膠及表面；雲量下降不是完整機制歸因。",
+        "assumptions": "此二成分式為導讀分解，實際多層雲重疊及遮蔽需更完整處理。",
+        "sourceIds": [
+          "E03-P",
+          "E03-A"
+        ]
+      },
+      {
+        "title": "把輻射異常轉成溫度響應",
+        "equation": "C dT/dt+λT=F(t)；T(t)=(1/C)∫₀ᵗ F(s) exp[−λ(t−s)/C] ds",
+        "reason": "逐時強迫需經熱慣性濾波；單年溫差不能直接等於反照率強迫除以λ。",
+        "assumptions": "零維線性響應是校準工具，原歸因還需實際時間序列與其他已知強迫。",
+        "sourceIds": [
+          "E03-P",
+          "E03-A"
+        ]
+      },
+      {
+        "title": "分清收支解釋與因果歸因",
+        "equation": "Δα=Δα_internal+Δα_aerosol+Δα_feedback+…",
+        "reason": "低反照率可以補能量收支，卻未唯一分離造成低雲改變的來源；需跨產品、時間窗與機制模式檢驗。",
+        "assumptions": "這是待檢驗的成分框架，不是已估出各項比例；相互作用也可能非線性。",
+        "sourceIds": [
+          "E03-P",
+          "E03-A"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "反照率階躍與能量閉合",
+      "inputs": "S₀=1361W/m²、Δα=−0.002、C=8W·year/m²/K、λ=1.2W/m²/K；20年合成階躍。",
+      "steps": [
+        "算短波強迫並檢查面積因子。",
+        "用小時間步積分溫度，同時積分淨能量。",
+        "比較解析暫態公式及平衡上限。",
+        "驗證CΔT等於淨能量積分，說明為何不能由此聲稱2023歸因已重現。"
+      ],
+      "baseline": "強迫0.6805W/m²；解析誤差<10⁻⁵K；能量閉合<10⁻¹⁰。",
+      "diagnostics": [
+        "單位、符號與球面平均。",
+        "暫態／平衡分離及儲熱項。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "沒有CERES或ERA5實際資料；固定反照率變化是示例，不估計真實氣候趨勢。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/E03.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "sources": [
+      {
+        "id": "E03-P",
+        "title": "Recent global temperature surge intensified by record-low planetary albedo",
+        "authors": [
+          "Helge F. Goessling",
+          "Thomas Rackow",
+          "Thomas Jung"
+        ],
+        "year": 2024,
+        "date": "2024-12-05",
+        "type": "paper",
+        "url": "https://doi.org/10.1126/science.adq7280",
+        "doi": "10.1126/science.adq7280",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對摘要、作者、資料聲明與Funding：2024-12-05線上出版，2025-01-03卷期387:68–73；AWI屬Helmholtz明載於Funding。"
+      },
+      {
+        "id": "E03-I",
+        "title": "Sprunghafter Anstieg der Erderwärmung ist maßgeblich auf geringere Rückstrahlkraft des Planeten zurückzuführen",
+        "authors": [
+          "Alfred Wegener Institute"
+        ],
+        "year": 2024,
+        "date": "2024-12-05",
+        "type": "institution",
+        "url": "https://www.awi.de/ueber-uns/service/presse/archiv/archiv-detailansicht/sprunghafter-anstieg-der-erderwaermung-ist-massgeblich-auf-geringere-rueckstrahlkraft-des-planeten-zurueckzufuehren.html",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對2024-12-05官方公告、研究題名與DOI；不把公告簡化措辭當作完整歸因。"
+      },
+      {
+        "id": "E03-A",
+        "title": "Recent global temperature surge amplified by record-low planetary albedo",
+        "authors": [
+          "Helge F. Goessling",
+          "Thomas Rackow",
+          "Thomas Jung"
+        ],
+        "year": 2024,
+        "date": "2024-05-30",
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2405.19986",
+        "doi": "10.48550/arXiv.2405.19986",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對2024-05-30初稿題名、作者及摘要；與期刊為同一研究，非獨立重複證據。"
+      }
+    ],
+    "tags": [
+      "低雲",
+      "反照率",
+      "能量平衡",
+      "氣候歸因"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "E03-P",
+        "purpose": "先讀研究設計、適用條件與原始結果；對照本頁推導時辨別教學近似。"
+      },
+      {
+        "sourceId": "E03-I",
+        "purpose": "核對作者機構、工具或資料取得方式，勿當成額外實驗證據。"
+      },
+      {
+        "sourceId": "E03-A",
+        "purpose": "先讀研究設計、適用條件與原始結果；對照本頁推導時辨別教學近似。"
+      }
+    ],
+    "id": "D-E03",
+    "primaryDisciplineId": "E03",
+    "institutionKey": "ni2026-011",
+    "institutionName": "Helmholtz Association of German Research Centres",
+    "institutionIds": [
+      "ni2026-011"
+    ],
+    "institutionRelation": "Goessling與Jung於原文列Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research；原文Funding明示AWI屬Helmholtz Association。因此映射名冊母機構第11，而非假設AWI自身另有同一名次。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-011",
+        "relation": "Goessling與Jung於原文列Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research；原文Funding明示AWI屬Helmholtz Association。因此映射名冊母機構第11，而非假設AWI自身另有同一名次。",
+        "sourceIds": [
+          "E03-P",
+          "E03-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "title": "AMOC 熱通量反演：儲熱、時間尺度與歷史趨勢的證據界線",
+    "titleEn": "Air-sea heat-flux inference of AMOC and ocean heat storage",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E04"
+    ],
+    "summary": "2025研究利用模式中的熱收支關係，提出海氣熱通量可在較長時間尺度約束大西洋翻轉環流。本題把熱輸送、海表溫度及體積輸送分開：海表變冷並不唯一代表AMOC減弱，短年際通量也不等於長期環流。博士閱讀需把重建期間、緯度、濾波及模式依賴一起保留。",
+    "researchQuestion": "當儲熱與大氣驅動變動不能忽略時，由表面熱損失反推北向熱輸送會偏離多少，何時才可再推至AMOC強度？",
+    "whyFrontier": "前沿是從物理守恆尋找較可靠的環流代理，並在24個CMIP6模式比較；方法成功於部分時間尺度仍不證明所有緯度、時段或未來氣候皆適用。",
+    "prerequisites": [
+      "海洋熱收支與經向熱輸送",
+      "地轉流、翻轉流函數及水團",
+      "氣候模式集合與再分析",
+      "頻域濾波、趨勢不確定度及自相關"
+    ],
+    "formalism": {
+      "equation": "dH/dt=M_south−M_north−Q_loss；M_south=Q_loss+M_north+dH/dt",
+      "notation": [
+        "H：研究域海洋熱含量；M為邊界熱輸送。",
+        "Q_loss向大氣為正；體積輸送Sv需溫度結構等額外關係。"
+      ],
+      "assumptions": [
+        "區域邊界及符號一致，沒有漏掉海冰或其他能量通道。",
+        "本頁單箱示例為無因次，不能把數值直接標成Sv。"
+      ],
+      "interpretation": "忽略儲熱會把熱含量變化誤判為環流變化；跨長時間平均有時可減弱此項，但須檢驗而非先設為零。"
+    },
+    "results": [
+      {
+        "claim": "原文以24個CMIP6模式比較，在十年至世紀尺度上，北大西洋海氣熱通量異常比所測海表溫度代理更穩健地追蹤AMOC異常。",
+        "sourceIds": [
+          "E04-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "關係依緯度與時間尺度而異，年際通量仍受大氣變動支配；不是所有SST代理在任何設定均無效。"
+      },
+      {
+        "claim": "依該熱通量關係和再分析資料，原文重建26.5°N十年平均AMOC在1963–2017沒有下降。",
+        "sourceIds": [
+          "E04-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "方法、期間與緯度限定的重建，與其他代理仍有分歧；不表示過去從未下降、未來穩定或不可能崩潰。"
+      }
+    ],
+    "methods": [
+      "先對研究域的儲熱、南北邊界及表面通量閉合，檢查單位與正負號。",
+      "按年際、十年及世紀尺度分別擬合，不混用同一代理關係。",
+      "在留出模式、不同再分析產品和緯度上檢驗關係轉移，保留跨模式偏差。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若把儲熱及大氣強迫的共同誤差傳播至反演，十年趨勢的不確定區間會如何改變？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "E04-P"
+        ]
+      },
+      {
+        "question": "由熱輸送至體積翻轉的映射在不同緯度及未來變暖水團結構下是否仍穩定？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "E04-P",
+          "E04-R"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "區分熱輸送與體積翻轉",
+        "equation": "MHT=ρc_p∫∫vT dx dz；Ψ(z)=∫_{−H}^z∫v dx dz′",
+        "reason": "相同翻轉流強度可因水團溫度不同而有不同熱輸送；把熱通量換成Sv需要額外校準。",
+        "assumptions": "參照溫度、質量平衡與盆地邊界必須一致。",
+        "sourceIds": [
+          "E04-P",
+          "E04-R"
+        ]
+      },
+      {
+        "title": "以盆地控制體導出熱收支",
+        "equation": "dH/dt=MHT_south−MHT_north−Q_loss",
+        "reason": "表面熱交換與經向輸送的關係來自守恆，但包含儲熱及北界輸出；不能預先省略。",
+        "assumptions": "所有項需同一區域及符號，冰與未解析通道視問題加入。",
+        "sourceIds": [
+          "E04-P",
+          "E04-R"
+        ]
+      },
+      {
+        "title": "檢驗時間尺度決定的代理關係",
+        "equation": "⟨dH/dt⟩_Δ=[H(t+Δ)−H(t)]/Δ",
+        "reason": "較長平均窗可改變儲熱與大氣噪音的相對重要性；原研究在模式比較年際與十年以上關係。",
+        "assumptions": "Δ大不自動讓儲熱為零，長期暖化仍可能造成偏差。",
+        "sourceIds": [
+          "E04-P",
+          "E04-R"
+        ]
+      },
+      {
+        "title": "跨模式校準並檢查轉移誤差",
+        "equation": "Ψ′≈a MHT′+b；error_total=error_flux+error_mapping+error_structure",
+        "reason": "用模式中可直接計算的AMOC評估代理，再應用再分析；須對留出模式、緯度與時段驗證。",
+        "assumptions": "誤差分解為概念分類非獨立線性和的統計估計；單箱基準無法檢驗真實映射。",
+        "sourceIds": [
+          "E04-P",
+          "E04-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "海洋熱輸送的儲熱校正驗收",
+      "inputs": "120步無因次合成輸入與表面損失，固定輸出0.4，時間步0.1，熱容量5。",
+      "steps": [
+        "逐步計算已知輸入、輸出與表面損失。",
+        "更新熱含量並從差分取得儲熱率。",
+        "用完整收支及省略儲熱的近似各自反演輸入。",
+        "比較兩者RMSE及整段積分守恆，說明哪些觀測在真實研究仍欠缺。"
+      ],
+      "baseline": "完整反演RMSE<10⁻¹²；省略儲熱RMSE>0.1；積分閉合<10⁻¹²。",
+      "diagnostics": [
+        "儲熱、輸送與表面損失分列。",
+        "無因次基準不得冒標Sv或氣候預測。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "只驗證單箱合成熱守恆；未取得CMIP6、再分析或AMOC真實時間序列。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/E04.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "sources": [
+      {
+        "id": "E04-P",
+        "title": "Atlantic overturning inferred from air-sea heat fluxes indicates no decline since the 1960s",
+        "authors": [
+          "Jens Terhaar",
+          "Linus Vogt",
+          "Nicholas P. Foukal"
+        ],
+        "year": 2025,
+        "date": "2025-01-15",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41467-024-55297-5",
+        "doi": "10.1038/s41467-024-55297-5",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原文摘要及PMC11736101索引之討論、1963–2017時段與24個CMIP6模式；直接Nature偶遇授權跳轉，未審核所有補充圖。"
+      },
+      {
+        "id": "E04-I",
+        "title": "New study finds that critical ocean current has not declined in the last 60 years",
+        "authors": [
+          "Woods Hole Oceanographic Institution"
+        ],
+        "year": 2025,
+        "date": "2025-01-15",
+        "type": "institution",
+        "url": "https://www.whoi.edu/press-room/news-release/no-amoc-decline/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對官方作者隸屬、研究在WHOI開始及Bern完成的背景，並保留作者對未來無推斷的說明。"
+      },
+      {
+        "id": "E04-R",
+        "title": "AR6 WGI Chapter 9: Ocean, Cryosphere and Sea Level Change",
+        "authors": [
+          "IPCC Working Group I"
+        ],
+        "year": 2021,
+        "date": null,
+        "type": "review",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9/",
+        "doi": null,
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對官方AMOC評估段：20世紀重建及模型趨勢一致性低；此2021評估為背景而非2025研究的評論。"
+      }
+    ],
+    "tags": [
+      "AMOC",
+      "海氣通量",
+      "海洋儲熱",
+      "反問題"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "E04-P",
+        "purpose": "先讀研究設計、適用條件與原始結果；對照本頁推導時辨別教學近似。"
+      },
+      {
+        "sourceId": "E04-I",
+        "purpose": "核對作者機構、工具或資料取得方式，勿當成額外實驗證據。"
+      },
+      {
+        "sourceId": "E04-R",
+        "purpose": "核對作者機構、工具或資料取得方式，勿當成額外實驗證據。"
+      }
+    ],
+    "id": "D-E04",
+    "primaryDisciplineId": "E04",
+    "institutionKey": "ni2026-411",
+    "institutionName": "Woods Hole Oceanographic Institution (WHOI)",
+    "institutionIds": [
+      "ni2026-411"
+    ],
+    "institutionRelation": "原刊及WHOI公告將Terhaar、Vogt、Foukal均列WHOI；Terhaar研究期間亦轉至University of Bern，Vogt與Foukal另有合作／現職機構。本篇精確連結WHOI第411名，不將整項研究歸為單一機構獨作。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-411",
+        "relation": "原刊及WHOI公告將Terhaar、Vogt、Foukal均列WHOI；Terhaar研究期間亦轉至University of Bern，Vogt與Foukal另有合作／現職機構。本篇精確連結WHOI第411名，不將整項研究歸為單一機構獨作。",
+        "sourceIds": [
+          "E04-P",
+          "E04-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-E05",
+    "title": "銀河系中心黑洞偏振成像：磁場結構的可識別性",
+    "titleEn": "Polarimetric imaging of Sagittarius A*: identifying magnetic geometry",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P06",
+      "P02",
+      "X06"
+    ],
+    "institutionKey": "ni2026-232",
+    "institutionName": "Academia Sinica",
+    "institutionRelation": "2024 年 EHT Collaboration 國際合作成果，中研院天文及天文物理研究所（ASIAA）人員參與且列入官方年度論文清單；並非中研院單獨完成。資料來自 2017 年觀測，2024 年發表偏振分析。",
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "summary": "EHT 的銀河系中心黑洞偏振影像讓事件視界尺度的磁場研究進入可約束模型的階段。影像上的偏振線段不是直接拍到的磁力線，而是干涉儀資料、儀器校準、偏振輻射傳輸與模型比較共同推導的結果。本題著重逆問題與參數退化。",
+    "researchQuestion": "在稀疏基線、時間變動與偏振洩漏共同存在時，有序線偏振能限制哪些吸積流磁場特性？哪些電子加熱、Faraday旋轉與幾何組合仍無法被現有資料區分？",
+    "whyFrontier": "總強度形狀相近的模型可能給出不同偏振，因此新增觀測維度能排除部分物理解釋。真正難題是成像、校準與輻射模型的不確定度互相耦合；單一最佳影像不代表唯一磁場解，也不能把偏振環當成已直接看到噴流。",
+    "prerequisites": [
+      "電磁波Stokes參數與同步輻射",
+      "VLBI可見度與傅立葉逆問題",
+      "廣義相對論磁流體及偏振輻射傳輸",
+      "Bayesian推論、模型比較與校準誤差"
+    ],
+    "formalism": {
+      "equation": "P = Q + iU；m = |P|/I；χ = ½ atan2(U,Q)；V_obs,ab = J_a V_sky,ab J_b† + N_ab",
+      "notation": [
+        "I、Q、U：總強度及線偏振Stokes量；χ為電向量位置角",
+        "V_ab：兩測站之複數相干可見度矩陣",
+        "J_a、J_b：包含增益與偏振洩漏的Jones矩陣；N為量測雜訊"
+      ],
+      "assumptions": [
+        "偏振角只在模π意義下定義；低信噪比下的m存在正偏差。",
+        "磁場方向與觀測χ的關係需考慮光學厚度、Faraday效應與相對論傳播。",
+        "簡式僅表觀測模型；Sgr A*時間變動不能無條件當成整夜靜態源。"
+      ],
+      "interpretation": "應在可見度空間傳播校準不確定度，並對多組圖像與物理模型比較；直接對圖上的箭頭套磁力線會忽略逆問題及傳輸效應。"
+    },
+    "results": [
+      {
+        "claim": "2024年第VII篇呈現Sgr A*的視界尺度偏振環，線偏振位置角有螺旋排列，局部峰值偏振比例約40%。",
+        "sourceIds": [
+          "AS1-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "使用2017觀測；不同區域與積分偏振不可混用。圓偏振結果的演算法一致性較弱。"
+      },
+      {
+        "claim": "第VIII篇以解析模型與GRMHD模擬解釋結果，較高空間解析線偏振排斥過度Faraday去偏振的模型。",
+        "sourceIds": [
+          "AS1-T"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "結論依賴電子分布與輻射傳輸假設；不是對磁場強度、自旋或噴流的唯一量測。"
+      }
+    ],
+    "methods": [
+      "先做儀器偏振洩漏及站點增益校準，再比較多個成像方法的共通結構。",
+      "以與觀測相同基線採樣及雜訊處理合成影像，避免拿理想模型直接比較觀測圖。",
+      "在GRMHD影像庫中比較Stokes觀測量，分開磁場拓樸、視角與電子熱分布的影響。"
+    ],
+    "openQuestions": [
+      {
+        "question": "時間變動的偏振環能否打破靜態影像中電子溫度與Faraday去偏振的退化？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "AS1-P",
+          "AS1-T"
+        ]
+      },
+      {
+        "question": "移除一個關鍵測站或改變洩漏先驗後，哪些磁場推論仍穩定？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "AS1-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "VLBI 測站相位消去與圖像平移退化",
+      "inputs": "三點不對稱天空、三個封閉基線、固定seed產生複數測站增益。",
+      "steps": [
+        "計算每條基線的天空傅立葉值。",
+        "乘上三站不同振幅與相位增益。",
+        "比較真實與受污染的三角閉合相位。",
+        "整體平移天空後重算，展示閉合相位保留但位置無法由此恢復。"
+      ],
+      "baseline": "測站增益及平移不變誤差 <10⁻¹²；原始單基線相位確實改變。",
+      "diagnostics": [
+        "用複數單位圓距離避免±π分支誤判。",
+        "分清總強度純量基準與偏振Jones測量方程。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "沒有下載 EHT 資料或重建 Sgr A* 偏振圖；僅驗證逆問題最基本的校準不變性與退化。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/E05.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "AS1-I",
+        "purpose": "核對ASIAA合著關係及年度書目。"
+      },
+      {
+        "sourceId": "AS1-P",
+        "purpose": "閱讀偏振觀測、成像一致性與限制。"
+      },
+      {
+        "sourceId": "AS1-T",
+        "purpose": "區分觀測結果與GRMHD物理解釋。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "AS1-P",
+        "title": "First Sagittarius A* Event Horizon Telescope Results. VII. Polarization of the Ring",
+        "authors": [
+          "Event Horizon Telescope Collaboration"
+        ],
+        "year": 2024,
+        "date": "2024-03-27",
+        "type": "paper",
+        "url": "https://doi.org/10.3847/2041-8213/ad2df0",
+        "doi": "10.3847/2041-8213/ad2df0",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原始論文摘要及出版書目；未完成所有校準附錄的逐項驗算。"
+      },
+      {
+        "id": "AS1-T",
+        "title": "First Sagittarius A* Event Horizon Telescope Results. VIII. Physical Interpretation of the Polarized Ring",
+        "authors": [
+          "Event Horizon Telescope Collaboration"
+        ],
+        "year": 2024,
+        "date": "2024-03-27",
+        "type": "paper",
+        "url": "https://doi.org/10.3847/2041-8213/ad2df1",
+        "doi": "10.3847/2041-8213/ad2df1",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對期刊摘要，另讀ESO釋出的作者稿；該PDF標示2024-02-01 draft，不取代期刊最終版。"
+      },
+      {
+        "id": "AS1-I",
+        "title": "ASIAA Journal Papers — 2024",
+        "authors": [
+          "Academia Sinica Institute of Astronomy and Astrophysics"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "url": "https://www.asiaa.sinica.edu.tw/publication/journal.php?i=2024",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對年度清單收錄EHT第VII、VIII篇與作者；清單不證明每位作者的具體貢獻。"
+      }
+    ],
+    "tags": [
+      "EHT",
+      "Sgr A*",
+      "VLBI",
+      "偏振",
+      "GRMHD"
+    ],
+    "derivation": [
+      {
+        "title": "由Stokes場建立偏振相干矩陣",
+        "equation": "B=(1/2)[[I+V,Q+iU],[Q−iU,I−V]]；V_ab=FT[B]",
+        "reason": "偏振影像的未知量是空間Stokes場，干涉儀取得其稀疏複數傅立葉樣本。",
+        "assumptions": "採固定圓偏振基底慣例；座標與符號改變必須一致轉換。",
+        "sourceIds": [
+          "AS1-P",
+          "AS1-T"
+        ]
+      },
+      {
+        "title": "顯式建模增益與洩漏",
+        "equation": "Vobs,ab=J_aV_abJ_b†+N_ab",
+        "reason": "測站Jones矩陣同時混合振幅、相位與洩漏；總強度校準不自動消除偏振系統誤差。",
+        "assumptions": "J在短時間窗可視為穩定；非測站可分解誤差需另建模。",
+        "sourceIds": [
+          "AS1-P",
+          "AS1-T"
+        ]
+      },
+      {
+        "title": "以資料空間限制重建及退化",
+        "equation": "χ²=(d−F_J[S])†C⁻¹(d−F_J[S])；p(S|d)∝e^−χ²/2p(S)",
+        "reason": "多種校準及影像先驗可產生相近資料擬合，應比較可見度殘差與圖像集合，並處理SgrA*時間變動。",
+        "assumptions": "此式為推論框架，不聲稱EHT每條分析管線使用完全同一先驗。",
+        "sourceIds": [
+          "AS1-P",
+          "AS1-T"
+        ]
+      },
+      {
+        "title": "從偏振轉向物理模型比較",
+        "equation": "P=Q+iU；χ=½arg(P)；χ_obs≈χ₀+RMλ²",
+        "reason": "偏振角、偏振度與Faraday旋轉及相對論傳輸共同限制磁場；不能直接將圖中箭頭畫成唯一磁力線。",
+        "assumptions": "RM簡式只適用合適傳輸條件；吸收、光學厚度及時間變動需用原文模擬檢查。",
+        "sourceIds": [
+          "AS1-P",
+          "AS1-T"
+        ]
+      }
+    ],
+    "primaryDisciplineId": "E05",
+    "institutionIds": [
+      "ni2026-232"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-232",
+        "relation": "2024 年 EHT Collaboration 國際合作成果，中研院天文及天文物理研究所（ASIAA）人員參與且列入官方年度論文清單；並非中研院單獨完成。資料來自 2017 年觀測，2024 年發表偏振分析。",
+        "sourceIds": [
+          "AS1-P",
+          "AS1-I"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "K2-18b 分子訊號爭議：從光譜擬合到生物標誌的證據門檻",
+    "titleEn": "K2-18b molecular retrievals and the evidence threshold for biosignatures",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E06"
+    ],
+    "summary": "2025年MIRI研究提出DMS／DMDS的條件性證據，後續聯合光譜分析得到不足以確認的結論。這個案例適合研究系外行星的反問題：光譜特徵、分子辨識、化學來源與生命推論是四個不同階段。資料處理、雲、分子截面及候選集合都可能改變統計偏好。",
+    "researchQuestion": "在相同資料與透明先驗下，DMS／DMDS的擬合優勢能否跨不同資料縮減、分子清單及連續背景保持，且排除非生物生成？",
+    "whyFrontier": "前沿不是多放一個氣體參數，而是檢驗模型退化與證據穩健性；出現吸收特徵不等於唯一分子辨認，更不等於已發現生命。",
+    "prerequisites": [
+      "行星透射光譜與輻射傳輸",
+      "分子吸收截面及溫壓依賴",
+      "貝葉斯模型比較與先驗敏感度",
+      "相關雜訊、儀器系統差與注入回收"
+    ],
+    "formalism": {
+      "equation": "y=a t+b1+ε；Var(â)=σ²/[tᵀM t]，M=I−11ᵀ/n",
+      "notation": [
+        "t：分子模板，a：振幅，b：常數連續背景。",
+        "M投影掉背景方向；本頁比較模板均正規化tᵀt=1。"
+      ],
+      "assumptions": [
+        "線性弱訊號與獨立高斯噪音；真實retrieval具有非線性及相關誤差。",
+        "模板相同L2範數，才能將不確定度膨脹歸於與背景共線，而非振幅尺度任意改變。"
+      ],
+      "interpretation": "若模板近乎常數，投影後資訊很少；增加訊號或縮小誤差以前，須先處理分子、雲及儀器造成的不可識別性。"
+    },
+    "results": [
+      {
+        "claim": "原研究摘要在其資料與模型設定下報告DMS和／或DMDS約3σ條件性證據，並要求更多觀測及截面研究。",
+        "sourceIds": [
+          "E06-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "不能將此顯著度換成生命存在機率，也未唯一辨識兩個分子。"
+      },
+      {
+        "claim": "Luque等聯合NIRISS、NIRSpec、MIRI的分析認為DMS／DMDS證據不足，並指出候選分子及資料縮減敏感度。",
+        "sourceIds": [
+          "E06-A"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "本頁閱讀預印摘要；已刊對應版本尚未全文比對，且未自行重跑任一團隊資料處理。"
+      }
+    ],
+    "methods": [
+      "預先固定候選分子、資料管線與先驗，公布所有合理設定而非只挑最大顯著度。",
+      "用注入回收與替代分子模板檢查檢出能力，分開假陽性與非檢出。",
+      "在不同波段聯合模型比較並傳播雲及儀器噪音；生物起源另需光化學與非生物通道。"
+    ],
+    "openQuestions": [
+      {
+        "question": "需要哪些新增觀測與更準確的吸收截面，才能解除DMS與DMDS退化及約束非生物來源？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "E06-P"
+        ]
+      },
+      {
+        "question": "若以相同模板範數和同一連續背景做盲注入，哪種氣體特徵最易被背景吸收，且多管線結論是否一致？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "E06-A"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "由大氣組成產生透射譜",
+        "equation": "τ_λ(b)=∫Σ_j n_j(s)σ_j(λ,T,P)ds；R_eff²=R₀²+2∫[1−e^−τ_λ(b)]b db",
+        "reason": "氣體截面、溫壓剖面及雲共同決定有效遮蔽面積；譜線振幅不是直接的氣體豐度。",
+        "assumptions": "球對稱、基礎半徑與恆星半徑需明示；真實恆星污染亦可能影響。",
+        "sourceIds": [
+          "E06-P",
+          "E06-A"
+        ]
+      },
+      {
+        "title": "把資料縮減與誤差模型納入似然",
+        "equation": "lnL=−½[(y−fθ)ᵀC⁻¹(y−fθ)+ln det C+n ln2π]",
+        "reason": "改變分箱、儀器offset或相關雜訊會改變證據；須在相同資料與合理管線下比較。",
+        "assumptions": "C必須由噪音模型約束，不可事後調小誤差來提高顯著度。",
+        "sourceIds": [
+          "E06-P",
+          "E06-A"
+        ]
+      },
+      {
+        "title": "辨識分子與雲的局部退化",
+        "equation": "F=JᵀC⁻¹J；Var(a|fit background)=σ²/[tᵀMt]",
+        "reason": "局部Jacobian接近共線會讓參數無法分離；等L2模板的縮小實驗只校準這一機制。",
+        "assumptions": "Fisher近似不能描述所有非高斯後驗；模板範數控制後才能比較誤差膨脹。",
+        "sourceIds": [
+          "E06-P",
+          "E06-A"
+        ]
+      },
+      {
+        "title": "以模型證據與穩健性檢驗主張",
+        "equation": "Z_M=∫L(θ)π_M(θ)dθ；B₁₀=Z₁/Z₀",
+        "reason": "氣體加入後最佳χ²下降不等於可信檢出；需保留先驗體積、替代分子、跨波段及管線敏感度。",
+        "assumptions": "不將Bayes factor直接換成生命機率；分子存在仍需獨立非生物光化學評估。",
+        "sourceIds": [
+          "E06-P",
+          "E06-A"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "相同範數模板的光譜注入與背景退化",
+      "inputs": "100個合成譜點、σ=0.2、注入幅度3、常數背景1；窄／寬模板L2均為1。",
+      "steps": [
+        "建立單一高斯峰及近常數模板，各自L2歸一化。",
+        "固定seed注入窄峰與噪音，同時擬合幅度及背景。",
+        "比較已知背景的兩個標準誤應相同，再計算擬合背景造成的膨脹比。",
+        "用位移錯峰檢查失配，驗收注入幅度落在3個標準誤內，保留全部結果。"
+      ],
+      "baseline": "已知背景誤差皆0.2；窄模板膨脹約1.165倍、寬模板約321.7倍；錯模板Δχ²>20。",
+      "diagnostics": [
+        "模板等範數與背景投影分開驗收。",
+        "注入回收、殘差噪音及替代模板失配。"
+      ],
+      "deliverables": [
+        "執行模組輸出的 parameters、metrics 與逐項 checks JSON。",
+        "附模型假設、失效條件及與原始論文之差距的研究筆記。"
+      ],
+      "compute": "Python 3 標準庫；CPU 單核心、無網路、無外部套件。預設 seed=20261122；一般筆電數秒內。",
+      "scope": "純合成線性模型；沒有JWST資料或氣體截面，不判定任何真實分子或生命。",
+      "expectedOutcome": "本版已實際執行此縮小模型，預設種子所有 checks 通過；數值只驗證下列機制與基準，不代表原論文實驗或完整計算已重現。",
+      "artifact": "practices/modules/E06.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "sources": [
+      {
+        "id": "E06-P",
+        "title": "New Constraints on DMS and DMDS in the Atmosphere of K2-18 b from JWST MIRI",
+        "authors": [
+          "Nikku Madhusudhan",
+          "Savvas Constantinou",
+          "Måns Holmberg",
+          "Subhajit Sarkar",
+          "Anjali A. A. Piette",
+          "Julianne I. Moses"
+        ],
+        "year": 2025,
+        "date": "2025-04-17",
+        "type": "paper",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/f6b71a55-6a8e-4f2b-b69e-79371b3ba5e0/content",
+        "doi": "10.3847/2041-8213/adc1c8",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "讀Cambridge官方典藏原刊PDF首頁、摘要、作者隸屬與出版日；未逐項重算所有retrieval設定。"
+      },
+      {
+        "id": "E06-I",
+        "title": "Strongest hints yet of biological activity outside the solar system",
+        "authors": [
+          "Sarah Collins",
+          "University of Cambridge"
+        ],
+        "year": 2025,
+        "date": "2025-04-17",
+        "type": "institution",
+        "url": "https://www.cam.ac.uk/stories/strongest-hints-of-biological-activity",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對官方公告索引與Cambridge研究組轉介之日期及主持機構；原頁直接存取403，不將新聞標題當成確定生命證據。"
+      },
+      {
+        "id": "E06-A",
+        "title": "Insufficient evidence for DMS and DMDS in the atmosphere of K2-18 b. From a joint analysis of JWST NIRISS, NIRSpec, and MIRI observations",
+        "authors": [
+          "R. Luque",
+          "C. Piaulet-Ghorayeb",
+          "M. Radica",
+          "Q. Xue",
+          "M. Zhang",
+          "J. L. Bean",
+          "D. Samra",
+          "M. E. Steinrueck"
+        ],
+        "year": 2025,
+        "date": "2025-05-19",
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2505.13407",
+        "doi": "10.48550/arXiv.2505.13407",
+        "status": "preprint version; published counterpart recorded as A&A 700, A284 (2025)",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀v1摘要與版本資料；arXiv頁另列已刊A&A700,A284(2025)、DOI10.1051/0004-6361/202555580，直接期刊頁403，未比對最終全文差異。"
+      }
+    ],
+    "tags": [
+      "系外行星",
+      "透射光譜",
+      "模型比較",
+      "生物標誌證據"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "E06-P",
+        "purpose": "先讀研究設計、適用條件與原始結果；對照本頁推導時辨別教學近似。"
+      },
+      {
+        "sourceId": "E06-I",
+        "purpose": "核對作者機構、工具或資料取得方式，勿當成額外實驗證據。"
+      },
+      {
+        "sourceId": "E06-A",
+        "purpose": "先讀研究設計、適用條件與原始結果；對照本頁推導時辨別教學近似。"
+      }
+    ],
+    "id": "D-E06",
+    "primaryDisciplineId": "E06",
+    "institutionKey": "ni2026-027",
+    "institutionName": "University of Cambridge",
+    "institutionIds": [
+      "ni2026-027"
+    ],
+    "institutionRelation": "2025原刊Madhusudhan與Constantinou列University of Cambridge Institute of Astronomy，並有STScI、Cardiff、Birmingham等合著；Cambridge官方公告確認主持團隊。反對分析是獨立比較讀物，不列作Cambridge成果。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-027",
+        "relation": "2025原刊Madhusudhan與Constantinou列University of Cambridge Institute of Astronomy，並有STScI、Cardiff、Birmingham等合著；Cambridge官方公告確認主持團隊。反對分析是獨立比較讀物，不列作Cambridge成果。",
+        "sourceIds": [
+          "E06-P",
+          "E06-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  }
+]

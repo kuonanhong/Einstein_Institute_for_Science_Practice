@@ -1,0 +1,4014 @@
+[
+  {
+    "id": "D-M01",
+    "title": "Euler 奇異性：渦量伸展、動態縮放與電腦輔助穩定性",
+    "titleEn": "Euler singularities: characteristics and validated stability",
+    "primaryDisciplineId": "M01",
+    "group": "數學",
+    "disciplineIds": [
+      "M01"
+    ],
+    "institutionIds": [
+      "ni2026-045"
+    ],
+    "institutionKey": "ni2026-045",
+    "institutionName": "California Institute of Technology (Caltech)",
+    "institutionRelation": "Chen–Hou原稿及2025作者綜述的Thomas Y. Hou隸屬Caltech；Jiajie Chen隸屬NYU Courant。此處主要映射Caltech，非宣稱所有Euler版本已解。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-045",
+        "relation": "2025綜述列Thomas Y. Hou的作者單位為California Institute of Technology。",
+        "sourceIds": [
+          "M01-R"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "summary": "有限時間奇異性需要分辨速度、梯度與積分範數何者失控。本題以Chen–Hou的邊界軸對稱Euler研究為主線，先用可完全解出的Burgers特徵線辨識梯度爆破，再研究動態重縮放、非局部壓力與加權穩定估計。附屬程式只計算一維解析解及差分誤差，作為閱讀嚴格數值證明之前的校準。",
+    "researchQuestion": "近自相似剖面具有小殘差時，哪些譜、權重與非局部估計還不足以保證真解在有限物理時間爆破？",
+    "whyFrontier": "邊界條件與支撐位置會改變機制，且數值找到尖峰不等於證明。前沿在於把近似剖面、線性強制性與非線性誤差關閉成可檢核論證；無邊界一般初值及Navier–Stokes問題不能由此直接推得。",
+    "prerequisites": [
+      "測度論與泛函分析",
+      "Sobolev／Besov空間",
+      "分布與弱解"
+    ],
+    "formalism": {
+      "equation": "∂ₜu+(u·∇)u=−∇p, ∇·u=0；Burgers: ∂ₜv+v∂ₓv=0",
+      "notation": [
+        "u為不可壓速度；p為由散度約束決定的壓力。",
+        "v為一維校準模型，不能代替三維渦量。",
+        "a為特徵線初始標籤，T為最早Jacobian退化時間。"
+      ],
+      "assumptions": [
+        "Euler結果限定原文光滑有界幾何、對稱與初值條件。",
+        "Burgers解析推導只在激波前可逆特徵區間成立。",
+        "雙精度有限差分沒有區間算術的嚴格上下界。"
+      ],
+      "interpretation": "應先問失控的量與解概念，再比較網格；壓力耦合是Burgers基準未涵蓋的重要障礙。"
+    },
+    "derivation": [
+      {
+        "title": "軸對稱Euler的伸展來源",
+        "equation": "Dₜ(r uθ)=0；Dₜ(ωθ/r)=r⁻⁴∂z[(r uθ)²]",
+        "reason": "角動量被輸運，但其軸向梯度能驅動渦量；速度還須由橢圓Biot–Savart問題回復，這是Burgers所沒有的非局部回饋。",
+        "assumptions": [
+          "Dₜ=∂ₜ+uʳ∂r+uᶻ∂z；採原文帶旋流軸對稱柱體與邊界條件。"
+        ],
+        "sourceIds": [
+          "M01-P"
+        ]
+      },
+      {
+        "title": "邊界局部化與Boussinesq結構",
+        "equation": "ωₜ+u·∇ω=∂xθ；θₜ+u·∇θ=0；−Δφ=ω",
+        "reason": "在邊界附近辨識輸運、梯度驅動與橢圓回復三者的尺度，才能把近自相似輪廓與Euler的幾何誤差分開。",
+        "assumptions": [
+          "這是原文使用的半平面Boussinesq結構；不能把局部對應當成全域精確變數替換。"
+        ],
+        "sourceIds": [
+          "M01-P"
+        ]
+      },
+      {
+        "title": "動態重縮放與有限物理時間",
+        "equation": "ω̃=Cωω(Cℓx,t)；∂τω̃+(cℓx+ũ)·∇ω̃=cωω̃+∂xθ̃；t(τ)=∫₀^τ Cω(s)ds",
+        "reason": "縮放速率以正規化條件調制，cθ=cℓ+2cω維持方程相容；若Cω可積，重縮放的長時間穩定態對應有限物理時間奇異性。",
+        "assumptions": [
+          "Cω=exp(∫cω)；Cℓ=exp(−∫cℓ)；τ是重縮放時間。"
+        ],
+        "sourceIds": [
+          "M01-P"
+        ]
+      },
+      {
+        "title": "把近似輪廓誤差拆成可控項",
+        "equation": "W=W̄+e；∂τe=L_W̄ e+N(e)+R_W̄",
+        "reason": "W含渦量及溫度梯度；R是近似輪廓殘差，L含非局部速度回饋與調制項。僅有小殘差不足，還需線性阻尼大於可能放大的方向。",
+        "assumptions": [
+          "此式為證明結構的記號整理，不宣稱L是有限矩陣；區間計算與有限秩部分的估計須另核。"
+        ],
+        "sourceIds": [
+          "M01-P"
+        ]
+      },
+      {
+        "title": "加權能量與bootstrap閉合",
+        "equation": "示意：dE/dτ ≤ −κE+C E²+ε；ε+Cη²<κη",
+        "reason": "在E=η的邊界令右側為負，才可保持誤差管道。原文需加權L∞、Hölder及非局部估計共同提供κ、C、ε；示意不等式不能取代這些證書。",
+        "assumptions": [
+          "κ>0；η與殘差界必須嚴格可認證；本程式未實作原文的權重或區間算術。"
+        ],
+        "sourceIds": [
+          "M01-P"
+        ]
+      },
+      {
+        "title": "校準｜特徵表示",
+        "equation": "x(a,t)=a+t v₀(a), v(x(a,t),t)=v₀(a)",
+        "reason": "沿特徵速度不變，非線性平流化為標籤映射。",
+        "assumptions": [
+          "v₀光滑且映射可逆；本步為編輯解析基準。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "M01-P"
+        ]
+      },
+      {
+        "title": "校準｜梯度的分母",
+        "equation": "∂ₓv=v₀′(a)/(1+t v₀′(a))",
+        "reason": "對標籤微分後除以Jacobian；爆破來自座標映射退化。",
+        "assumptions": [
+          "1+t v₀′>0。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "M01-P"
+        ]
+      },
+      {
+        "title": "校準｜可核對的爆破尺度",
+        "equation": "v₀=−sin a ⇒ T=1, min ∂ₓv=−1/(1−t)",
+        "reason": "在a=0得到Riccati梯度演化及明確時標。",
+        "assumptions": [
+          "只適用本初值；不是Euler的爆破指數。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "M01-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "原稿研究光滑初值與邊界下2D Boussinesq及3D軸對稱Euler的近自相似有限時間爆破。",
+        "sourceIds": [
+          "M01-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "不擴充為整個三維Euler或黏性Navier–Stokes的一般解答。"
+      },
+      {
+        "claim": "2025作者綜述明確將一般奇異性形成問題與已處理的有界情形分開。",
+        "sourceIds": [
+          "M01-R"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "館藏摘要是導讀入口，非本學院對電腦輔助證明的獨立驗證。"
+      }
+    ],
+    "methods": [
+      "由角動量、渦量及橢圓回復推導縮放與幾何餘項。",
+      "分別稽核線性算子阻尼、近似輪廓殘差、非線性與調制誤差。",
+      "用Burgers特徵解檢查梯度與解析時限的數值誤差，僅作管線校準。"
+    ],
+    "openQuestions": [
+      {
+        "question": "移除實體邊界後，哪些加權阻尼與非局部估計需要替換？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "M01-P"
+        ]
+      },
+      {
+        "question": "殘差、網格截斷及捨入誤差如何分配，才可形成可移植的區間證書？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "M01-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "Euler 奇異性：從特徵線失效到電腦輔助穩定性：縮小模型基準",
+      "inputs": "原稿v4與Caltech作者綜述；程式只需解析初值與網格尺度。",
+      "steps": [
+        "固定v₀=−sin a與t<1的五個時間點。",
+        "計算精確特徵Jacobian與最小梯度。",
+        "用128、256、512個標籤點作中心差分。",
+        "檢查誤差縮小約四倍，辨認二階精度而非奇異性證明。",
+        "把Euler原文的對稱、邊界、權重及支撐條件製成對照表。",
+        "另設後續工作讀電腦輔助殘差證書，未完成前不得標成獨立重現。"
+      ],
+      "baseline": "精確特徵線解與解析梯度。",
+      "diagnostics": [
+        "初值梯度",
+        "Jacobian正性",
+        "二階收斂比",
+        "Euler與Burgers的機制差異"
+      ],
+      "deliverables": [
+        "梯度時間表",
+        "差分誤差表",
+        "定理適用條件核對單"
+      ],
+      "compute": "Python 3 標準庫；一般筆電即可執行。預設 seed=20261122；報告數值而非只回傳通過旗標。",
+      "scope": "只完成激波前一維特徵模型，不執行三維流體或嚴格區間證明。",
+      "expectedOutcome": "2026-11-22 已實際執行附屬縮小模型，預設種子的檢查均通過；這只驗證所列數學或離散模型，原論文完整重現尚未完成。",
+      "artifact": "practices/modules/M01.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "M01-P",
+        "purpose": "研讀主張、假設及證據範圍。"
+      },
+      {
+        "sourceId": "M01-R",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      },
+      {
+        "sourceId": "M01-I",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "M01-P",
+        "title": "Stable nearly self-similar blowup of the 2D Boussinesq and 3D Euler equations with smooth data I: Analysis (v4)",
+        "url": "https://arxiv.org/html/2210.07191v4",
+        "authors": [
+          "Jiajie Chen",
+          "Thomas Y. Hou"
+        ],
+        "year": 2026,
+        "date": "2026-08-16",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2210.07191",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀摘要、證明依賴樹與動態重縮放章節；未核算電腦輔助證明全部區間誤差。"
+      },
+      {
+        "id": "M01-R",
+        "title": "Singularity formation in 3D Euler equations with smooth initial data and boundary",
+        "url": "https://authors.library.caltech.edu/records/40zbk-gep55",
+        "authors": [
+          "Jiajie Chen",
+          "Thomas Y. Hou"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "review",
+        "doi": "10.1073/pnas.2500940122",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "Caltech館藏核對摘要、作者單位、PNAS書目；館藏2025-07-08與線上可得2025-06-27不同，日期留空避免混稱。"
+      },
+      {
+        "id": "M01-I",
+        "title": "Thomas Yizhao Hou — Caltech",
+        "url": "https://users.cms.caltech.edu/~hou/",
+        "authors": [
+          "Thomas Y. Hou"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對Caltech官方個人研究頁及論文連結。"
+      }
+    ],
+    "tags": [
+      "PDE",
+      "奇異性",
+      "動態重縮放"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-M02",
+    "title": "隨機正則圖的譜邊緣：剛性、普適性與有限樣本",
+    "titleEn": "Spectral edges of random regular graphs",
+    "primaryDisciplineId": "M02",
+    "group": "數學",
+    "disciplineIds": [
+      "M02"
+    ],
+    "institutionIds": [
+      "ni2026-012"
+    ],
+    "institutionKey": "ni2026-012",
+    "institutionName": "Harvard University",
+    "institutionRelation": "2024初稿正文列Horng-Tzer Yau為Harvard，另列Huang為Penn、McKenzie為Stanford；此篇以Harvard作者機構映射，YMSC僅為後續講座。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-012",
+        "relation": "2024初稿正文作者單位列Harvard University，對應Horng-Tzer Yau；官方教員頁交叉確認。",
+        "sourceIds": [
+          "M02-P",
+          "M02-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "summary": "正則圖的各條邊並不獨立，不能把鄰接矩陣直接當Wigner矩陣。本題閱讀固定度數隨機圖的譜剛性與邊緣普適性，理解局部樹結構、switching與resolvent如何取代獨立元素方法。程式保留每個頂點度數並計算一個小圖的全部特徵值，先驗證正規化與跡恆等式，再討論真正的漸近問題。",
+    "researchQuestion": "保持固定度數的相依性下，如何取得接近N^(−2/3)譜邊緣精度，又如何避免把小圖的離群值誤認為普適分布？",
+    "whyFrontier": "2024初稿及2025修訂研究固定d≥3的邊緣分布；已證定理是特定隨機圖族的極限，前沿延伸在不均勻度數、局部缺陷及可量化有限N誤差。",
+    "prerequisites": [
+      "譜定理",
+      "測度機率",
+      "高維統計"
+    ],
+    "formalism": {
+      "equation": "H=A/√(d−1)；G(z)=(H−zI)⁻¹；m_N(z)=Tr G(z)/N",
+      "notation": [
+        "A為簡單d正則圖鄰接矩陣。",
+        "最高平凡特徵值為d/√(d−1)，不得算入非平凡邊緣。",
+        "z=E+iη，η>0控制譜平滑尺度。"
+      ],
+      "assumptions": [
+        "定理採固定d及N→∞，並非所有稀疏網路。",
+        "switching有限步的樣本未被證明已混合為均勻分布。",
+        "有限N的Ramanujan指標不提供約69%極限機率的獨立估計。"
+      ],
+      "interpretation": "先檢查確定性矩陣恆等式，再談隨機性；正規化不對會把理論邊緣±2錯移。"
+    },
+    "derivation": [
+      {
+        "title": "樹局部極限的腔體方程",
+        "equation": "g(z)=−1/(z+g(z))；m_d(z)=−1/[z+d g(z)/(d−1)]",
+        "reason": "刪去一條邊後有d−1個分支；H=A/√(d−1)使每層自能係數成為1。根點多一個分支，因此全圖參考律是Kesten–McKay而非直接假設半圓律。",
+        "assumptions": [
+          "無限d正則樹；Im z>0並選Im g>0分支；有限圖有環，等式只作確定性參考。"
+        ],
+        "sourceIds": [
+          "M02-P"
+        ]
+      },
+      {
+        "title": "Schur補揭露局部律誤差",
+        "equation": "Gᵢᵢ=[−z−Σₖℓ HᵢₖG⁽ⁱ⁾ₖℓHℓᵢ]⁻¹",
+        "reason": "把頂點i移除後的resolvent與鄰域連接分開；對角自能、非對角相關及短環誤差必須分別控制，正則約束使邊不是獨立樣本。",
+        "assumptions": [
+          "G=(H−zI)⁻¹；z避開實軸；公式是精確恆等式，集中估計才是研究難點。"
+        ],
+        "sourceIds": [
+          "M02-P"
+        ]
+      },
+      {
+        "title": "由局部律定位特徵值",
+        "equation": "∫_(γ_j)^2 ρ_d(E)dE≈j/N；ρ_d(E)∝√(2−E)",
+        "reason": "積分邊緣密度得到Nδ^(3/2)約為1，因此極值的自然尺度為N⁻²ᐟ³；要升為剛性必須在縮小的虛部η下控制resolvent。",
+        "assumptions": [
+          "γ_j指非平凡譜上緣的分位數；這個尺度推導本身不證明Tracy–Widom分布。"
+        ],
+        "sourceIds": [
+          "M02-P"
+        ]
+      },
+      {
+        "title": "普適性還須比較分布",
+        "equation": "N^(2/3)(λ_edge−2) ⇒ c_d·TW₁",
+        "reason": "極限形狀與d相關尺度常數需依原文定義；剛性只控制位置，普適性才控制波動分布。雙側極值與Ramanujan事件不能用單側直方圖代替。",
+        "assumptions": [
+          "固定d、N趨無窮且Nd為偶數；公式省略的c_d必須從原文校準後才能做數值擬合。"
+        ],
+        "sourceIds": [
+          "M02-P"
+        ]
+      },
+      {
+        "title": "校準｜平凡方向",
+        "equation": "A1=d1 ⇒ λ₁(H)=d/√(d−1)",
+        "reason": "正則性直接給出一個特徵向量，必須從統計邊緣剔除。",
+        "assumptions": [
+          "連通時最高值單重；程式不以此假定全部譜簡單。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "M02-P"
+        ]
+      },
+      {
+        "title": "校準｜二階譜矩",
+        "equation": "Tr H=0, Tr H²=Nd/(d−1)",
+        "reason": "無自環給零跡，長度二閉合路徑計數給二階矩。",
+        "assumptions": [
+          "簡單無向d正則圖。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "M02-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "論文對固定 d≥3 的隨機正則圖建立譜剛性，內部與邊緣的典型誤差尺度分別為 N⁻¹⁺ᵒ⁽¹⁾ 與 N⁻²ᐟ³⁺ᵒ⁽¹⁾。",
+        "sourceIds": [
+          "M02-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "屬於隨機圖集合的大 N 機率結論；單個 24 頂點圖不能驗證剛性定理。"
+      },
+      {
+        "claim": "作者建立 GOE 型邊緣普適性，並由極值譜的極限律推導漸近約 69% 的圖具有 Ramanujan 性質。",
+        "sourceIds": [
+          "M02-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "69% 不是任意圖、任意有限尺寸或任意邊交換抽樣器的成功率。"
+      }
+    ],
+    "methods": [
+      "用雙邊交換保持度數，記錄拒絕與接受次數。",
+      "以Jacobi旋轉求小型對稱矩陣譜，核對跡矩。",
+      "閱讀switching展開與局部律，區分平均譜律、剛性及分布收斂。"
+    ],
+    "openQuestions": [
+      {
+        "question": "固定N與d時，邊緣統計接近極限分布的可用誤差界有多大？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "M02-P"
+        ]
+      },
+      {
+        "question": "有限度數擾動或社群訊號加入後，局部樹近似在哪些尺度失效？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "M02-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "隨機正則圖的譜邊緣：剛性、普適性與有限樣本：縮小模型基準",
+      "inputs": "主論文v2及正文v1；N=24,d=3的圖與交換規則。",
+      "steps": [
+        "建立24頂點3正則種子圖並固定種子。",
+        "進行500次候選雙邊交換，拒絕自環與重邊。",
+        "逐頂點檢查度數，確保抽樣過程未改變模型。",
+        "求正規化鄰接譜並核對最高值、零跡與二階矩。",
+        "分開標示有限圖Ramanujan判定與原文極限機率。",
+        "後續增加獨立鏈、混合診斷與尺寸，未通過前不擬合Tracy–Widom。"
+      ],
+      "baseline": "確定性的度數、平凡特徵值與譜矩恆等式。",
+      "diagnostics": [
+        "度數保持",
+        "交換混合限制",
+        "Jacobi容差",
+        "平凡方向排除"
+      ],
+      "deliverables": [
+        "圖生成紀錄",
+        "全譜與矩檢查",
+        "有限樣本限制說明"
+      ],
+      "compute": "Python 3 標準庫；一般筆電即可執行。預設 seed=20261122；報告數值而非只回傳通過旗標。",
+      "scope": "完成小圖確定性稽核，沒有重證局部律或普適性。",
+      "expectedOutcome": "2026-11-22 已實際執行附屬縮小模型，預設種子的檢查均通過；這只驗證所列數學或離散模型，原論文完整重現尚未完成。",
+      "artifact": "practices/modules/M02.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "M02-P",
+        "purpose": "研讀主張、假設及證據範圍。"
+      },
+      {
+        "sourceId": "M02-I",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      },
+      {
+        "sourceId": "M02-S",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "M02-P",
+        "title": "Ramanujan Property and Edge Universality of Random Regular Graphs (v2)",
+        "url": "https://arxiv.org/abs/2412.20263v2",
+        "authors": [
+          "Jiaoyang Huang",
+          "Theo McKenzie",
+          "Horng-Tzer Yau"
+        ],
+        "year": 2025,
+        "date": "2025-02-02",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2412.20263",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對版本史、摘要及v1正文模型與作者單位；未逐行重證153頁局部律。"
+      },
+      {
+        "id": "M02-I",
+        "title": "Horng-Tzer Yau — Harvard Mathematics",
+        "url": "https://www.math.harvard.edu/people/yau-horng-tzer/",
+        "authors": [
+          "Harvard Department of Mathematics"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對官方教員身分。"
+      },
+      {
+        "id": "M02-S",
+        "title": "Ramanujan Property and Edge Universality — YMSC seminar",
+        "url": "https://ymsc.tsinghua.edu.cn/info/1056/4514.htm",
+        "authors": [
+          "Jiaoyang Huang"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對講者、合作者與研究摘要；研討會主辦機構不列為論文作者機構。"
+      }
+    ],
+    "tags": [
+      "隨機矩陣",
+      "譜圖論",
+      "Tracy–Widom"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-M03",
+    "title": "幾何 Langlands：從 Hecke 作用到範疇等價與重數一",
+    "titleEn": "Geometric Langlands: Hecke Actions, Categorical Equivalence and Multiplicity One",
+    "group": "數學",
+    "disciplineIds": [
+      "M03"
+    ],
+    "institutionKey": "ni2026-051",
+    "institutionName": "Yale University",
+    "institutionRelation": "2024 Yale官方報導及Sam Raskin教員頁確認作者的Yale關係。IAS只作2024研究講座的補充，不作此篇主要作者機構。",
+    "level": "博士／研究",
+    "summary": "把群上的對稱轉成曲線上主叢的層，能否與對偶群局部系統上的譜資料完全對應？難點不只是配對特徵值，而是構造保留導出結構的函子並證明等價。本題由特徵零、全域無分歧版本進入，追蹤奇異支撐、Whittaker 正規化與重數一如何共同完成證明。",
+    "researchQuestion": "為何從 D-mod_{1/2}(Bun_G) 到 QCoh(LocSys_G∨) 的粗略函子還不夠？加入 nilpotent 奇異支撐後，如何把不可約譜參數上的 Hecke 本徵層唯一性，轉成範疇等價的最後一步？",
+    "whyFrontier": "2024 年的五篇系列把長期猜想推進為完整證明計畫；本導讀使用第一篇 2025 修訂版與第五篇 2026 修訂版。研究焦點轉向證明的幾何機制與適用邊界：低虧格必須另外處理，無分歧結論不能直接套用到帶分歧或量子變形。",
+    "prerequisites": [
+      "研究所代數幾何：代數疊、主 G-叢與平坦聯絡",
+      "D-modules、六函子形式與導出範疇",
+      "導出代數幾何及 quasi-coherent／ind-coherent 層",
+      "幾何表示論：仿射 Grassmannian、Hecke 函子與幾何 Satake",
+      "曲線的 Picard 疊、Fourier–Mukai 變換與對偶群"
+    ],
+    "formalism": {
+      "equation": "L_G : D-mod_{1/2}(Bun_G(X)) ≃ IndCoh_Nilp(LocSys_{G∨}(X));   O_{LocSys_{G∨}} → A_G",
+      "notation": [
+        "X：特徵零域上的光滑完備曲線；G：連通約化群；G∨：Langlands 對偶群。",
+        "D-mod_{1/2}：採用半扭曲的 D-module 正規化，不能任意省去扭曲。",
+        "LocSys：de Rham 局部系統的導出模疊；Nilp：奇異支撐允許的冪零錐。",
+        "A_G：證明中出現的譜側代數物件；證明單位映射為同構，是判定等價的關鍵。"
+      ],
+      "assumptions": [
+        "本式指特徵零、全域、無分歧的 de Rham 設定；不涵蓋數域上的算術 Langlands。",
+        "使用完備曲線與導出模疊；只保留局部系統的閉點集合會丟失自同構及變形資訊。",
+        "第一篇構造函子與比較版本；整個等價依賴五篇系列，不能由單篇摘要代替全證明。"
+      ],
+      "interpretation": "對應的單位不是一個數值特徵向量，而是帶有態射與高階延伸資料的層範疇。Hecke 作用提供譜分解；奇異支撐決定譜側應容納哪些物件，Whittaker 係數則固定函子的正規化。"
+    },
+    "results": [
+      {
+        "claim": "第一篇建造自守側到譜側的函子，並比較 de Rham／Betti、restricted／full 等版本；在 torus 情形，Nilp 是零截面，譜側可識別為 QCoh。",
+        "sourceIds": [
+          "IAS-GL-1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "核對導論與 §1.5，並非逐行驗證整篇證明；非交換群不能照搬 torus 簡化。"
+      },
+      {
+        "claim": "第五篇把剩餘任務表達為不可約局部系統所對應的 Hecke 本徵層重數一：允許與向量空間張量的意義下唯一。",
+        "sourceIds": [
+          "IAS-GL-2"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "主論證對群與虧格有分支處理；「唯一」不是忽略範疇結構後的單一普通層。"
+      },
+      {
+        "claim": "IAS 的 2024 研討會摘要明列討論全域無分歧猜想及其主要證明思想，並標明講者的 Yale affiliation。",
+        "sourceIds": [
+          "IAS-GL-3"
+        ],
+        "evidenceLevel": "institution-summary",
+        "limits": "研討會提供研究脈絡與交流證據，不是 IAS 對整套證明的獨立審查。"
+      }
+    ],
+    "methods": [
+      "建立證明依賴圖：把函子構造、可約譜參數處理、不可約譜參數處理分開，每個箭頭附定理編號與使用假設。",
+      "以 T=G_m 重建第一篇 §1.5：Poincaré 核、增強 Fourier–Mukai 變換、Cartan 反演及零奇異支撐逐項對照。",
+      "對第五篇 §0.2 的一般虧格論證做假設稽核：分別追蹤單連通性、餘維條件與真空 Poincaré 物件的純量自同態，辨認低虧格例外。"
+    ],
+    "openQuestions": [
+      {
+        "question": "第五篇 §0.4 將 Iwahori／wild ramification 與 quantum geometric Langlands 列為該論文未處理的方向；本專題下一輪應逐題檢查後續文獻，不把這份清單當作截至今日皆未解的總表。",
+        "kind": "author-stated",
+        "sourceIds": [
+          "IAS-GL-2"
+        ]
+      },
+      {
+        "question": "能否在選定低秩例子中寫出 Whittaker 係數重建的可檢查圖表，並指出哪些步驟真的需要導出或奇異支撐資訊？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "IAS-GL-1",
+          "IAS-GL-2"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "有限循環群的Hecke–Fourier交織基準",
+      "inputs": "n=11的複數函數、平移a=3及固定隨機種子；幾何系列原稿作範疇閱讀。",
+      "steps": [
+        "固定Fourier正負號與1/√n規範。",
+        "直接計算變換與反變換，不呼叫FFT套件。",
+        "逐角色比對平移前後的相位因子。",
+        "檢查Parseval與最大反演誤差。",
+        "另畫出幾何版的Bun、LocSys、Hecke與奇異支撐對照。",
+        "把有限實作未涵蓋的導出結構、扭曲與重數一證明列成待研清單。"
+      ],
+      "baseline": "直接角色正交與有限求和。",
+      "diagnostics": [
+        "反演誤差",
+        "平移交織誤差",
+        "Parseval誤差",
+        "有限類比與範疇證明的區分"
+      ],
+      "deliverables": [
+        "三個數值殘差",
+        "作用相容性推導",
+        "範疇閱讀依賴圖"
+      ],
+      "compute": "Python標準庫cmath，11×11直接求和。",
+      "scope": "有限阿貝爾模型已執行；原定理及高階範疇尚未完整重現。",
+      "expectedOutcome": "預設種子三項殘差均通過容差；不稱為幾何Langlands的數值證明。",
+      "artifact": "practices/modules/M03.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "IAS-GL-3",
+        "purpose": "確認問題範圍與 IAS 研討會的實際角色。"
+      },
+      {
+        "sourceId": "IAS-GL-1",
+        "purpose": "先讀 §0.1、§1.5，再讀函子構造的精確定義。"
+      },
+      {
+        "sourceId": "IAS-GL-2",
+        "purpose": "讀 §0.1–0.4，理解重數一、例外與作者列出的未處理問題。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IAS-GL-1",
+        "title": "Proof of the geometric Langlands conjecture I: construction of the functor (v3)",
+        "authors": [
+          "Dennis Gaitsgory",
+          "Sam Raskin"
+        ],
+        "year": 2025,
+        "date": "2025-09-30",
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2405.03599v3",
+        "doi": "10.48550/arXiv.2405.03599",
+        "status": "preprint; v1 2024-05-06, v3 2025-09-30",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對 arXiv 版本史；閱讀 v3 HTML §0.1、§1.4–1.6，未逐行審查全篇證明。"
+      },
+      {
+        "id": "IAS-GL-2",
+        "title": "Proof of the geometric Langlands conjecture V: the multiplicity one theorem (v3)",
+        "authors": [
+          "Dennis Gaitsgory",
+          "Sam Raskin"
+        ],
+        "year": 2026,
+        "date": "2026-01-16",
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2409.09856v3",
+        "doi": "10.48550/arXiv.2409.09856",
+        "status": "preprint; v1 2024-09-15, v3 2026-01-16",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對 arXiv 版本史；閱讀 v3 HTML §0.1–0.4，特別核對重數一、低虧格限制與未處理方向。"
+      },
+      {
+        "id": "IAS-GL-3",
+        "title": "The Geometric Langlands Conjecture — Joint IAS/Princeton Arithmetic Geometry Seminar",
+        "authors": [
+          "Sam Raskin"
+        ],
+        "year": 2024,
+        "date": "2024-05-06",
+        "type": "institution",
+        "url": "https://www.ias.edu/video/geometric-langlands-conjecture",
+        "doi": null,
+        "status": "official seminar record",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀 IAS 摘要、日期、講者與 Yale affiliation；未觀看完整錄影。"
+      },
+      {
+        "id": "M03-Y",
+        "title": "A geometry masterpiece: Yale prof solves part of math’s Rosetta Stone",
+        "url": "https://news.yale.edu/2024/11/01/geometry-masterpiece-yale-prof-solves-part-maths-rosetta-stone",
+        "authors": [
+          "Yale News"
+        ],
+        "year": 2024,
+        "date": "2024-11-01",
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方報導確認2024作者任職與研究範圍。"
+      },
+      {
+        "id": "M03-I",
+        "title": "Sam Raskin — Yale Mathematics",
+        "url": "https://math.yale.edu/profile/sam-raskin",
+        "authors": [
+          "Yale Department of Mathematics"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方教員頁核對身分與幾何表示論研究。"
+      }
+    ],
+    "tags": [
+      "幾何Langlands",
+      "導出代數幾何",
+      "D-modules",
+      "Hecke eigensheaves",
+      "奇異支撐",
+      "證明重建"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "primaryDisciplineId": "M03",
+    "institutionIds": [
+      "ni2026-051"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-051",
+        "relation": "Sam Raskin為幾何Langlands系列作者；2024 Yale成果報導與官方教員頁確認其任職。",
+        "sourceIds": [
+          "M03-Y",
+          "M03-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "譜側必須限制奇異支撐",
+        "equation": "C_spec=IndCoh_Nilp(LS_Ĝ)；C_aut=D-mod₁/₂(Bun_G)",
+        "reason": "導出局部系統堆疊帶有奇異方向；Nilp限制可允許的支撐，而非刪掉某些普通點。只寫QCoh會遺漏非交換群所需的自守資訊。",
+        "assumptions": [
+          "光滑完整曲線、約化群與原文de Rham設定；torus零截面是特殊簡化。"
+        ],
+        "sourceIds": [
+          "IAS-GL-1"
+        ]
+      },
+      {
+        "title": "由Whittaker建構並保持譜作用",
+        "equation": "L_G:C_aut→C_spec；L_G(Q·F)≃Q⊗L_G(F)",
+        "reason": "函子對QCoh(LS_Ĝ)的譜作用線性，將Hecke資料送到譜參數；要同時核對Whittaker及Eisenstein相容性，不能只匹配個別本徵物件。",
+        "assumptions": [
+          "Q為譜側QCoh物件；這是範疇作用的相容式，非有限矩陣的對角化。"
+        ],
+        "sourceIds": [
+          "IAS-GL-1",
+          "IAS-GL-2"
+        ]
+      },
+      {
+        "title": "伴隨把等價問題化為monad",
+        "equation": "L_Gᴸ ⊣ L_G；L_G L_Gᴸ≃A_G⊗(−)",
+        "reason": "前篇建立L_G保守且有左伴隨；Barr–Beck把自守範疇辨識為譜側的A_G模範疇。因而須證明單位O→A_G為同構，而不是直接宣稱函子全忠實。",
+        "assumptions": [
+          "需原文的monadicity條件；A_G是QCoh中的結合代數物件。"
+        ],
+        "sourceIds": [
+          "IAS-GL-2"
+        ]
+      },
+      {
+        "title": "重數一補上不可約譜的缺口",
+        "equation": "A_G|_(reducible)≃O；A_G,σ-mod≃Hecke_σ(C_aut)",
+        "reason": "可約區域已由前篇處理；不可約參數σ的纖維須是單位代數，對應本徵層存在與Whittaker係數的重數一重建。這是證明剩餘等價的邏輯關鍵。",
+        "assumptions": [
+          "允許與向量空間張量；不能把重數一誤解成僅有一個普通層。"
+        ],
+        "sourceIds": [
+          "IAS-GL-2"
+        ]
+      },
+      {
+        "title": "全忠實與本質滿射從單位推出",
+        "equation": "O≃A_G ⇒ L_G L_Gᴸ≃Id；L_G保守 ⇒ L_GᴸL_G≃Id",
+        "reason": "伴隨單位是同構給出左伴隨全忠實；三角恆等式與保守性使餘單位也同構，於是雙方互逆。原文以不可約區域拓樸、延拓與真空Poincaré物件的純量自同態完成所需單位辨識。",
+        "assumptions": [
+          "最後一段是伴隨的一般推論；群及低虧格例外須按原文章節分支處理。"
+        ],
+        "sourceIds": [
+          "IAS-GL-2"
+        ]
+      },
+      {
+        "title": "校準｜有限阿貝爾校準",
+        "equation": "F̂(k)=n^(−1/2)Σ_x f(x)e^(−2πikx/n)",
+        "reason": "編輯基準把函數移到角色標籤，正負號與正規化可以完全窮舉。",
+        "assumptions": [
+          "僅有限循環群；不是幾何Langlands函子的實作。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "IAS-GL-1"
+        ]
+      },
+      {
+        "title": "校準｜作用的交織",
+        "equation": "F(T_a f)(k)=e^(−2πika/n)F̂(k)",
+        "reason": "代換y=x−a把平移變成譜側乘法，檢查對應必須保留作用。",
+        "assumptions": [
+          "T_a f(x)=f(x−a)，固定此慣例。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "IAS-GL-1"
+        ]
+      },
+      {
+        "title": "校準｜反演與限制",
+        "equation": "F⁻¹F=I；Σ|f|²=Σ|F̂|²",
+        "reason": "正交角色提供有限線性代數等價；它只校準交織概念，不能取代導出範疇充分忠實性及本質滿射。",
+        "assumptions": [
+          "複數內積、有限n。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "IAS-GL-1",
+          "IAS-GL-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D-M04",
+    "title": "Wrapped Fukaya 範疇的局部拼接與鏈層級核對",
+    "titleEn": "Sectorial descent and chain-level verification",
+    "primaryDisciplineId": "M04",
+    "group": "數學",
+    "disciplineIds": [
+      "M04"
+    ],
+    "institutionIds": [
+      "ni2026-143"
+    ],
+    "institutionKey": "ni2026-143",
+    "institutionName": "University of Southern California (USC)",
+    "institutionRelation": "Ganatra在2016起任職USC，涵蓋此文2018初稿、2023修稿與2024出版期間；原稿有Pardon及Shende合作，僅把已核對的USC列為本篇主要映射。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-143",
+        "relation": "共同作者Ganatra履歷列2016–2022助理教授、2022–2024副教授及2024起教授均在USC；涵蓋本作研究與出版時間。",
+        "sourceIds": [
+          "M04-CV",
+          "M04-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "summary": "辛幾何的局部切割若只保留Betti數，會丟失態射乘法與高階同倫。Sectorial descent提供在特定Weinstein覆蓋下拼接wrapped Fukaya範疇的工具。本題把鏈微分、高階乘法與範疇homotopy colimit分層閱讀；程式只以環面胞腔複形稽核最底層的邊界平方為零與同調維度。",
+    "researchQuestion": "哪些幾何覆蓋條件使局部Fukaya資料能拼回全域，而只驗證同調群為何不足以證明同調鏡像對稱？",
+    "whyFrontier": "2024出版結果給出計算範疇的結構工具，而非宣告所有辛流形的鏡像已確定。真正待研工作是指定幾何的生成元、停止條件、局部化與鏡像函子的相容性。",
+    "prerequisites": [
+      "微分幾何與辛流形",
+      "代數拓樸",
+      "同調代數"
+    ],
+    "formalism": {
+      "equation": "μ₁²=0；Σ(±) μ_(r+1+t)(1^r⊗μ_s⊗1^t)=0；hocolim W(X_I) → W(X)",
+      "notation": [
+        "μ_k為A∞高階乘法，次數與符號依固定慣例。",
+        "X_I表示sectorial覆蓋交集。",
+        "W為wrapped或partially wrapped範疇，停止集合是資料的一部分。"
+      ],
+      "assumptions": [
+        "下降定理需要原文Weinstein sectorial條件。",
+        "F₂鏈複形可消去方向符號，但原文一般係數不能因此省略符號。",
+        "胞腔同調程式不計算Floer曲線或A∞乘法。"
+      ],
+      "interpretation": "局部拼接要在適當範疇與同倫層級完成，不能把普通矩陣拼接當成範疇等價。"
+    },
+    "derivation": [
+      {
+        "title": "以幾何生成元縮減物件",
+        "equation": "W(X,f)=⟨critical cocores, linking disks⟩_Tw",
+        "reason": "Weinstein手柄的cocore與stop附近linking disks提供生成集合；先確定生成範圍，才可用局部幾何檢查函子是否覆蓋整個範疇。",
+        "assumptions": [
+          "遵守原文mostly Legendrian及Weinstein假設；Tw表示取twisted complexes的生成。"
+        ],
+        "sourceIds": [
+          "M04-P"
+        ]
+      },
+      {
+        "title": "wrapping正合三角與stop removal",
+        "equation": "f⊂g：W(X,g)/⟨D_(g∖f)⟩ ≃ W(X,f)",
+        "reason": "把物件繞過被移除stop時，前後差由linking disk的錐描述；將這些disk商掉，才能讓額外wrapping成為可逆。商範疇保留態射與高階乘積資訊。",
+        "assumptions": [
+          "此處≃依原文pre-triangulated意義；不能在一般開集覆蓋中任意刪除邊界。"
+        ],
+        "sourceIds": [
+          "M04-P"
+        ]
+      },
+      {
+        "title": "交集範疇必須帶入相容函子",
+        "equation": "X_I=⋂_(i∈I)X_i；W(X_I)→W(X_J), J⊂I",
+        "reason": "sectorial交集給出推進函子；需控制Hamiltonian wrapping與交界，才能把局部態射比較到全局。只知道每塊的同調群，無法恢復這張A∞範疇圖。",
+        "assumptions": [
+          "包含關係及可用推進函子取自原文sectorial cover設定。"
+        ],
+        "sourceIds": [
+          "M04-P"
+        ]
+      },
+      {
+        "title": "同倫餘極限保留高階相容",
+        "equation": "hocolim C_σ=Groth(C_σ)[A_Σ⁻¹]",
+        "reason": "先以Grothendieck construction記錄圖上物件與轉接態射，再反轉結構態射。三重交集的同倫及更高相容資料不可省略為普通集合黏合。",
+        "assumptions": [
+          "沿用原文附錄A的模型；A_Σ是指定結構態射集合，不是全部態射。"
+        ],
+        "sourceIds": [
+          "M04-P"
+        ]
+      },
+      {
+        "title": "下降結論的精確強度",
+        "equation": "Tw(hocolim_I W(X_I)) ≃ Tw(W(X))",
+        "reason": "生成結果與局部化相容性共同導出sectorial下降。全局拉格朗日物件未必來自單一覆蓋片，因此要明寫pre-triangulated equivalence，不能自動升成未取Tw前的逐物件準等價。",
+        "assumptions": [
+          "依原文Theorem 1.35的幾何條件；本模組僅檢查普通鏈邊界，不計算這些A∞範疇。"
+        ],
+        "sourceIds": [
+          "M04-P"
+        ]
+      },
+      {
+        "title": "校準｜鏈複形條件",
+        "equation": "C₂ —∂₂→ C₁ —∂₁→ C₀, ∂₁∂₂=0",
+        "reason": "邊界相消才使im∂₂包含於ker∂₁，可定義H₁。",
+        "assumptions": [
+          "附屬基準採F₂係數。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "M04-P"
+        ]
+      },
+      {
+        "title": "校準｜同調維度",
+        "equation": "b_k=dim C_k−rank∂_k−rank∂_(k+1)",
+        "reason": "秩零度定理提供可獨立核對的第一層不變量。",
+        "assumptions": [
+          "有限維鏈群。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "M04-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "原文以 Weinstein cocores 與 stop 附近 linking disks 建立 wrapped Fukaya 範疇的生成結果。",
+        "sourceIds": [
+          "M04-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "需要原文 mostly Legendrian stop 等條件；不是所有拉格朗日子流形的無條件生成敘述。"
+      },
+      {
+        "claim": "stop removal 將移除的 stop 所對應 linking disks 商掉；sectorial cover 的同倫餘極限則給出全局範疇的 pre-triangulated equivalence。",
+        "sourceIds": [
+          "M04-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "核對定理與附錄的同倫餘極限定義；pre-triangulated equivalence 不應偷換成未取 twisted complexes 前的逐物件準等價。"
+      }
+    ],
+    "methods": [
+      "沿cocore與linking disk生成定理追蹤局部物件。",
+      "以wrapping正合三角核對stop removal的商及其適用條件。",
+      "建立交集函子與Grothendieck construction的下降圖；F₂環面只校準邊界平方為零。"
+    ],
+    "openQuestions": [
+      {
+        "question": "指定鏡像對中，哪一組生成元能使局部下降和鏡像函子同時可計算？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "M04-P"
+        ]
+      },
+      {
+        "question": "改變stop時，局部化造成哪些態射消失，又如何在鏡像層範疇辨認？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "M04-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "Wrapped Fukaya 範疇的局部拼接與鏈層級核對：縮小模型基準",
+      "inputs": "作者稿及USC作者履歷；小型環面胞腔資料。",
+      "steps": [
+        "把3×3週期方格編成9頂點、18邊與9面。",
+        "構造每條邊和每個面的F₂邊界位元向量。",
+        "逐面計算∂₁∂₂並要求精確為零。",
+        "做GF(2)高斯消去，得到Betti數1、2、1。",
+        "更改一個面邊界作故障注入，確認鏈條件可發現編碼錯誤。",
+        "另選原文可適用的sector，逐項補上程式未含的Floer與高階資料。"
+      ],
+      "baseline": "已知環面同調與Euler特徵0。",
+      "diagnostics": [
+        "邊界平方零",
+        "GF(2)秩",
+        "Betti數",
+        "範疇與同調層級差別"
+      ],
+      "deliverables": [
+        "鏈矩陣",
+        "精確秩與Betti數",
+        "下降假設清單"
+      ],
+      "compute": "Python 3 標準庫；一般筆電即可執行。預設 seed=20261122；報告數值而非只回傳通過旗標。",
+      "scope": "僅完成胞腔鏈層級基準；未求wrapped Fukaya範疇。",
+      "expectedOutcome": "2026-11-22 已實際執行附屬縮小模型，預設種子的檢查均通過；這只驗證所列數學或離散模型，原論文完整重現尚未完成。",
+      "artifact": "practices/modules/M04.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "M04-P",
+        "purpose": "研讀主張、假設及證據範圍。"
+      },
+      {
+        "sourceId": "M04-I",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      },
+      {
+        "sourceId": "M04-CV",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "M04-P",
+        "title": "Sectorial descent for wrapped Fukaya categories",
+        "url": "https://web.math.princeton.edu/~jpardon/manuscripts/14_descent.pdf",
+        "authors": [
+          "Sheel Ganatra",
+          "John Pardon",
+          "Vivek Shende"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1090/jams/1035",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀作者PDF的生成、stop removal、sectorial descent定理及附錄A；核對pre-triangulated equivalence強度，未形式化驗證所有A∞證明。"
+      },
+      {
+        "id": "M04-I",
+        "title": "USC Mathematics Faculty",
+        "url": "https://dornsife.usc.edu/mathematics/faculty-list/",
+        "authors": [
+          "USC Department of Mathematics"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方教員名單核對Sheel Ganatra。"
+      },
+      {
+        "id": "M04-CV",
+        "title": "Sheel Ganatra Curriculum Vitae",
+        "url": "https://sheelganatra.com/cv.pdf",
+        "authors": [
+          "Sheel Ganatra"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "author CV",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "作者履歷列2016起USC任職，以及2024 JAMS卷頁與DOI；不是單由現職回推歷史。"
+      }
+    ],
+    "tags": [
+      "辛幾何",
+      "Fukaya",
+      "A∞"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-M05",
+    "title": "Prismatic F-crystals：局部系統與Frobenius不變量",
+    "titleEn": "Prismatic F-crystals and Frobenius invariants",
+    "primaryDisciplineId": "M05",
+    "group": "數學",
+    "disciplineIds": [
+      "M05"
+    ],
+    "institutionIds": [
+      "ni2026-008",
+      "ni2026-124"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionName": "Tsinghua University",
+    "institutionRelation": "2024 Compositio作者單位：Heng Du與Koji Shimizu列Tsinghua YMSC，Tong Liu列Purdue；另有BIMSA作者。本篇只將已核對的清華與Purdue映射到前500名冊。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "2024 Compositio期刊頁列共同作者Heng Du及Koji Shimizu隸屬Tsinghua University的Yau Mathematical Sciences Center。",
+        "sourceIds": [
+          "M05-P"
+        ]
+      },
+      {
+        "id": "ni2026-124",
+        "relation": "2024 Compositio期刊頁列共同作者Tong Liu隸屬Purdue University。",
+        "sourceIds": [
+          "M05-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "summary": "棱柱上同調的重點是整數層級比較，不能只把不同上同調的向量空間維度配對。本題從橢圓曲線好素數處的點數、Frobenius跡與局部Euler因子進入，再讀completed F-crystal和晶體étale Zp局部系統的等價。程式精確計數有限域點，校準可見的不變量；抽象範疇與格子的構造仍需研究閱讀。",
+    "researchQuestion": "在p-adic形式概形上，Frobenius可逆化與完備性條件如何保存整數格子，而不只得到有理表示？",
+    "whyFrontier": "2024工作把離散賦值環情形推向相對形式幾何。應追蹤比較函子的適用對象與完備條件；有限域跡相同並不保證原本的整數局部系統同構。",
+    "prerequisites": [
+      "代數數論",
+      "橢圓曲線",
+      "Galois上同調"
+    ],
+    "formalism": {
+      "equation": "M=M[1/p]∩M[1/E]̂_p；Eʳ·coker(φ*M→M)=0；T:CR̂,φᵒᵖ≃Loc_cris,Zp,≥0",
+      "notation": [
+        "M為Breuil–Kisin prism上completed crystal的值，不必是原環上的向量束。",
+        "E為Eisenstein多項式；φ為Frobenius提升；T採作者的反變對偶慣例。",
+        "校準曲線C:y²=x³−x的a_p=p+1−#C(F_p)，與格子M為不同層級資料。"
+      ],
+      "assumptions": [
+        "只對好約化素數使用二次Euler因子。",
+        "晶體表示比較需混合特徵、光滑形式概形及原文完備條件。",
+        "程式不處理壞素數2的導子或局部因子。"
+      ],
+      "interpretation": "跡與行列式是易檢查的投影，不能替代含Frobenius、格子與下降資料的完整物件。"
+    },
+    "derivation": [
+      {
+        "title": "完備crystal不是任意向量束",
+        "equation": "B ⊗̂_A F_A≃F_B；F_A為有限生成、(p,I)-完備",
+        "reason": "由有界prism間的完備基底變換指定crystal相容性。2024範疇刻意容許超出向量束的物件，否則相對情形中的晶體局部系統無法全部涵蓋。",
+        "assumptions": [
+          "R為原文small affine基底；一般形式概形需以這些局部資料下降。"
+        ],
+        "sourceIds": [
+          "M05-V"
+        ]
+      },
+      {
+        "title": "整數格子靠交集恢復",
+        "equation": "M=M[1/p] ∩ M[1/E]̂_p；M=F_(R₀[[u]],(E))",
+        "reason": "有理部分與étale方向的完備部分共同限定原整數模；M另須無扭結且M[1/E]̂_p有限投射。只記錄Frobenius跡無法辨識這個交集。",
+        "assumptions": [
+          "交集在原文共同局部化環境中取；E是uniformizer的Eisenstein多項式。"
+        ],
+        "sourceIds": [
+          "M05-V"
+        ]
+      },
+      {
+        "title": "有限高度控制Frobenius",
+        "equation": "coker(φ* M→M) 被 Eʳ 消去，r≥0",
+        "reason": "反轉E後Frobenius成為同構，但反轉前的高度保留Hodge–Tate權重範圍。換基時A_φ變成B⁻¹A_φφ(B)，因此須追蹤半線性而非普通相似變換。",
+        "assumptions": [
+          "本篇權重慣例Zp(1)為+1；不能與另一篇採負號的慣例直接混用。"
+        ],
+        "sourceIds": [
+          "M05-V"
+        ]
+      },
+      {
+        "title": "étale實現的反變方向",
+        "equation": "F→F_et；T(F)=(F_et所對應Zp局部系統)∨",
+        "reason": "先反轉prismatic理想並p完備得到Laurent F-crystal，再取所對應局部系統的對偶。作者的T採反變慣例，Hodge–Tate權重非負的限制要與此一起讀。",
+        "assumptions": [
+          "局部系統等價所需site及比較定理依原文；不是逐點取一個矩陣的1-特徵空間。"
+        ],
+        "sourceIds": [
+          "M05-V",
+          "M05-B"
+        ]
+      },
+      {
+        "title": "全忠實、構造逆像與全局下降",
+        "equation": "CR̂,φ_[0,r](R_Δ)ᵒᵖ ≃ Rep_cris,Zp,[0,r](G_R)",
+        "reason": "態射先在兩個局部化方向比較再由交集恢復；本質滿射以quasi-Kisin資料構造逆像。雙重交集上的同構需滿足三重交集cocycle，才能拼到光滑形式概形；加入twists後才涵蓋任意晶體權重。",
+        "assumptions": [
+          "對應Theorem 3.29與3.46；未以點數測試證明範疇等價。"
+        ],
+        "sourceIds": [
+          "M05-V"
+        ]
+      },
+      {
+        "title": "校準｜精確點數",
+        "equation": "N_p=1+Σ_(x,y∈F_p)1[y²=x³−x]",
+        "reason": "加上的1是無窮遠點；漏掉會使所有跡偏一。",
+        "assumptions": [
+          "p為奇素數且判別式64不為零。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "M05-B"
+        ]
+      },
+      {
+        "title": "校準｜Frobenius跡",
+        "equation": "a_p=p+1−N_p, |a_p|≤2√p",
+        "reason": "由好約化橢圓曲線的Frobenius特徵多項式校準計數。",
+        "assumptions": [
+          "此為背景數論基準，非2024新定理。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "M05-B"
+        ]
+      },
+      {
+        "title": "校準｜延伸域遞迴",
+        "equation": "α+β=a_p, αβ=p ⇒ α²+β²=a_p²−2p",
+        "reason": "可從一次點數預測二次延伸域的跡，顯示局部因子如何編碼資訊。",
+        "assumptions": [
+          "特徵根按同一幾何慣例。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "M05-B"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "2024論文先對非負Hodge–Tate權重建立completed prismatic F-crystals與晶體étale Zp局部系統的反變等價；加入適當twists可擴至所有權重。",
+        "sourceIds": [
+          "M05-P",
+          "M05-V"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "形式概形、有限高度與完備性條件不可略去；不涵蓋任意 Galois 表示。"
+      },
+      {
+        "claim": "Bhatt–Scholze 的局部定理把離散賦值環整數環上的 prismatic F-crystals，與 crystalline Galois 表示中的 Galois 穩定 Zp 格子相連結。",
+        "sourceIds": [
+          "M05-B"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這是局部基礎定理；只保留有理表示或 Frobenius 特徵多項式會遺失整數格子的資訊。"
+      }
+    ],
+    "methods": [
+      "追蹤完備基底變換、整數交集與有限E-height的相容。",
+      "沿étale實現、態射恢復與quasi-Kisin構造分別審查全忠實和本質滿射。",
+      "以有限域點數校準Frobenius跡與二次Euler因子，明確排除其替代整數比較定理。"
+    ],
+    "openQuestions": [
+      {
+        "question": "有扭結或壞約化時，哪些整數資訊無法由好素數Euler因子辨識？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "M05-P",
+          "M05-B"
+        ]
+      },
+      {
+        "question": "completed F-crystal能否在適當admissible blow-up後成為向量束型prismatic F-crystal？原文指出blow-up常破壞光滑性，超出該文範圍。",
+        "kind": "author-stated",
+        "sourceIds": [
+          "M05-V"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "Prismatic F-crystals：局部系統與Frobenius不變量：縮小模型基準",
+      "inputs": "2024原文與Bhatt–Scholze定義；曲線整數係數及好素數清單。",
+      "steps": [
+        "固定曲線y²=x³−x與p=5至31的九個好素數。",
+        "窮舉x、y並加無窮遠點，不使用浮點取根。",
+        "輸出a_p與1−a_pT+pT²，檢查Hasse界。",
+        "對p≡3 mod4檢查此CM曲線的a_p=0特例。",
+        "由α²+β²遞迴產生F_(p²)點數預測，後續可用獨立有限域實作驗證。",
+        "回讀2024定義，標明程式沒有構造site或crystalline格子。"
+      ],
+      "baseline": "p=5時點數8與CM惰性素數跡0。",
+      "diagnostics": [
+        "無窮遠點",
+        "判別式好約化",
+        "Hasse界",
+        "整數與有理比較區分"
+      ],
+      "deliverables": [
+        "局部Euler因子表",
+        "二次跡預測",
+        "範疇定義對照"
+      ],
+      "compute": "Python 3 標準庫；一般筆電即可執行。預設 seed=20261122；報告數值而非只回傳通過旗標。",
+      "scope": "完成有限域點數，不完成prismatic等價、導子或BSD特殊值。",
+      "expectedOutcome": "2026-11-22 已實際執行附屬縮小模型，預設種子的檢查均通過；這只驗證所列數學或離散模型，原論文完整重現尚未完成。",
+      "artifact": "practices/modules/M05.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "M05-V",
+        "purpose": "先讀定義1.1與定理1.2–1.3，再核對反變方向、非負權重及completed條件。"
+      },
+      {
+        "sourceId": "M05-P",
+        "purpose": "研讀主張、假設及證據範圍。"
+      },
+      {
+        "sourceId": "M05-B",
+        "purpose": "研讀主張、假設及證據範圍。"
+      },
+      {
+        "sourceId": "M05-I",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "M05-P",
+        "title": "Completed prismatic F-crystals and crystalline Zp-local systems",
+        "url": "https://doi.org/10.1112/S0010437X24007097",
+        "authors": [
+          "Heng Du",
+          "Tong Liu",
+          "Yong Suk Moon",
+          "Koji Shimizu"
+        ],
+        "year": 2024,
+        "date": "2024-04-18",
+        "type": "paper",
+        "doi": "10.1112/S0010437X24007097",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "Cambridge期刊頁核對摘要、日期與四位作者單位；未逐行審查等價證明。"
+      },
+      {
+        "id": "M05-B",
+        "title": "Prismatic F-crystals and crystalline Galois representations",
+        "url": "https://www.math.uni-bonn.de/people/scholze/PrismaticCrystals.pdf",
+        "authors": [
+          "Bhargav Bhatt",
+          "Peter Scholze"
+        ],
+        "year": 2023,
+        "date": null,
+        "type": "paper",
+        "doi": "10.4310/cjm.2023.v11.n2.a3",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "讀作者稿定義4.1與主定理；2023書目由2024論文參考文獻核對。"
+      },
+      {
+        "id": "M05-I",
+        "title": "MCM-YMSC p-adic Geometry Learning Seminar",
+        "url": "https://ymsc.tsinghua.edu.cn/en/info/1053/2507.htm",
+        "authors": [
+          "Yau Mathematical Sciences Center"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "持續更新的官方研討頁，涵蓋多個學期；核對 Heng Du 的 YMSC 身分，不把整頁視為單一出版年份。"
+      },
+      {
+        "id": "M05-V",
+        "title": "Completed prismatic F-crystals and crystalline Zp-local systems (v2)",
+        "authors": [
+          "Heng Du",
+          "Tong Liu",
+          "Yong Suk Moon",
+          "Koji Shimizu"
+        ],
+        "year": 2024,
+        "date": "2024-02-02",
+        "type": "preprint",
+        "url": "https://arxiv.org/pdf/2203.03444v2",
+        "doi": "10.48550/arXiv.2203.03444",
+        "status": "author-preprint; journal version listed separately",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀定義1.1、定理1.2–1.3、3.29及3.46，核對反變方向、非負Hodge–Tate權重、整數交集與下降條件。"
+      }
+    ],
+    "tags": [
+      "p-adic Hodge",
+      "Frobenius",
+      "算術幾何"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-M06",
+    "title": "雙重穩健Bayesian ATE：識別、偏誤與可信區間",
+    "titleEn": "Doubly robust Bayesian ATE inference",
+    "primaryDisciplineId": "M06",
+    "group": "數學",
+    "disciplineIds": [
+      "M06"
+    ],
+    "institutionIds": [
+      "ni2026-160",
+      "ni2026-165"
+    ],
+    "institutionKey": "ni2026-160",
+    "institutionName": "The Chinese University of Hong Kong (CUHK)",
+    "institutionRelation": "2025 Econometrica作者單位列Ruixuan Liu為CUHK Business School、Christoph Breunig為University of Bonn、Zhengfei Yu為Tsukuba。本篇映射已核對的CUHK與Bonn。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-160",
+        "relation": "2025 Econometrica原文列共同作者Ruixuan Liu隸屬The Chinese University of Hong Kong Business School。",
+        "sourceIds": [
+          "M06-P"
+        ]
+      },
+      {
+        "id": "ni2026-165",
+        "relation": "2025 Econometrica原文列共同作者Christoph Breunig隸屬University of Bonn。",
+        "sourceIds": [
+          "M06-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "summary": "高預測準確度與窄後驗區間不保證因果推論有效。2025研究在可忽略混雜下調整先驗及ATE後驗，以影響函數修正偏誤。本題先以兩個觀測分層推導AIPW雙重穩健恆等式，再分辨點估計一致性、正交性與Bayesian Bernstein–von Mises覆蓋結論需要的不同條件。",
+    "researchQuestion": "傾向分數或結果迴歸其一正確時，何以能消去母體偏誤，且為何此性質仍不足以保證有限樣本可信區間覆蓋？",
+    "whyFrontier": "原文前沿是Bayesian先驗和後驗的兩階段調整與平滑度交換條件，不是發現觀測資料可以忽略未測混雜。最值得延伸的是重疊變差、高維共變量及後驗校準的聯合失效模式。",
+    "prerequisites": [
+      "測度機率",
+      "數理統計",
+      "因果圖與識別"
+    ],
+    "formalism": {
+      "equation": "ψ=m₁(X)−m₀(X)+A(Y−m₁(X))/e(X)−(1−A)(Y−m₀(X))/(1−e(X))",
+      "notation": [
+        "A為二元處置；e(X)=P(A=1|X)。",
+        "m_a(X)=E[Y|A=a,X]；τ=E[Y(1)−Y(0)]。",
+        "ψ是未減τ的AIPW訊號；影響函數為ψ−τ。",
+        "τ(X)=m₁(X)−m₀(X)是條件效果；τ=E_Xτ(X)是全體ATE。"
+      ],
+      "assumptions": [
+        "一致性、無干擾及條件可忽略混雜用於識別。",
+        "存在重疊常數，e不能接近0或1至失控。",
+        "AIPW點估計恆等式不是原文Bayesian後驗的完整構造。"
+      ],
+      "interpretation": "雙重穩健說的是兩組nuisance誤差的結構，不是對任何兩種模型錯誤都免疫。"
+    },
+    "derivation": [
+      {
+        "title": "識別目標",
+        "equation": "τ=E_X[m₁(X)−m₀(X)]",
+        "reason": "先由可忽略混雜及一致性將反事實化為觀測條件期望。",
+        "assumptions": [
+          "識別假設不能由預測誤差驗證。"
+        ],
+        "sourceIds": [
+          "M06-P"
+        ]
+      },
+      {
+        "title": "殘差修正",
+        "equation": "E[A(Y−m̃₁)/ẽ|X]=e(m₁−m̃₁)/ẽ",
+        "reason": "取條件期望可直接看到權重與迴歸誤差如何互補。",
+        "assumptions": [
+          "0<ẽ<1。"
+        ],
+        "sourceIds": [
+          "M06-P",
+          "M06-B"
+        ]
+      },
+      {
+        "title": "偏誤的乘積",
+        "equation": "E[ψ̃|X]−τ(X)=(e−ẽ)[(m₁−m̃₁)/ẽ+(m₀−m̃₀)/(1−ẽ)]",
+        "reason": "此為條件效果τ(X)=m₁(X)−m₀(X)的偏誤；再對X取期望，才得到全體ATE τ=E_X[τ(X)]的偏誤。任一nuisance正確使乘積項消失，但τ(X)本身可隨X改變。",
+        "assumptions": [
+          "τ在此式理解為條件處置效應，最終再對X平均。",
+          "τ(X)是條件ATE；τ是人口平均ATE，兩者不得在條件期望內互換。"
+        ],
+        "sourceIds": [
+          "M06-P"
+        ]
+      },
+      {
+        "title": "區間比點估計更難",
+        "equation": "√n(τ̂−τ)=n^(−1/2)Σ(ψ_i−τ)+o_P(1)",
+        "reason": "需控制誤差乘積率及估計相依性；Bayesian版本還需先驗與後驗形狀的BvM條件。",
+        "assumptions": [
+          "示意漸近線性式；不能只由有限模型精確無偏推出。"
+        ],
+        "sourceIds": [
+          "M06-P",
+          "M06-B"
+        ]
+      },
+      {
+        "title": "協變量分布也須進入後驗",
+        "equation": "W∼Dirichlet(1,…,1)；τ(W,m)=Σ_i W_i[m₁(X_i)−m₀(X_i)]",
+        "reason": "Bayesian bootstrap使協變量分布的不確定性傳入ATE；再配合作者的先驗調整與後驗偏誤修正，才進入半參數BvM比較。固定W_i=1/n會刪除這部分變異。",
+        "assumptions": [
+          "此式展示bootstrap積分部分，不是作者完整後驗演算法；縮小程式僅核對人口層級雙重穩健恆等式。"
+        ],
+        "sourceIds": [
+          "M06-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "2025論文在無混雜與正則條件下，透過先驗調整及後驗修正建立雙重穩健平滑度下的半參數BvM結論。",
+        "sourceIds": [
+          "M06-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "漸近覆蓋不代表所有有限樣本、弱重疊或未觀測混雜的有效區間。"
+      },
+      {
+        "claim": "作者分開處理先驗的 propensity-score 調整與後驗的偏誤修正，並將協變量分布的 Bayesian bootstrap 納入 ATE 後驗不確定性。",
+        "sourceIds": [
+          "M06-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "只做先驗調整可能仍留下偏誤項；把協變量分布固定為經驗分布也不能直接替代完整後驗構造。"
+      }
+    ],
+    "methods": [
+      "在有限觀測分層精確積分AIPW，隔離代數錯誤。",
+      "設計四種nuisance正誤情境，明確測試共同錯置。",
+      "後續研究需cross-fitting、Monte Carlo覆蓋與未測混雜敏感度並行。"
+    ],
+    "openQuestions": [
+      {
+        "question": "當重疊逐漸惡化，截斷權重如何改變目標量、偏誤與後驗區間？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "M06-P"
+        ]
+      },
+      {
+        "question": "未觀測混雜只能以敏感度參數描述時，如何分開識別區間與抽樣不確定度？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "M06-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "雙重穩健Bayesian ATE：識別、偏誤與可信區間：縮小模型基準",
+      "inputs": "Econometrica原文；兩層母體機率、結果均值及四組nuisance設定。",
+      "steps": [
+        "定義兩層各半的共變量與不同處置機率。",
+        "指定兩組潛在結果均值並計算真ATE=2。",
+        "計算未調整對比，展示選樣混雜。",
+        "對雙正確、僅e正確、僅m正確、雙錯四情境精確積分ψ。",
+        "檢查前三情境等於真值而雙錯有偏，不使用隨機誤差掩蓋公式問題。",
+        "另規劃原文先驗及後驗演算法與覆蓋測試，完成前不稱Bayesian重現。"
+      ],
+      "baseline": "已知真ATE與解析條件期望。",
+      "diagnostics": [
+        "雙重穩健恆等式",
+        "雙錯偏誤",
+        "未調整混雜",
+        "可信區間尚未執行"
+      ],
+      "deliverables": [
+        "四情境ATE表",
+        "偏誤乘積推導",
+        "後驗重現待辦"
+      ],
+      "compute": "Python 3 標準庫；一般筆電即可執行。預設 seed=20261122；報告數值而非只回傳通過旗標。",
+      "scope": "完成母體代數校準，不執行Gaussian-process先驗或BvM覆蓋。",
+      "expectedOutcome": "2026-11-22 已實際執行附屬縮小模型，預設種子的檢查均通過；這只驗證所列數學或離散模型，原論文完整重現尚未完成。",
+      "artifact": "practices/modules/M06.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "M06-P",
+        "purpose": "研讀主張、假設及證據範圍。"
+      },
+      {
+        "sourceId": "M06-I",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      },
+      {
+        "sourceId": "M06-B",
+        "purpose": "研讀主張、假設及證據範圍。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "M06-P",
+        "title": "Double Robust Bayesian Inference on Average Treatment Effects",
+        "url": "https://onlinelibrary.wiley.com/doi/10.3982/ECTA21442",
+        "authors": [
+          "Christoph Breunig",
+          "Ruixuan Liu",
+          "Zhengfei Yu"
+        ],
+        "year": 2025,
+        "date": "2025-03-29",
+        "type": "paper",
+        "doi": "10.3982/ECTA21442",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀摘要、§2識別與先驗／後驗修正、BvM討論及作者單位；未重跑補充模擬。"
+      },
+      {
+        "id": "M06-I",
+        "title": "Liu Ruixuan — CUHK Business School",
+        "url": "https://www.bschool.cuhk.edu.hk/staff/liu-ruixuan/",
+        "authors": [
+          "CUHK Business School"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方教員頁核對任職。"
+      },
+      {
+        "id": "M06-B",
+        "title": "Double/Debiased Machine Learning for Treatment and Causal Parameters (v7)",
+        "url": "https://arxiv.org/abs/1608.00060v7",
+        "authors": [
+          "Victor Chernozhukov",
+          "Denis Chetverikov",
+          "Mert Demirer",
+          "Esther Duflo",
+          "Christian Hansen",
+          "Whitney Newey",
+          "James Robins"
+        ],
+        "year": 2024,
+        "date": "2024-11-03",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.1608.00060",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對版本史與摘要中的正交分數及cross-fitting；不把2016初稿當2024新創。"
+      }
+    ],
+    "tags": [
+      "因果推論",
+      "AIPW",
+      "Bayesian"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-M07",
+    "title": "奇異SPDE的雙尺度極限：Wick重整化與均勻化",
+    "titleEn": "Wick renormalisation and homogenisation",
+    "primaryDisciplineId": "M07",
+    "group": "數學",
+    "disciplineIds": [
+      "M07"
+    ],
+    "institutionIds": [
+      "ni2026-073"
+    ],
+    "institutionKey": "ni2026-073",
+    "institutionName": "Imperial College London (ICL)",
+    "institutionRelation": "2024作者稿列Martin Hairer同時隸屬EPFL與Imperial，Harprit Singh隸屬Edinburgh；本題以已核對的Imperial為主要映射。2025期刊年份由Imperial出版清單確認。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-073",
+        "relation": "2024作者稿列Martin Hairer同時隸屬EPFL與Imperial，Harprit Singh隸屬Edinburgh；本題以已核對的Imperial為主要映射。2025期刊年份由Imperial出版清單確認。",
+        "sourceIds": [
+          "M07-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "summary": "二維白噪音驅動的場在移除網格時不是普通函數，其平方與立方不能直接逐點相乘。本題閱讀快速振盪介質與噪音平滑尺度同時消失時的φ⁴₂模型，從Fourier模態方差的對數發散推導Wick反項，再問均勻化與重整化是否能交換。實作只抽樣單點Gaussian收縮，避免把圖像相近當路徑空間收斂。",
+    "researchQuestion": "介質尺度ε與噪音截斷δ以不同速率趨零時，需要哪些局部及有限反項，才能得到同一個極限模型？",
+    "whyFrontier": "2025期刊工作處理二維模型，2025另一預印本拓展奇異SPDE架構。新難點是振盪係數與發散反項的交互，而非單純對既有有限差分加一個常數。",
+    "prerequisites": [
+      "隨機分析",
+      "分布論",
+      "偏微分方程"
+    ],
+    "formalism": {
+      "equation": "∂ₜu_ε−∇·A(x/ε,t/ε²)∇u_ε=−u_ε³+3C_(ε,δ)u_ε+ξ_δ",
+      "notation": [
+        "ε為介質尺度、δ為噪音平滑尺度，兩者不同。",
+        "C是依噪音規範、係數與正則化決定的收縮常數。",
+        "附屬模型採C_N=(4π²)⁻¹Σ_|kᵢ|≤N(1+|k|²)⁻¹。"
+      ],
+      "assumptions": [
+        "A一致橢圓、週期且具原文要求的正則性。",
+        "展示的3C係數對應特定Gaussian Wick規範，不能跨規範抄數值。",
+        "程式僅單點場邊際分布，無空間動態或非線性解。"
+      ],
+      "interpretation": "截斷加細同時改變裸模型；正確比較應固定重整化後的物理或數學對象。"
+    },
+    "derivation": [
+      {
+        "title": "週期單胞的校正方程",
+        "equation": "∂sχ_j−∇y·[A(y,s)(e_j+∇yχ_j)]=0；Āe_j=∫_cell A(e_j+∇yχ_j)",
+        "reason": "快速時空振盪的主算子先由週期corrector得到有效係數；平均A本身通常不等於Ā。再判斷奇異噪聲乘積的反項是否與這個極限相容。",
+        "assumptions": [
+          "採週期、均勻橢圓與拋物縮放；χ_j取零均值；式為標準單胞結構，不含原文全部奇異模型估計。"
+        ],
+        "sourceIds": [
+          "M07-P"
+        ]
+      },
+      {
+        "title": "線性收縮",
+        "equation": "C_N=E[X_N(x)²]∝Σ_(|k|≤N)(m²+|k|²)⁻¹",
+        "reason": "二維高頻模態的方差加總是非線性乘積出問題的來源。",
+        "assumptions": [
+          "固定Fourier及噪音振幅慣例。"
+        ],
+        "sourceIds": [
+          "M07-P"
+        ]
+      },
+      {
+        "title": "發散尺度",
+        "equation": "Σ_k |k|⁻² ≈∫₁ᴺ r·r⁻²dr=log N",
+        "reason": "模式數隨圓殼半徑增加，故不能因單一模式衰減就認為總和收斂。",
+        "assumptions": [
+          "只判斷UV階數，不決定有限常數。"
+        ],
+        "sourceIds": [
+          "M07-P"
+        ]
+      },
+      {
+        "title": "Wick平方與立方",
+        "equation": ":X²:=X²−C_N；:X³:=X³−3C_NX",
+        "reason": "Gaussian配對抽掉自收縮，使平均及低階混合項按正確規範處理。",
+        "assumptions": [
+          "Gaussian參考場；非Gaussian噪音可能需要額外分析。"
+        ],
+        "sourceIds": [
+          "M07-P"
+        ]
+      },
+      {
+        "title": "雙尺度不等同單尺度",
+        "equation": "lim_(ε,δ)→0 u_(ε,δ)；反項=C_div+C_finite",
+        "reason": "不同聯合路徑可能暴露介質振盪與中尺度共振，需連有限反項一併核對。",
+        "assumptions": [
+          "此為研究問題結構；本程式未證明任一路徑的SPDE極限。"
+        ],
+        "sourceIds": [
+          "M07-P",
+          "M07-N"
+        ]
+      },
+      {
+        "title": "極限交換需要共同估計",
+        "equation": "u_(ε,δ)−ū=(u_(ε,δ)−u_model)+(u_model−ū)",
+        "reason": "誤差分成重整化模型收斂與解映射的穩定性；只有對兩個小參數的共同界，才能排除先消平滑再均勻化與反序極限不相容。有限反項不能由單點方差發散係數決定。",
+        "assumptions": [
+          "這是研究證明依賴的拆解；單點Gaussian抽樣不檢查時空模型、解映射或共同界。"
+        ],
+        "sourceIds": [
+          "M07-P",
+          "M07-N"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "二維研究在適當重整化下得到ε、δ聯合極限，且部分情況反項可由係數的顯式局部函數表示。",
+        "sourceIds": [
+          "M07-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "只引用摘要與導言範圍，不把單點Wick測試稱為均勻化定理驗證。"
+      },
+      {
+        "claim": "2025延伸預印本指出中尺度振盪可能產生額外有限重整化常數。",
+        "sourceIds": [
+          "M07-N"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "預印本摘要層級，尚未完成全證明審核。"
+      }
+    ],
+    "methods": [
+      "Fourier殼層計數辨識發散階數。",
+      "利用Gaussian矩精確推導Wick多項式。",
+      "分開變動ε、δ與樣本數，檢查哪一項限制比較。"
+    ],
+    "openQuestions": [
+      {
+        "question": "同一微結構在不同噪音平滑核下，有限反項如何換算才能比較？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "M07-P",
+          "M07-N"
+        ]
+      },
+      {
+        "question": "可否為小尺度模擬設計同時分離截斷偏誤與抽樣誤差的收斂診斷？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "M07-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "奇異SPDE的雙尺度極限：Wick重整化與均勻化：縮小模型基準",
+      "inputs": "作者稿及2025延伸摘要；明列Fourier截斷與Gaussian邊際。",
+      "steps": [
+        "固定質量及Fourier方差規範，選N=2、4、8、16。",
+        "精確加總各截斷方差，記錄對數成長。",
+        "每尺度抽30000個相應單點Gaussian樣本。",
+        "計算X²−C與四階Wick多項式，報告平均及標準誤。",
+        "以六個標準誤界線檢查二階中心化，避免把抽樣偏差當反項錯誤。",
+        "後續再加入空間場及振盪介質；現階段不得輸出非線性SPDE收斂結論。"
+      ],
+      "baseline": "Gaussian二階矩與Wick四階配對。",
+      "diagnostics": [
+        "方差增長",
+        "Wick平均z-score",
+        "規範一致",
+        "空間動態缺席"
+      ],
+      "deliverables": [
+        "截斷方差表",
+        "Wick抽樣診斷",
+        "雙尺度研究設計"
+      ],
+      "compute": "Python 3 標準庫；一般筆電即可執行。預設 seed=20261122；報告數值而非只回傳通過旗標。",
+      "scope": "僅完成單點UV收縮，不解φ⁴₂動態或均勻化。",
+      "expectedOutcome": "2026-11-22 已實際執行附屬縮小模型，預設種子的檢查均通過；這只驗證所列數學或離散模型，原論文完整重現尚未完成。",
+      "artifact": "practices/modules/M07.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "M07-P",
+        "purpose": "研讀主張、假設及證據範圍。"
+      },
+      {
+        "sourceId": "M07-I",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      },
+      {
+        "sourceId": "M07-N",
+        "purpose": "研讀主張、假設及證據範圍。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "M07-P",
+        "title": "Periodic space-time homogenisation of the φ⁴₂ equation (v2)",
+        "url": "https://arxiv.org/html/2311.15788v2",
+        "authors": [
+          "Martin Hairer",
+          "Harprit Singh"
+        ],
+        "year": 2024,
+        "date": "2024-12-01",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2311.15788",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀摘要與導言重整化式，核對Hairer的EPFL/Imperial雙重單位；未完整核對證明。"
+      },
+      {
+        "id": "M07-I",
+        "title": "Martin Hairer Publications — Imperial College London",
+        "url": "https://profiles.imperial.ac.uk/m.hairer/publications",
+        "authors": [
+          "Imperial College London"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方清單核對2025 JFA 288(5)110762與DOI 10.1016/j.jfa.2024.110762；和2024作者稿分開。"
+      },
+      {
+        "id": "M07-N",
+        "title": "Homogenisation of singular SPDEs",
+        "url": "https://arxiv.org/abs/2510.19339",
+        "authors": [
+          "Martin Hairer",
+          "Harprit Singh"
+        ],
+        "year": 2025,
+        "date": "2025-10-22",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2510.19339",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對摘要，包含一般方法、φ⁴₃及雙尺度聯合極限；只作延伸閱讀。"
+      }
+    ],
+    "tags": [
+      "SPDE",
+      "Wick",
+      "重整化"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-M08",
+    "title": "時間換空間的新界：平方根空間模擬與樹求值",
+    "titleEn": "Simulating Time with Square-Root Space and Tree Evaluation",
+    "group": "數學",
+    "disciplineIds": [
+      "M08"
+    ],
+    "institutionKey": "ni2026-019",
+    "institutionName": "Massachusetts Institute of Technology (MIT)",
+    "institutionRelation": "Williams的2025原始稿署名MIT，官方CSAIL研究頁列此成果；2025年9–12月IAS訪問僅為補充關係。",
+    "level": "博士／研究",
+    "summary": "一段花 t 步的計算真的需要接近 t 的記憶體嗎？2025 年的結果把一般多帶圖靈機模擬到 O(√(t log t)) 空間，關鍵是把計算區塊化後轉成隱式樹求值。本題追蹤低次延伸、重算與儲存成本如何平衡，並嚴格區分省空間與加速。",
+    "researchQuestion": "如何將時間受限多帶圖靈機的執行，轉為不必顯式儲存整棵樹的求值問題，並逐項證明 O(b + (t/b) log b) 空間上界？",
+    "whyFrontier": "這項 2025 結果大幅改善傳統的 O(t/log t) 通用模擬空間界；2026 作者綜述確認其後續期刊出版。真正的新機制在於隱式編碼與 Cook–Mertz 樹求值的組合，並非壓縮既有程式的輸出。本結果沒有解決 P 與 PSPACE 是否相等。",
+    "prerequisites": [
+      "計算複雜度：確定性 TIME／SPACE 類與空間階層定理",
+      "多帶圖靈機、block-respecting 模擬與 uniformity",
+      "有向無環圖、布林電路與樹求值問題",
+      "有限體、低次多項式延伸與插值",
+      "暫存器程式、可恢復輔助空間與精確空間計帳"
+    ],
+    "formalism": {
+      "equation": "TIME[t(n)] ⊆ SPACE[O(√(t(n) log t(n)))];   S(b)=O(b+(t/b)log b),   b=Θ(√(t log t))",
+      "notation": [
+        "t(n)≥n：長度 n 輸入的時間上界；計算模型為確定性多帶圖靈機。",
+        "b：一次局部處理的區塊位元尺度；不是機器實體快取大小。",
+        "h=Θ(t/b)：歸約後樹的高度尺度；d=O(1)：內部節點的扇入。",
+        "樹節點函數從子節點的 b-bit 值產生新值；演算法按需計算其描述，不展開全部節點。"
+      ],
+      "assumptions": [
+        "固定數量工作帶及原文編碼慣例；不直接宣稱相同界適用所有 word-RAM 模型。",
+        "空間計數須包含節點定位、路徑、有限體元素、區塊計算與暫存器；輸入表不能偷偷計入免費工作空間。",
+        "定理允許用大量重算節省空間，沒有同時保證接近原始 t 的執行時間。"
+      ],
+      "interpretation": "把 b 放大可縮短依賴深度，卻增加局部值的儲存；縮小 b 則相反。低空間樹求值讓路徑成本變成約 (t/b)log b，再與局部 O(b) 平衡，得到平方根乘對數因子的界。"
+    },
+    "results": [
+      {
+        "claim": "原稿 Theorem 1.1 給出 t(n)≥n 時的通用 O(√(t log t)) 空間模擬；§3.2 明列區塊、樹高度與節點函數成本。",
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "核對定理及主要空間計帳段落，未形式化驗證全部模擬步驟；不是實用編譯器效能保證。"
+      },
+      {
+        "claim": "原稿由該模擬導出線性空間問題的近二次時間下界，並給出有界扇入電路的次線性空間求值推論。",
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "仍未分離 P 與 PSPACE；不能把某個有限輸入的測試當作漸近下界證明。"
+      },
+      {
+        "claim": "IAS 2025 詳細講座專門講解必要的 Cook–Mertz 延伸；作者 2026 MFCS 綜述以正式書目列出 JACM 73(3) 的期刊版本。",
+        "sourceIds": [
+          "IAS-SPACE-2",
+          "IAS-SPACE-4",
+          "IAS-SPACE-5"
+        ],
+        "evidenceLevel": "institution-summary",
+        "limits": "JACM 出版社頁面本次回傳403；出版資訊由作者2026綜述交叉核對，沒有宣稱已讀期刊全文。"
+      }
+    ],
+    "methods": [
+      "把機器執行分為時間／帶區塊，建立有界入度的依賴圖；設計只憑節點編碼即可查詢子節點的介面。",
+      "閱讀並重建原稿附錄的有限體低次延伸與暫存器恢復；區分純工作位元與外部唯讀函數表。",
+      "逐層列出空間 recurrence，將局部 O(b) 與路徑 O((t/b)log b) 分開；再用空間階層定理審查下界推論的量詞。"
+    ],
+    "openQuestions": [
+      {
+        "question": "原稿 §3.3 問能否移除 √log t 因子，並指出 Tree Evaluation∈LOGSPACE 將帶來 TIME[t]⊆SPACE[O(√t)]；這是該文提出的方向，後續狀態需另查。",
+        "kind": "author-stated",
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ]
+      },
+      {
+        "question": "在固定小型節點函數家族中，有限體大小、重算次數與寄存器配置如何影響實際空間常數？哪些成本來自證明框架，哪些只來自實作？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "Fibonacci依賴圖的重算與儲存計帳",
+      "inputs": "n=24固定遞迴DAG及三個獨立求值流程；原稿§3.2供理論對照。",
+      "steps": [
+        "建立memo遞迴並記錄呼叫數與值槽。",
+        "另做不快取遞迴並記錄總呼叫數及峰值堆疊。",
+        "用rolling兩值版本獨立核對輸出。",
+        "分別報告答案位元長度、值槽與Python frame，避免混同。",
+        "核對三者輸出相等及重算的時間代價。",
+        "另以原文逐項重建S(b)，不把這段Fibonacci程式命名為Williams或Cook–Mertz實作。"
+      ],
+      "baseline": "三種流程輸出須完全相等；整數運算無浮點誤差。",
+      "diagnostics": [
+        "相同答案",
+        "重算呼叫數",
+        "峰值frame",
+        "整數位元長度",
+        "普通DFS與原演算法區別"
+      ],
+      "deliverables": [
+        "精確資源計數",
+        "空間模型註解",
+        "主定理平衡推導"
+      ],
+      "compute": "Python標準庫，n=24；重算有指數成本，不任意拉高n。",
+      "scope": "僅完成特殊DAG教學基準；未實作一般時間受限圖靈機歸約。",
+      "expectedOutcome": "已執行並通過三種輸出及計帳檢查；不宣稱實測得到通用平方根空間。",
+      "artifact": "practices/modules/M08.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "IAS-SPACE-2",
+        "purpose": "先用2025詳細講座摘要確認證明目標與樹求值角色。"
+      },
+      {
+        "sourceId": "IAS-SPACE-1",
+        "purpose": "讀Theorem 1.1、§2與§3.2計帳，再讀附錄局部代數程序。"
+      },
+      {
+        "sourceId": "IAS-SPACE-4",
+        "purpose": "核對2026作者綜述及正式期刊書目；不把綜述當成新的更強定理。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IAS-SPACE-1",
+        "title": "Simulating Time With Square-Root Space (arXiv v1)",
+        "authors": [
+          "R. Ryan Williams"
+        ],
+        "year": 2025,
+        "date": "2025-02-25",
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2502.17779v1",
+        "doi": "10.48550/arXiv.2502.17779",
+        "status": "preprint version; STOC 2025 manuscript",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對MIT署名、摘要、Theorem 1.1、§3.2空間計帳及§3.3問題；附錄有定位但未逐行驗證。"
+      },
+      {
+        "id": "IAS-SPACE-2",
+        "title": "Simulating Time With Square-Root Space (And With Details)",
+        "authors": [
+          "Ryan Williams"
+        ],
+        "year": 2025,
+        "date": "2025-09-23",
+        "type": "institution",
+        "url": "https://www.ias.edu/video/simulating-time-square-root-space-and-details",
+        "doi": null,
+        "status": "official seminar record",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對IAS摘要、日期及講者；未觀看完整錄影。"
+      },
+      {
+        "id": "IAS-SPACE-3",
+        "title": "Ryan Williams — IAS scholar record",
+        "authors": [
+          "Institute for Advanced Study"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "url": "https://www.ias.edu/scholars/richard-ryan-williams",
+        "doi": null,
+        "status": "official scholar record",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對Past von Neumann Fellow及9/2025–12/2025訪問區間；頁面未提供出版日期，year/date為null。"
+      },
+      {
+        "id": "IAS-SPACE-4",
+        "title": "Some Recent Developments in Space Complexity (Invited Talk)",
+        "authors": [
+          "R. Ryan Williams"
+        ],
+        "year": 2026,
+        "date": "2026-08-21",
+        "type": "review",
+        "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2026.3",
+        "doi": "10.4230/LIPIcs.MFCS.2026.3",
+        "status": "published invited-talk abstract",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對Dagstuhl官方出版日期、一頁摘要與參考文獻；文獻6載明2026 JACM版本。"
+      },
+      {
+        "id": "IAS-SPACE-5",
+        "title": "Simulating Time with Square-Root Space — Journal of the ACM 73(3), Article 16",
+        "authors": [
+          "Ryan Williams"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "paper",
+        "url": "https://doi.org/10.1145/3798104",
+        "doi": "10.1145/3798104",
+        "status": "peer-reviewed; bibliographic verification only",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "DOI、刊名、卷期、年份及頁碼由作者2026 MFCS正式綜述參考文獻6核對；ACM頁回傳403，未取得出版日及期刊全文。"
+      },
+      {
+        "id": "M08-I",
+        "title": "Ryan Williams — Projects and Theorems",
+        "url": "https://people.csail.mit.edu/rrw/projects.html",
+        "authors": [
+          "R. Ryan Williams"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對MIT官方作者研究頁列STOC 2025與結果說明。"
+      }
+    ],
+    "tags": [
+      "計算複雜度",
+      "時間空間權衡",
+      "Tree Evaluation",
+      "Cook–Mertz",
+      "隱式歸約",
+      "有限體插值"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "primaryDisciplineId": "M08",
+    "institutionIds": [
+      "ni2026-019"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-019",
+        "relation": "2025論文首頁署名MIT；CSAIL作者研究頁列STOC 2025成果。",
+        "sourceIds": [
+          "IAS-SPACE-1",
+          "M08-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "分塊的局部成本",
+        "equation": "局部值長度b bits；區塊數尺度t/b",
+        "reason": "先固定機器模型及編碼，避免把輸入或節點函數表當免費工作空間。",
+        "assumptions": [
+          "t≥n，多帶圖靈機，固定帶數。"
+        ],
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ]
+      },
+      {
+        "title": "隱式依賴樹",
+        "equation": "h=O(t/b)，有界扇入",
+        "reason": "展開樹可能很大，節點須按需由索引產生，不能顯式存完整樹。",
+        "assumptions": [
+          "遵守原文block-respecting歸約。"
+        ],
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ]
+      },
+      {
+        "title": "工作空間計帳",
+        "equation": "S(b)=O(b+(t/b)log b)",
+        "reason": "局部儲存與低空間樹求值路徑成本分開，這一步依賴Cook–Mertz技術而非普通DFS。",
+        "assumptions": [
+          "計入索引、體元素及恢復暫存器。"
+        ],
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ]
+      },
+      {
+        "title": "平衡兩個尺度",
+        "equation": "b≈√(t log t) ⇒ S=O(√(t log t))",
+        "reason": "代入log b=O(log t)後兩項同階；這是上界選參而非實用速度最佳化。",
+        "assumptions": [
+          "時間成本沒有同時保持O(t)。"
+        ],
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ]
+      },
+      {
+        "title": "校準｜Fibonacci時間與空間計帳",
+        "equation": "F_n=F_(n−1)+F_(n−2)",
+        "reason": "比較memo、重算與兩個rolling值槽，揭露不同資源，不能由特殊遞迴推廣一般機器。",
+        "assumptions": [
+          "值槽不是位元數；F_n本身位元長度隨n增加。"
+        ],
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D-P01",
+    "title": "哈密頓不穩定與熱擾亂：Lyapunov、OTOC及平均順序",
+    "titleEn": "Hamiltonian instability and thermally averaged scrambling",
+    "primaryDisciplineId": "P01",
+    "group": "物理",
+    "disciplineIds": [
+      "P01"
+    ],
+    "institutionIds": [
+      "ni2026-027",
+      "ni2026-022"
+    ],
+    "institutionKey": "ni2026-027",
+    "institutionName": "University of Cambridge",
+    "institutionRelation": "2024原文首頁列五位作者的Cambridge Chemistry單位，Lars Meuser另列ETH Zurich；兩者是作者隸屬關係，不是由研討會推定。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-027",
+        "relation": "2024 Physical Review E作者稿首頁列共同作者的University of Cambridge Department of Chemistry隸屬。",
+        "sourceIds": [
+          "P01-P"
+        ]
+      },
+      {
+        "id": "ni2026-022",
+        "relation": "2024 Physical Review E作者稿首頁列共同作者Lars Meuser的ETH Zurich第二隸屬。",
+        "sourceIds": [
+          "P01-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "summary": "單一軌道的指數分離和熱平均OTOC的成長率並不相同。2024研究指出，停留在鞍點附近的軌道越來越少，會降低整體擾亂率，即使每條未逃逸軌道仍快速放大。本題先用辛標準映射檢查可逆性、面積與切向增長，再分辨局部不穩定、混沌、熱化與量子擾亂。",
+    "researchQuestion": "如何從切向映射的局部增長，正確推算含熱權重與逃逸機率的OTOC，而不把有限時間指數誤稱為遍歷性或熱化？",
+    "whyFrontier": "最新代表工作將鞍點逃逸、經典熱波動與量子熱波動分開分析。仍需釐清多鞍點、高維相空間和非正則熱態下哪些機制可延續，並辨認MSS界的假設範圍。",
+    "prerequisites": [
+      "哈密頓與辛力學",
+      "統計力學",
+      "非線性動力學"
+    ],
+    "formalism": {
+      "equation": "C_cl(t)=ℏ²⟨{W(t),V(0)}²⟩_β；λ_orbit=(1/t)log‖DΦᵗv‖",
+      "notation": [
+        "{ , }為Poisson括號；熱平均在平方之後。",
+        "Φ為Hamilton流或辛映射，v為切向擾動。",
+        "原文定義d log C/dt；若C∝e^(2λt)，它與軌道λ相差2。"
+      ],
+      "assumptions": [
+        "MSS界只在相應熱量子關聯、解析性與尺度條件下使用。",
+        "標準映射有外部踢動，能量不需守恆但面積需守恆。",
+        "單一正指數軌道不證明整個相空間遍歷。"
+      ],
+      "interpretation": "先固定指數定義及平均順序，否則因子二或選樣偏誤會被誤認成新物理。"
+    },
+    "derivation": [
+      {
+        "title": "OTOC的半古典極限",
+        "equation": "C(t)=⟨[W(t),V]†[W(t),V]⟩β ≈ ℏ²⟨{W(t),V}²⟩β",
+        "reason": "對W=q、V=p，Poisson括號是∂q(t)/∂q(0)。因此OTOC平均的是平方敏感度；先取對數再平均的Lyapunov統計不是同一操作。",
+        "assumptions": [
+          "半古典展開的有效時間內；熱態及觀測算符按原文定義。"
+        ],
+        "sourceIds": [
+          "P01-P"
+        ]
+      },
+      {
+        "title": "鞍點的穩定與不穩定方向",
+        "equation": "a±=(p±mωq)/√2；a±(t)≈e^(±ωt)a±(0)",
+        "reason": "二次鞍點Hamilton量H≈a₊a₋/m產生一增一縮方向；局部敏感度平方可達e^(2ωt)，但只有仍停在有效區域的初值可使用此近似。",
+        "assumptions": [
+          "忽略高階勢能只在鞍點鄰域成立；不能據此判斷整個相空間混沌。"
+        ],
+        "sourceIds": [
+          "P01-P"
+        ]
+      },
+      {
+        "title": "逃逸與相空間測度相乘",
+        "equation": "P_survive(t)∝e^(−ωt)；C_saddle(t)∝e^(2ωt)e^(−ωt)",
+        "reason": "固定觀測區的反向像在不穩定初始方向縮窄；積分測度抵銷一個指數，說明單軌跡增長不直接等於熱平均增長。",
+        "assumptions": [
+          "局部平滑權重與原文鞍點窗口；不是任意模型的精確全時間公式。"
+        ],
+        "sourceIds": [
+          "P01-P"
+        ]
+      },
+      {
+        "title": "熱權重與量子界的適用範圍",
+        "equation": "C_cl(t)=Z⁻¹∫dqdp e^(−βH){W(t),V}²；λ_Q≤2π/(βℏ)",
+        "reason": "改變溫度也改變哪些軌跡主導積分；半古典熱波動須另外處理。右式為量子熱擾亂界，不能拿標準映射的切向指數直接套入。",
+        "assumptions": [
+          "量子界另需原論文的解析性、因子化及時間區間條件；經典映射無等同的熱態假設。"
+        ],
+        "sourceIds": [
+          "P01-P",
+          "P01-B"
+        ]
+      },
+      {
+        "title": "校準｜辛標準映射",
+        "equation": "p′=p+K sin x；x′=x+p′ (mod 2π)",
+        "reason": "一個勢能kick接自由漂移，提供可解析求導的離散Hamilton模型。",
+        "assumptions": [
+          "本步為校準模型，不是原文雙井勢。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P01-P"
+        ]
+      },
+      {
+        "title": "校準｜切向矩陣",
+        "equation": "DΦ=[[1+K cos x,1],[K cos x,1]], det DΦ=1",
+        "reason": "逐步乘切向矩陣並正規化，避免長時間溢位，同時查面積保持。",
+        "assumptions": [
+          "固定(x,p)排序。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P01-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "孤立鞍點附近，單一軌跡的平方敏感度與留在鞍點區域的機率競爭；作者展示逃逸可把熱平均 OTOC 的指數由 2ω 降為 ω。",
+        "sourceIds": [
+          "P01-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "依原文局部鞍點近似與平均方式；不是所有混沌系統的普適減半定律。"
+      },
+      {
+        "claim": "原文進一步區分經典熱波動與半古典熱波動造成的擾亂抑制，強調指數 OTOC 成長本身不保證經典混沌。",
+        "sourceIds": [
+          "P01-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "OTOC 的成長率、單軌跡 Lyapunov 指數與量子熱擾亂界各有不同定義與假設。"
+      }
+    ],
+    "methods": [
+      "解析切向更新與每步正規化。",
+      "用逆映射及Jacobian行列式校準積分器結構。",
+      "比較條件軌道平均、平方後平均與對數後平均的不同統計量。"
+    ],
+    "openQuestions": [
+      {
+        "question": "多個鞍點與回返軌道存在時，單一逃逸率描述在哪些時間窗仍有效？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "P01-P"
+        ]
+      },
+      {
+        "question": "固定能量與正則熱平均下，有限時間指數差異如何和初值選樣偏誤分開？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "P01-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "哈密頓不穩定與熱擾亂：Lyapunov、OTOC及平均順序：縮小模型基準",
+      "inputs": "2024原文、MSS背景及標準映射參數。",
+      "steps": [
+        "固定K=0與1.2及同一初值。",
+        "逐步更新映射與切向向量3000步。",
+        "累加對數伸長而非直接乘巨大矩陣。",
+        "檢查K=0的指定切向方向沒有指數成長。",
+        "檢查正逆映射回復及det=1，記錄混沌軌道有限時間率。",
+        "後續以原文雙井勢和熱初值分布取代此基準，再研究OTOC熱平均。"
+      ],
+      "baseline": "K=0可積映射與解析逆映射。",
+      "diagnostics": [
+        "面積守恆",
+        "逆映射",
+        "有限時間率",
+        "OTOC與軌道指數定義"
+      ],
+      "deliverables": [
+        "切向指數表",
+        "可逆性殘差",
+        "熱平均研究方案"
+      ],
+      "compute": "Python 3 標準庫；一般筆電即可執行。預設 seed=20261122；報告數值而非只回傳通過旗標。",
+      "scope": "完成辛映射基準；未重現原文熱OTOC或半古典結果。",
+      "expectedOutcome": "2026-11-22 已實際執行附屬縮小模型，預設種子的檢查均通過；這只驗證所列數學或離散模型，原論文完整重現尚未完成。",
+      "artifact": "practices/modules/P01.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "P01-P",
+        "purpose": "研讀主張、假設及證據範圍。"
+      },
+      {
+        "sourceId": "P01-I",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      },
+      {
+        "sourceId": "P01-B",
+        "purpose": "研讀主張、假設及證據範圍。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "P01-P",
+        "title": "Thermal quenching of classical and semiclassical scrambling",
+        "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/8e2f4bb4-bf3c-4f0e-8ac7-94a8ab1a25fc/content",
+        "authors": [
+          "Vijay Ganesh Sadhasivam",
+          "Andrew C. Hunt",
+          "Lars Meuser",
+          "Yair Litman",
+          "Stuart C. Althorpe"
+        ],
+        "year": 2024,
+        "date": "2024-07-26",
+        "type": "paper",
+        "doi": "10.1103/PhysRevE.110.L012204",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀摘要、OTOC定義、鞍點逃逸機制及首頁作者單位；未重跑半古典積分。"
+      },
+      {
+        "id": "P01-I",
+        "title": "Stuart Althorpe — Cambridge Chemistry",
+        "url": "https://www.ch.cam.ac.uk/person/sca10",
+        "authors": [
+          "University of Cambridge"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對官方研究頁與理論化學任職。"
+      },
+      {
+        "id": "P01-B",
+        "title": "A bound on chaos",
+        "url": "https://arxiv.org/abs/1503.01409",
+        "authors": [
+          "Juan Maldacena",
+          "Stephen H. Shenker",
+          "Douglas Stanford"
+        ],
+        "year": 2015,
+        "date": "2015-03-04",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.1503.01409",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原始摘要及假設導向的熱量子系統界；不把它當任意經典Lyapunov界。"
+      }
+    ],
+    "tags": [
+      "Hamilton混沌",
+      "OTOC",
+      "辛映射"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-P02",
+    "title": "Schwinger模型的實時間演化：規範約束與密度算符",
+    "titleEn": "Real-time Schwinger dynamics and gauge constraints",
+    "primaryDisciplineId": "P02",
+    "group": "物理",
+    "disciplineIds": [
+      "P02"
+    ],
+    "institutionIds": [
+      "ni2026-019"
+    ],
+    "institutionKey": "ni2026-019",
+    "institutionName": "Massachusetts Institute of Technology (MIT)",
+    "institutionRelation": "2024 JHEP首頁列Lin、Luo與Shanahan隸屬MIT CTP；Luo另列Harvard、Yao列University of Washington。本篇主要映射MIT，不把合作結果歸為單一團隊獨有。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-019",
+        "relation": "2024 JHEP首頁列Lin、Luo與Shanahan隸屬MIT CTP；Luo另列Harvard、Yao列University of Washington。本篇主要映射MIT，不把合作結果歸為單一團隊獨有。",
+        "sourceIds": [
+          "P02-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "summary": "強場粒子產生與弦斷裂是非平衡規範動力學，但任意截斷可能讓系統跑出Gauss約束。2024研究用Neural Density Operators近似開放Schwinger模型。本題先在兩站零總電荷區塊完整消去非物理自由度，推導可解析的對產生振盪，再把跡、正性與Gauss殘差當作擴展到Lindblad和神經表示的必要檢查。",
+    "researchQuestion": "在可截斷的格點規範模型中，如何同時保持Gauss定律、密度矩陣正性與可解極限，避免把變分誤差當弦斷裂？",
+    "whyFrontier": "原文把神經密度表示用於多弦及熱環境；前沿在可控誤差、長時間穩態與可擴展性。兩站振盪只是零耗散基準，不是連續3+1維QED的Schwinger產生率。",
+    "prerequisites": [
+      "相對論場論",
+      "規範對稱",
+      "多體格林函數"
+    ],
+    "formalism": {
+      "equation": "G_n=L_n−L_(n−1)−q_n=0；ρ̇=−i[H,ρ]+Σ_a(L_aρL_a†−½{L_a†L_a,ρ})",
+      "notation": [
+        "格點電場L_n與Lindblad跳躍L_a使用不同下標語境。",
+        "q_n=n_n−[1−(−1)^n]/2為交錯費米子電荷。",
+        "附屬兩站矩陣H=[[0,w],[w,Δ]]，Δ=2m+g²[(ℓ+1)²−ℓ²]/2。"
+      ],
+      "assumptions": [
+        "開邊界、固定背景通量及零總電荷區塊。",
+        "兩站程式設定耗散為零，是閉系統極限。",
+        "格點尺度及Hamilton規範需固定後才可談連續極限。"
+      ],
+      "interpretation": "先在物理子空間求解，再比較神經或張量近似；數值norm正確不能單獨保證規範約束正確。"
+    },
+    "derivation": [
+      {
+        "title": "先解規範約束再選變分空間",
+        "equation": "G_n=L_n−L_(n−1)−q_n=0；L_n=ℓ+Σ_(j≤n)q_j",
+        "reason": "一維開邊界可由電荷重建電場；消去規範自由度後，電能變成物質變量的長程相互作用。神經網路必須在這個物理區塊中演化。",
+        "assumptions": [
+          "邊界電通量ℓ固定；交錯費米子的背景電荷與原文慣例一致。"
+        ],
+        "sourceIds": [
+          "P02-P"
+        ]
+      },
+      {
+        "title": "浴作用必須作用於密度矩陣",
+        "equation": "∂ₜρ=−i[H,ρ]+Σ_μ[L_μρL_μ†−½{L_μ†L_μ,ρ}]",
+        "reason": "跳躍項與反交換項共同維持跡；只用非厄米Hamilton量會得到條件軌跡而非完整開放系統。每種浴耦合另需核對規範及近似條件。",
+        "assumptions": [
+          "Markov與原文有效開放系統設定；此形式不自動決定真實熱浴。"
+        ],
+        "sourceIds": [
+          "P02-P"
+        ]
+      },
+      {
+        "title": "純化參數化與正定性限制",
+        "equation": "ρ_α(s,s′)=Σ_a Ψ_α(s,a)Ψ_α(s′,a)*",
+        "reason": "未修改的純化形式是Gram矩陣，天然半正定。原文為避免log-cosh分支切線所用regulated替代不是同一保證；需額外監測正定性及系統誤差。",
+        "assumptions": [
+          "式中尚須除以跡歸一化；原文§3.1明示regulated形式某些參數可失去正定性。"
+        ],
+        "sourceIds": [
+          "P02-P"
+        ]
+      },
+      {
+        "title": "把Lindblad方向投影到切空間",
+        "equation": "α̇=argmin_v ‖Σ_i v_i∂_(α_i)ρ_α−ℒρ_α‖₂²；Sα̇=f",
+        "reason": "TDVP形成變分度量S與驅動f；病態度量、抽樣誤差與正則化共同決定演化偏差。小參數步長不等於變分流形足夠表達目標態。",
+        "assumptions": [
+          "依原文實參數／複參數及共軛慣例建立S；純粹寫S⁻¹不是穩定求解策略。"
+        ],
+        "sourceIds": [
+          "P02-P"
+        ]
+      },
+      {
+        "title": "穩態與實時間需不同診斷",
+        "equation": "r_stat=‖ℒρ‖₂；r_dyn=‖ρ̇−ℒρ‖₂",
+        "reason": "穩態殘差之外還要查Trρ、最小特徵值與Gauss約束；演化誤差須在多個時間步長與網路容量下比較，避免把穩態最佳化成功推論為整段動力學正確。",
+        "assumptions": [
+          "診斷是本導讀提出的審核組合；本附屬程式沒有神經網路或Monte Carlo TDVP。"
+        ],
+        "sourceIds": [
+          "P02-P"
+        ]
+      },
+      {
+        "title": "校準｜兩態物理區塊",
+        "equation": "|01⟩:q=(0,0)；|10⟩:q=(1,−1)",
+        "reason": "配對與真空態具有相同總電荷，但中間電場相差1。",
+        "assumptions": [
+          "交錯背景以偶站0、奇站1為基準。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P02-P"
+        ]
+      },
+      {
+        "title": "校準｜有效失諧",
+        "equation": "Δ=2m+(g²/2)[(ℓ+1)²−ℓ²]",
+        "reason": "把相同常數能量移除後，質量與電場能差共同決定配對成本。",
+        "assumptions": [
+          "格點spacing已吸收進無因次參數。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P02-P"
+        ]
+      },
+      {
+        "title": "校準｜解析振盪",
+        "equation": "P_pair(t)=[w²/Ω²]sin²(Ωt), Ω²=w²+Δ²/4",
+        "reason": "對角化二乘二Hamilton量可核對任何時間積分器。",
+        "assumptions": [
+          "初態|01⟩且無耗散。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P02-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "原文展示以神經密度算符處理1+1D開放Schwinger模型，數值例子達32個空間格點與三條相互作用弦。",
+        "sourceIds": [
+          "P02-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "這是作者的變分數值展示，不是完整QCD或本學院重跑結果。"
+      },
+      {
+        "claim": "原文透過輔助變量純化建立神經密度算符，再以變分投影近似 Lindblad 演化；其 regulated log-cosh 實作會引入額外系統誤差，某些參數不再保證正定性。",
+        "sourceIds": [
+          "P02-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "原文 §3.1–3.2 明列此限制；數值收斂與小殘差不能取代密度矩陣正定性檢查。"
+      }
+    ],
+    "methods": [
+      "先消去Gauss約束再建小Hilbert區塊。",
+      "用解析Rabi型振盪校準RK4誤差與norm。",
+      "開放系統階段分開檢查正性、跡、規範與穩態殘差。"
+    ],
+    "openQuestions": [
+      {
+        "question": "長時間時變分殘差如何傳遞成弦觀測量和穩態的可靠誤差界？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "P02-P"
+        ]
+      },
+      {
+        "question": "改變環境相關尺度及跳躍構造時，弦斷裂與重組的定性結論是否保持？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "P02-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "Schwinger模型的實時間演化：規範約束與密度算符：縮小模型基準",
+      "inputs": "JHEP原文模型章節；兩站閉系統參數。",
+      "steps": [
+        "固定m、g、w與背景通量，列兩態電荷及link值。",
+        "逐態核對左右Gauss方程。",
+        "推導Δ與Ω並計算解析產生機率。",
+        "用256步RK4獨立演化兩個複數振幅。",
+        "比對機率與norm殘差，必要時增加步數辨認時間誤差。",
+        "另規劃小站密度矩陣Lindblad再對照神經近似；目前不宣稱已完成。"
+      ],
+      "baseline": "精確二能級解析解。",
+      "diagnostics": [
+        "Gauss逐態殘差",
+        "norm",
+        "解析機率",
+        "連續極限缺席"
+      ],
+      "deliverables": [
+        "物理區塊表",
+        "兩種演化比較",
+        "開放模型擴展條件"
+      ],
+      "compute": "Python 3 標準庫；一般筆電即可執行。預設 seed=20261122；報告數值而非只回傳通過旗標。",
+      "scope": "完成閉系統兩站校準，不執行NDO、多弦或熱環境重現。",
+      "expectedOutcome": "2026-11-22 已實際執行附屬縮小模型，預設種子的檢查均通過；這只驗證所列數學或離散模型，原論文完整重現尚未完成。",
+      "artifact": "practices/modules/P02.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "P02-P",
+        "purpose": "研讀主張、假設及證據範圍。"
+      },
+      {
+        "sourceId": "P02-I",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      },
+      {
+        "sourceId": "P02-D",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "P02-P",
+        "title": "Real-time dynamics of the Schwinger model as an open quantum system with Neural Density Operators",
+        "url": "https://link.springer.com/content/pdf/10.1007/JHEP06(2024)211.pdf",
+        "authors": [
+          "Joshua Lin",
+          "Di Luo",
+          "Xiaojun Yao",
+          "Phiala E. Shanahan"
+        ],
+        "year": 2024,
+        "date": "2024-06-28",
+        "type": "paper",
+        "doi": "10.1007/JHEP06(2024)211",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對23頁原文首頁隸屬、模型與Lindblad章節；未重跑神經網路32站結果。"
+      },
+      {
+        "id": "P02-I",
+        "title": "Phiala E. Shanahan — MIT Physics",
+        "url": "https://physics.mit.edu/faculty/phiala-shanahan/",
+        "authors": [
+          "MIT Physics"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方教員頁核對核子與粒子理論研究。"
+      },
+      {
+        "id": "P02-D",
+        "title": "MIT DSpace record: Real-time dynamics of the Schwinger model",
+        "url": "https://dspace.mit.edu/entities/publication/99d717be-354a-4695-8ef1-6e41f05d531d",
+        "authors": [
+          "MIT Libraries"
+        ],
+        "year": 2024,
+        "date": "2024-06-28",
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方館藏核對作者、版本、授權與MIT CTP部門。"
+      }
+    ],
+    "tags": [
+      "Schwinger",
+      "Gauss",
+      "開放規範系統"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-P03",
+    "title": "量測誘導糾纏：條件軌跡、跳躍與混合態",
+    "titleEn": "Monitored entanglement and quantum trajectories",
+    "primaryDisciplineId": "P03",
+    "group": "物理",
+    "disciplineIds": [
+      "P03"
+    ],
+    "institutionIds": [
+      "ni2026-021"
+    ],
+    "institutionKey": "ni2026-021",
+    "institutionName": "Stanford University",
+    "institutionRelation": "2023 Stanford官方訪談確認Hoke、Ippoliti及Khemani的參與，並說明Google Quantum AI合作。主研究採Stanford作者關係；MIT背景讀物不計為本篇主機構。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-021",
+        "relation": "2023 Stanford官方成果訪談將Hoke、Ippoliti及Khemani列為此研究參與者，並說明Stanford–Google合作。",
+        "sourceIds": [
+          "P03-I",
+          "P03-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "summary": "量測紀錄若被保留或丟棄，得到的是不同的量子資訊問題。2023研究以時空對偶在含噪處理器上觀察量測誘導現象。本題先用振幅阻尼的Kraus表示精確比較有條件無跳躍純態與平均密度矩陣，再討論軌跡糾纏相變為何不能從平均態熵直接判讀。",
+    "researchQuestion": "同一開放量子通道的不同unravelling與紀錄保留方式，如何改變可測的條件糾纏，而哪些平均觀測量必須一致？",
+    "whyFrontier": "前沿是量測、解碼與雜訊共同決定的多體資訊結構。原實驗有限尺寸訊號不等於已確定熱力學極限；單量子位元基準則用來排除把非厄米無跳躍演化當完整動力的常見錯誤。",
+    "prerequisites": [
+      "量子光學",
+      "開放量子系統",
+      "線性響應"
+    ],
+    "formalism": {
+      "equation": "|ψ_m⟩=K_m|ψ₀⟩/√p_m；ζ=2·平均[z_p sign(a_m·ẑ)]；S_proxy=−log₂[(1+ζ²)/2]",
+      "notation": [
+        "m為量測紀錄；a_m為經典解碼預測的probe Bloch向量；z_p=±1為實驗讀出。",
+        "ζ為混合量子／經典診斷；S_proxy是代理熵，不是完整多體態斷層。",
+        "附屬單量子位阻尼基準使用q=e^(−γt)，僅核對條件軌跡與平均通道差異。"
+      ],
+      "assumptions": [
+        "附屬基準為零溫Markov振幅阻尼且無驅動。",
+        "平均熵S(Eρ)通常不同於E[S(ρ)]。",
+        "原實驗時空對偶避免直接中途量測，不應誤寫為相同硬體流程。"
+      ],
+      "interpretation": "條件化不是可忽略的資料處理細節；必須報告保留的紀錄與對應觀測量。"
+    },
+    "derivation": [
+      {
+        "title": "條件紀錄定義多體研究對象",
+        "equation": "|ψ_m⟩=K_m|ψ₀⟩/√p_m；p_m=‖K_m|ψ₀⟩‖²",
+        "reason": "量測紀錄改變非線性的熵觀測量；先把紀錄丟掉得到的混合態不能替代逐軌跡的糾纏結構。後選取的樣本成本隨紀錄長度快速增加。",
+        "assumptions": [
+          "K_m含交替unitary與量測；Born權重必須與條件態正規化配對。"
+        ],
+        "sourceIds": [
+          "P03-P"
+        ]
+      },
+      {
+        "title": "時空對偶重排張量網路",
+        "equation": "U_(ab)^(cd) → Ũ_(ac)^(bd)；空間腿與時間腿互換",
+        "reason": "這個示意索引重排把受監測模型轉成較易操作的對偶電路；原文特殊閘族加Bell輔助位與SWAP，可把時間子系統轉移到最後量測的空間子系統。",
+        "assumptions": [
+          "此索引式是導讀記號；一般重排矩陣不必unitary，須符合原文特殊閘族條件。"
+        ],
+        "sourceIds": [
+          "P03-P"
+        ]
+      },
+      {
+        "title": "解碼器結合量子讀出與經典紀錄",
+        "equation": "τ_m=sign(a_m·ẑ)；ζ=2·平均(z_p τ_m)",
+        "reason": "經典模擬依紀錄m預測probe的Bloch向量a_m，再與實測z_p相關；平均使用所有shots，避免僅保留某個稀有紀錄。",
+        "assumptions": [
+          "需對Bloch方向適當隨機化；解碼誤差與硬體噪聲不能當成理想態熵。"
+        ],
+        "sourceIds": [
+          "P03-P"
+        ]
+      },
+      {
+        "title": "代理熵與有限噪聲尺度",
+        "equation": "S_proxy=−log₂[(1+ζ²)/2]；ζ̃(r)=ζ(r)/ζ(r_max)",
+        "reason": "ζ估計條件Bloch向量長度，再映成probe代理熵。比較解碼半徑、系統大小與噪聲歸一化，才可區分區域律／體積律訊號；代理量不是所有子系統Rényi熵的直接量測。",
+        "assumptions": [
+          "有限噪聲預期產生相關長度截斷；任意大電路的有效經典decoder仍未解。"
+        ],
+        "sourceIds": [
+          "P03-P"
+        ]
+      },
+      {
+        "title": "校準｜Kraus完備性",
+        "equation": "K₀=diag(1,√q), K₁=√(1−q)|0⟩⟨1|",
+        "reason": "兩條分支共同保持跡；只保留K₀就得到另一個條件問題。",
+        "assumptions": [
+          "0≤q≤1。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P03-B"
+        ]
+      },
+      {
+        "title": "校準｜無跳躍正規化",
+        "equation": "|ψ_no⟩=(|0⟩+√q|1⟩)/√(1+q)",
+        "reason": "非厄米演化後須按存活機率正規化。",
+        "assumptions": [
+          "初態|+⟩。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P03-B"
+        ]
+      },
+      {
+        "title": "校準｜完整平均",
+        "equation": "ρ₁₁=q/2, ρ₀₁=√q/2",
+        "reason": "以無跳躍機率(1+q)/2與跳躍機率(1−q)/2加權，恢復Kraus密度矩陣。",
+        "assumptions": [
+          "跳躍後為基態。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P03-B"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "2023研究在最多70個超導量子位元的平台，藉時空對偶和解碼診斷取得量測誘導相變的有限尺寸跡象。",
+        "sourceIds": [
+          "P03-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "不是理想無噪熱力學極限；沒有用本附屬程式重跑實驗。"
+      },
+      {
+        "claim": "原文利用時空對偶將目標受監測動力學映射到可實驗的電路，並結合實驗量測與經典解碼建立診斷，減少直接依賴稀有量測紀錄後選取的困難。",
+        "sourceIds": [
+          "P03-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "解碼與噪聲仍限制可達尺度；對偶後的電路實現不等於任意連續受監測系統的直接測量。"
+      }
+    ],
+    "methods": [
+      "從條件Kraus積建立紀錄權重與熵平均的正確順序。",
+      "核對時空對偶閘族與probe解碼器的ζ、S_proxy定義。",
+      "以多尺寸、解碼半徑及噪聲敏感度檢查相變訊號；單位元抽樣僅作管線校準。"
+    ],
+    "openQuestions": [
+      {
+        "question": "對任意大電路，是否存在在相關相區仍有效且可擴展的經典解碼器？原文僅能對實驗規模精確模擬，並探索MPS近似。",
+        "kind": "author-stated",
+        "sourceIds": [
+          "P03-P"
+        ]
+      },
+      {
+        "question": "解碼偏差與硬體雜訊能否在多尺寸資料中和真正的臨界尺度分開？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "P03-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "量測誘導糾纏：條件軌跡、跳躍與混合態：縮小模型基準",
+      "inputs": "Stanford合作原稿、Lindblad背景；單量子位元精確Kraus通道。",
+      "steps": [
+        "固定γ、t及初態|+⟩，解析求兩個分支機率。",
+        "計算完整密度矩陣的population、coherence、跡與行列式。",
+        "抽50000條精確分支軌跡，無時間離散誤差。",
+        "以分支平均重建population與coherence。",
+        "檢查二項抽樣誤差及無跳躍態和平均態的差別。",
+        "後續再加入雙體閘與中途量測；不從單位元宣告糾纏相變。"
+      ],
+      "baseline": "解析Kraus密度矩陣。",
+      "diagnostics": [
+        "跡及正性",
+        "跳躍抽樣標準誤",
+        "條件／平均區分",
+        "多體尺度缺席"
+      ],
+      "deliverables": [
+        "分支機率表",
+        "密度矩陣觀測量比較",
+        "多體資料診斷計畫"
+      ],
+      "compute": "Python 3 標準庫；一般筆電即可執行。預設 seed=20261122；報告數值而非只回傳通過旗標。",
+      "scope": "完成單位元通道與軌跡一致性，不重現多體實驗。",
+      "expectedOutcome": "2026-11-22 已實際執行附屬縮小模型，預設種子的檢查均通過；這只驗證所列數學或離散模型，原論文完整重現尚未完成。",
+      "artifact": "practices/modules/P03.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "P03-P",
+        "purpose": "研讀主張、假設及證據範圍。"
+      },
+      {
+        "sourceId": "P03-I",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      },
+      {
+        "sourceId": "P03-B",
+        "purpose": "研讀主張、假設及證據範圍。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "P03-P",
+        "title": "Measurement-induced entanglement and teleportation on a noisy quantum processor",
+        "url": "https://arxiv.org/abs/2303.04792v2",
+        "authors": [
+          "Jesse C. Hoke",
+          "Matteo Ippoliti",
+          "Vedika Khemani",
+          "Pedram Roushan",
+          "et al."
+        ],
+        "year": 2023,
+        "date": "2023-10-17",
+        "type": "paper",
+        "doi": "10.1038/s41586-023-06505-7",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對v2作者稿正文時空對偶、式(2)解碼診斷及有限噪聲限制；日期為作者稿版本日，Nature出版書目另由DOI確認。"
+      },
+      {
+        "id": "P03-I",
+        "title": "Quantum measurements induce new phases of entanglement",
+        "url": "https://humsci.stanford.edu/feature/quantum-measurements-induce-new-phases-entanglement",
+        "authors": [
+          "Stanford School of Humanities and Sciences"
+        ],
+        "year": 2023,
+        "date": "2023-10-20",
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方研究訪談核對Hoke、Ippoliti、Khemani與Stanford研究關係及Google合作。"
+      },
+      {
+        "id": "P03-B",
+        "title": "Real-time dynamics of the Schwinger model as an open quantum system with Neural Density Operators",
+        "url": "https://link.springer.com/content/pdf/10.1007/JHEP06(2024)211.pdf",
+        "authors": [
+          "Joshua Lin",
+          "Di Luo",
+          "Xiaojun Yao",
+          "Phiala E. Shanahan"
+        ],
+        "year": 2024,
+        "date": "2024-06-28",
+        "type": "paper",
+        "doi": "10.1007/JHEP06(2024)211",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀Lindblad與量子軌跡背景；只作形式主義閱讀，不改署為Stanford成果。"
+      }
+    ],
+    "tags": [
+      "量子軌跡",
+      "量測相變",
+      "Lindblad"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-P04",
+    "title": "開放系統臨界性：有限尺寸、相關長度與邊界",
+    "titleEn": "Open-system criticality and finite-size scaling",
+    "primaryDisciplineId": "P04",
+    "group": "物理",
+    "disciplineIds": [
+      "P04"
+    ],
+    "institutionIds": [
+      "ni2026-012"
+    ],
+    "institutionKey": "ni2026-012",
+    "institutionName": "Harvard University",
+    "institutionRelation": "Harvard Yao組官方清單收錄原研究，2025期刊機構紀錄列Harvard及MIT–Harvard Center for Ultracold Atoms；本篇映射Harvard，中心不另當獨立大學計數。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-012",
+        "relation": "Harvard官方Yao組收錄本作，2025 Nature Index論文機構記錄列Harvard University與MIT–Harvard CUA。",
+        "sourceIds": [
+          "P04-I",
+          "P04-J"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "summary": "臨界點的冪律相關要在退相干長度、系統大小與邊界影響之間辨認。2025期刊研究使用原子陣列探測開放量子系統的bulk與boundary臨界行為。本題先以小型經典Ising配分函數完全窮舉，理解Binder量、矩估計及有限系統沒有真正奇異性，再設計量子資料的尺度分析。",
+    "researchQuestion": "有限系統中觀察到的冪律區間，如何區分由臨界性、退相干截斷及邊界交叉尺度共同造成的表觀斜率？",
+    "whyFrontier": "原子陣列使bulk與boundary普適類可分開探查，但擬合參數仍受有限長度和開放性限制。前沿不在用兩個小尺寸產生新指數，而在對相關長度與解碼觀測設計可識別的比較。",
+    "prerequisites": [
+      "統計場論",
+      "重整化群",
+      "馬可夫過程"
+    ],
+    "formalism": {
+      "equation": "C(r)≈r^(−2Δ)f(r/L,r/ξ_open)；U₄=1−⟨m⁴⟩/(3⟨m²⟩²)",
+      "notation": [
+        "Δ為相關算符尺度維度；ξ_open為開放性造成的有效長度。",
+        "L為線性尺寸；m為每站磁化。",
+        "U₄為特定Z₂序參量的Binder累積量，邊界條件影響其有限值。"
+      ],
+      "assumptions": [
+        "程式是經典平衡Ising，不是原文量子RydbergHamilton量。",
+        "L=2週期方格按右／下有向計數形成平行耦合邊，已明列。",
+        "有限尺寸交點及短冪律範圍不能單獨證明新普適類。"
+      ],
+      "interpretation": "先確定可觀測量與邊界，再同時檢查L及ξ_open，避免把耗散截斷當作不同臨界指數。"
+    },
+    "derivation": [
+      {
+        "title": "Rydberg微觀尺度與無因次控制量",
+        "equation": "H=Σ_i(Ωσᵢˣ/2−Δn_i)+Σ_(i<j)C₆n_in_j/Rᵢⱼ⁶；R_b=(C₆/Ω)^(1/6)",
+        "reason": "用R_b/a及Δ/Ω比較相圖；長程尾部與驅動項使此Hamilton量不同於附屬經典最近鄰Ising模型。",
+        "assumptions": [
+          "採ℏ=1；C₆、Ω單位須一致；n_i為Rydberg佔據。"
+        ],
+        "sourceIds": [
+          "P04-P"
+        ]
+      },
+      {
+        "title": "從準備速率辨識臨界位置",
+        "equation": "χ=∂⟨n⟩/∂Δ；|⟨e|Ḣ|g⟩|/(E_e−E_g)² ≪1",
+        "reason": "掃描速率會讓susceptibility峰值落後瞬時基態；原文先比較不同速率，再依能隙最佳化ramp，避免將準備誤差解讀成新的臨界點。",
+        "assumptions": [
+          "第二式為絕熱擾動論的局部診斷，非本實驗保證全程無激發的證書。"
+        ],
+        "sourceIds": [
+          "P04-P"
+        ]
+      },
+      {
+        "title": "晶格算符與CFT尺度場配對",
+        "equation": "σ_i=(−1)^i(n_i−⟨n⟩)；δ_j=(Na/π)sin(πj/N)",
+        "reason": "staggered佔據對應Ising序參量；環上兩點相關應以弦距δ_j而非直接j擬合，才與週期邊界的共形預測相容。",
+        "assumptions": [
+          "一維環、低能尺度與leading lattice-field correspondence；二維邊界需另選幾何及算符。"
+        ],
+        "sourceIds": [
+          "P04-P"
+        ]
+      },
+      {
+        "title": "同時擬合尺度維度與耗散截斷",
+        "equation": "⟨σ₀σ_j⟩≈A δ_j^(−2Δσ)exp(−δ_j/ξ_d)",
+        "reason": "冪律與指數截斷的參數會共線；原文比較改變ramp及光強的資料，並與非絕熱模擬對照，支持以ξ_d描述退相干效應。不能先固定ξ_d再把微小斜率差宣稱新普適類。",
+        "assumptions": [
+          "這是原文的經驗有效形式，未證明任何開放系統皆只有一個耗散長度。"
+        ],
+        "sourceIds": [
+          "P04-P"
+        ]
+      },
+      {
+        "title": "bulk與boundary必須分別取極限",
+        "equation": "C_bulk(r)∼r^(−2Δ_bulk)；C_boundary(r)∼r^(−2Δ_boundary)",
+        "reason": "二維邊界可在bulk尚未有序時先有序；需分離邊界耦合、距邊界位置及尺寸，不能把邊界資料混入bulk指數擬合。",
+        "assumptions": [
+          "式為尺度區間的比較框架；有限尺寸與耗散截斷仍須保留。"
+        ],
+        "sourceIds": [
+          "P04-P"
+        ]
+      },
+      {
+        "title": "校準｜精確有限配分函數",
+        "equation": "Z_L=Σ_{s_i=±1} exp(βJΣ⟨ij⟩s_is_j)",
+        "reason": "小系統可完全窮舉，移除Markov鏈自相關造成的誤差。",
+        "assumptions": [
+          "零外場、指定週期邊計數。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P04-P"
+        ]
+      },
+      {
+        "title": "校準｜矩與Binder",
+        "equation": "⟨m^k⟩=Z⁻¹Σ_s m(s)^k e^(−βH(s))",
+        "reason": "二階與四階矩在同一權重下計算，不能混用不同樣本規範。",
+        "assumptions": [
+          "有限L沒有非解析熱力學相變。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P04-P"
+        ]
+      },
+      {
+        "title": "校準｜高低溫基準",
+        "equation": "T→0:U₄→2/3；T→∞:U₄→2/(3N)",
+        "reason": "低溫只剩兩個完全磁化態；獨立自旋有⟨m²⟩=1/N及⟨m⁴⟩=3/N²−2/N³。",
+        "assumptions": [
+          "有限N零場Ising；不是原子實驗的直接預測。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P04-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "原文以一維環與二維方格Rydberg陣列研究臨界相關，並報告二維bulk與boundary轉變可分離。",
+        "sourceIds": [
+          "P04-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "核對v1正文方程與模型，未下載並重擬合全部實驗資料；v1與2025期刊版本分開記錄。"
+      },
+      {
+        "claim": "期刊書目記錄於2025-11-06在Science發表，DOI為10.1126/science.adq0278。",
+        "sourceIds": [
+          "P04-J"
+        ],
+        "evidenceLevel": "institution-summary",
+        "limits": "2024預印本與2025出版日期明確分列。"
+      },
+      {
+        "claim": "原文以環上弦距的冪律乘指數截斷描述臨界相關，透過改變準備及驅動條件分離有效退相干長度與尺度維度。",
+        "sourceIds": [
+          "P04-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這是受資料支持的有效擬合形式；不等於任意開放量子系統的嚴格普適定理。"
+      }
+    ],
+    "methods": [
+      "精確有限格點枚舉提供無抽樣誤差基準。",
+      "以高低溫矩恆等式檢查程式與歸一化。",
+      "實驗階段分離bulk、boundary與開放性尺度，做擬合窗敏感度。"
+    ],
+    "openQuestions": [
+      {
+        "question": "開放性是否確實可由單一長度描述，還是不同相關函數需要不同截斷？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "P04-P"
+        ]
+      },
+      {
+        "question": "邊界耦合、缺陷及有限準備速率對boundary指數的辨識有多大共線性？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "P04-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "開放系統臨界性：有限尺寸、相關長度與邊界：縮小模型基準",
+      "inputs": "2024作者稿、2025期刊記錄及公開資料入口；經典小格點參數。",
+      "steps": [
+        "固定L=2、3及週期右／下邊的計數規則。",
+        "枚舉全部2^(L²)自旋配置並精確算能量。",
+        "用共同能量位移避免Boltzmann因子溢位。",
+        "計算三個溫度的二、四階矩與Binder量。",
+        "檢查高低溫極限及⟨m⁴⟩≥⟨m²⟩²。",
+        "再讀作者資料欄位與誤差，另立多尺寸多開放性擬合；現階段不回報新指數。"
+      ],
+      "baseline": "獨立自旋與完全有序極限。",
+      "diagnostics": [
+        "高低溫極限",
+        "矩不等式",
+        "邊界計數",
+        "尺寸不足"
+      ],
+      "deliverables": [
+        "精確矩表",
+        "Binder基準",
+        "實驗尺度分析規格"
+      ],
+      "compute": "Python 3 標準庫；一般筆電即可執行。預設 seed=20261122；報告數值而非只回傳通過旗標。",
+      "scope": "完成經典平衡小系統校準，未重現Rydberg實驗或非平衡普適類。",
+      "expectedOutcome": "2026-11-22 已實際執行附屬縮小模型，預設種子的檢查均通過；這只驗證所列數學或離散模型，原論文完整重現尚未完成。",
+      "artifact": "practices/modules/P04.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "P04-P",
+        "purpose": "研讀主張、假設及證據範圍。"
+      },
+      {
+        "sourceId": "P04-I",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      },
+      {
+        "sourceId": "P04-J",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      },
+      {
+        "sourceId": "P04-D",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "P04-P",
+        "title": "Probing critical phenomena in open quantum systems using atom arrays (v1)",
+        "url": "https://arxiv.org/abs/2402.15376v1",
+        "authors": [
+          "Fang Fang",
+          "Kenneth Wang",
+          "Vincent S. Liu",
+          "Yu Wang",
+          "Ryan Cimmino",
+          "Julia Wei",
+          "Marcus Bintz",
+          "Avery Parr",
+          "Jack Kemp",
+          "Kang-Kuen Ni",
+          "Norman Y. Yao"
+        ],
+        "year": 2024,
+        "date": "2024-02-23",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2402.15376",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀v1正文Hamilton量、晶格序參量、環上弦距及冪律乘指數擬合；保留v1作者名單，不混入v2改動。"
+      },
+      {
+        "id": "P04-I",
+        "title": "Yao Group — Papers",
+        "url": "https://yao.physics.harvard.edu/publications/papers/",
+        "authors": [
+          "Yao Group, Harvard University"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方研究組清單收錄本文及作者。"
+      },
+      {
+        "id": "P04-J",
+        "title": "Nature Index article record — Probing critical phenomena",
+        "url": "https://www.nature.com/nature-index/article/10.1126/science.adq0278",
+        "authors": [
+          "Nature Index"
+        ],
+        "year": 2025,
+        "date": "2025-11-06",
+        "type": "institution",
+        "doi": "10.1126/science.adq0278",
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對Science出版日、DOI及Harvard/Harvard–MIT CUA機構；只用於書目與歸屬。"
+      },
+      {
+        "id": "P04-D",
+        "title": "Probing critical phenomena — source data",
+        "url": "https://zenodo.org/records/15203442",
+        "authors": [
+          "Fang Fang",
+          "collaborators"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "data",
+        "doi": null,
+        "status": "author-released",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "檢視作者資料發布檔案清單與程式連結檔；未下載分析所有實驗數據。"
+      }
+    ],
+    "tags": [
+      "臨界尺度",
+      "Binder",
+      "開放系統"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-P05",
+    "title": "最小Pfaffian多體態：三體關聯、規範重疊與Hall響應",
+    "titleEn": "Few-boson entanglement: Hubbard calibration and Pfaffian evidence",
+    "group": "物理",
+    "disciplineIds": [
+      "P05"
+    ],
+    "institutionKey": "ni2026-012",
+    "institutionName": "Harvard University",
+    "institutionRelation": "Harvard Greiner 實驗室研究，Joyce Kwan、Perrin Segura 等與理論合作者共同完成；2026-06-10 arXiv v1，所查頁面未列期刊接收資訊，依預印本處理。",
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "summary": "2026 年預印本以三個超冷銣原子實作最小 Pfaffian 配對結構。研究將單原子成像、Floquet 合成磁場與 Bayesian 最佳化結合，但小粒子數態的關聯特徵不直接等於已完成非阿貝爾編織。本題釐清哈密頓量、有限尺寸修正與可證偽的實驗指標。",
+    "researchQuestion": "在 5×5 有界晶格的三粒子系統中，哪些二體、三體與輸運觀測能區分 Pfaffian 配對、普通態及 Laughlin 型態？這種區分對溫度、無序與測量後選擇是否穩健？",
+    "whyFrontier": "工作把原本難以直接接近的配對結構化為可測的多點密度關聯。前沿價值在於逐粒子建構拓樸量子物質的方法；下一步仍需粒子數擴展、準粒子控制與編織，不能從三粒子波函數重疊直接推出宏觀拓樸保護。",
+    "prerequisites": [
+      "第二量子化與玻色 Hubbard 模型",
+      "量子霍爾態、Laughlin／Moore–Read 波函數",
+      "Floquet 有效哈密頓量及旋轉波近似",
+      "稀疏精確對角化與 Bayesian 最佳化"
+    ],
+    "formalism": {
+      "equation": "H = −Σ⟨ij⟩(J_ij e^{iA_ij} a†_i a_j + h.c.) + (U/2)Σ_i n_i(n_i−1) + Σ_i V_i n_i；Σ□ A_ij = φ",
+      "notation": [
+        "a†_i：第 i 格點的玻色創生算符；n_i 為佔據數",
+        "J_ij：方向相關穿隧；U：在位排斥",
+        "A_ij：Peierls 相位；φ：每格磁通相位；V_i：傾斜與無序"
+      ],
+      "assumptions": [
+        "使用單能帶、有限 5×5 晶格與固定三粒子數；邊界不可替換成週期邊界後仍稱相同模型。",
+        "有效 Floquet 描述忽略部分高階加熱效應，需以驅動頻率與時間檢查。",
+        "一般偶粒子 Pfaffian 表達式不能直接套三粒子；必須使用文中未配對粒子與有限尺寸修正。"
+      ],
+      "interpretation": "公式給出可重建的模型，而不是實驗結果。應比較基態與熱混合態的完整關聯，並明確分開理論波函數重疊、準備保真度及拓樸性證據。"
+    },
+    "results": [
+      {
+        "claim": "作者在三原子、5×5 晶格實驗中以多點關聯觀察短距離三體重合受抑制，並量測 Hall 漂移。",
+        "sourceIds": [
+          "HAR2-P",
+          "HAR2-I"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "2026 預印本；資料支持最小系統的配對特徵，未實作任意子編織。"
+      },
+      {
+        "claim": "選定哈密頓量的理論基態與有限尺寸 Pfaffian 試探態重疊為 93.9%；實驗準備使用 Bayesian 最佳化路徑。",
+        "sourceIds": [
+          "HAR2-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "93.9% 是理論態之間的重疊，不是直接量得的實驗製備保真度。"
+      }
+    ],
+    "methods": [
+      "以帶合成磁通的 Harper–Hofstadter 模型求能譜，並檢查波函數的規範一致性。",
+      "比較連通三體關聯與普通二體聚束，避免只憑影像外形判讀量子態。",
+      "最佳化穿隧與傾斜的聯合路徑，權衡小能隙絕熱條件、Floquet 加熱與無序敏感性。"
+    ],
+    "openQuestions": [
+      {
+        "question": "如何在此平台進一步控制並編織任意子？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "HAR2-P",
+          "HAR2-I"
+        ]
+      },
+      {
+        "question": "當固定量測次數且加入已知粒子遺失時，最有效的 Pfaffian 判別統計量是什麼？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "HAR2-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "三玻色子四站Hubbard的佔據因子與單站糾纏",
+      "inputs": "N=3、L=4週期零磁通Bose–Hubbard模型；J=1，U=0及8。",
+      "steps": [
+        "枚舉20個允許多重佔據Fock態。",
+        "依玻色平方根矩陣元建Hamilton量，核對厄米性與粒子數。",
+        "以虛時間迭代求兩個U的低能態，記錄eigen residual。",
+        "用U=0的E=−2JN=−6校準自由基態。",
+        "從單站佔據機率計算糾纏熵及三體factorial moment。",
+        "確認排斥降低三重佔據，但不把此事稱為Pfaffian證據；後續才擴到原文25站與非零磁通。"
+      ],
+      "baseline": "零相互作用的精確基態能量及約化態歸一化。",
+      "diagnostics": [
+        "組合基底維度",
+        "自由能量",
+        "本徵殘差",
+        "單站trace",
+        "三體聚束與拓樸區別"
+      ],
+      "deliverables": [
+        "小Hamilton量及參數",
+        "能量與殘差",
+        "單站熵和三體矩"
+      ],
+      "compute": "Python標準庫，20維稠密矩陣、兩組2500次虛時間迭代；一般筆電可執行。",
+      "scope": "只完成零磁通小模型，未計原文93.9%重疊或25站實驗。",
+      "expectedOutcome": "已執行，基底、自由能量、殘差及三體抑制檢查通過；沒有宣稱重現Pfaffian態。",
+      "artifact": "practices/modules/P05.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "HAR2-I",
+        "purpose": "辨識實驗室與2026研究版本。"
+      },
+      {
+        "sourceId": "HAR2-B",
+        "purpose": "讀2023兩粒子Laughlin前作，理解最小系統的證據設計。"
+      },
+      {
+        "sourceId": "HAR2-P",
+        "purpose": "逐式研讀三粒子修正、Floquet參數與關聯分析。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "HAR2-P",
+        "title": "A Pfaffian quantum Hall state of ultracold bosons",
+        "authors": [
+          "Joyce Kwan",
+          "Perrin Segura",
+          "Yanfei Li",
+          "Tizian Blatz",
+          "Annie Zhi",
+          "Brice Bakkali-Hassani",
+          "Annabelle Bohrdt",
+          "Martin Greiter",
+          "Fabian Grusdt",
+          "Markus Greiner"
+        ],
+        "year": 2026,
+        "date": "2026-06-10",
+        "type": "preprint",
+        "url": "https://arxiv.org/html/2606.12409v1",
+        "doi": "10.48550/arXiv.2606.12409",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀正文、哈密頓量與有限尺寸附錄；未發現所查頁面列有期刊版本。"
+      },
+      {
+        "id": "HAR2-I",
+        "title": "A Pfaffian quantum Hall state of ultracold bosons — Greiner Lab",
+        "authors": [
+          "Greiner Lab"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "institution",
+        "url": "https://greiner.physics.harvard.edu/papers/20260703-rb_pfaffian.html",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "實驗室專頁確認作者與預印本連結；頁尾舊模板日期不作發表日期。"
+      },
+      {
+        "id": "HAR2-B",
+        "title": "Realization of a fractional quantum Hall state with ultracold atoms",
+        "authors": [
+          "Julian Léonard",
+          "Sooshin Kim",
+          "Joyce Kwan",
+          "Perrin Segura",
+          "Fabian Grusdt",
+          "Cécile Repellin",
+          "Nathan Goldman",
+          "Markus Greiner"
+        ],
+        "year": 2023,
+        "date": "2023-06-21",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41586-023-06122-4",
+        "doi": "10.1038/s41586-023-06122-4",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原作摘要與書目；作為兩粒子Laughlin前作，不混成2026結果。"
+      }
+    ],
+    "tags": [
+      "2026預印本",
+      "Pfaffian",
+      "Floquet",
+      "拓樸量子物質",
+      "有限尺寸"
+    ],
+    "primaryDisciplineId": "P05",
+    "institutionIds": [
+      "ni2026-012"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-012",
+        "relation": "2026三粒子Pfaffian預印本及Greiner Lab官方專頁確認Harvard團隊與作者。",
+        "sourceIds": [
+          "HAR2-P",
+          "HAR2-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "帶磁通的Hubbard問題",
+        "equation": "H=−JΣ_⟨ij⟩(e^(iAᵢⱼ)bᵢ†bⱼ+h.c.)+(U/2)Σ_i n_i(n_i−1)；Σ_□Aᵢⱼ=Φ",
+        "reason": "Peierls相位的繞環總和才是規範不變磁通；有限N=3、5×5晶格仍可在固定粒子數基底求精確參考態，並與實驗ramp對照。",
+        "assumptions": [
+          "依原文磁通與邊界慣例；附屬四站程式取零磁通，不能生出相同拓樸問題。"
+        ],
+        "sourceIds": [
+          "HAR2-P"
+        ]
+      },
+      {
+        "title": "奇數粒子的有限尺寸Pfaffian修正",
+        "equation": "Ψ₃∝𝒜[(z₁+z₂−2z₃)/(z₁−z₂)]·∏_(i<j)(z_i−z_j)·exp(−Σ_i|z_i|²/(4ℓ_B²))",
+        "reason": "三粒子不能直接照搬偶數N的成對Pfaffian；反對稱化因子與Jastrow因子相乘恢復玻色對稱，分子調整此最小系統的角動量結構。",
+        "assumptions": [
+          "𝒜對三粒子反對稱化；離散化、磁長及規範轉換須按原文補充方法。"
+        ],
+        "sourceIds": [
+          "HAR2-P"
+        ]
+      },
+      {
+        "title": "理論態重疊須先對齊規範",
+        "equation": "F_th=|⟨ψ_HH|ψ_trial⟩|²",
+        "reason": "兩態要使用同一Fock基底、相位規範與歸一化；原文93.9%比較的是計算出的Hamilton量基態與試探態，不能改名為實驗製備保真度。",
+        "assumptions": [
+          "兩個理論純態的重疊；與實驗混合態的fidelity不是同一可觀測量。"
+        ],
+        "sourceIds": [
+          "HAR2-P"
+        ]
+      },
+      {
+        "title": "Fock分布與三體關聯是不同證據",
+        "equation": "P(n)=⟨n|ρ|n⟩；G₃=Σ_i⟨n_i(n_i−1)(n_i−2)⟩",
+        "reason": "分布擬合檢查整體佔據統計，G₃檢查三粒子接近的抑制；兩者都可能受溫度與強排斥影響，因此要與帶磁通參考態及其他量交叉比較。",
+        "assumptions": [
+          "單獨降低G₃不證明非阿貝爾拓樸；原文Bayesian最佳化是ramp搜尋，不是直接量得波函數。"
+        ],
+        "sourceIds": [
+          "HAR2-P",
+          "HAR2-B"
+        ]
+      },
+      {
+        "title": "Hall漂移與拓樸主張的界線",
+        "equation": "弱力F_x下量測Δy(t)；與有限系統參考響應比較",
+        "reason": "橫向響應補充局部關聯證據，但三粒子有限系統的漂移不自動等於熱力學量子化Hall電導，更沒有執行任意子交換。要把配對訊號、準備品質與編織能力分成不同待證命題。",
+        "assumptions": [
+          "採原文弱擾動及有限時間測量；此步不假設附屬零磁通模型有Hall響應。"
+        ],
+        "sourceIds": [
+          "HAR2-P"
+        ]
+      },
+      {
+        "title": "校準｜玻色子基底",
+        "equation": "dim H_(N,L)=C(N+L−1,N)",
+        "reason": "允許多重佔據的弱組合數決定計算成本；硬核限制會得到不同模型。",
+        "assumptions": [
+          "固定總粒子數。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "HAR2-P"
+        ]
+      },
+      {
+        "title": "校準｜跳躍矩陣元",
+        "equation": "⟨n−e_i+e_j|a†_j a_i|n⟩=√[n_i(n_j+1)]",
+        "reason": "平方根增益來自玻色對易關係，漏掉會錯算能譜與聚束。",
+        "assumptions": [
+          "i≠j，Fock基底正規化。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "HAR2-P"
+        ]
+      },
+      {
+        "title": "校準｜虛時間基態校準",
+        "equation": "ψ_(k+1)∝(I−δτH)ψ_k；r=‖Hψ−Eψ‖",
+        "reason": "歸一化迭代用於本小模型，殘差比能量看似不再改變更有診斷力。",
+        "assumptions": [
+          "初態有基態重疊，δτ足夠小；非實時間製備。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "HAR2-P"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D-P06",
+    "title": "黑洞資訊的熵鞍點：Page基準與視界外islands",
+    "titleEn": "Page benchmarks and exterior entanglement islands",
+    "primaryDisciplineId": "P06",
+    "group": "物理",
+    "disciplineIds": [
+      "P06"
+    ],
+    "institutionIds": [
+      "ni2026-025"
+    ],
+    "institutionKey": "ni2026-025",
+    "institutionName": "University of California, Berkeley (UC Berkeley)",
+    "institutionRelation": "2024 JHEP原文兩位作者Bousso、Penington均列UC Berkeley CTP與Physics；2024-01官方報導屬預印本階段。本題不把IAS等綜述作者機構移作主成果單位。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-025",
+        "relation": "2024 JHEP原文兩位作者Bousso、Penington均列UC Berkeley CTP與Physics；2024-01官方報導屬預印本階段。本題不把IAS等綜述作者機構移作主成果單位。",
+        "sourceIds": [
+          "P06-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "summary": "黑洞輻射熵的計算需要區分單一幾何的半古典場熵與加入其他重力鞍點後的細粒度熵。2024研究探討特定高角動量Hawking模態的island可延伸到視界外。本題先計算有限維Haar態的Page平均熵，再用明確標為編輯模型的凸泛函示範極值與分支選擇；兩者都不當作真實黑洞的直接數值重現。",
+    "researchQuestion": "廣義熵的極值、候選鞍點的比較與可重建資訊之間有何邏輯關係，視界外尺度又依賴哪些模態抽取及半古典假設？",
+    "whyFrontier": "前沿是特定觀測代數與island位置的關係，不是宣稱已實驗讀出黑洞資訊。原文處理四維Schwarzschild特定模態；Page曲線或玩具最小化本身不足以建立完整四維蒸發理論。",
+    "prerequisites": [
+      "廣義相對論",
+      "量子場論",
+      "微分幾何與量子資訊"
+    ],
+    "formalism": {
+      "equation": "S(R)=min_I ext_I[Area(∂I)/(4ℏG_N)+S_matter(R∪I)]",
+      "notation": [
+        "I為候選island，R為被指定的輻射子系統。",
+        "先在每個候選類內取極值，再比較廣義熵。",
+        "附屬Haar模型維度m≤n，熵採自然對數nats。"
+      ],
+      "assumptions": [
+        "island公式屬重力細粒度熵框架，依半古典與鞍點假設。",
+        "有限Haar平均不是一個具局部Hamilton量的蒸發歷程。",
+        "玩具泛函S₀+a²/(2G)−c log a是編輯教具，不是2024原文作用量。"
+      ],
+      "interpretation": "先明確定義子系統與允許鞍點，才能討論熵的轉折；畫出先升後降的曲線不是量子重力證據。"
+    },
+    "derivation": [
+      {
+        "title": "先由replica定義細粒度熵",
+        "equation": "Trρ_Rⁿ=Z_n/(Z₁)ⁿ；S(R)=−∂n[log Z_n−n log Z₁]_(n=1)",
+        "reason": "計算n份幾何及輻射區域的循環黏合，再做解析延拓；若只保留互不相連的Hawking鞍點，會漏掉可主導細粒度熵的replica連接。",
+        "assumptions": [
+          "需要可控制的n→1延拓與重力路徑積分鞍點；不是從有限Haar公式推導重力。"
+        ],
+        "sourceIds": [
+          "P06-B"
+        ]
+      },
+      {
+        "title": "幾何與物質共同形成廣義熵",
+        "equation": "S_gen(∂I)=Area(∂I)/(4ℏG_N)+S_matter(R∪I)",
+        "reason": "幾何面積項與物質糾纏項的紫外發散須以一致反項處理；只移動面積最小面忽略物質項，便不是量子極值面。",
+        "assumptions": [
+          "半古典有效場論；取ℏ=1時才可省略公式中的ℏ。"
+        ],
+        "sourceIds": [
+          "P06-B"
+        ]
+      },
+      {
+        "title": "量子極值面與鞍點比較分兩步",
+        "equation": "δ_(∂I)S_gen=0；S(R)=min_{候選極值面} S_gen",
+        "reason": "先在每個允許拓樸類求極值，再比較包含空island的候選。極值方程有解不代表該解主導；亦須檢查邊界條件、重整化與有效性。",
+        "assumptions": [
+          "極值不必是所有時空方向上的普通最小值；使用原文QES／island處方。"
+        ],
+        "sourceIds": [
+          "P06-B",
+          "P06-P"
+        ]
+      },
+      {
+        "title": "高角動量模態改變可存取輻射",
+        "equation": "R=被指定或抽取的模態代數；Δℓ∼√(ℓ_p r_hor)",
+        "reason": "高角動量模態通常被勢壘反射回去；改變可抽取模態集合也改變物質熵的變分問題。2024論文得到四維Schwarzschild設定中的視界外尺度，不能只從量綱分析證明其位置。",
+        "assumptions": [
+          "ℓ_p≪r_hor且依原文抽取與半古典假設；Δℓ為proper distance的參數尺度。"
+        ],
+        "sourceIds": [
+          "P06-P"
+        ]
+      },
+      {
+        "title": "熵可重建不等於已給讀出演算法",
+        "equation": "S(R)的鞍點結果 ≠ 特定微觀態的有效解碼器",
+        "reason": "原文討論弦抽取與timelike tube theorem，使可存取觀測代數的選擇具體化；仍需另處理裝置反作用、計算複雜度及操作誤差。這些條件無法從Page曲線形狀判斷。",
+        "assumptions": [
+          "此句為區分論證層級的邏輯限制，不宣稱作者提供可實作的黑洞解碼程序。"
+        ],
+        "sourceIds": [
+          "P06-P",
+          "P06-B"
+        ]
+      },
+      {
+        "title": "校準｜純態分割",
+        "equation": "ρ_R=Tr_B|ψ⟩⟨ψ|；S(R)=S(B)",
+        "reason": "整體純態的Schmidt係數相同，給出Page曲線對稱性的有限維基準。",
+        "assumptions": [
+          "封閉純態系統且精確分割。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P06-F"
+        ]
+      },
+      {
+        "title": "校準｜有限維平均式",
+        "equation": "E S_R=H_(mn)−H_n−(m−1)/(2n), m≤n",
+        "reason": "H_k為調和數；小子系統平均接近最大混合，但有有限維修正。",
+        "assumptions": [
+          "Haar均勻複數純態，非任意動態時刻。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P06-F"
+        ]
+      },
+      {
+        "title": "校準｜教具的可解鞍點",
+        "equation": "S_toy(a)=S₀+a²/(2G)−c log a；a*=√(cG)",
+        "reason": "微分得到a/G−c/a=0，二階導數正；只用來檢查極值器及正域限制。",
+        "assumptions": [
+          "G,c>0，a>0；本式非原文模型。",
+          "本步為附屬縮小模型，不能代替原研究核心定理或實驗。"
+        ],
+        "sourceIds": [
+          "P06-B"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "2024原文分析四維Schwarzschild高角動量Hawking模態，得到island可突出視界外約√(ℓ_p r_hor)的參數尺度。",
+        "sourceIds": [
+          "P06-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "依模態抽取及半古典計算；不是觀測發現或完整蒸發微觀理論。"
+      },
+      {
+        "claim": "作者區分通常會回落黑洞的高角動量模態，與可藉抽取機制帶出的模態；文中討論外加弦的抽取及 timelike tube theorem 的操作性意義。",
+        "sourceIds": [
+          "P06-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "屬半古典理論與可存取代數的分析，不是實際完成的黑洞訊號讀出實驗。"
+      }
+    ],
+    "methods": [
+      "精確調和數檢查有限維熵與對稱性。",
+      "分開極值方程、候選比較與有效性條件。",
+      "對視界外尺度先做量綱及參數極限稽核，再讀重建假設。"
+    ],
+    "openQuestions": [
+      {
+        "question": "將抽取裝置及反作用納入時，視界外island的尺度與可重建代數如何改變？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "P06-P"
+        ]
+      },
+      {
+        "question": "有限維非Haar動態或能量守恆限制下，Page基準的修正能否和重力鞍點修正分離？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "P06-B",
+          "P06-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "黑洞資訊的熵鞍點：Page基準與視界外islands：縮小模型基準",
+      "inputs": "2024原文與RMP綜述；Haar平均式及明示的編輯泛函。",
+      "steps": [
+        "固定總10個qubit並掃描輻射子系統大小。",
+        "將m、n依大小排序後計算Page有限維平均熵。",
+        "檢查端點純態、交換對稱及S≤log m。",
+        "另求編輯凸泛函的解析a*與一階殘差。",
+        "用鄰近a值確認局部最小，明確標示該教具未來自2024論文。",
+        "後續以原文幾何、模態抽取及matter entropy取代教具，完成前不稱island重現。"
+      ],
+      "baseline": "純態熵對稱、最大熵界及解析凸最小值。",
+      "diagnostics": [
+        "熵端點",
+        "分割對稱",
+        "熵界",
+        "鞍點殘差",
+        "教具與原文區分"
+      ],
+      "deliverables": [
+        "有限維Page表",
+        "解析鞍點檢查",
+        "半古典假設清單"
+      ],
+      "compute": "Python 3 標準庫；一般筆電即可執行。預設 seed=20261122；報告數值而非只回傳通過旗標。",
+      "scope": "完成Haar平均與編輯泛函，不計重力路徑積分或原文island位置。",
+      "expectedOutcome": "2026-11-22 已實際執行附屬縮小模型，預設種子的檢查均通過；這只驗證所列數學或離散模型，原論文完整重現尚未完成。",
+      "artifact": "practices/modules/P06.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "P06-P",
+        "purpose": "研讀主張、假設及證據範圍。"
+      },
+      {
+        "sourceId": "P06-I",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      },
+      {
+        "sourceId": "P06-B",
+        "purpose": "核對研究來源、作者身分與版本脈絡。"
+      },
+      {
+        "sourceId": "P06-F",
+        "purpose": "研讀主張、假設及證據範圍。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "P06-P",
+        "title": "Islands far outside the horizon",
+        "url": "https://link.springer.com/article/10.1007/JHEP11(2024)164",
+        "authors": [
+          "Raphael Bousso",
+          "Geoff Penington"
+        ],
+        "year": 2024,
+        "date": "2024-11-28",
+        "type": "paper",
+        "doi": "10.1007/JHEP11(2024)164",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對期刊摘要、四維Schwarzschild設定、尺度與Berkeley作者單位；未逐式驗證所有鞍點。"
+      },
+      {
+        "id": "P06-I",
+        "title": "Islands poking out of black holes may solve the information paradox",
+        "url": "https://physics.berkeley.edu/node/2127",
+        "authors": [
+          "UC Berkeley Physics"
+        ],
+        "year": 2024,
+        "date": "2024-01-11",
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方研究報導確認Bousso與Penington的Berkeley關係；新聞為預印本階段，不混同期刊日期。"
+      },
+      {
+        "id": "P06-B",
+        "title": "The entropy of Hawking radiation",
+        "url": "https://arxiv.org/abs/2006.06872",
+        "authors": [
+          "Ahmed Almheiri",
+          "Thomas Hartman",
+          "Juan Maldacena",
+          "Edgar Shaghoulian",
+          "Amirhossein Tajdini"
+        ],
+        "year": 2021,
+        "date": null,
+        "type": "review",
+        "doi": "10.1103/RevModPhys.93.035002",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀2020作者稿§6–10的QES、island及replica公式；2021 RMP書目已核對，未把預印本日期當成期刊日期。"
+      },
+      {
+        "id": "P06-F",
+        "title": "Average Entropy of a Subsystem",
+        "url": "https://arxiv.org/abs/gr-qc/9305007v2",
+        "authors": [
+          "Don N. Page"
+        ],
+        "year": 1993,
+        "date": "1993-08-31",
+        "type": "paper",
+        "doi": "10.1103/PhysRevLett.71.1291",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原始摘要中的有限維平均熵公式；原始文當年用conjectured，導讀不把1993摘要說成已給完整一般證明。"
+      }
+    ],
+    "tags": [
+      "量子重力",
+      "Page曲線",
+      "islands"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  }
+]

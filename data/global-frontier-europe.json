@@ -1,0 +1,837 @@
+[
+  {
+    "id": "G01-004",
+    "collectionId": "G01",
+    "title": "IP Paris／LOA 合作：電漿尾波如何同時提高電子束能量與亮度",
+    "titleEn": "Plasma wakefields as energy and brightness transformers",
+    "focusDisciplineId": "P02",
+    "group": "物理",
+    "disciplineIds": [
+      "P02"
+    ],
+    "institutionKey": "ip-paris",
+    "institutionName": "Institut Polytechnique de Paris",
+    "institutionIds": [],
+    "institutionRelation": "2025 年論文作者 Sébastien Corde 同列 SLAC 與 Laboratoire d’Optique Appliquée（ENSTA、CNRS、École Polytechnique、Institut Polytechnique de Paris）。IP Paris 官方研究入口及 LOA UPX 名單核對其 École polytechnique 教授關係。實驗在 SLAC FACET-II、由 UCLA／SLAC 等跨機構合作，並非巴黎單獨主導；本網站以榜外補充收錄，沒有補造 Nature Index 名次。",
+    "institutionLinks": [],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，原始結果尚未重現",
+    "summary": "電漿加速器能產生極強電場，但實際光源需要能量、電流、發射度與穩定性一起達標。本題追查密度下降注入、驅動束耗能、束流負載及能譜反演如何串成證據鏈，特別區分直接量測的能譜、輸運擬合的發射度與模型推估的峰值電流。",
+    "researchQuestion": "在驅動束逐發抖動及電流輪廓不可直接量測時，能量轉換比與亮度增益有多少可由資料識別，多少依賴電漿模型？",
+    "whyFrontier": "難題已從單純取得高梯度，移到受控注入和六維相空間品質。能量比大於二並不表示整機效率大於一，個別高品質 shot 亦不代表連續運轉可用率。",
+    "prerequisites": [
+      "相對論 Vlasov–Maxwell 與 PIC",
+      "非線性 blowout 尾波與束流負載",
+      "Courant–Snyder 輸運與發射度",
+      "帶物理約束的非線性反問題"
+    ],
+    "formalism": {
+      "equation": "ΔW=−e∫E_z ds；R_E=ΔW_w/|ΔW_d|；B_n=2I/(ε_nx ε_ny)",
+      "notation": [
+        "w、d 分別為被加速束及驅動束；e>0。",
+        "I 為峰值電流；ε_n 為歸一化橫向發射度。"
+      ],
+      "assumptions": [
+        "亮度採本文慣例，兩方向發射度及電流須屬同一束。",
+        "能量比是每粒子能量變化之比，不能替代總電荷加權能量效率。"
+      ],
+      "interpretation": "必須把光譜、束斑與電流重建的誤差傳到亮度，才可判定品質增益。"
+    },
+    "derivation": [
+      {
+        "title": "密度下降改變尾波相速度",
+        "equation": "ω_p²=n_e e²/(m_e ε₀)，λ_p=2πc/ω_p",
+        "reason": "下降密度拉長局部尾波，使部分電漿電子有機會追上相位而被捕獲；單有低密度不保證注入。",
+        "assumptions": [
+          "局部冷電漿尺度估算；真實捕獲由三維動力學決定，不能用此尺度式算出注入電荷。"
+        ],
+        "sourceIds": [
+          "G01-004-P"
+        ]
+      },
+      {
+        "title": "把長程輸運與短程注入分開求解",
+        "equation": "QPAD → 驅動束 6D 相空間 → OSIRIS 注入 → QPAD 加速",
+        "reason": "短注入區用較完整粒子動力學，長距離採準靜態近似；交接介面必須保存相空間及電荷設定。",
+        "assumptions": [
+          "準靜態適用於緩變尾波；作者為匹配量測有重標定注入束宏粒子電荷，不是無調參預測。"
+        ],
+        "sourceIds": [
+          "G01-004-P"
+        ]
+      },
+      {
+        "title": "累積場並納入動態束流負載",
+        "equation": "ΔW(ξ)=−e Σ_k ∫_{段k} E_z(ξ,s;I,θ_k)ds",
+        "reason": "以十段多鞘層模型處理演化；電流改變尾波場，不能先固定場再任意增加電荷。",
+        "assumptions": [
+          "θ_k 由不含注入束的 QPAD 擬合；分段模型只在作者驗證的加速區間使用。"
+        ],
+        "sourceIds": [
+          "G01-004-P"
+        ]
+      },
+      {
+        "title": "以色散輸運估計發射度",
+        "equation": "σ_x²(E)=(ε_n/γ)[M₁₁²β₀−2M₁₁M₁₂α₀+M₁₂²(1+α₀²)/β₀]",
+        "reason": "不同能量切片的聚焦提供單次束斑擬合，減少逐發抖動污染；殘差可暴露模型失配。",
+        "assumptions": [
+          "線性輸運矩陣已校準；採用可共同描述各能量切片的 Twiss 參數，解析度需納入。"
+        ],
+        "sourceIds": [
+          "G01-004-P"
+        ]
+      },
+      {
+        "title": "由能譜反演電流輪廓",
+        "equation": "min_{I(ξ)≥0} ||S_model[I]−S_obs||²，∫I dξ/c=Q",
+        "reason": "固定電荷守恆仍可能有多解；應以多個起始輪廓和擾動譜測試解的穩定性。",
+        "assumptions": [
+          "此式是導讀用最佳化記號；作者用隨機梯度下降，並以 PIC 模擬真值驗證反演。"
+        ],
+        "sourceIds": [
+          "G01-004-P"
+        ]
+      },
+      {
+        "title": "將能量比與亮度分開驗收",
+        "equation": "R_E,lower=ΔW_w/(10 GeV)；δlog B_n=δlog I−δlog ε_nx−δlog ε_ny",
+        "reason": "公開圖 2b 的分母用驅動束最大可損失能量，形成保守比值；亮度則另需相空間品質。",
+        "assumptions": [
+          "10 GeV 為該實驗驅動能量；相機飽和電荷是下限，圖中箭頭不能當對稱誤差棒。"
+        ],
+        "sourceIds": [
+          "G01-004-P",
+          "G01-004-D"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "原文展示超過 20 GeV 的注入束；一個 26 GeV 範例報告 0.7% 有效 r.m.s. 能散。",
+        "sourceIds": [
+          "G01-004-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "不同最佳量測可能來自不同 shot；有效 r.m.s. 由 FWHM/2.355 定義，不等同任意非高斯分布的真正二階矩。"
+      },
+      {
+        "claim": "作者由束斑輸運及電流反演得到顯著亮度提升，並報告transformer ratio（加速／減速能量比）大於二的事件。",
+        "sourceIds": [
+          "G01-004-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "電流是模型推估；驅動束部分電子損失逾九成能量，不等於裝置總效率九成。"
+      }
+    ],
+    "methods": [
+      "PIC 跨尺度相空間交接",
+      "單次能量相依輸運擬合",
+      "能譜約束電流反演與不確定性傳播"
+    ],
+    "openQuestions": [
+      {
+        "question": "預游離電漿與驅動／注入束輪廓整形能否增加電荷，同時維持能散及亮度？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "G01-004-P"
+        ]
+      },
+      {
+        "question": "若允許不同氣體密度及電流尖峰模型，反演亮度的可信區間會擴大多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G01-004-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "先重建圖 2b，再測試電流反演的可識別性",
+      "inputs": "Zenodo v1 公開資料與 MATLAB/Python 腳本；本地已有圖 2b HDF5、原始繪圖程式及 README。OSIRIS／QPAD 須向 consortium 簽授權，並非可任意散布的完整模擬套件。",
+      "steps": [
+        "核對本地 manifest 雜湊及欄位單位。",
+        "以原作者腳本載入 charge、transformer_ratio 和飽和旗標。",
+        "保留飽和箭頭，對照圖 2b 兩支分布及既有擬合線。",
+        "區分讀取作者 fit 曲線與重新估計參數，分別記錄。",
+        "取得模擬許可後，檢查注入區與準靜態區交接的電荷及能量。",
+        "用模擬真值和多起始電流輪廓檢驗反演退化。"
+      ],
+      "baseline": "作者圖 2b 原始資料曲線；PIC 真值是另一層驗證",
+      "compute": "圖 2b 用一般 CPU 與 MATLAB；完整 PIC 需要經授權程式及 HPC，未估算未驗證的時數。",
+      "scope": "公開小檔支援繪圖級對照，不包含完整加速器運轉與原始波形分析。",
+      "diagnostics": [
+        "飽和事件數",
+        "電荷單位一致性",
+        "能譜殘差",
+        "電流輪廓多解敏感度"
+      ],
+      "deliverables": [
+        "資料與版本清單",
+        "原圖對照及誤差表",
+        "未能重建環節與原因"
+      ],
+      "expectedOutcome": "本輪僅查核來源、保存授權檔案並制定方案，尚未執行原始分析；下載成功不等於科學結果已重現。"
+    },
+    "sources": [
+      {
+        "id": "G01-004-P",
+        "title": "Plasma-wakefield accelerator simultaneously boosts electron beam energy and brightness",
+        "url": "https://www.nature.com/articles/s41467-025-65742-8.pdf",
+        "authors": [
+          "Chaojie Zhang",
+          "Douglas Storey",
+          "Alexander Knetsch",
+          "Sébastien Corde",
+          "Chan Joshi"
+        ],
+        "year": 2025,
+        "date": "2025-11-28",
+        "type": "paper",
+        "doi": "10.1038/s41467-025-65742-8",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀全文的能量、發射度、反演、PIC、資料與程式段；作者名單節錄，PDF 第一頁核對 Corde 雙隸屬。"
+      },
+      {
+        "id": "G01-004-I",
+        "title": "Laboratoire d’optique appliquée — Institut Polytechnique de Paris",
+        "url": "https://researchportal.ip-paris.fr/en/organisations/laboratoire-doptique-appliqu%C3%A9e/",
+        "authors": [
+          "Institut Polytechnique de Paris"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀合作單位 CNRS、École Polytechnique、ENSTA 及 Corde 名單；無發布日期，year 為查核年。"
+      },
+      {
+        "id": "G01-004-D",
+        "title": "Source Data for: Plasma-Wakefield Accelerator Simultaneously Boosts Electron Beam Energy and Brightness",
+        "url": "https://zenodo.org/records/17260117",
+        "authors": [
+          "Chaojie Zhang",
+          "Douglas Storey",
+          "Sébastien Corde"
+        ],
+        "year": 2025,
+        "date": "2025-10-03",
+        "type": "data",
+        "doi": "10.5281/zenodo.17260117",
+        "status": "open-data",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "核對 v1、檔案清單及 API 中 CC-BY-4.0；已下載並閱讀圖 2b 原始腳本和欄位，未執行。"
+      },
+      {
+        "id": "G01-004-I2",
+        "title": "UPX — Laboratoire d’Optique Appliquée",
+        "url": "https://loa.ensta-paris.fr/fr/recherche/groupe-de-recherche-upx/",
+        "authors": [
+          "Laboratoire d’Optique Appliquée"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "核對研究方向與 Sebastien Corde, Prof. (Ecole Polytechnique)；無發布日期，year 為查核年。"
+      }
+    ],
+    "tags": [
+      "IP Paris",
+      "電漿加速",
+      "束流反問題",
+      "開放資料"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G01-004-P",
+        "purpose": "先讀原始方法、結果與限制。"
+      },
+      {
+        "sourceId": "G01-004-I",
+        "purpose": "核對作者機構關係。"
+      },
+      {
+        "sourceId": "G01-004-D",
+        "purpose": "查資料／文件可取得範圍與版本。"
+      },
+      {
+        "sourceId": "G01-004-I2",
+        "purpose": "核對研究群實際方向。"
+      }
+    ]
+  },
+  {
+    "id": "G01-005",
+    "collectionId": "G01",
+    "title": "TUM：以 tensor jump method 模擬耗散量子多體系統",
+    "titleEn": "Tensor jump method for large-scale open quantum dynamics",
+    "focusDisciplineId": "X01",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X01"
+    ],
+    "institutionKey": "ni2026-083",
+    "institutionName": "Technical University of Munich (TUM)",
+    "institutionIds": [
+      "ni2026-083"
+    ],
+    "institutionRelation": "2025 年原文將 Aaron Sander、Richard M. Milbradt、Robert Wille、Christian B. Mendl 列為 Technical University of Munich；TUM Chair for Design Automation 官方頁另核對 Sander 身分。這是與 WIAS、柏林自由大學等合作，不將其他作者機構歸入 TUM。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-083",
+        "relation": "2025 年原文將 Aaron Sander、Richard M. Milbradt、Robert Wille、Christian B. Mendl 列為 Technical University of Munich；TUM Chair for Design Automation 官方頁另核對 Sander 身分。這是與 WIAS、柏林自由大學等合作，不將其他作者機構歸入 TUM。",
+        "sourceIds": [
+          "G01-005-P",
+          "G01-005-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，原始結果尚未重現",
+    "summary": "密度矩陣隨自旋數指數增長，隨機軌跡雖減少一次方維度，仍可能無法處理多體糾纏。此題結合矩陣乘積態、動態 TDVP、耗散收縮及 sampling MPS，研究如何把蒙地卡羅誤差與時間離散、投影誤差分開控制，而非只以能跑多少自旋評估演算法。",
+    "researchQuestion": "對固定局域可觀測量，如何同時選擇軌跡數 N、步長 Δt 與 bond dimension χ，使耗散動力學的總誤差有可檢驗的預算？",
+    "whyFrontier": "方法將隨機量子跳躍與張量網路整合；最關鍵限制是糾纏和投影偏差不會因增加軌跡數自動消失。千自旋展示是指定模型基準，並非所有開放量子系統都可有效模擬。",
+    "prerequisites": [
+      "GKSL／Lindblad 半群",
+      "量子軌跡與 Monte Carlo wave function",
+      "MPS 正規形與 TDVP 切空間投影",
+      "算符分裂誤差及統計收斂"
+    ],
+    "formalism": {
+      "equation": "ρ̇=−i[H₀,ρ]+Σ_m γ_m(L_mρL_m†−½{L_m†L_m,ρ})",
+      "notation": [
+        "ℏ=1；γ_m≥0；N 是獨立軌跡數。",
+        "χ 是 MPS bond 上限，不是物理自旋維度。"
+      ],
+      "assumptions": [
+        "Markov、完全正且保跡的 Lindblad 模型；作者高效收縮採局域噪聲。"
+      ],
+      "interpretation": "先指定物理生成元，再選其軌跡表示；有限 χ 近似不能重新定義成精確動力學。"
+    },
+    "derivation": [
+      {
+        "title": "分開有效 Hamiltonian 的兩部分",
+        "equation": "H_eff=H₀−(i/2)Σ_m γ_m L_m†L_m ≡ H₀+H_D",
+        "reason": "非跳躍演化損失的範數給出跳躍機率；將非 Hermitian 衰減與 unitary 演化分離。",
+        "assumptions": [
+          "各 γ 非負；態先正規化；單步跳躍近似需以步長收斂檢查。"
+        ],
+        "sourceIds": [
+          "G01-005-P"
+        ]
+      },
+      {
+        "title": "對非跳躍層採對稱分裂",
+        "equation": "exp(−iH_eff Δt)=D(Δt/2)U(Δt)D(Δt/2)+O(Δt³)",
+        "reason": "局部三階缺陷在有限時間累積，不能宣稱整體誤差三階；跳躍與投影另行計帳。",
+        "assumptions": [
+          "算符及其交換子在指定有限系統可控；U=exp(−iH₀Δt)，D=exp(−iH_DΔt)。"
+        ],
+        "sourceIds": [
+          "G01-005-P"
+        ]
+      },
+      {
+        "title": "以動態 TDVP 控制 MPS 流形",
+        "equation": "∂ₜ|ψ(A)⟩=−iP_T(A)H₀|ψ(A)⟩",
+        "reason": "二站點更新容許 bond 增長，到 χ 上限後轉一站點；避免把耗散直接塞進 Hermitian TDVP。",
+        "assumptions": [
+          "有限 χ 切空間投影仍有偏差；守恆性不保證所有局域可觀測量精確。"
+        ],
+        "sourceIds": [
+          "G01-005-P"
+        ]
+      },
+      {
+        "title": "局域跳躍及重新正規化",
+        "equation": "p_m≈Δt γ_m⟨L_m†L_m⟩；|ψ⟩↦L_m|ψ⟩/||L_mψ||",
+        "reason": "以耗散後範數損失決定是否跳躍，再依通道相對權重抽樣。",
+        "assumptions": [
+          "此 p_m 是一階說明式；實際 TJM 按耗散收縮層計算範數，不可混用成另一演算法。"
+        ],
+        "sourceIds": [
+          "G01-005-P"
+        ]
+      },
+      {
+        "title": "sampling MPS 保留半步層",
+        "equation": "F_init=J D(Δt/2)，F_mid=J D(Δt)U(Δt)，F_final=J D(Δt/2)U(Δt)",
+        "reason": "內部 sampling 態與可量測軌跡態有別；輸出時在副本施加最後半步，避免破壞後續算符次序。",
+        "assumptions": [
+          "乘積由右向左作用；每個 J 依該層範數重新抽樣；時間索引須依原文初始化慣例。"
+        ],
+        "sourceIds": [
+          "G01-005-P"
+        ]
+      },
+      {
+        "title": "統計誤差與系統偏差分離",
+        "equation": "⟨O⟩_N=N⁻¹Σ_a⟨ψ_a|O|ψ_a⟩；SE=√(Var(O_a)/N)",
+        "reason": "先固定 Δt、χ 掃描 N，再固定統計精度掃描離散設定；N⁻¹ᐟ² 只描述抽樣部分。",
+        "assumptions": [
+          "獨立有限方差軌跡；不可把有限維矩陣範數等價解讀為所有觀測及精度下常數都與系統大小無關。"
+        ],
+        "sourceIds": [
+          "G01-005-P",
+          "G01-005-C"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "原文以小型 Ising 鏈比較直接 Lindblad 求解，並分析時間步長與軌跡數帶來的誤差。",
+        "sourceIds": [
+          "G01-005-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "小系統對照不足以驗證任意大系統；需另掃描 bond 截斷與糾纏。"
+      },
+      {
+        "claim": "作者展示 1,000 自旋 XXX 鏈：χ=4、100 條噪聲軌跡、Δt=0.5 的基準約需 7.5 小時。",
+        "sourceIds": [
+          "G01-005-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這是作者指定硬體與參數的運行結果，本輪未重跑；不能外推成一般高糾纏模型的計算成本。"
+      }
+    ],
+    "methods": [
+      "分裂耗散與動態 TDVP",
+      "獨立軌跡並行與局域可觀測量收縮",
+      "三軸收斂掃描：N、Δt、χ"
+    ],
+    "openQuestions": [
+      {
+        "question": "強糾纏淬火下，是否可用局域誤差指標自動增大 χ，避免只看軌跡誤差而誤判收斂？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G01-005-P"
+        ]
+      },
+      {
+        "question": "加入相關多站點耗散後，收縮成本、跳躍抽樣與步長誤差會如何改變？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G01-005-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從小鏈 Lindblad 基準驗證 TJM 誤差分解",
+      "inputs": "MQT YAQS 為 MIT 開源；本地保存一個固定 commit 的 analog_tjm.py 及 LICENSE。論文數值資料需向通訊作者合理請求，現行 main 不保證等同論文版本。",
+      "steps": [
+        "先固定論文相容版本、依賴及亂數種子策略。",
+        "建立小型橫場 Ising 鏈及原文局域衰減、去相干設定。",
+        "用直接密度矩陣演化產生獨立基準。",
+        "固定 χ、Δt，以多個 N 檢查誤差斜率及信賴區間。",
+        "增大 χ 並減半步長，檢查偏差是否低於抽樣誤差。",
+        "最後才擴到大鏈；輸出時間、記憶體、截斷資訊及局域磁化。"
+      ],
+      "baseline": "同一生成元的直接 Lindblad 小系統解",
+      "compute": "小鏈可用一般多核心 CPU；千站點與作者硬體時數僅作參考，不保證本機耗時。",
+      "scope": "本輪保存程式供稽核，未安裝或執行 YAQS；大系統只能作收斂與局域交叉檢查。",
+      "diagnostics": [
+        "trace／正規化",
+        "磁化差",
+        "N⁻¹ᐟ² 斜率",
+        "χ 與步長敏感度"
+      ],
+      "deliverables": [
+        "資料與版本清單",
+        "原圖對照及誤差表",
+        "未能重建環節與原因"
+      ],
+      "expectedOutcome": "本輪僅查核來源、保存授權檔案並制定方案，尚未執行原始分析；下載成功不等於科學結果已重現。"
+    },
+    "sources": [
+      {
+        "id": "G01-005-P",
+        "title": "Large-scale stochastic simulation of open quantum systems",
+        "url": "https://www.cda.cit.tum.de/files/eda/2025_large_scale_stochastic_simulation.pdf",
+        "authors": [
+          "Aaron Sander",
+          "Maximilian Fröhlich",
+          "Martin Eigel",
+          "Jens Eisert",
+          "Patrick Gelß",
+          "Michael Hintermüller",
+          "Richard M. Milbradt",
+          "Robert Wille",
+          "Christian B. Mendl"
+        ],
+        "year": 2025,
+        "date": "2025-12-10",
+        "type": "paper",
+        "doi": "10.1038/s41467-025-66846-x",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀 TUM 作者網站所存期刊全文：作者隸屬、算符分裂、sampling MPS、算法、千站點及資料聲明。"
+      },
+      {
+        "id": "G01-005-I",
+        "title": "Aaron Sander — Chair for Design Automation",
+        "url": "https://www.cda.cit.tum.de/team/sander/",
+        "authors": [
+          "Technical University of Munich"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "核對 TUM School of Computation, Information and Technology 與研究人員頁；無發布日期，year 為查核年。"
+      },
+      {
+        "id": "G01-005-C",
+        "title": "MQT YAQS source repository",
+        "url": "https://github.com/munich-quantum-toolkit/yaqs",
+        "authors": [
+          "Chair for Design Automation, TUM"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "code",
+        "doi": null,
+        "status": "open-source",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已查 MIT LICENSE，保存 commit d08b984431880085e7c8ef9afa03c2b1748276af 的 analog_tjm.py；不是已執行的論文快照。"
+      },
+      {
+        "id": "G01-005-D",
+        "title": "MQT YAQS documentation",
+        "url": "https://mqt.readthedocs.io/projects/yaqs/en/latest/",
+        "authors": [
+          "Munich Quantum Toolkit"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "code",
+        "doi": null,
+        "status": "open-source",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已查官方文件入口、analog simulation 及參數導航；latest 會變更，year 為查核年。"
+      }
+    ],
+    "tags": [
+      "TUM",
+      "Lindblad",
+      "張量網路",
+      "開源程式"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G01-005-P",
+        "purpose": "先讀原始方法、結果與限制。"
+      },
+      {
+        "sourceId": "G01-005-I",
+        "purpose": "核對作者機構關係。"
+      },
+      {
+        "sourceId": "G01-005-C",
+        "purpose": "核對原始程式及授權。"
+      },
+      {
+        "sourceId": "G01-005-D",
+        "purpose": "查資料／文件可取得範圍與版本。"
+      }
+    ]
+  },
+  {
+    "id": "G01-006",
+    "collectionId": "G01",
+    "title": "LMU：混合維度 Hubbard 模型中的個別條紋與隱藏自旋序",
+    "titleEn": "Individual stripes and hidden spin order in a mixed-dimensional Fermi–Hubbard system",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07"
+    ],
+    "institutionKey": "ni2026-105",
+    "institutionName": "Ludwig Maximilians University of Munich (LMU)",
+    "institutionIds": [
+      "ni2026-105"
+    ],
+    "institutionRelation": "2025 年原文將 Henning Schlömer、Fabian Grusdt 列於 LMU Arnold Sommerfeld Center／物理學院，Immanuel Bloch 亦有 LMU 物理學院隸屬。實驗與 MPQ、MCQST 合作；通訊作者 Bourgund、Hilker 的原文隸屬為 MPQ／MCQST，不把兩者直接稱為 LMU 教員。LMU 官方新聞確認合作關係。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-105",
+        "relation": "2025 年原文將 Henning Schlömer、Fabian Grusdt 列於 LMU Arnold Sommerfeld Center／物理學院，Immanuel Bloch 亦有 LMU 物理學院隸屬。實驗與 MPQ、MCQST 合作；通訊作者 Bourgund、Hilker 的原文隸屬為 MPQ／MCQST，不把兩者直接稱為 LMU 教員。LMU 官方新聞確認合作關係。",
+        "sourceIds": [
+          "G01-006-P",
+          "G01-006-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，原始結果尚未重現",
+    "summary": "在摻洞的反鐵磁系統，單張照片出現對齊空穴可能只是偶然。此題從超晶格造成的混合維度出發，將有效交換耦合、連通空穴相關、條紋長度統計與自旋 string correlator 串聯，研究如何建立超越兩粒子聚集的證據，同時避免把局部結構誤判成熱力學條紋相。",
+    "researchQuestion": "當空穴只能主要沿 x 運動、自旋仍沿兩方向交換時，哪些統計量能區分獨立空穴對、有限長條紋及真正長程電荷有序？",
+    "whyFrontier": "混合維度提高可觀測的磁性吸引尺度，讓量子氣體顯微鏡接近原先難以觸及的摻雜關聯區；但實驗溫度、系統尺寸及殘餘橫向運動仍限制相的判定。",
+    "prerequisites": [
+      "強耦合 Hubbard 與 Schrieffer–Wolff 變換",
+      "有限溫度 MPS purification",
+      "高階連通關聯及重抽樣",
+      "反鐵磁畴壁與 squeezed-space 表示"
+    ],
+    "formalism": {
+      "equation": "H=−Σ⟨ij⟩σ t_ij P(c†ᵢσcⱼσ+h.c.)P +Σ⟨ij⟩J_ij(Sᵢ·Sⱼ−nᵢnⱼ/4)",
+      "notation": [
+        "P 排除雙佔據；t_x 非零，最近鄰 t_y 受抑制。",
+        "J_x、J_y 為自旋交換，nᵢʰ 為空穴佔據。"
+      ],
+      "assumptions": [
+        "U 及 |U±Δ| 大於裸穿隧，使強耦合展開受控。",
+        "保留殘餘次近鄰穿隧作系統誤差，不能將其設為實驗上精確零。"
+      ],
+      "interpretation": "限制電荷運動與保留自旋交換是兩件不同的事；共同促成條紋方向的有效吸引。"
+    },
+    "derivation": [
+      {
+        "title": "虛躍遷保留橫向交換",
+        "equation": "J_y=2(t′_y)²[(U−Δ)⁻¹+(U+Δ)⁻¹]",
+        "reason": "兩個中間雙佔據態有不同能量代價；偏置抑制共振穿隧仍保留超交換。",
+        "assumptions": [
+          "|U±Δ|≫t′_y；接近 Δ=U 的共振區此二階式失效。"
+        ],
+        "sourceIds": [
+          "G01-006-P"
+        ]
+      },
+      {
+        "title": "有限系統連通空穴相關",
+        "equation": "g_hh(d)−1=平均_i[⟨nᵢʰnᵢ₊dʰ⟩/(⟨nᵢʰ⟩⟨nᵢ₊dʰ⟩)−1−δ₀]",
+        "reason": "扣除有限粒子數與摻雜分箱造成的全域偏置，否則隨機模型也可能顯示假反相關。",
+        "assumptions": [
+          "各格點平均空穴數非零；δ₀ 須依同一系統尺寸與粒子數分布估計。"
+        ],
+        "sourceIds": [
+          "G01-006-P"
+        ]
+      },
+      {
+        "title": "高階關聯排除只含兩粒子對的解釋",
+        "equation": "κ₃(A,B,C)=⟨ABC⟩−⟨AB⟩⟨C⟩−⟨AC⟩⟨B⟩−⟨BC⟩⟨A⟩+2⟨A⟩⟨B⟩⟨C⟩",
+        "reason": "以空穴佔據建連通三點量，檢查垂直延伸結構是否超出兩點項所能解釋。",
+        "assumptions": [
+          "此為一般 cumulant 展開；和原圖比較還需使用作者的空間平均及正規化，不能直接拿此式數值替代。"
+        ],
+        "sourceIds": [
+          "G01-006-P"
+        ]
+      },
+      {
+        "title": "用自旋 string 消除空穴引起的奇偶翻轉",
+        "equation": "C_string,raw(i,d)=⟨Sᶻᵢ [∏_{j=1}^{d−1}(−1)^(nʰᵢ₊j)] Sᶻᵢ₊d⟩",
+        "reason": "若洞兩側呈反相畴壁，補償奇偶符號會恢復隱藏自旋相關。",
+        "assumptions": [
+          "此處列未正規化核心；原圖另扣一點均值並除標準差。局部正相關不能單獨證明長程序。"
+        ],
+        "sourceIds": [
+          "G01-006-P"
+        ]
+      },
+      {
+        "title": "將快照轉成可反駁的條紋統計",
+        "equation": "δζ(ℓ)=ζ_mixD(長度≥ℓ)−ζ_random(長度≥ℓ)",
+        "reason": "使用相鄰鏈空穴橫向距離至多一格的操作定義，並固定同一摻雜與幾何的隨機基準。",
+        "assumptions": [
+          "每條連通路徑的重複計數規則須與作者一致；演算法閾值是定義的一部分。"
+        ],
+        "sourceIds": [
+          "G01-006-P",
+          "G01-006-D"
+        ]
+      },
+      {
+        "title": "分開實驗有限結構與理論有序相",
+        "equation": "ρ_β=Tr_aux |Ψ_β⟩⟨Ψ_β|，|Ψ_β⟩∝exp(−βH/2)|Ψ₀⟩",
+        "reason": "purification 與鏈別粒子守恆可比較溫度和有限寬度；2023 理論的結構因子峰分裂不能直接移植為 2025 實驗已測得。",
+        "assumptions": [
+          "理論需檢查 bond、長寬與邊界；實驗交換各向異性及殘餘穿隧不同。"
+        ],
+        "sourceIds": [
+          "G01-006-P",
+          "G01-006-T"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "實驗的空穴關聯及條紋長度分布呈現超出隨機排列的延伸結構，支持個別波動條紋。",
+        "sourceIds": [
+          "G01-006-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "公開圖 4 是處理後統計；本輪未取得全部實驗快照，無法獨立重跑選樣與 bootstrap。"
+      },
+      {
+        "claim": "跨洞自旋相關及 string correlator 的符號變化與反鐵磁畴壁相容。",
+        "sourceIds": [
+          "G01-006-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "相關長度有限；未在此實驗證明長程條紋相或超導。2023 理論相圖不能當作本實驗量測結果。"
+      }
+    ],
+    "methods": [
+      "超晶格混合維度量子模擬",
+      "空穴高階關聯與隨機快照基準",
+      "有限溫度 MPS 及自旋 string 診斷"
+    ],
+    "openQuestions": [
+      {
+        "question": "個別條紋間交互作用是否產生長程排序；升溫時空穴是否出現真正解束縛轉變？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "G01-006-P"
+        ]
+      },
+      {
+        "question": "改變條紋連通閾值、空穴偵測錯誤率及摻雜分箱後，超額長度分布是否仍穩健？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G01-006-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重建圖 4 統計，再檢驗條紋操作定義的穩健性",
+      "inputs": "公開 CC-BY-4.0 Source Data Fig. 4 已下載；含 Fig 4a、Fig 4a inset、Fig 4b 三工作表。完整快照及分析程式依原文須向通訊作者合理請求，未見可直接下載的完整程式倉庫。",
+      "steps": [
+        "核對 xlsx 雜湊、三工作表名稱及欄位。",
+        "重繪 mixD、2d、random 及 theory 的長度分布，保留每個點。",
+        "檢查 inset 的差值與主圖相減是否相符，釐清正規化。",
+        "申請逐張快照、遮罩與作者分析版本後才重算連通路徑。",
+        "按原文以快照為單位 bootstrap，保持同一摻雜分箱。",
+        "改變偵測錯誤率與連通閾值，並和有限溫度小梯子 MPS 比較。"
+      ],
+      "baseline": "作者圖 4 及相同幾何／粒子數條件的隨機空穴分布",
+      "compute": "繪圖與快照統計可用 CPU；低溫寬梯子 MPS 可能需大量記憶體，取決於 bond 收斂。",
+      "scope": "公開表格可做圖表級對照；不能由表格倒推出原始 11,675 次實驗快照。",
+      "diagnostics": [
+        "分布正規化",
+        "主圖／差值一致性",
+        "抽樣區間",
+        "閾值及有限尺寸敏感度"
+      ],
+      "deliverables": [
+        "資料與版本清單",
+        "原圖對照及誤差表",
+        "未能重建環節與原因"
+      ],
+      "expectedOutcome": "本輪僅查核來源、保存授權檔案並制定方案，尚未執行原始分析；下載成功不等於科學結果已重現。"
+    },
+    "sources": [
+      {
+        "id": "G01-006-P",
+        "title": "Formation of individual stripes in a mixed-dimensional cold-atom Fermi–Hubbard system",
+        "url": "https://www.nature.com/articles/s41586-024-08270-7.pdf",
+        "authors": [
+          "Dominik Bourgund",
+          "Thomas Chalopin",
+          "Petar Bojović",
+          "Henning Schlömer",
+          "Si Wang",
+          "Titus Franz",
+          "Sarah Hirthe",
+          "Annabelle Bohrdt",
+          "Fabian Grusdt",
+          "Immanuel Bloch",
+          "Timon A. Hilker"
+        ],
+        "year": 2025,
+        "date": "2025-01-01",
+        "type": "paper",
+        "doi": "10.1038/s41586-024-08270-7",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀期刊全文的隸屬、式 1–6、實驗參數、Methods、有效模型與資料聲明；日期按 PDF 的 Published online。"
+      },
+      {
+        "id": "G01-006-I",
+        "title": "Quantum simulation: First signs of stripe formation",
+        "url": "https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/quantum-simulation-first-signs-of-stripe-formation-56b8e31c.html",
+        "authors": [
+          "LMU Munich"
+        ],
+        "year": 2025,
+        "date": "2025-01-17",
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀 LMU 官方新聞核對 MPQ、MCQST、LMU 合作；科學細節以原文為準。"
+      },
+      {
+        "id": "G01-006-D",
+        "title": "Source Data Fig. 4 — Formation of individual stripes",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08270-7/MediaObjects/41586_2024_8270_MOESM4_ESM.xlsx",
+        "authors": [
+          "Dominik Bourgund",
+          "Timon A. Hilker"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "data",
+        "doi": null,
+        "status": "open-data",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "期刊原頁 Source Data Fig. 4 連結；已下載 14,409 bytes 並讀 ZIP/XML 欄位及三工作表，未執行統計。"
+      },
+      {
+        "id": "G01-006-T",
+        "title": "Robust stripes in the mixed-dimensional t−J model",
+        "url": "https://par.nsf.gov/servlets/purl/10429890",
+        "authors": [
+          "Henning Schlömer",
+          "Annabelle Bohrdt",
+          "Lode Pollet",
+          "Ulrich Schollwöck",
+          "Fabian Grusdt"
+        ],
+        "year": 2023,
+        "date": "2023-05-10",
+        "type": "paper",
+        "doi": "10.1103/PhysRevResearch.5.L022027",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀作者公開全文的 Hamiltonian、守恆 purification、有限寬度結構因子及限制；為理論背景，並非同一實驗資料。"
+      }
+    ],
+    "tags": [
+      "LMU",
+      "強關聯",
+      "量子模擬",
+      "條紋",
+      "開放資料"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G01-006-P",
+        "purpose": "先讀原始方法、結果與限制。"
+      },
+      {
+        "sourceId": "G01-006-I",
+        "purpose": "核對作者機構關係。"
+      },
+      {
+        "sourceId": "G01-006-D",
+        "purpose": "查資料／文件可取得範圍與版本。"
+      },
+      {
+        "sourceId": "G01-006-T",
+        "purpose": "比較理論設定與實驗條件。"
+      }
+    ]
+  }
+]

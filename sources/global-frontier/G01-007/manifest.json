@@ -1,0 +1,16 @@
+{
+  "dossierId": "G01-007",
+  "checkedOn": "2026-11-23",
+  "files": [
+    {
+      "path": "sources/global-frontier/G01-007/8yny.cif.gz",
+      "url": "https://files.rcsb.org/download/8YNY.cif.gz",
+      "license": "CC0-1.0",
+      "sha256": "cbbfb2c2257759d0a07affc01522e258d94bec142968bcdadd1f685cc1e60e80",
+      "description": "作者原始結構座標；依 RCSB PDB archive 使用政策。"
+    }
+  ],
+  "notes": [
+    "僅保存明確開放的資料／程式；沒有歸檔期刊全文。"
+  ]
+}

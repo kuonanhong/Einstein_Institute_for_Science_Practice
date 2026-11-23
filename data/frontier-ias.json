@@ -1,0 +1,598 @@
+[
+  {
+    "id": "F-IAS-01",
+    "title": "幾何 Langlands：從 Hecke 作用到範疇等價與重數一",
+    "titleEn": "Geometric Langlands: Hecke Actions, Categorical Equivalence and Multiplicity One",
+    "group": "數學",
+    "disciplineIds": [
+      "M03",
+      "M04",
+      "M05"
+    ],
+    "institutionKey": "ias",
+    "institutionName": "Institute for Advanced Study（IAS，普林斯頓高等研究院）",
+    "institutionRelation": "研究入口為 IAS 於 2024-05-06 舉辦的聯合算術幾何研討會；講者 Sam Raskin 當時署名 Yale University。此專題引用 Gaitsgory、Raskin 及其合作者的跨機構證明，不宣稱由 IAS 單獨完成，也不將 IAS 視為 Princeton University。",
+    "level": "博士／研究",
+    "summary": "把群上的對稱轉成曲線上主叢的層，能否與對偶群局部系統上的譜資料完全對應？難點不只是配對特徵值，而是構造保留導出結構的函子並證明等價。本題由特徵零、全域無分歧版本進入，追蹤奇異支撐、Whittaker 正規化與重數一如何共同完成證明。",
+    "researchQuestion": "為何從 D-mod_{1/2}(Bun_G) 到 QCoh(LocSys_G∨) 的粗略函子還不夠？加入 nilpotent 奇異支撐後，如何把不可約譜參數上的 Hecke 本徵層唯一性，轉成範疇等價的最後一步？",
+    "whyFrontier": "2024 年的五篇系列把長期猜想推進為完整證明計畫；本導讀使用第一篇 2025 修訂版與第五篇 2026 修訂版。研究焦點轉向證明的幾何機制與適用邊界：低虧格必須另外處理，無分歧結論不能直接套用到帶分歧或量子變形。",
+    "prerequisites": [
+      "研究所代數幾何：代數疊、主 G-叢與平坦聯絡",
+      "D-modules、六函子形式與導出範疇",
+      "導出代數幾何及 quasi-coherent／ind-coherent 層",
+      "幾何表示論：仿射 Grassmannian、Hecke 函子與幾何 Satake",
+      "曲線的 Picard 疊、Fourier–Mukai 變換與對偶群"
+    ],
+    "formalism": {
+      "equation": "L_G : D-mod_{1/2}(Bun_G(X)) ≃ IndCoh_Nilp(LocSys_{G∨}(X));   O_{LocSys_{G∨}} → A_G",
+      "notation": [
+        "X：特徵零域上的光滑完備曲線；G：連通約化群；G∨：Langlands 對偶群。",
+        "D-mod_{1/2}：採用半扭曲的 D-module 正規化，不能任意省去扭曲。",
+        "LocSys：de Rham 局部系統的導出模疊；Nilp：奇異支撐允許的冪零錐。",
+        "A_G：證明中出現的譜側代數物件；證明單位映射為同構，是判定等價的關鍵。"
+      ],
+      "assumptions": [
+        "本式指特徵零、全域、無分歧的 de Rham 設定；不涵蓋數域上的算術 Langlands。",
+        "使用完備曲線與導出模疊；只保留局部系統的閉點集合會丟失自同構及變形資訊。",
+        "第一篇構造函子與比較版本；整個等價依賴五篇系列，不能由單篇摘要代替全證明。"
+      ],
+      "interpretation": "對應的單位不是一個數值特徵向量，而是帶有態射與高階延伸資料的層範疇。Hecke 作用提供譜分解；奇異支撐決定譜側應容納哪些物件，Whittaker 係數則固定函子的正規化。"
+    },
+    "results": [
+      {
+        "claim": "第一篇建造自守側到譜側的函子，並比較 de Rham／Betti、restricted／full 等版本；在 torus 情形，Nilp 是零截面，譜側可識別為 QCoh。",
+        "sourceIds": [
+          "IAS-GL-1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "核對導論與 §1.5，並非逐行驗證整篇證明；非交換群不能照搬 torus 簡化。"
+      },
+      {
+        "claim": "第五篇把剩餘任務表達為不可約局部系統所對應的 Hecke 本徵層重數一：允許與向量空間張量的意義下唯一。",
+        "sourceIds": [
+          "IAS-GL-2"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "主論證對群與虧格有分支處理；「唯一」不是忽略範疇結構後的單一普通層。"
+      },
+      {
+        "claim": "IAS 的 2024 研討會摘要明列討論全域無分歧猜想及其主要證明思想，並標明講者的 Yale affiliation。",
+        "sourceIds": [
+          "IAS-GL-3"
+        ],
+        "evidenceLevel": "institution-summary",
+        "limits": "研討會提供研究脈絡與交流證據，不是 IAS 對整套證明的獨立審查。"
+      }
+    ],
+    "methods": [
+      "建立證明依賴圖：把函子構造、可約譜參數處理、不可約譜參數處理分開，每個箭頭附定理編號與使用假設。",
+      "以 T=G_m 重建第一篇 §1.5：Poincaré 核、增強 Fourier–Mukai 變換、Cartan 反演及零奇異支撐逐項對照。",
+      "對第五篇 §0.2 的一般虧格論證做假設稽核：分別追蹤單連通性、餘維條件與真空 Poincaré 物件的純量自同態，辨認低虧格例外。"
+    ],
+    "openQuestions": [
+      {
+        "question": "第五篇 §0.4 將 Iwahori／wild ramification 與 quantum geometric Langlands 列為該論文未處理的方向；本專題下一輪應逐題檢查後續文獻，不把這份清單當作截至今日皆未解的總表。",
+        "kind": "author-stated",
+        "sourceIds": [
+          "IAS-GL-2"
+        ]
+      },
+      {
+        "question": "能否在選定低秩例子中寫出 Whittaker 係數重建的可檢查圖表，並指出哪些步驟真的需要導出或奇異支撐資訊？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "IAS-GL-1",
+          "IAS-GL-2"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部證明重建：torus 正規化與一般群障礙清單",
+      "inputs": "第一篇 v3 的 §0.1、§1.4–1.6 與第五篇 v3 的 §0.1–0.4；一條光滑複曲線 X；先取 T=G_m，再以 G=SL_2 作對照；個人符號表與可追溯的定理依賴表",
+      "steps": [
+        "逐一寫出 Bun_T、LocSys_T 的物件、自同構與變形資料；明確區分普通模空間、疊與導出疊。",
+        "以第一篇 §1.5 的 Poincaré 核寫出 Fourier–Mukai 與其 D-module 增強版本，列出忘卻函子／直接像構成的交換圖。",
+        "核對 L_T,coarse = FM^enh ∘ τ_T 中反演 τ_T 的位置；再用 Nilp=零截面說明為何 torus 不需額外升級譜側。",
+        "對 G=SL_2 列出 torus 論證失效處：非零冪零方向、可約局部系統及 Hecke 作用的範疇相容性。",
+        "將第五篇的單位映射與重數一鏈條補上來源定位；低虧格分支另做頁面，未重建之引理標記依賴而非寫成已證明。"
+      ],
+      "baseline": "第一篇 §1.5 的已知 torus 對應作基準；只比較函子與正規化，不以數值抽樣聲稱範疇等價成立。",
+      "diagnostics": [
+        "來源定理的假設是否與筆記使用範圍一致",
+        "反演、扭曲、左右 D-module 約定是否一致",
+        "是否錯把 stack quotient 或導出結構刪除",
+        "每個未證明箭頭是否標記外部依賴"
+      ],
+      "deliverables": [
+        "8–12 頁局部證明筆記",
+        "含來源定位的交換圖與依賴圖",
+        "torus／SL_2 差異表及未完成引理清單"
+      ],
+      "compute": "以紙筆、LaTeX 與讀書會審閱為主；不需要 GPU。可用符號工具管理例子，但不能自動取代範疇論證。",
+      "scope": "重建一個可控特例與證明架構；不重現五篇全證明，也不宣稱解決分歧版本。",
+      "expectedOutcome": "預期得到可以逐箭頭審查的特例導讀與障礙表；本學院尚未執行此重建或完成專家審閱。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "IAS-GL-3",
+        "purpose": "確認問題範圍與 IAS 研討會的實際角色。"
+      },
+      {
+        "sourceId": "IAS-GL-1",
+        "purpose": "先讀 §0.1、§1.5，再讀函子構造的精確定義。"
+      },
+      {
+        "sourceId": "IAS-GL-2",
+        "purpose": "讀 §0.1–0.4，理解重數一、例外與作者列出的未處理問題。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IAS-GL-1",
+        "title": "Proof of the geometric Langlands conjecture I: construction of the functor (v3)",
+        "authors": [
+          "Dennis Gaitsgory",
+          "Sam Raskin"
+        ],
+        "year": 2025,
+        "date": "2025-09-30",
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2405.03599v3",
+        "doi": "10.48550/arXiv.2405.03599",
+        "status": "preprint; v1 2024-05-06, v3 2025-09-30",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對 arXiv 版本史；閱讀 v3 HTML §0.1、§1.4–1.6，未逐行審查全篇證明。"
+      },
+      {
+        "id": "IAS-GL-2",
+        "title": "Proof of the geometric Langlands conjecture V: the multiplicity one theorem (v3)",
+        "authors": [
+          "Dennis Gaitsgory",
+          "Sam Raskin"
+        ],
+        "year": 2026,
+        "date": "2026-01-16",
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2409.09856v3",
+        "doi": "10.48550/arXiv.2409.09856",
+        "status": "preprint; v1 2024-09-15, v3 2026-01-16",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對 arXiv 版本史；閱讀 v3 HTML §0.1–0.4，特別核對重數一、低虧格限制與未處理方向。"
+      },
+      {
+        "id": "IAS-GL-3",
+        "title": "The Geometric Langlands Conjecture — Joint IAS/Princeton Arithmetic Geometry Seminar",
+        "authors": [
+          "Sam Raskin"
+        ],
+        "year": 2024,
+        "date": "2024-05-06",
+        "type": "institution",
+        "url": "https://www.ias.edu/video/geometric-langlands-conjecture",
+        "doi": null,
+        "status": "official seminar record",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀 IAS 摘要、日期、講者與 Yale affiliation；未觀看完整錄影。"
+      }
+    ],
+    "tags": [
+      "幾何Langlands",
+      "導出代數幾何",
+      "D-modules",
+      "Hecke eigensheaves",
+      "奇異支撐",
+      "證明重建"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "研究導讀，尚未重現"
+  },
+  {
+    "id": "F-IAS-02",
+    "title": "曲面切割方程：以組合幾何重建散射振幅的迴圈被積函數",
+    "titleEn": "The Cut Equation: Surface Recursion for Scattering Integrands",
+    "group": "物理",
+    "disciplineIds": [
+      "P05",
+      "P08",
+      "M04",
+      "M08",
+      "X01"
+    ],
+    "institutionKey": "ias",
+    "institutionName": "Institute for Advanced Study（IAS，普林斯頓高等研究院）",
+    "institutionRelation": "2026 年 JHEP 論文將 Nima Arkani-Hamed、Hadleigh Frost、Giulio Salvatori 三人均列於 IAS School of Natural Sciences；Salvatori 另列 Max Planck Institute for Physics。IAS 2023 年 UNIVERSE+ 公告提供正幾何研究計畫的機構背景。",
+    "level": "博士／研究",
+    "summary": "高迴圈散射計算的困難之一，是大量費曼圖、重複計數與高階極點交纏。Cut Equation 把圖改寫為曲面分割的生成函數，對反傳播子變數微分即對應切開一條曲線。本題追問這個局部操作如何保持全域計數，並在哪些條件下還原場論被積函數。",
+    "researchQuestion": "給定平面 Tr φ³ 理論，能否只使用曲面切割與邊界條件，重建指定外腿數／迴圈數的被積函數，且同時通過圖計數、因子化與係數檢查？",
+    "whyFrontier": "2024 預印本在 2026 年形成 JHEP 論文與補充程式。它把遞迴的核心從動量變數中的留數改為逆變數多項式微分，避免計算中間出現假極點，但仍須正確處理分數係數與曲線等價類。這是振幅方法的進展，不能據此宣稱量子重力已被建立。",
+    "prerequisites": [
+      "研究所量子場論：色序振幅、迴圈被積函數與正則化",
+      "複分析、因子化與 BCFW／Berends–Giele 遞迴",
+      "曲面拓樸、同倫曲線與 mapping class group",
+      "組合生成函數、fatgraph 與圖的自同構",
+      "符號計算與精確有理數運算"
+    ],
+    "formalism": {
+      "equation": "x_C = 1/X_C;   ∂G_S/∂x_C = G_{S\\C};   G_{S₁ ⊔ S₂} = G_{S₁} G_{S₂}",
+      "notation": [
+        "S：帶標記邊界或穿孔的曲面；C：允許的曲線類。",
+        "X_C：曲線的運動學變數；x_C 是其倒數，不是外部粒子的座標。",
+        "G_S：以曲面分割編碼圖的生成函數；S\\C 表示沿 C 切開後的曲面。",
+        "曲線在 mapping class group 下的等價及必要對稱因子，必須沿用選定定義。"
+      ],
+      "assumptions": [
+        "從單一色標量與指定拓樸展開開始；將曲面變數專門化為一般動量之前，保留足夠獨立變數。",
+        "微分式須搭配 x_C→0 的邊界資料；切割關係本身不能唯一決定任意積分常數。",
+        "平面極限具有場論迴圈被積函數詮釋；一般拓樸的 surface function 不能一概當成唯一的通常動量被積函數。"
+      ],
+      "interpretation": "對某個傳播子倒數微分，就是選出含該曲線的分割並把它切開；若切成兩塊，生成函數相乘。遞迴求和中的有理係數補償重複選取，而非各步都對應互不重疊的一組圖。"
+    },
+    "results": [
+      {
+        "claim": "原文定義的 surface functions 滿足切割微分式；在指定平面專門化下可計算一般色標量理論的迴圈被積函數。",
+        "sourceIds": [
+          "IAS-CUT-1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "核對 §1 的切割式與 §7 的適用範圍；未檢查所有一般拓樸推導，也未執行附錄程式。"
+      },
+      {
+        "claim": "論文將「不引入假極點」與「中途可出現分數係數」分開；後者必須在完整求和後得到正確圖權重。",
+        "sourceIds": [
+          "IAS-CUT-1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "無假極點不表示積分無紫外／紅外發散，更不等同得到可直接比較實驗的截面。"
+      },
+      {
+        "claim": "2026 JHEP 出版頁確認三位作者的 IAS affiliation，並提供電子補充程式；摘要說明包含 NLSM 直到四迴圈的示例。",
+        "sourceIds": [
+          "IAS-CUT-2"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "已確認補充檔入口存在，尚未下載、執行或獨立驗證四迴圈輸出。"
+      }
+    ],
+    "methods": [
+      "以帶循環序的半邊資料結構建立 fatgraph，透過曲面邊界與穿孔標籤去重，保留每條曲線的 canonical key。",
+      "使用精確有理係數建立 G_S，對每個 x_C 做符號微分，與較簡單曲面的乘積逐項比對。",
+      "在低外腿數以獨立的平面三價樹枚舉／Berends–Giele 程式作基準；只有通過符號比對後才做合法運動學代入。"
+    ],
+    "openQuestions": [
+      {
+        "question": "原文指出有限 α′ 的 stringy surface functions 值得後續研究；哪些邊界資料足以控制超出 leading low-energy limit 的修正？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "IAS-CUT-1"
+        ]
+      },
+      {
+        "question": "不同合法 shift set 對符號項數、係數合併成本與記憶體峰值有何影響？可否找到對固定曲面家族更有效的選取策略？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "IAS-CUT-1"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "四至六點樹圖與最低迴圈案例的切割方程交叉驗證",
+      "inputs": "The Cut Equation v2 的 §3–5、§7、附錄 C；JHEP 電子補充 notebook；下載時記錄版本、雜湊及軟體環境；獨立實作的色序 Tr φ³ 樹圖枚舉器",
+      "steps": [
+        "從三角形基例與四點樹圖開始，固定耦合常數與傳播子慣例；先記錄哪些外腿標籤可交換、哪些保持循環序。",
+        "枚舉四、五、六點的互不交叉三角剖分，建立以獨立 x_C 表示的精確多項式，不先代入動量守恆造成的變數關係。",
+        "另按切割方程與邊界條件遞迴求 G_S；將每項 canonicalize，逐個比較係數，不用少量浮點測試替代符號等式。",
+        "對每條允許切割驗證偏導關係；把 x_C 全設為 1，比對平面三價樹計數 2、5、14，作為獨立組合基準。",
+        "再選論文附錄中的一個最低迴圈案例，保留 tadpole／外腿 bubble 的曲面變數；與補充程式比較，記錄對稱因子與變數專門化的差異。",
+        "最後才做非奇異運動學取樣與單一通道因子化檢查；若不一致，先排查重複曲線、圖自同構與邊界條件。"
+      ],
+      "baseline": "低點樹圖的獨立費曼圖總和及 Catalan 計數；迴圈比較只限所選原文案例，不把作者 notebook 當作唯一真值。",
+      "diagnostics": [
+        "所有切割偏導的符號殘差是否為零",
+        "多項式單項式與係數是否匹配獨立枚舉",
+        "合法專門化前後是否出現不應有的零分母",
+        "運行時間、項數與峰值記憶體是否隨問題規模記錄"
+      ],
+      "deliverables": [
+        "可執行符號 notebook 與固定環境",
+        "四至六點逐項驗證表",
+        "一個低迴圈案例的差異分析與未覆蓋條件清單"
+      ],
+      "compute": "樹圖與最低迴圈先用一般筆電、SymPy 或 Mathematica；高迴圈成本須量測後另估，不承諾四迴圈能在筆電完成。",
+      "scope": "驗證有限案例的生成函數與遞迴實作，不執行發散迴圈積分，也不推導完整 Yang–Mills 或重力振幅。",
+      "expectedOutcome": "預期建立符號等式、計數與因子化三種獨立檢查；此為待執行研究方案，尚無本學院重現結果。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "IAS-CUT-3",
+        "purpose": "理解 IAS 正幾何計畫的目標與 toy-model 限制。"
+      },
+      {
+        "sourceId": "IAS-CUT-1",
+        "purpose": "先讀 §1、§3–4 與 §7，再依附錄 C 實作低階案例。"
+      },
+      {
+        "sourceId": "IAS-CUT-2",
+        "purpose": "核對正式出版資料與補充程式入口，記錄與預印本版本差異。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IAS-CUT-1",
+        "title": "The Cut Equation (arXiv v2)",
+        "authors": [
+          "Nima Arkani-Hamed",
+          "Hadleigh Frost",
+          "Giulio Salvatori"
+        ],
+        "year": 2026,
+        "date": "2026-04-06",
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2412.21027v2",
+        "doi": "10.48550/arXiv.2412.21027",
+        "status": "preprint version; first submitted 2024-12-30",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對版本史；閱讀 v2 HTML 摘要、§1 的式(2)、§4目錄定位、§6.3例子與§7討論；不宣稱已閱讀全部推導或執行程式。"
+      },
+      {
+        "id": "IAS-CUT-2",
+        "title": "The cut equation — Journal of High Energy Physics 2026, 102",
+        "authors": [
+          "Nima Arkani-Hamed",
+          "Hadleigh Frost",
+          "Giulio Salvatori"
+        ],
+        "year": 2026,
+        "date": "2026-06-10",
+        "type": "paper",
+        "url": "https://link.springer.com/article/10.1007/JHEP06(2026)102",
+        "doi": "10.1007/JHEP06(2026)102",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對出版日、DOI、摘要、作者機構及 Supplementary Information ZIP 入口；期刊完整PDF與程式尚未重現。"
+      },
+      {
+        "id": "IAS-CUT-3",
+        "title": "ERC Synergy Grant for UNIVERSE+",
+        "authors": [
+          "Institute for Advanced Study"
+        ],
+        "year": 2023,
+        "date": "2023-10-26",
+        "type": "institution",
+        "url": "https://www.ias.edu/news/erc-synergy-grant-universe",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對 IAS 公告日期、Arkani-Hamed 的 IAS 身分及正幾何研究計畫；公告為背景，不作 Cut Equation 定理證據。"
+      }
+    ],
+    "tags": [
+      "散射振幅",
+      "正幾何",
+      "Cut Equation",
+      "迴圈被積函數",
+      "曲面拓樸",
+      "符號重現"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "研究導讀，尚未重現"
+  },
+  {
+    "id": "F-IAS-03",
+    "title": "時間換空間的新界：平方根空間模擬與樹求值",
+    "titleEn": "Simulating Time with Square-Root Space and Tree Evaluation",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "M08",
+      "M03",
+      "X01"
+    ],
+    "institutionKey": "ias",
+    "institutionName": "Institute for Advanced Study（IAS，普林斯頓高等研究院）",
+    "institutionRelation": "Ryan Williams 的 2025 原始稿署名 MIT；IAS 官方學者頁記錄其 2025 年 9–12 月為 von Neumann Fellow，並在 2025-09-23 於 IAS 講解完整證明。本專題按研究訪問與研討會關係收錄，不將 MIT 成果改署為 IAS 獨有。",
+    "level": "博士／研究",
+    "summary": "一段花 t 步的計算真的需要接近 t 的記憶體嗎？2025 年的結果把一般多帶圖靈機模擬到 O(√(t log t)) 空間，關鍵是把計算區塊化後轉成隱式樹求值。本題追蹤低次延伸、重算與儲存成本如何平衡，並嚴格區分省空間與加速。",
+    "researchQuestion": "如何將時間受限多帶圖靈機的執行，轉為不必顯式儲存整棵樹的求值問題，並逐項證明 O(b + (t/b) log b) 空間上界？",
+    "whyFrontier": "這項 2025 結果大幅改善傳統的 O(t/log t) 通用模擬空間界；2026 作者綜述確認其後續期刊出版。真正的新機制在於隱式編碼與 Cook–Mertz 樹求值的組合，並非壓縮既有程式的輸出。本結果沒有解決 P 與 PSPACE 是否相等。",
+    "prerequisites": [
+      "計算複雜度：確定性 TIME／SPACE 類與空間階層定理",
+      "多帶圖靈機、block-respecting 模擬與 uniformity",
+      "有向無環圖、布林電路與樹求值問題",
+      "有限體、低次多項式延伸與插值",
+      "暫存器程式、可恢復輔助空間與精確空間計帳"
+    ],
+    "formalism": {
+      "equation": "TIME[t(n)] ⊆ SPACE[O(√(t(n) log t(n)))];   S(b)=O(b+(t/b)log b),   b=Θ(√(t log t))",
+      "notation": [
+        "t(n)≥n：長度 n 輸入的時間上界；計算模型為確定性多帶圖靈機。",
+        "b：一次局部處理的區塊位元尺度；不是機器實體快取大小。",
+        "h=Θ(t/b)：歸約後樹的高度尺度；d=O(1)：內部節點的扇入。",
+        "樹節點函數從子節點的 b-bit 值產生新值；演算法按需計算其描述，不展開全部節點。"
+      ],
+      "assumptions": [
+        "固定數量工作帶及原文編碼慣例；不直接宣稱相同界適用所有 word-RAM 模型。",
+        "空間計數須包含節點定位、路徑、有限體元素、區塊計算與暫存器；輸入表不能偷偷計入免費工作空間。",
+        "定理允許用大量重算節省空間，沒有同時保證接近原始 t 的執行時間。"
+      ],
+      "interpretation": "把 b 放大可縮短依賴深度，卻增加局部值的儲存；縮小 b 則相反。低空間樹求值讓路徑成本變成約 (t/b)log b，再與局部 O(b) 平衡，得到平方根乘對數因子的界。"
+    },
+    "results": [
+      {
+        "claim": "原稿 Theorem 1.1 給出 t(n)≥n 時的通用 O(√(t log t)) 空間模擬；§3.2 明列區塊、樹高度與節點函數成本。",
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "核對定理及主要空間計帳段落，未形式化驗證全部模擬步驟；不是實用編譯器效能保證。"
+      },
+      {
+        "claim": "原稿由該模擬導出線性空間問題的近二次時間下界，並給出有界扇入電路的次線性空間求值推論。",
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "仍未分離 P 與 PSPACE；不能把某個有限輸入的測試當作漸近下界證明。"
+      },
+      {
+        "claim": "IAS 2025 詳細講座專門講解必要的 Cook–Mertz 延伸；作者 2026 MFCS 綜述以正式書目列出 JACM 73(3) 的期刊版本。",
+        "sourceIds": [
+          "IAS-SPACE-2",
+          "IAS-SPACE-4",
+          "IAS-SPACE-5"
+        ],
+        "evidenceLevel": "institution-summary",
+        "limits": "JACM 出版社頁面本次回傳403；出版資訊由作者2026綜述交叉核對，沒有宣稱已讀期刊全文。"
+      }
+    ],
+    "methods": [
+      "把機器執行分為時間／帶區塊，建立有界入度的依賴圖；設計只憑節點編碼即可查詢子節點的介面。",
+      "閱讀並重建原稿附錄的有限體低次延伸與暫存器恢復；區分純工作位元與外部唯讀函數表。",
+      "逐層列出空間 recurrence，將局部 O(b) 與路徑 O((t/b)log b) 分開；再用空間階層定理審查下界推論的量詞。"
+    ],
+    "openQuestions": [
+      {
+        "question": "原稿 §3.3 問能否移除 √log t 因子，並指出 Tree Evaluation∈LOGSPACE 將帶來 TIME[t]⊆SPACE[O(√t)]；這是該文提出的方向，後續狀態需另查。",
+        "kind": "author-stated",
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ]
+      },
+      {
+        "question": "在固定小型節點函數家族中，有限體大小、重算次數與寄存器配置如何影響實際空間常數？哪些成本來自證明框架，哪些只來自實作？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "IAS-SPACE-1"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "隱式樹求值的小尺度模擬與逐位元空間稽核",
+      "inputs": "2025 原稿 §2、§3.2–3.3 及附錄 Cook–Mertz 程序；可枚舉的小型二元樹與 b-bit 節點函數表；一個明確定義的暫存器／位元成本模擬器",
+      "steps": [
+        "固定 b=2、3、4 與低高度 h；建立節點函數、葉標籤及完整樹求值器，作為輸出正確性的獨立基準。",
+        "先手工重建原稿附錄的一次代數更新與逆更新，檢查任意初始暫存器值下，非輸出暫存器是否恢復；不可把單純DFS命名為Cook–Mertz。",
+        "依原文的局部函數低次延伸規格實作有限體插值，對所有小輸入窮舉，比對表格輸出與插值值。",
+        "加入隱式節點索引：只能由路徑／標籤生成子節點，不配置完整展開樹；同時計入索引、體元素與工作寄存器位元。",
+        "在選定的小案例組合求值程序，逐項比較根值、暫存器恢復及峰值工作位元，另外報告總步數，揭露時間代價。",
+        "獨立以符號推導與數值掃描比較 S(b) 的各項及 b≈√(t log t) 尺度；此圖只檢查計帳與參數選擇，不當作定理的實驗證明。"
+      ],
+      "baseline": "完整儲存節點值的後序求值，以及普通深度優先遞迴；兩者只作輸出與成本參考，不宣稱具有新定理的空間界。",
+      "diagnostics": [
+        "根值對所有小輸入是否與基準完全一致",
+        "任意初始寄存器狀態是否恢復",
+        "是否把隱式樹或函數表偷偷展開",
+        "峰值活躍位元與總步數是否分別記錄",
+        "有限例子與漸近量詞是否清楚分開"
+      ],
+      "deliverables": [
+        "低高度可枚舉案例與逐步trace",
+        "工作空間分類帳與錯誤定位表",
+        "主定理的區塊平衡推導與適用模型說明"
+      ],
+      "compute": "一般筆電即可進行低高度窮舉；重算成本可能迅速增加，先設定節點／步數上限，不需要 GPU。",
+      "scope": "只重現底層小案例與主證明的空間計帳；完整任意圖靈機歸約、漸近下界及期刊全證明仍需後續讀書會審核。",
+      "expectedOutcome": "預期得到可重跑的有限案例與透明的空間帳目，辨識省空間所付出的時間成本；本學院尚未實作或執行這些測試。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "IAS-SPACE-2",
+        "purpose": "先用2025詳細講座摘要確認證明目標與樹求值角色。"
+      },
+      {
+        "sourceId": "IAS-SPACE-1",
+        "purpose": "讀Theorem 1.1、§2與§3.2計帳，再讀附錄局部代數程序。"
+      },
+      {
+        "sourceId": "IAS-SPACE-4",
+        "purpose": "核對2026作者綜述及正式期刊書目；不把綜述當成新的更強定理。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IAS-SPACE-1",
+        "title": "Simulating Time With Square-Root Space (arXiv v1)",
+        "authors": [
+          "R. Ryan Williams"
+        ],
+        "year": 2025,
+        "date": "2025-02-25",
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2502.17779v1",
+        "doi": "10.48550/arXiv.2502.17779",
+        "status": "preprint version; STOC 2025 manuscript",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對MIT署名、摘要、Theorem 1.1、§3.2空間計帳及§3.3問題；附錄有定位但未逐行驗證。"
+      },
+      {
+        "id": "IAS-SPACE-2",
+        "title": "Simulating Time With Square-Root Space (And With Details)",
+        "authors": [
+          "Ryan Williams"
+        ],
+        "year": 2025,
+        "date": "2025-09-23",
+        "type": "institution",
+        "url": "https://www.ias.edu/video/simulating-time-square-root-space-and-details",
+        "doi": null,
+        "status": "official seminar record",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對IAS摘要、日期及講者；未觀看完整錄影。"
+      },
+      {
+        "id": "IAS-SPACE-3",
+        "title": "Ryan Williams — IAS scholar record",
+        "authors": [
+          "Institute for Advanced Study"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "url": "https://www.ias.edu/scholars/richard-ryan-williams",
+        "doi": null,
+        "status": "official scholar record",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對Past von Neumann Fellow及9/2025–12/2025訪問區間；頁面未提供出版日期，year/date為null。"
+      },
+      {
+        "id": "IAS-SPACE-4",
+        "title": "Some Recent Developments in Space Complexity (Invited Talk)",
+        "authors": [
+          "R. Ryan Williams"
+        ],
+        "year": 2026,
+        "date": "2026-08-21",
+        "type": "review",
+        "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2026.3",
+        "doi": "10.4230/LIPIcs.MFCS.2026.3",
+        "status": "published invited-talk abstract",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對Dagstuhl官方出版日期、一頁摘要與參考文獻；文獻6載明2026 JACM版本。"
+      },
+      {
+        "id": "IAS-SPACE-5",
+        "title": "Simulating Time with Square-Root Space — Journal of the ACM 73(3), Article 16",
+        "authors": [
+          "Ryan Williams"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "paper",
+        "url": "https://doi.org/10.1145/3798104",
+        "doi": "10.1145/3798104",
+        "status": "peer-reviewed; bibliographic verification only",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "DOI、刊名、卷期、年份及頁碼由作者2026 MFCS正式綜述參考文獻6核對；ACM頁回傳403，未取得出版日及期刊全文。"
+      }
+    ],
+    "tags": [
+      "計算複雜度",
+      "時間空間權衡",
+      "Tree Evaluation",
+      "Cook–Mertz",
+      "隱式歸約",
+      "有限體插值"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "研究導讀，尚未重現"
+  }
+]

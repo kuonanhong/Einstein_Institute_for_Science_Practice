@@ -1,0 +1,32 @@
+(function(root){
+  'use strict';
+  function literature(dossiers){
+    const map=new Map();
+    for(const d of dossiers)for(const s of d.sources){
+      const key=s.doi?`doi:${s.doi.toLowerCase().replace(/^https?:\/\/doi\.org\//,'')}`:s.url.replace(/\/$/,'');
+      if(!map.has(key))map.set(key,{...s,dossierIds:[],variants:[]});
+      const record=map.get(key);
+      if(!record.dossierIds.includes(d.id))record.dossierIds.push(d.id);
+      let variant=record.variants.find(v=>v.url===s.url&&v.year===s.year&&v.status===s.status&&v.verificationScope===s.verificationScope);
+      if(!variant){variant={title:s.title,url:s.url,year:s.year,status:s.status,verificationScope:s.verificationScope,dossierIds:[]};record.variants.push(variant);}
+      if(!variant.dossierIds.includes(d.id))variant.dossierIds.push(d.id);
+    }
+    return [...map.values()];
+  }
+  function sourceYears(d){return d.sources.filter(s=>['paper','preprint'].includes(s.type)).map(s=>s.year).filter(Number.isInteger);}
+  function originalRuns(d,original){return original?.records?.filter(r=>d.originalReproductionIds?.includes(r.id)||d.sources.some(s=>s.doi&&s.doi.toLowerCase()===r.paper.doi?.toLowerCase()))||[];}
+  function originalMarkdown(records){return records.length?'## 部分原始結果重現\n\n'+records.map(r=>`### ${r.title}\n\n原始論文：${r.paper.title} (${r.paper.url})\n驗收位置：${r.target.locator}\n狀態：${r.status}\n方法：${r.method}\n範圍：${r.scope}\n\n\`\`\`json\n${JSON.stringify({target:r.target,observed:r.observed,checks:r.checks,unresolvedComparisons:r.unresolvedComparisons||[]},null,2)}\n\`\`\`\n\n程式來源（${r.sourceCode.role||'見方法說明'}）：${r.sourceCode.url}\n固定版本：${r.sourceCode.revision}\n授權：${r.sourceCode.license}\n${r.sourceCode.note||''}\n\n本機執行程式：\n${(r.localCode||[]).map(s=>`- ${s.path}：${s.sha256}`).join('\n')}\n\n${r.dataSources.map(s=>`- 資料：${s.url}\n  檔案：${s.path}\n  SHA-256：${s.sha256}`).join('\n')}\n\n重跑：\n\`\`\`sh\n${r.commands.join('\n')}\n\`\`\`\n\n執行：${r.executedAt}\n\n實際環境：\n\`\`\`json\n${JSON.stringify(r.environment,null,2)}\n\`\`\`\n\n限制：${r.limitations}\n產物：${r.artifacts.join(', ')}`).join('\n\n')+'\n\n':'';}
+  function lineDraft(d,report,original){
+    const run=report?.records?.find(r=>r.disciplineId===d.primaryDisciplineId);
+    const s=d.sources.find(s=>['paper','preprint'].includes(s.type))||d.sources[0];
+    return `【愛因斯坦理科實踐學院｜博士研究導讀】\n${d.title}\n\n研究問題：${d.researchQuestion}\n\n方法：${d.methods.slice(0,2).join('；')}\n\n已報告結果：${d.results[0].claim}\n\n適用限制：${d.results[0].limits}\n\n原始來源：${s.title}（${s.year}；${s.status}）\n${s.url}\n\n機構關係：${d.institutionRelation}\n查核日：${d.checkedOn}。${originalRuns(d,original).some(r=>r.status==='partial-original-result-reproduced')?'本篇另有部分原始結果重現紀錄；限於指定圖表或數值，原論文完整重現尚未完成。':originalRuns(d,original).length?'已實際執行原始結果比對，尚未重現指定原文目標；差異及版本限制已記錄。':run?.status==='passed'?'本學院縮小模型基準已執行；原論文完整重現尚未完成。':'這是研究導讀，重現任務尚未執行。'}\n郭南宏（官方帳號） @530pgchc`;
+  }
+  function markdown(d,report,original){
+    const run=report?.records?.find(r=>r.disciplineId===d.primaryDisciplineId);
+    const cite=ids=>ids.map(id=>{const i=d.sources.findIndex(s=>s.id===id);return i>=0?`[${i+1}](<${d.sources[i].url}>)`:'';}).join(' ');
+    const list=xs=>xs.map(x=>'- '+x).join('\n');
+    return `# ${d.title}\n\n${d.titleEn}\n\n學門：${d.primaryDisciplineId||d.disciplineIds.join(', ')}\n機構：${d.institutionName}\n關係：${d.institutionRelation}\n${d.institutionLinks?d.institutionLinks.map(l=>`機構 ${l.id}：${l.relation} ${cite(l.sourceIds)}`).join('\n'):''}\n狀態：${d.status}\n查核：${d.checkedOn}\n\n## 研究問題\n\n${d.researchQuestion}\n\n${d.summary}\n\n## 前沿意義\n\n${d.whyFrontier}\n\n## 先備理論\n\n${list(d.prerequisites)}\n\n## 形式系統\n\n\`\`\`text\n${d.formalism.equation}\n\`\`\`\n\n${list(d.formalism.notation)}\n\n假設：\n${list(d.formalism.assumptions)}\n\n${d.formalism.interpretation}\n\n${d.derivation?`## 核心理論推導\n\n${d.derivation.map((s,i)=>`### ${i+1}. ${s.title}\n\n\`\`\`text\n${s.equation}\n\`\`\`\n\n${s.reason} ${cite(s.sourceIds)}\n\n成立條件：${Array.isArray(s.assumptions)?s.assumptions.join('；'):s.assumptions}`).join('\n\n')}\n\n`:''}## 證據與結果\n\n${d.results.map(r=>`${r.claim} ${cite(r.sourceIds)}\n\n證據閱讀範圍：${r.evidenceLevel}\n限制：${r.limits}`).join('\n\n')}\n\n## 方法\n\n${list(d.methods)}\n\n## 未解問題\n\n${d.openQuestions.map(q=>`- ${q.question}（${q.kind==='author-stated'?'來源提出':'編輯延伸提案'}）${cite(q.sourceIds)}`).join('\n')}\n\n## 重現研究設計：${d.reproduction.title}\n\n輸入：${d.reproduction.inputs}\n\n${d.reproduction.steps.map((s,i)=>`${i+1}. ${s}`).join('\n')}\n\n基線：${d.reproduction.baseline}\n\n診斷：\n${list(d.reproduction.diagnostics)}\n\n交付：\n${list(d.reproduction.deliverables)}\n\n計算資源：${d.reproduction.compute}\n範圍：${d.reproduction.scope}\n預期用途：${d.reproduction.expectedOutcome}\n\n${d.reproduction.artifact?`## 可執行縮小模型\n\n程式：${d.reproduction.artifact}\n執行：\`python3 practices/run_all.py --discipline ${d.primaryDisciplineId}\`\n\n${run?`狀態：${run.status}；執行時間：${report.executedAt}；Python ${report.environment.python}\n固定種子：${run.seed}；相同輸入兩次一致：${run.repeatIdentical}\nSHA-256：${run.sha256}\n\n限制：${run.limitations}\n\n\`\`\`json\n${JSON.stringify({parameters:run.parameters,metrics:run.metrics,checks:run.checks},null,2)}\n\`\`\`\n`:'實際執行紀錄請見 reports/practice-results.json。'}\n原始論文的完整實驗／證明未因此視為已重現。\n\n`:''}${originalMarkdown(originalRuns(d,original))}${d.collectionId==='G01'?`## 本機來源材料\n\n材料清單：sources/global-frontier/${d.id}/manifest.json\n包含來源 URL、授權、SHA-256 與取得範圍；保存材料不代表完成原始結果重現。\n\n`:''}## 閱讀次序\n\n${d.readingPath.map(p=>`- ${cite([p.sourceId])} ${p.purpose}`).join('\n')}\n\n${d.relatedStudies?.length?`## 跨學門比較閱讀\n\n${d.relatedStudies.map(r=>`- ${r.title}（${r.id}）：${r.reason}`).join('\n')}\n\n`:''}## 參考文獻\n\n${d.sources.map((s,i)=>`[${i+1}] ${s.authors.join(', ')}. ${s.title}. ${s.year??'頁面未標年份'}. ${s.status}. ${s.url}\nDOI: ${s.doi||'未提供'}\n查核範圍：${s.verificationScope}`).join('\n\n')}\n`;
+  }
+  root.ResearchCore={literature,sourceYears,lineDraft,markdown,originalRuns,originalMarkdown};
+  if(typeof module!=='undefined'&&module.exports)module.exports=root.ResearchCore;
+})(globalThis);

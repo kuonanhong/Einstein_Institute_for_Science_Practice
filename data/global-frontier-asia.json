@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "G01-007",
+    "collectionId": "G01",
+    "focusDisciplineId": "C06",
+    "title": "Cas9 與核小體的競爭：把可接近性、切割及產物滯留分開",
+    "titleEn": "Cas9–Nucleosome Recognition: Accessibility, Cleavage and Post-cleavage Retention",
+    "group": "化學",
+    "disciplineIds": [
+      "C06",
+      "L02",
+      "X03",
+      "X06"
+    ],
+    "institutionKey": "ni2026-016",
+    "institutionName": "The University of Tokyo (UTokyo)",
+    "institutionRelation": "原文列濡木理團隊於東京大學理學系生物科學，胡桃坂仁志團隊於同校定量生命科學研究所及理學系；兩位為通訊作者。水稻試驗由 NARO 等合作者參與，並非東京大學單獨完成。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-016"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-016",
+        "relation": "原文列濡木理團隊於東京大學理學系生物科學，胡桃坂仁志團隊於同校定量生命科學研究所及理學系；兩位為通訊作者。水稻試驗由 NARO 等合作者參與，並非東京大學單獨完成。",
+        "sourceIds": [
+          "G01-007-P",
+          "G01-007-I"
+        ]
+      }
+    ],
+    "summary": "真核 DNA 並非裸露底物。這篇研究以多色原位電泳區分核小體、Cas9 與 DNA，配合切割後複合體的冷凍電顯結構，檢驗「結合越穩，編輯越好」是否成立。重點是辨識可接近性、反應完成與產物滯留三種不同觀察量。",
+    "researchQuestion": "Cas9 對核小體進出端與 linker DNA 的結合，何時促進切割、何時只是穩定切割後產物？靜態結構與突變實驗如何排除兩種解釋？",
+    "whyFrontier": "結構呈現的是被分離出的狀態，不能直接當作反應的時間順序。本作把 DNA 解纏、非特異接觸及細胞內效應連起來，同時揭露體外增益無法直接外推至染色質中的限制。",
+    "prerequisites": [
+      "單粒子冷凍電顯、FSC 與局部解析度",
+      "蛋白質－DNA 結合平衡與酵素動力學",
+      "核小體超螺旋位置、DNA breathing 與多色電泳定量"
+    ],
+    "formalism": {
+      "equation": "f_bound=I_complex/(I_free+I_complex)；f_cut=I_products/(I_substrate+I_products)",
+      "notation": [
+        "I 為扣除背景並校正標記／片段差異後的相應訊號；兩個比例是不同觀察量。",
+        "此式整理原文電泳定量邏輯，並非已擬合的反應速率模型。"
+      ],
+      "assumptions": [
+        "通道串色、飽和與片段標記差異已檢查；不能跨螢光通道直接相比絕對強度。",
+        "冷凍電顯選到的 DNA-attached 複合體為切割後狀態，不代表全部溶液構形。"
+      ],
+      "interpretation": "複合體增加可能來自較快結合、較慢解離或產物累積，必須與切割訊號和對照共同解讀。"
+    },
+    "results": [
+      {
+        "claim": "原文顯示 linker／進出端可被接近，緊纏核心的區域受到阻擋；結構中約 15 bp DNA 從組蛋白核心剝離。",
+        "sourceIds": [
+          "G01-007-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "結構不能區分先自發解纏再捕捉，或 Cas9 主動誘導解纏；使用的是特定重組核小體。"
+      },
+      {
+        "claim": "PI edge 突變降低複合體形成卻未顯著改變相應切割；另一組 core-DNA 接觸突變在體外提高切割，水稻細胞中的增益較有限。",
+        "sourceIds": [
+          "G01-007-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "不能把所有 PI 接觸視為同一作用；此文不足以證明通用的細胞內編輯增強。"
+      }
+    ],
+    "methods": [
+      "以 Cas9、histone H4、DNA 的不同標記及多個核小體位置拆分結合與切割。",
+      "冷凍電顯分類 DNA-attached 構形，檢查缺失密度、模型對接與半圖一致性。",
+      "將去尾組蛋白、PI edge 與 core-DNA 接觸突變分組，再比較裸 DNA、核小體及細胞內結果。"
+    ],
+    "derivation": [
+      {
+        "title": "在共同底物分母上估計結合與切割",
+        "equation": "q_j=(I_j−B_j)/η_j；b=Σ_bound q_j/Σ_all q_j；c=Σ_cut q_j/Σ_all q_j",
+        "reason": "編輯重分析定義：I_j 為帶積分、B_j 為同尺寸局部背景、η_j 為預先校準的訊號響應；以 DNA 標記通道建立共同底物分母，再用其他通道辨識複合體。逐位置得到可比較的 b、c。",
+        "assumptions": "每初始 DNA 底物的標記數與回收需一致，重疊／飽和帶須排除或建模；跨通道總強度不能直接相加。原文以 ImageJ 定量，未聲稱原作者使用此校正模型。",
+        "sourceIds": [
+          "G01-007-P"
+        ]
+      },
+      {
+        "title": "從分類而非單一平均建立結構",
+        "equation": "p(image)=Σ_c p(c) p(image|projection(ρ_c))",
+        "reason": "原文觀察 Cas9 與核小體相對位置波動，再分析 DNA-attached 類別；混合構形平均會模糊接觸面。",
+        "assumptions": "此為單粒子分類的概念似然；原文使用 cryoSPARC，不聲稱重寫其最佳化器。",
+        "sourceIds": [
+          "G01-007-P",
+          "G01-007-M"
+        ]
+      },
+      {
+        "title": "辨識反應狀態與解析度邊界",
+        "equation": "FSC(k)=ΣF₁F₂*/√(Σ|F₁|²Σ|F₂|²)",
+        "reason": "HNH／REC2 無序及切口附近 DNA 密度缺失支持切割後狀態；半圖與模型驗證用來約束解讀。",
+        "assumptions": "正文方法寫 4.56 Å，PDB／EMDB 登錄為 4.52 Å；保留兩者，未釐清差異前不挑一個冒稱一致。",
+        "sourceIds": [
+          "G01-007-P",
+          "G01-007-D",
+          "G01-007-M"
+        ]
+      },
+      {
+        "title": "以聯合狀態界指出終點分率的不可識別性",
+        "equation": "b=p_B,pre+p_B,post；c=p_F,post+p_B,post；max(0,b+c−1)≤p_B,post≤min(b,c)",
+        "reason": "編輯推理：將同一底物群分成結合／游離與切割前／後四狀態。只有結合邊際 b 與切割邊際 c，通常不能唯一決定切割後仍結合的比例；因此 PI edge 使結合下降而切割不變，與產物滯留變動相容，但不單獨證明該機制。",
+        "assumptions": "界限要求 b、c 對同一底物母群與相容條件；不同時間或分母的實驗不能直接代入。四狀態為編輯識別性分析，非原文已擬合的速率模型；需狀態專一量測才能縮小界限。",
+        "sourceIds": [
+          "G01-007-P"
+        ]
+      },
+      {
+        "title": "用可計算效應差連接體外與細胞讀出",
+        "equation": "δ_s=mean(f_mut,s)−mean(f_WT,s)；Ψ=δ_vivo−δ_vitro；SE_paired(δ_s)=sd(f_mut,s−f_WT,s)/√n_s",
+        "reason": "編輯重分析：各系統先估變體相對野生型的比例差，再比較 Ψ；有原始批次／標的配對才使用配對差標準誤，並按批次重抽樣檢查不確定度。這使「細胞內增益較小」成為能對數值與樣本層級查核的陳述。",
+        "assumptions": "沒有原始配對記錄時改用兩組均值差及相應誤差，不能人造配對。體外切割與細胞編輯是不同端點，Ψ 僅是描述性交互對比，不能直接證明同一速率或染色質機制；此分析未執行。",
+        "sourceIds": [
+          "G01-007-P"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "如何分辨 Cas9 捕捉自發解纏和 Cas9 誘導解纏的先後順序？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "G01-007-P"
+        ]
+      },
+      {
+        "question": "以時間解析或單分子資料聯合擬合結合、切割與解離速率，能否預測體外增益何時在細胞內消失？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G01-007-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重算原結構接觸與結合／切割差異",
+      "inputs": "PDB 8YNY、EMD-39431 主圖與半圖、原文 Source Data、樣品／突變對照表；原始顯微影像是否另存須再確認。",
+      "steps": [
+        "核對 8YNY／EMD-39431 版本、座標鏈及公開日期；保留正文與登錄解析度差異。",
+        "對原圖與半圖計算 FSC／局部品質，檢查模型接觸是否位於低解析區。",
+        "依原圖不同通道、底物和變體重算帶強度及結合／切割比例，不把兩比例合併。",
+        "對照每個獨立樣本和細胞內位點的效應分布；列出統計方法、誤差棒和失配來源。"
+      ],
+      "baseline": "原文 Fig. 1–4、野生型與裸 DNA；結構對照以登錄模型及半圖為準。",
+      "diagnostics": [
+        "通道串色、背景、飽和與片段標記。",
+        "結構局部解析度及體外／細胞內方向是否一致。"
+      ],
+      "deliverables": [
+        "逐變體效應及原圖數值對照表。",
+        "接觸／密度可信區域與解析度差異紀錄。"
+      ],
+      "compute": "座標分析可用 CPU；密度圖與半圖重分析需足夠 RAM，從原始微影像重建通常需 GPU 與更大儲存。",
+      "scope": "已歸檔 CC0 座標；沒有重新製備樣品、重建粒子影像或執行細胞實驗。",
+      "expectedOutcome": "預期產出與原圖／原表對照的數值、版本和差異報告；目前只完成來源閱讀及指定小檔歸檔，未執行原始研究重現。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "G01-007-I",
+        "purpose": "確認東京兩個研究群與原文關係。"
+      },
+      {
+        "sourceId": "G01-007-P",
+        "purpose": "依結合、結構、不同接觸突變和細胞內結果讀。"
+      },
+      {
+        "sourceId": "G01-007-D",
+        "purpose": "檢查座標與驗證資訊。"
+      },
+      {
+        "sourceId": "G01-007-M",
+        "purpose": "查半圖、密度圖及登錄解析度。"
+      }
+    ],
+    "tags": [
+      "核小體",
+      "Cas9",
+      "冷凍電顯",
+      "結合與催化"
+    ],
+    "sources": [
+      {
+        "id": "G01-007-P",
+        "title": "Structural insights into how Cas9 targets nucleosomes",
+        "url": "https://www.nature.com/articles/s41467-024-54768-z",
+        "type": "paper",
+        "year": 2024,
+        "date": "2024-12-30",
+        "authors": [
+          "Reina Nagamura",
+          "Tomoya Kujirai",
+          "Junko Kato",
+          "Yutaro Shuto",
+          "Tsukasa Kusakizako",
+          "Hisato Hirano",
+          "Masaki Endo",
+          "Seiichi Toki",
+          "Hiroaki Saika",
+          "Hitoshi Kurumizaka",
+          "Osamu Nureki"
+        ],
+        "doi": "10.1038/s41467-024-54768-z",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "讀取公開 HTML 的結果、方法、討論、作者隸屬與資料聲明；未逐一閱讀全部補充檔。正文僅暫存 /tmp，未歸檔全文。"
+      },
+      {
+        "id": "G01-007-I",
+        "title": "Kurumizaka Laboratory — News",
+        "url": "https://www.iqb.u-tokyo.ac.jp/kurumizakalab/news.html",
+        "type": "institution",
+        "year": null,
+        "date": null,
+        "authors": [
+          "東京大學胡桃坂研究室"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "官方網頁確認 2025-01-06 論文發布條目；期刊正式日期仍為 2024-12-30。"
+      },
+      {
+        "id": "G01-007-D",
+        "title": "8YNY: Structure of Cas9-sgRNA ribonucleoprotein bound to nucleosome",
+        "url": "https://www.rcsb.org/structure/8YNY",
+        "type": "data",
+        "year": 2025,
+        "date": "2025-01-22",
+        "authors": [
+          "Reina Nagamura",
+          "Tomoya Kujirai",
+          "Tsukasa Kusakizako",
+          "Hisato Hirano",
+          "Hitoshi Kurumizaka",
+          "Osamu Nureki"
+        ],
+        "doi": "10.2210/pdb8YNY/pdb",
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "直接讀登錄與 4.52 Å／發布日期，已下載原始 cif.gz；未完成結構數值驗證。"
+      },
+      {
+        "id": "G01-007-M",
+        "title": "EMD-39431: Structure of Cas9-sgRNA ribonucleoprotein bound to nucleosome",
+        "url": "https://www.ebi.ac.uk/emdb/EMD-39431",
+        "type": "data",
+        "year": 2025,
+        "date": "2025-01-22",
+        "authors": [
+          "Reina Nagamura",
+          "Tomoya Kujirai",
+          "Hitoshi Kurumizaka",
+          "Osamu Nureki"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "直接讀登錄，確認主圖、兩半圖、元資料與驗證報告連結；未下載大圖。"
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  },
+  {
+    "id": "G01-008",
+    "collectionId": "G01",
+    "focusDisciplineId": "C03",
+    "title": "孔內沉澱作為記憶狀態：電壓如何把固態奈米孔變成離子元件？",
+    "titleEn": "Voltage-Controlled Precipitation and Stateful Transport in Solid-State Nanopores",
+    "group": "化學",
+    "disciplineIds": [
+      "C03",
+      "C05",
+      "P02",
+      "X06"
+    ],
+    "institutionKey": "ni2026-094",
+    "institutionName": "The University of Osaka (UOsaka)",
+    "institutionRelation": "原文第一單位為 Osaka University 的 Institute of Scientific and Industrial Research，筒井真楠與川合知二為通訊作者；東京大學與義大利團隊合著。名冊 Osaka 與現行 The University of Osaka 為同一母機構，不因英譯變更重複計數。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-094"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-094",
+        "relation": "原文第一單位為 Osaka University 的 Institute of Scientific and Industrial Research，筒井真楠與川合知二為通訊作者；東京大學與義大利團隊合著。名冊 Osaka 與現行 The University of Osaka 為同一母機構，不因英譯變更重複計數。",
+        "sourceIds": [
+          "G01-008-P",
+          "G01-008-I"
+        ]
+      }
+    ],
+    "summary": "這篇研究把傳統固定幾何孔道改成會沉澱與溶解的化學系統。強整流並非只由帶電壁面選擇離子造成；研究透過不同鹽、無磷酸鹽、電壓掃描速度及局部溫度對照，建立孔內反應的證據鏈。",
+    "researchQuestion": "在高離子強度、孔徑遠大於屏蔽長度時，如何證明極端整流來自孔內沉澱，而不是離子遷移率、濃差電位或焦耳熱？",
+    "whyFrontier": "電流讀值同時改變孔道的化學狀態，量測本身成為系統歷史的一部分。需要把靜態傳輸、反應時間及初始化分開，才能判斷記憶效應是否可重複。",
+    "prerequisites": [
+      "電解質輸運、Debye／Dukhin 長度與 access resistance",
+      "沉澱溶解平衡與非平衡反應動力學",
+      "遲滯、狀態變數與低電流雜訊計量"
+    ],
+    "formalism": {
+      "equation": "R_pore≈ρ[4L/(πd²)+1/d]；r_rec=|I(+1 V)/I(−1 V)|",
+      "notation": [
+        "第一式為均勻電解液下圓柱孔加兩側 access resistance 的基準。",
+        "ρ 為電阻率、L 為膜厚、d 為有效孔徑；反應孔的 d 隨歷史改變。"
+      ],
+      "assumptions": [
+        "Maxwell–Hall 基準適用於無顯著表面導電、近似圓孔及均勻導電率。",
+        "沉澱後不能用單一電流值唯一反推孔徑，因局部成分及幾何也改變。"
+      ],
+      "interpretation": "先用無反應控制建立傳輸基線，再以獨立化學證據解釋額外非線性。"
+    },
+    "results": [
+      {
+        "claim": "300 nm 孔的 MnCl₂／含磷酸鹽 NaCl 配置，在指定掃描條件下報告整流比超過 40,000。",
+        "sourceIds": [
+          "G01-008-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "比值依孔徑、掃描速度與電流底限；三次掃描的誤差不是不同晶片的大量重複。"
+      },
+      {
+        "claim": "經預先電壓循環初始化後，300 nm 孔呈夾縮遲滯與電壓脈衝調節導電，讀出功率可低於奈瓦。",
+        "sourceIds": [
+          "G01-008-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "低功率不是完整系統能耗；原文指出未訓練的孔通常無法穩定由脈衝控制，長期陣列耐久仍待測。"
+      }
+    ],
+    "methods": [
+      "以同鹽／不同鹽及去除磷酸鹽的控制，分離普通離子遷移與沉澱反應。",
+      "配合 XPS／Raman 的化學訊號及 Au/Pt 奈米熱電偶，交叉檢查孔內反應。",
+      "按孔徑、掃速、預訓練和讀取電壓分析整流與脈衝歷史，保留電極氧化還原電位修正。"
+    ],
+    "derivation": [
+      {
+        "title": "從可解析的歐姆孔建立基準",
+        "equation": "G₀=1/{ρ[4L/(πd²)+1/d]}",
+        "reason": "以均勻 NaCl 控制檢查幾何與電導尺度，再比較不同鹽的遷移率效應。",
+        "assumptions": "此式不拿來擬合沉澱後不規則窄縫。",
+        "sourceIds": [
+          "G01-008-P"
+        ]
+      },
+      {
+        "title": "用反應組分對照識別機制",
+        "equation": "M²⁺+phosphate ⇌ metal-phosphate(s)",
+        "reason": "無磷酸鹽控制消除強阻塞，且混合液沉澱有光譜證據；因此單純鹽濃度或遷移率不足以解釋。",
+        "assumptions": "式子僅表示化學類別；不同 pH、金屬與磷酸根質子化不應套一個固定化學計量。",
+        "sourceIds": [
+          "G01-008-P"
+        ]
+      },
+      {
+        "title": "用時間尺度拆分反應與掃描",
+        "equation": "τ_scan≈ΔV/r_scan；τ_reaction/τ_scan 決定可達狀態",
+        "reason": "較慢掃描讓大孔也能累積沉澱，說明整流不是與時間無關的材料常數。",
+        "assumptions": "τ_reaction 是導讀的時間尺度記號，原文未給通用單一速率常數。",
+        "sourceIds": [
+          "G01-008-P"
+        ]
+      },
+      {
+        "title": "以熱量和電位控制排除替代原因",
+        "equation": "P_Joule=IV；ΔT=(V_thermo−V₀)/S_cal",
+        "reason": "局部熱電偶經外部加熱校準；在電流受抑時仍見暫態升溫，與化學放熱共同解讀。另以大孔估電極氧化還原位移。",
+        "assumptions": "熱電偶空間解析、掃描慢速與熱傳都限制反應焓定量；不可直接令反應熱等於 I V。",
+        "sourceIds": [
+          "G01-008-P"
+        ]
+      },
+      {
+        "title": "以刪失界限及誤差傳遞檢查整流與記憶",
+        "equation": "G_read=I_read/V_read；r=x/y；若 x≥x_L 且 0≤y≤L，則 r≥x_L/L；Var(r)/r²≈Var(x)/x²+Var(y)/y²−2Cov(x,y)/(xy)",
+        "reason": "固定初始化與讀取電壓比較循環。另提出編輯量測審查：x=|I(+1 V)|、y=|I(−1 V)|；若反向電流只能確定低於底限 L，報整流下界而非用零／任意小數造精確倍數。遠離底限時才用一階誤差傳遞，保留同次掃描的共變。",
+        "assumptions": "x_L 與 L 須來自校準並具有共同涵蓋意義；刪失時通常無有限上界。近零分母不適用一階常態近似。這是新增的不確定度／刪失審查方法，未宣稱原文已做，也未宣稱原文所有反向讀值皆被刪失。",
+        "sourceIds": [
+          "G01-008-P",
+          "G01-008-D"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "在多孔陣列中，反應物耗盡與孔間耦合如何限制可獨立寫入的元件密度？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G01-008-P"
+        ]
+      },
+      {
+        "question": "把儀器、寫入脈衝與初始化能耗納入後，記憶保留與能耗的最佳折衷在哪裡？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G01-008-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重算整流比、掃速依賴與脈衝循環",
+      "inputs": "原文 Source Data XLSX、Supplementary Data 1、原圖對應條件；完整原始時間軌跡依資料聲明需聯絡作者。Visual Basic 儀器程式未見公開 repo。",
+      "steps": [
+        "逐工作表配對孔徑、鹽種、pH、掃速與電壓極性，先重算均勻鹽控制。",
+        "在 ±1 V 與一致取樣方式計算整流比，將接近儀器底限的分母列為限制。",
+        "重建掃速與初始化的不同歷史，禁止把不同孔或掃描重複當成同一獨立樣本。",
+        "以 +0.1 V 讀值重算脈衝循環增減及能耗，另比較無磷酸鹽與熱電偶控制。"
+      ],
+      "baseline": "Fig. 2 與 Fig. 5 的原圖／原條件；普通歐姆孔及未初始化狀態為必要控制。",
+      "diagnostics": [
+        "電流底限、電極位移、基線及取樣頻率。",
+        "同孔循環與跨孔重複分開、寫讀能耗與資料缺漏。"
+      ],
+      "deliverables": [
+        "逐孔 I–V、整流比與循環曲線對照。",
+        "完整原始資料和儀器程式的缺口清單。"
+      ],
+      "compute": "已整理曲線可用 CPU；器件重做需奈米加工、低雜訊電流及熱電偶校準設施。",
+      "scope": "本輪只查原文與官方資料入口，未下載受限授權資料或重做元件。",
+      "expectedOutcome": "預期產出與原圖／原表對照的數值、版本和差異報告；目前只完成來源閱讀及指定小檔歸檔，未執行原始研究重現。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "G01-008-I",
+        "purpose": "核對大阪產業科學研究所與合作分工。"
+      },
+      {
+        "sourceId": "G01-008-P",
+        "purpose": "依替代機制排除、反應、熱量與脈衝控制閱讀。"
+      },
+      {
+        "sourceId": "G01-008-D",
+        "purpose": "核對原圖可重算的數據範圍。"
+      },
+      {
+        "sourceId": "G01-008-S",
+        "purpose": "查看補充資料入口，區別公開圖表與需索取的原始資料。"
+      }
+    ],
+    "tags": [
+      "奈米孔",
+      "沉澱反應",
+      "離子整流",
+      "記憶元件"
+    ],
+    "sources": [
+      {
+        "id": "G01-008-P",
+        "title": "Transmembrane voltage-gated nanopores controlled by electrically tunable in-pore chemistry",
+        "url": "https://www.nature.com/articles/s41467-025-56052-0",
+        "type": "paper",
+        "year": 2025,
+        "date": "2025-02-05",
+        "authors": [
+          "Makusu Tsutsui",
+          "Wei-Lun Hsu",
+          "Chien Hsu",
+          "Denis Garoli",
+          "Shukun Weng",
+          "Hirofumi Daiguji",
+          "Tomoji Kawai"
+        ],
+        "doi": "10.1038/s41467-025-56052-0",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀公開 HTML 的主要結果、方法、作者隸屬、資料聲明及 CC-BY-NC-ND-4.0；全文只暫存 /tmp，未分享。"
+      },
+      {
+        "id": "G01-008-I",
+        "title": "次世代のDNAシークエンサーに向けた革新的新技術",
+        "url": "https://resou.osaka-u.ac.jp/ja/research/2025/20250205_2",
+        "type": "institution",
+        "year": 2025,
+        "date": "2025-02-05",
+        "authors": [
+          "大阪大學"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀官方報導及產業科學研究所／國際合作者關係；沒有將單分子檢出誇稱成完整定序。"
+      },
+      {
+        "id": "G01-008-D",
+        "title": "Source Data for voltage-gated nanopores",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-56052-0/MediaObjects/41467_2025_56052_MOESM6_ESM.xlsx",
+        "type": "data",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "Makusu Tsutsui",
+          "Tomoji Kawai"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "從原文 HTML 核對 Source Data 連結；未下載、未檢查工作表或另行確認資料再散布授權。"
+      },
+      {
+        "id": "G01-008-S",
+        "title": "Supplementary Data 1 for voltage-gated nanopores",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-56052-0/MediaObjects/41467_2025_56052_MOESM3_ESM.xlsx",
+        "type": "data",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "Makusu Tsutsui",
+          "Tomoji Kawai"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "由原文補充資料列表核對檔案來源，未將連結存在視為已重現或已讀檔。"
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  },
+  {
+    "id": "G01-009",
+    "collectionId": "G01",
+    "focusDisciplineId": "X04",
+    "title": "全球湖面季節性：遙測融合如何改變長期趨勢的解讀？",
+    "titleEn": "Global Lake Seasonality: Multisensor Fusion and Scale-aware Attribution",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X04",
+      "E03",
+      "M06",
+      "X02"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionName": "Tsinghua University",
+    "institutionRelation": "原文與清華水利系官方新聞確認李洛祺、龍笛、王一鳴屬北京清華大學水利系及相關水科學實驗室；龍笛為通訊作者。R. Iestyn Woolway 屬 Bangor University，為合作單位而非清華分支。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "原文與清華水利系官方新聞確認李洛祺、龍笛、王一鳴屬北京清華大學水利系及相關水科學實驗室；龍笛為通訊作者。R. Iestyn Woolway 屬 Bangor University，為合作單位而非清華分支。",
+        "sourceIds": [
+          "G01-009-P",
+          "G01-009-I"
+        ]
+      }
+    ],
+    "summary": "單一衛星常在時間頻率和空間細節間取捨，雲與冰又使觀測缺漏並非隨機。本作融合 MODIS 與 Landsat 衍生的 GSW，將月尺度湖面序列與季節、年際及長期變化相接。導讀保留作者資料欄位的實際定義，不把季節指標誤稱為方差解釋率。",
+    "researchQuestion": "融合模型補出的高頻湖面變化，如何在標籤依賴、結冰遮罩及時間尺度選擇下仍能支持「季節性主導」的可檢查統計命題？",
+    "whyFrontier": "科學結論依賴觀測模型與變異量定義。數百萬湖泊的連續性改善帶來新統計能力，也要求區分地表面積、儲水量和人為調控的因果機制。",
+    "prerequisites": [
+      "多源遙測、光譜水體分類與空間抽樣",
+      "季節－趨勢分解、序列自相關及比例檢定",
+      "U-Net、空間注意力與訓練／驗證資料依賴"
+    ],
+    "formalism": {
+      "equation": "D_s = mean_y[sd_month(A_y)] / {mean_y[sd_month(A_y)] + sd_y[mean_month(A_y)]}",
+      "notation": [
+        "A_y 是某湖在年份 y 的月面積；依作者 frozen flags 遮罩。",
+        "分子為 README 的 mean_seasonal_amplitude，第二項為 annual_means_std。"
+      ],
+      "assumptions": [
+        "每年的有效月份與缺漏處理需對齊作者程式；季節不完整的年份可能偏移標準差。",
+        "D_s 為標準差尺度相加後的比例，不是 Var(season)/Var(total)，也不是物理因果貢獻。"
+      ],
+      "interpretation": "D_s>0.5 表示作者定義的年內尺度大於年平均的跨年尺度；不代表湖泊不受長期氣候變化影響。"
+    },
+    "results": [
+      {
+        "claim": "原文報告 2001–2023 年約 140 萬湖泊月序列，對 GSW 的流域中位使用者／生產者精度為 93%／96%。",
+        "sourceIds": [
+          "G01-009-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "GSW 同時參與模型資料建構，這不是完全獨立真值；雲、冰與月內時點差異仍影響精度。"
+      },
+      {
+        "claim": "原文報告季節主導湖泊約占全球湖面積 66%、湖數約六成；作者 README 明定其季節指標由兩個標準差尺度的比值形成。",
+        "sourceIds": [
+          "G01-009-P",
+          "G01-009-R"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "面積加權與湖數統計不同；公開 README 能核對指標，但訂閱正文全部方法與 Code Ocean 腳本尚未取得。"
+      }
+    ],
+    "methods": [
+      "依原文 Extended Data Fig. 9 以六個 MODIS 波段和 GSW occurrence／recurrence 建立八通道輸入。",
+      "按流域訓練含空間注意力的 U-Net，再建立固定湖泊 ID 的月面積和結冰標記。",
+      "按作者 README 重算年內／跨年尺度、STL 趨勢欄位及兩時段極端頻率，檢查時間抽樣影響。"
+    ],
+    "derivation": [
+      {
+        "title": "先把觀測與歷史先驗分開",
+        "equation": "x_t=(MODIS_t[6 bands],GSW_occurrence,GSW_recurrence)",
+        "reason": "U-Net 融合高頻光譜與高解析歷史水體資訊；歷史先驗不能被誤讀為當月直接觀測。",
+        "assumptions": "架構與輸入由公開延伸圖核對；未取得全部訓練超參數。",
+        "sourceIds": [
+          "G01-009-P"
+        ]
+      },
+      {
+        "title": "從像素判定轉成湖面估計",
+        "equation": "A_l(t)=Σ_{p∈polygon_l} a_p · 1{water_p(t)}",
+        "reason": "固定湖泊邊界、合併重疊規則和像素面積，再與 GSW 有效像素比較 precision／recall。",
+        "assumptions": "投影與像素面積、同月不同日期、共享標籤使誤差不是獨立白雜訊。",
+        "sourceIds": [
+          "G01-009-P",
+          "G01-009-R"
+        ]
+      },
+      {
+        "title": "遮罩後分開年內與跨年尺度",
+        "equation": "s̄=mean_y(sd_month A_y)；s_a=sd_y(mean_month A_y)",
+        "reason": "作者資料旗標要求排除凍結月份，避免把結冰誤當乾涸；分別計算年內和年平均的跨年變化。",
+        "assumptions": "有效月份不足的處理需用原碼確認；不可自行補零。",
+        "sourceIds": [
+          "G01-009-R"
+        ]
+      },
+      {
+        "title": "用作者定義判斷季節主導",
+        "equation": "D_s=s̄/(s̄+s_a)；dominant ⇔ D_s>0.5",
+        "reason": "分別依湖數與面積彙整，不將比例當成正交方差分解；分母為零時需明列規則。",
+        "assumptions": "標準差相加的指標不具有變異數可加性的意義。",
+        "sourceIds": [
+          "G01-009-R",
+          "G01-009-P"
+        ]
+      },
+      {
+        "title": "將極端偏離與長期變化置於同量綱",
+        "equation": "E_low=d_min/(|d_min|+23|b_STL|+s̄)",
+        "reason": "README 用低水極端相對年平均的負偏離 d_min，與 23 年趨勢量及平均季節尺度比較，保留負號表乾化。",
+        "assumptions": "單位均為面積；極端旗標門檻仍須原正文／程式確認，不能以任意分位數替代。",
+        "sourceIds": [
+          "G01-009-R"
+        ]
+      },
+      {
+        "title": "比較頻率而非只比事件數",
+        "equation": "Δf=n₂/N₂−n₁/N₁",
+        "reason": "比較 2001–2011 與 2013–2023 的有效觀測頻率；README 記載 proportions z-test，序列相依是額外敏感度問題。",
+        "assumptions": "相鄰月份不一定獨立，編輯建議再做區塊重抽樣；未稱原文已採用。",
+        "sourceIds": [
+          "G01-009-R"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "使用真正獨立的 Sentinel／現地測量，季節主導比例會如何變動，尤其是先驗中罕見的新水域？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G01-009-P",
+          "G01-009-R"
+        ]
+      },
+      {
+        "question": "不同結冰月份、極端門檻和時間自相關處理，是否改變小湖與受調控水庫的結論？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G01-009-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "以作者月序列重算季節主導與極端指標",
+      "inputs": "Zenodo 15536395 v7 的 README、5.5 GB 月序列表與 22.9 GB 分析表；原文引用的版本 DOI 14568609；Code Ocean 2429222；LakeATLAS ID 與 frozen flags。",
+      "steps": [
+        "先固定版本並比較原文引用 DOI 與 v7 差異，只用 README 不足以執行重算。",
+        "以可串流方式挑一個流域，再按原規則處理重疊湖泊與結冰月份。",
+        "重算 s̄、s_a、D_s，檢查原分析欄位與單位／比例百分數編碼。",
+        "重算低水極端相對量與兩時段頻率；核對原極端門檻後才擴大全球彙整。",
+        "把不同有效月份與區塊重抽樣列為新增敏感度分析，與原值重現分開。"
+      ],
+      "baseline": "原文 Fig. 2／Fig. 5 與作者 all_analysis 欄位；同一湖泊、版本、遮罩和統計權重。",
+      "diagnostics": [
+        "零分母、結冰／缺測、ID 合併、比例與百分數。",
+        "精度驗證共享 GSW 標籤、時間相依及面積加權。"
+      ],
+      "deliverables": [
+        "流域逐湖原值／重算值對照與差異。",
+        "版本／遮罩／估計量定義及敏感度報告。"
+      ],
+      "compute": "分塊 CSV 重分析可用 CPU 與數十 GB 磁碟；完整遙測融合訓練需要 GEE、HPC 及更大量影像，非筆電直接重跑。",
+      "scope": "已歸檔 CC-BY-4.0 README，未下載兩個大型 CSV；訂閱全文及 Code Ocean 未完整取得，不能宣稱方法鏈已全部重現。",
+      "expectedOutcome": "預期產出與原圖／原表對照的數值、版本和差異報告；目前只完成來源閱讀及指定小檔歸檔，未執行原始研究重現。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "G01-009-I",
+        "purpose": "確認清華水利系作者與合作方。"
+      },
+      {
+        "sourceId": "G01-009-P",
+        "purpose": "讀摘要、延伸圖與資料版本聲明。"
+      },
+      {
+        "sourceId": "G01-009-D",
+        "purpose": "固定可追溯版本及下載大小。"
+      },
+      {
+        "sourceId": "G01-009-R",
+        "purpose": "核對每個統計量的實際欄位公式。"
+      },
+      {
+        "sourceId": "G01-009-C",
+        "purpose": "後續取得腳本後確認遮罩與極端門檻。"
+      }
+    ],
+    "tags": [
+      "湖泊遙測",
+      "季節性",
+      "多源融合",
+      "統計尺度"
+    ],
+    "sources": [
+      {
+        "id": "G01-009-P",
+        "title": "Global dominance of seasonality in shaping lake-surface-extent dynamics",
+        "url": "https://www.nature.com/articles/s41586-025-09046-3",
+        "type": "paper",
+        "year": 2025,
+        "date": "2025-05-28",
+        "authors": [
+          "Luoqi Li",
+          "Di Long",
+          "Yiming Wang",
+          "R. Iestyn Woolway"
+        ],
+        "doi": "10.1038/s41586-025-09046-3",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀摘要、Extended Data Fig. 1–10、作者隸屬與資料程式聲明；HTML 明示訂閱正文，未讀完整正文方法，不標全文結果。"
+      },
+      {
+        "id": "G01-009-I",
+        "title": "水利系龙笛教授团队揭示全球百万湖泊水域面积的多尺度动态与季节性主导机制",
+        "url": "https://www.civil.tsinghua.edu.cn/he/info/1043/2239.htm",
+        "type": "institution",
+        "year": 2025,
+        "date": "2025-05-28",
+        "authors": [
+          "清華大學水利水電工程系"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "直接閱讀官方全文與第一／通訊作者、Bangor 合作關係。"
+      },
+      {
+        "id": "G01-009-D",
+        "title": "Global dominance of seasonality in shaping lake-surface-extent dynamics — dataset v7",
+        "url": "https://zenodo.org/records/15536395",
+        "type": "data",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "Luoqi Li",
+          "Di Long",
+          "Yiming Wang",
+          "R. Iestyn Woolway"
+        ],
+        "doi": "10.5281/zenodo.15536395",
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀 v7 登錄，HTML 授權為 CC-BY-4.0；技術建立日期 2025-05-28，頁面 publication date 為 2025-01-07，不混稱同一天。未下載大型 CSV。"
+      },
+      {
+        "id": "G01-009-R",
+        "title": "README: monthly lake surface extent and analysis column definitions",
+        "url": "https://zenodo.org/records/15536395/files/README.md?download=1",
+        "type": "data",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "Luoqi Li",
+          "Di Long",
+          "Yiming Wang",
+          "R. Iestyn Woolway"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已下載未修改的 15,155 bytes README、讀取公式與 frozen flags 說明，SHA-256 和 CC-BY-4.0 記入 manifest。"
+      },
+      {
+        "id": "G01-009-C",
+        "title": "Author analysis capsule for global lake surface extent",
+        "url": "https://codeocean.com/capsule/2429222/tree",
+        "type": "code",
+        "year": null,
+        "date": null,
+        "authors": [
+          "Luoqi Li",
+          "Di Long"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "由原文 Code availability 核對入口；直接工具存取 403，未讀腳本、未確認其獨立授權。"
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  },
+  {
+    "id": "G01-010",
+    "collectionId": "G01",
+    "focusDisciplineId": "X02",
+    "title": "SMRTnet：不輸入 RNA 三級結構時，分子互作預測還能辨識什麼？",
+    "titleEn": "SMRTnet: Multimodal RNA–Small-Molecule Prediction without Tertiary-Structure Inputs",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X02",
+      "C06",
+      "L02",
+      "M06"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionName": "Peking University (PKU)",
+    "institutionRelation": "本篇為北京清華大學張強鋒與北京大學汪陽明團隊合作；汪陽明是共同通訊作者，原文列北大未來技術學院分子醫學研究所、基因功能與調控實驗室及 BEACON。多位第一作者屬清華，不將北大合著寫成北大單獨主導。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "本篇為北京清華大學張強鋒與北京大學汪陽明團隊合作；汪陽明是共同通訊作者，原文列北大未來技術學院分子醫學研究所、基因功能與調控實驗室及 BEACON。多位第一作者屬清華，不將北大合著寫成北大單獨主導。",
+        "sourceIds": [
+          "G01-010-P",
+          "G01-010-I"
+        ]
+      }
+    ],
+    "summary": "SMRTnet 以 RNA 序列及二級結構、分子 SMILES 和圖結構整合互作訊號。它省去推論時的 RNA 三維輸入，但訓練標籤仍來自 PDB 複合體；必須區分資料來源、分類分數、物理親和力及細胞內功能。",
+    "researchQuestion": "以 31 nt 局部視窗與隨機負配對訓練的分類器，如何在未見小分子、未知 RNA 構形及實際篩選基率下保持可用排序，而不把分數誤當結合常數？",
+    "whyFrontier": "研究把序列語言模型和局部結構資訊接到互作與實驗驗證，但真正難點是冷啟動泛化、負樣本定義及跨尺度證據；高 auROC 不保證新的 RNA／化學空間皆有效。",
+    "prerequisites": [
+      "RNA 二級結構與構形族群、配體結合熱力學",
+      "Transformer、圖注意力與跨模態表示",
+      "類別不平衡、冷啟動切分及分類校準"
+    ],
+    "formalism": {
+      "equation": "p=σ(FC(MDF(h_Rseq,h_Rstruct,h_Mseq,h_Mgraph)))；score_final=medianₖ pₖ",
+      "notation": [
+        "RNA 分支使用 RNASwan-seq 與 CNN–ResNet；分子分支使用 MoLFormer 與 GAT。",
+        "MDF 結合 co-attention／self-attention；k 為五折模型，輸出是互作分類分數。"
+      ],
+      "assumptions": [
+        "輸入二級結構及 canonical SMILES 合法；31 nt 視窗無法表示所有長程三級接觸。",
+        "隨機配對負例只排除已知互作，不代表每一對都被實驗證實不結合。"
+      ],
+      "interpretation": "不需三級結構作推論輸入，不等於不使用結構資料訓練；sigmoid 分數不是 Kd 或自由能。"
+    },
+    "results": [
+      {
+        "claim": "作者由 1,061 個 PDB 複合體建構 8,672 組 RNA 片段－分子正例，採 ligand-based split；五折不同正負比例的 auROC 約 0.830–0.844。",
+        "sourceIds": [
+          "G01-010-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "未見 ligand 不等於未見化學骨架或 RNA 家族；隨機負例及同源局部片段可使外推較容易。"
+      },
+      {
+        "claim": "對十個 RNA 標的、7,350 分子庫的預測後實驗驗證得到 40 個 nM 至 μM 親和力命中；MYC IRES 案例另做結合與細胞表型檢查。",
+        "sourceIds": [
+          "G01-010-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "命中數只對所測清單成立；蛋白下降／細胞表型並非已證明唯一 RNA on-target 機制，更不是臨床療效。"
+      }
+    ],
+    "methods": [
+      "以 RNA 語言與二級結構分支、分子語言與圖分支進行互補特徵學習及模態消融。",
+      "依小分子隔離訓練／驗證／測試，改變負樣本比例與種子，採五折中位數集成。",
+      "以原文基準、位點／loop 突變及 MST 實測階段檢查排序、局部解釋與結合證據。"
+    ],
+    "derivation": [
+      {
+        "title": "把結構資料轉成有邊界的標籤",
+        "equation": "dataset={(RNA_fragment₃₁,secondary,ligand,y)}",
+        "reason": "先由 PDB 提取接觸正例，再生成排除已知互作的負配對，標記究竟是已觀測互作還是未觀測配對。",
+        "assumptions": "資料標籤不是所有溶液條件下的普遍結合真值。",
+        "sourceIds": [
+          "G01-010-P",
+          "G01-010-C"
+        ]
+      },
+      {
+        "title": "各模態保留不同歸納偏好",
+        "equation": "h_R=(LM_R(x),CNN_Res(x,bracket))；h_M=(LM_M(SMILES),GAT(graph))",
+        "reason": "序列分支提供上下文，結構分支提供配對／原子鄰接；七種消融用來檢查增益來自何處。",
+        "assumptions": "模型多一個分支不自動證明學到因果物理，須對齊容量與訓練。",
+        "sourceIds": [
+          "G01-010-P",
+          "G01-010-C"
+        ]
+      },
+      {
+        "title": "跨注意力整合再產生分數",
+        "equation": "Attention(Q,K,V)=softmax(QKᵀ/√d)V；p=σ(logit)",
+        "reason": "原文 MDF 逐步整合 RNA－分子互作表示，再以分類解碼；此式表述標準注意力核心，不代替所有 MDF 層。",
+        "assumptions": "attention 熱點屬模型歸因，不能獨立當作原子接觸測量。",
+        "sourceIds": [
+          "G01-010-P",
+          "G01-010-C"
+        ]
+      },
+      {
+        "title": "把泛化主張限制在切分單位",
+        "equation": "ligands_train ∩ ligands_test = ∅；p_final=median(p₁,…,p₅)",
+        "reason": "依原文小分子切分與五折集成重建評估；另外區分 RNA 家族及分子骨架相似性。",
+        "assumptions": "後兩種更嚴格切分屬編輯提出的壓力測試，不能誤稱原文均已完成。",
+        "sourceIds": [
+          "G01-010-P"
+        ]
+      },
+      {
+        "title": "以適合篩選的閾值評估",
+        "equation": "F₀.₅=1.25·precision·recall/(0.25·precision+recall)",
+        "reason": "原文以 F0.5 選分類閾值；在稀少命中情境需同報 precision-recall 與候選選取規則。",
+        "assumptions": "F0.5 偏重 precision，但分數基率改變會影響 PPV，不能把測試比例直接當篩選比例。",
+        "sourceIds": [
+          "G01-010-P"
+        ]
+      },
+      {
+        "title": "讓構形與實驗驗證檢查解釋",
+        "equation": "prediction → MST binding → site perturbation → cellular readout",
+        "reason": "以 loop／序列變體及結合實測檢驗模型位點，再將細胞讀值置於更下游的獨立證據層級。",
+        "assumptions": "二級結構預測與實驗構形未必一致；相關排序不等於所有機制已確認。",
+        "sourceIds": [
+          "G01-010-P"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "以 RNA 家族與小分子骨架同時隔離測試時，哪些模態仍提供增益，是否需要重新校準？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G01-010-P",
+          "G01-010-C"
+        ]
+      },
+      {
+        "question": "若同一 RNA 的多個構形及離子條件改變，可否以構形加權預測替代單一二級結構，並用結合實測分辨？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G01-010-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "固定原碼與資料切分重算互作分類及消融",
+      "inputs": "作者 SMRTnet repo、data 目錄、原文 Supplementary Tables 1–6、Zenodo 14715564 權重及 14986116 原始 PDB 資料；固定各模型與 tokenization 版本。",
+      "steps": [
+        "核對已保存 commit 3bb10428207cafcefa860defdd8e72cd5ea47988 與期刊使用版本的差異；保存資料 hash 及授權。",
+        "先執行作者小基準推論，確認 31 nt 視窗、二級結構和分子圖預處理一致。",
+        "依原 ligand split／五折與負例比例重算 auROC、PR、F0.5 閾值及集成分數，禁止在測試集調閾值。",
+        "重跑原模態消融後，再將骨架／RNA 家族隔離測試明列為新增分析。",
+        "將候選名單與 MST 結果逐筆配對；計算重現不替代新實驗。"
+      ],
+      "baseline": "原文 Fig. 2、原負例比例和七種消融；比較方法應用同一可用輸入與測試清單。",
+      "diagnostics": [
+        "同源／化學骨架洩漏、負例定義、token 與視窗聚合。",
+        "基率改變、集成／單模型差異、校準及測試集閾值洩漏。"
+      ],
+      "deliverables": [
+        "逐項原值／重算值與資料切分版本表。",
+        "消融、冷啟動壓力測試及實驗對照清單。"
+      ],
+      "compute": "少量推論需依作者依賴及權重配置 RAM／GPU；完整 RNA 語言預訓練使用大規模序列與 GPU，不由小型 model.py 歸檔完成。",
+      "scope": "已保存 MIT model.py 與 LICENSE，未下載全部權重／資料或執行模型；第三方資料授權不由程式 MIT 自動涵蓋。",
+      "expectedOutcome": "預期產出與原圖／原表對照的數值、版本和差異報告；目前只完成來源閱讀及指定小檔歸檔，未執行原始研究重現。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "G01-010-I",
+        "purpose": "確認清華／北大共同通訊與第一作者關係。"
+      },
+      {
+        "sourceId": "G01-010-P",
+        "purpose": "先讀標籤、切分、模態消融，再讀結合與細胞證據。"
+      },
+      {
+        "sourceId": "G01-010-C",
+        "purpose": "核對模型與輸入規則，不執行不明依賴。"
+      },
+      {
+        "sourceId": "G01-010-D",
+        "purpose": "區別處理後資料、原始 PDB 與權重的存放位置。"
+      }
+    ],
+    "tags": [
+      "RNA互作",
+      "多模態模型",
+      "冷啟動評估",
+      "結構生物資訊"
+    ],
+    "sources": [
+      {
+        "id": "G01-010-P",
+        "title": "Predicting small molecule–RNA interactions without RNA tertiary structures",
+        "url": "https://www.nature.com/articles/s41587-025-02942-z",
+        "type": "paper",
+        "year": 2026,
+        "date": "2026-01-02",
+        "authors": [
+          "Yuhan Fei",
+          "Pengfei Wang",
+          "Jiasheng Zhang",
+          "Xinyue Shan",
+          "Zilin Cai",
+          "Jianbo Ma",
+          "Yangming Wang",
+          "Qiangfeng Cliff Zhang"
+        ],
+        "doi": "10.1038/s41587-025-02942-z",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀公開 HTML 結果、架構／資料切分方法、作者隸屬及資料程式聲明。2026-01-07 更新是致謝增補；未逐項重算全部附錄。"
+      },
+      {
+        "id": "G01-010-I",
+        "title": "生命学院张强锋和合作者开发SMRTnet：一种不依赖RNA三维结构的靶向RNA小分子药物发现的人工智能方法",
+        "url": "https://www.life.tsinghua.edu.cn/info/1131/7335.htm",
+        "type": "institution",
+        "year": 2026,
+        "date": "2026-01-06",
+        "authors": [
+          "清華大學生命科學學院"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "官方共同研究報導，明列北大未來技術學院汪陽明為共同通訊；並非北大網站，北大歷史隸屬另核對原文。"
+      },
+      {
+        "id": "G01-010-C",
+        "title": "SMRTnet author code and model implementation",
+        "url": "https://github.com/Yuhan-Fei/SMRTnet",
+        "type": "code",
+        "year": null,
+        "date": null,
+        "authors": [
+          "Yuhan Fei",
+          "Pengfei Wang",
+          "Jiasheng Zhang"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "直接讀 README 與 MIT LICENSE，下載固定 commit 的 model.py／LICENSE；未執行程式，現行 commit 不冒稱就是發表快照。"
+      },
+      {
+        "id": "G01-010-D",
+        "title": "SMRTnet processed interaction datasets",
+        "url": "https://github.com/Yuhan-Fei/SMRTnet/tree/main/data",
+        "type": "data",
+        "year": null,
+        "date": null,
+        "authors": [
+          "SMRTnet authors"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "原文及作者 repo 核對處理後資料入口；原始資料另指向 Zenodo 14986116，權重指向 14715564。此次未下載全部資料，也未將 code license 視為第三方資料的統一授權。"
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  }
+]

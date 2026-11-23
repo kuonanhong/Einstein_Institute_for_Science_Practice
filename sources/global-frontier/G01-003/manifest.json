@@ -1,0 +1,17 @@
+{
+  "dossierId": "G01-003",
+  "checkedOn": "2026-11-23",
+  "files": [
+    {
+      "path": "sources/global-frontier/G01-003/engineering_graph_states_data.zip",
+      "url": "https://zenodo.org/api/records/7693696/files/engineering_graph_states_data.zip/content",
+      "license": "CC-BY-4.0",
+      "sha256": "3cdd31e76b43133ba118962b9279b146ad404c06b06af01d842f02b306019ede",
+      "description": "作者公開資料；已與 Zenodo 原始 MD5 比對，ZIP 保持未修改。"
+    }
+  ],
+  "notes": [
+    "資料授權由同目錄 zenodo-metadata.json 的 metadata.license.id 確認。",
+    "未解壓執行 archive 內的 notebook、程式或 pyc；archive-inventory.json 為本次讀取 ZIP 目錄生成。"
+  ]
+}

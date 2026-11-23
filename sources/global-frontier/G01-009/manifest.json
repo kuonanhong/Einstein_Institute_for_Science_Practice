@@ -1,0 +1,17 @@
+{
+  "dossierId": "G01-009",
+  "checkedOn": "2026-11-23",
+  "files": [
+    {
+      "path": "sources/global-frontier/G01-009/README.md",
+      "url": "https://zenodo.org/records/15536395/files/README.md?download=1",
+      "license": "CC-BY-4.0",
+      "sha256": "ce2fab98640ad1474501a7f288facd5671143af80c124e5bf58ad528b1311e3e",
+      "description": "Luoqi Li, Di Long, Yiming Wang, R. Iestyn Woolway 的資料欄位說明，v7，未修改。"
+    }
+  ],
+  "notes": [
+    "僅保存明確開放的資料／程式；沒有歸檔期刊全文。",
+    "只下載作者欄位說明；完整 28.4 GB 時序／分析表未下載。CC-BY-4.0 由 Zenodo 登錄 HTML licenses 區與結構化 metadata 核對。"
+  ]
+}

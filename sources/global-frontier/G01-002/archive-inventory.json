@@ -1,0 +1,46 @@
+[
+  {
+    "path": "bicarbonates under humid conditions/BC1.cif",
+    "bytes": 29583
+  },
+  {
+    "path": "bicarbonates under humid conditions/BC2.cif",
+    "bytes": 29583
+  },
+  {
+    "path": "bicarbonates under humid conditions/BC3.cif",
+    "bytes": 29583
+  },
+  {
+    "path": "carbamate under dry conditions/CA1.cif",
+    "bytes": 29352
+  },
+  {
+    "path": "carbamate under dry conditions/CA2.cif",
+    "bytes": 29352
+  },
+  {
+    "path": "carbamate under dry conditions/CA3.cif",
+    "bytes": 29352
+  },
+  {
+    "path": "carbamate under humid conditions/CW1.cif",
+    "bytes": 29583
+  },
+  {
+    "path": "carbamate under humid conditions/CW2.cif",
+    "bytes": 29583
+  },
+  {
+    "path": "carbamate under humid conditions/CW3.cif",
+    "bytes": 29583
+  },
+  {
+    "path": "COF999_pristine_2branches/pristine_g1.cif",
+    "bytes": 34665
+  },
+  {
+    "path": "COF999_pristine_2branches/pristine_g2.cif",
+    "bytes": 29121
+  }
+]

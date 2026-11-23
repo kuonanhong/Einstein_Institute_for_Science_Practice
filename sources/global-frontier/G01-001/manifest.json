@@ -1,0 +1,31 @@
+{
+  "dossierId": "G01-001",
+  "checkedOn": "2026-11-23",
+  "files": [
+    {
+      "path": "sources/global-frontier/G01-001/LICENSE",
+      "url": "https://raw.githubusercontent.com/evo-design/evo/15bb34bf85cf84539b9cf60097a7cdc2646eec56/LICENSE",
+      "license": "Apache-2.0",
+      "sha256": "f860fed35fa34e7209179ac167afafa99b161d77752ce31781b02f0d6a712c58",
+      "description": "原作者 2024 commit 的未修改檔案；Git blob SHA 已核對。"
+    },
+    {
+      "path": "sources/global-frontier/G01-001/README.upstream.md",
+      "url": "https://raw.githubusercontent.com/evo-design/evo/15bb34bf85cf84539b9cf60097a7cdc2646eec56/README.md",
+      "license": "Apache-2.0",
+      "sha256": "6f02a8bd7d038cad55c4fd74ce19c72a0bf01b4ccf193430394f16be055fefa7",
+      "description": "原作者 2024 commit 的未修改檔案；Git blob SHA 已核對。"
+    },
+    {
+      "path": "sources/global-frontier/G01-001/scoring.py",
+      "url": "https://raw.githubusercontent.com/evo-design/evo/15bb34bf85cf84539b9cf60097a7cdc2646eec56/evo/scoring.py",
+      "license": "Apache-2.0",
+      "sha256": "e29b0c394c6ef65fe0c7e983f1eb1eb905dd2a96291f25ab5023c38412b44940",
+      "description": "原作者 2024 commit 的未修改檔案；Git blob SHA 已核對。"
+    }
+  ],
+  "notes": [
+    "Copyright 2024 Team Evo；完整 LICENSE 隨附。",
+    "只下載程式與文件，未下載權重／序列資料；function-check.json 是人工 logits 的獨立函式檢查，不是原研究結果。"
+  ]
+}

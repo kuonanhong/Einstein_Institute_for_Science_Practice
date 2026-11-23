@@ -1,0 +1,31 @@
+{
+  "dossierId": "G01-004",
+  "checkedOn": "2026-11-23",
+  "files": [
+    {
+      "path": "sources/global-frontier/G01-004/Figure2b_DataPackage.h5",
+      "url": "https://zenodo.org/records/17260117/files/Figure2b_DataPackage.h5?download=1",
+      "license": "CC-BY-4.0",
+      "sha256": "46b4bd243a7f4ee3b848013cf371a09f5c27090ddd6f899130b610834c0c96ce",
+      "description": "圖 2b transformer ratio 與電荷的作者處理資料"
+    },
+    {
+      "path": "sources/global-frontier/G01-004/Plot_Figure2b.m",
+      "url": "https://zenodo.org/records/17260117/files/Plot_Figure2b.m?download=1",
+      "license": "CC-BY-4.0",
+      "sha256": "89822f1e3697269b5f3f4dac30bbf82f8d058bb80026c7aeb58c6f62d098a3c3",
+      "description": "作者圖 2b MATLAB 繪圖程式"
+    },
+    {
+      "path": "sources/global-frontier/G01-004/Figure2b_README.txt",
+      "url": "https://zenodo.org/records/17260117/files/Figure2b_README.txt?download=1",
+      "license": "CC-BY-4.0",
+      "sha256": "cde8cc0c7d0d82abebf4af7d0e04d52e5b249aff7202952feccb82c4fcdea7f4",
+      "description": "作者資料欄位說明"
+    }
+  ],
+  "notes": [
+    "僅下載來源檔並核對雜湊，尚未執行。",
+    "Zenodo API metadata.license.id=cc-by-4.0；保留作者原始檔。"
+  ]
+}

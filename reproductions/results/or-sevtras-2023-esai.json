@@ -1,0 +1,134 @@
+{
+  "id": "OR-SEVTRAS-2023-ESAI",
+  "title": "CAS／UCAS：由原始液滴標籤重算三樣本 ESAI",
+  "paper": {
+    "title": "SEVtras delineates small extracellular vesicles at droplet resolution from single-cell transcriptomes",
+    "url": "https://doi.org/10.1038/s41592-023-02117-1",
+    "doi": "10.1038/s41592-023-02117-1",
+    "year": 2023,
+    "publicationNote": "2023-12-04 online；Nature Methods 21, 259–266 (2024) issue"
+  },
+  "institutionIds": [
+    "ni2026-001",
+    "ni2026-003"
+  ],
+  "sourceCode": {
+    "url": "https://github.com/bioinfo-biols/SEVtras",
+    "revision": "dfd2c7f2db3bfdf9b47e9a7592920dc1269c4313",
+    "license": "AGPL-3.0",
+    "role": "author-implementation",
+    "note": "執行官方 functional.py 的 ESAI_celltype 原函式，依公開來源液滴標籤建立最小 obs／obsm 介面；未安裝或執行完整 scanpy／EM pipeline。"
+  },
+  "dataSources": [
+    {
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-023-02117-1/MediaObjects/41592_2023_2117_MOESM6_ESM.xlsx",
+      "sha256": "29021c588d4f125bb45ee9656823c83eb1170705a85a2ed4cb14400cb76ac79a",
+      "path": "reproductions/data/sevtras/41592_2023_2117_MOESM6_ESM.xlsx"
+    }
+  ],
+  "localCode": [
+    {
+      "path": "reproductions/scripts/reproduce_original_results.py",
+      "sha256": "c21e3dea94f0015cd3245d95cbf0e6c522d7396d65a3373bb0b825210e81b63b"
+    },
+    {
+      "path": "reproductions/vendor/sevtras/SEVtras/functional.py",
+      "sha256": "d5506d062000d0fbe4be8b3f5987571cfe7467f854d46e91b082ad06450d38d4"
+    }
+  ],
+  "target": {
+    "locator": "Results: Deconvoluting sEV secretion activity across various cell types；Fig. 3；來源表 Extend. 6b，交叉核對 Fig. 3a/3b、Extend. 6a",
+    "description": "從逐液滴已處理標籤重新計數，以作者函式計算樣本 ESAI=100×sEV droplets/cell droplets；主驗收為 MSC 369%、293F 274%、混合 320%。",
+    "expected": {
+      "ESAI_percent": {
+        "MSCcell": 369.0,
+        "293Fcell": 274.0,
+        "MSCF1": 320.0
+      }
+    },
+    "tolerance": {
+      "absolutePercentagePoints": 0.5
+    },
+    "toleranceReason": "原文三個樣本比率均刊登為整數百分比，因此容差為 0.5 個百分點；兩個單獨樣本平均 322% 另外列為未重現比較。"
+  },
+  "method": "執行作者固定 commit 的 ESAI_celltype 原函式。先閱讀原檔，僅用 AST 編譯該函式；將來源表 74,085 筆原始圖表液滴標籤分為 sEV 與 cell，保留樣本欄位並以單一 aggregate stratum 計算樣本 ESAI。obs／obsm 是最小相容資料介面；沒有重新推論細胞來源、訓練模型或生成合成資料。另以不同 source sheets 交叉核對計數。",
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 reproductions/scripts/reproduce_original_results.py"
+  ],
+  "environment": {
+    "python": "3.9.12",
+    "system": "Darwin",
+    "machine": "x86_64",
+    "numpy": "1.26.1",
+    "scipy": "1.11.3",
+    "pandas": "1.4.2",
+    "openpyxl": "3.0.9",
+    "matplotlib": "3.5.1",
+    "device": "CPU",
+    "networkDuringExecution": false
+  },
+  "observed": {
+    "ESAI_percent": {
+      "MSCcell": 368.7856870955462,
+      "293Fcell": 273.5385144429161,
+      "MSCF1": 319.57936147677407
+    },
+    "counts": {
+      "MSCcell": {
+        "sEVContainingDroplets": 19376,
+        "cellContainingDroplets": 5254
+      },
+      "293Fcell": {
+        "sEVContainingDroplets": 15909,
+        "cellContainingDroplets": 5816
+      },
+      "MSCF1": {
+        "sEVContainingDroplets": 21121,
+        "cellContainingDroplets": 6609
+      }
+    },
+    "absoluteDifferencesPercentagePoints": {
+      "MSCcell": 0.21431290445377726,
+      "293Fcell": 0.46148555708390404,
+      "MSCF1": 0.4206385232259322
+    },
+    "meanOfTwoSingleSampleESAI_percent": 321.1621007692312,
+    "sourceRows": 74085,
+    "upstreamFunction": "SEVtras/functional.py:140-162 ESAI_celltype (unmodified AST)"
+  },
+  "checks": {
+    "input_sha256_matches_manifest": true,
+    "official_function_extracted_without_modification": true,
+    "all_74085_source_rows_accounted_for": true,
+    "independent_figure3a_counts_agree": true,
+    "independent_mixture_sheets_agree": true,
+    "MSCcell_matches_published_rounding": true,
+    "293Fcell_matches_published_rounding": true,
+    "MSCF1_matches_published_rounding": true
+  },
+  "unresolvedComparisons": [
+    {
+      "locator": "Results 同段：兩個單獨樣本 ESAI 平均值",
+      "expected": {
+        "mean_ESAI_percent": 322.0
+      },
+      "observed": {
+        "mean_ESAI_percent": 321.1621007692312,
+        "absoluteDifferencePercentagePoints": 0.8378992307688122
+      },
+      "tolerance": {
+        "absolutePercentagePoints": 0.5
+      },
+      "reason": "公開計數的兩比率算術平均未落於 322% 的整數四捨五入區間。若先取整為 369%、274%，再平均 321.5% 並取整會得到 322%；這只是可能解釋，原文未明示此流程，仍不算已驗證，未用該假說取代原始計數結果。",
+      "status": "not-reproduced"
+    }
+  ],
+  "scope": "僅重現三個樣本 ESAI 的計數比率主結果；原文單獨樣本平均 322% 明列未重現。這是公開 processed source data 與作者計算函式的局部原結果重現。",
+  "limitations": "從作者完成標註的液滴資料起算，未從 FASTQ／原始 UMI 重跑 EM 識別、UMAP、細胞來源 deconvolution 或 ESAI_c，也不驗證臨床預測。公開來源可支持三個樣本比率，不能補足未公開中間步驟或解釋平均值差異。",
+  "status": "partial-original-result-reproduced",
+  "executedAt": "2026-11-23T00:10:24.450838+00:00",
+  "artifacts": [
+    "reproductions/results/sevtras-esai-recomputed.csv",
+    "reproductions/results/sevtras-esai-reanalysis.png"
+  ]
+}

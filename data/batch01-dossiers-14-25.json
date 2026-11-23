@@ -1,0 +1,3006 @@
+[
+  {
+    "id": "B01-014",
+    "batchId": "B01",
+    "focusDisciplineId": "P05",
+    "title": "非厄米離子量子動力學：耗散躍遷後還能保留何種拓樸？",
+    "titleEn": "Dynamical Topology and State Transfer around Exceptional Points",
+    "group": "物理",
+    "disciplineIds": [
+      "P05",
+      "P03",
+      "M04",
+      "X05"
+    ],
+    "institutionKey": "ni2026-014",
+    "institutionName": "Sun Yat-sen University (SYSU)",
+    "institutionRelation": "原文作者均列中山大學物理與天文學院；部分作者另列中山大學深圳研究院量子資訊技術中心等單位。官方報導確認羅樂為通訊作者。粵港澳大灣區量子科學中心的共同隸屬不據此併入中山大學。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-014"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-014",
+        "relation": "原文作者均列中山大學物理與天文學院；部分作者另列中山大學深圳研究院量子資訊技術中心等單位。官方報導確認羅樂為通訊作者。粵港澳大灣區量子科學中心的共同隸屬不據此併入中山大學。",
+        "sourceIds": [
+          "B01-014-P",
+          "B01-014-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "summary": "以囚禁離子實現含時非厄米哈密頓量，沿參數閉合路徑繞過例外點。導讀的核心是區分瞬時能譜的幾何與真實時間演化：耗散會把微小分量放大，慢速操作也可能偏離瞬時本徵態，不能直接套用厄米絕熱定理。",
+    "researchQuestion": "在同一繞行幾何下，如何用平行傳輸基底、耗散誘發躍遷和初態條件，預測順逆時針操作是否得到不同終態？",
+    "whyFrontier": "研究將態層析可見的終態選擇連結到有效動力學的拓樸，並明確留下高速非絕熱過程的失效邊界。這比只在複能平面畫出例外點更接近可操作、可反駁的量子控制問題。",
+    "prerequisites": [
+      "非厄米雙正交本徵系統與例外點",
+      "開放系統有效哈密頓量與條件演化",
+      "絕熱微擾、非絕熱耦合與態層析"
+    ],
+    "formalism": {
+      "equation": "iℏ ∂ₜψ = H(t)ψ；ψ = R(t)c；H̃ = R⁻¹HR − iℏR⁻¹∂ₜR",
+      "notation": [
+        "R 的列為平行傳輸規範下的瞬時右本徵向量；R⁻¹提供對偶基底。",
+        "H̃ 是包含基底運動的有效生成元；不能只保留對角能量。"
+      ],
+      "assumptions": [
+        "路徑避開本徵向量合併點，R 才可逆。",
+        "實驗的條件態須另記存活機率，歸一化態保真度不代表無條件成功率。"
+      ],
+      "interpretation": "基底變換式是研究方法的整理；動力學旋度須依原文的能量分支及繞行方向慣例計算。"
+    },
+    "results": [
+      {
+        "claim": "作者在離子量子比特上觀測到與初態、繞行方向相關的手徵及非互易態轉移。",
+        "sourceIds": [
+          "B01-014-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "限於受控兩能級有效系統；未證明任意多體開放系統都適用。"
+      },
+      {
+        "claim": "原文討論動力學旋度為 0 或 ±1/2 的路徑，並指出速度誘發非絕熱躍遷會破壞相應態轉移。",
+        "sourceIds": [
+          "B01-014-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "已讀討論與噪聲實驗段落；拓樸保護不等於對所有速度或所有雜訊有效。"
+      }
+    ],
+    "methods": [
+      "對同一初態安排順、逆時針路徑並量測時間解析態層析。",
+      "以雙正交基底計算非絕熱耦合及複數動力學相位。",
+      "分開掃描隨機路徑擾動與演化週期，檢查耗散與速度誘發躍遷。"
+    ],
+    "derivation": [
+      {
+        "title": "建立條件生成元",
+        "equation": "H_eff = H_coh − (iℏ/2)Σ L†L",
+        "reason": "從自旋選擇耗散建立無跳躍演化，再移除不影響歸一化態的共同衰減。",
+        "assumptions": "有效非厄米描述對應指定監測／條件子空間。",
+        "sourceIds": [
+          "B01-014-P"
+        ]
+      },
+      {
+        "title": "追蹤譜分支",
+        "equation": "det(H−EI)=0；E₊−E₋→0 於 EP",
+        "reason": "沿閉合路徑連續追蹤兩分支，避免每一步依實部排序造成假的交換。",
+        "assumptions": "路徑不穿越 EP；需維持相同分支規則。",
+        "sourceIds": [
+          "B01-014-P"
+        ]
+      },
+      {
+        "title": "保留基底運動",
+        "equation": "H̃ = R⁻¹HR − iℏR⁻¹Ṙ",
+        "reason": "平行傳輸去掉規範任意性，但非對角時間導數仍驅動躍遷。",
+        "assumptions": "左右向量須雙正交，不能把逆矩陣當共軛轉置。",
+        "sourceIds": [
+          "B01-014-P"
+        ]
+      },
+      {
+        "title": "分析耗散選擇",
+        "equation": "|c₊/c₋| ∝ exp[∫Im(E₊−E₋)dt/ℏ]",
+        "reason": "不同虛部使微弱非絕熱分量被放大，說明慢速也會出現耗散誘發跳轉。",
+        "assumptions": "此式表示局部對角傳播的振幅比，完整解仍須保留耦合。",
+        "sourceIds": [
+          "B01-014-P"
+        ]
+      },
+      {
+        "title": "以實驗區分拓樸和速度",
+        "equation": "ν_D ∈ {0, ±1/2}；F=⟨ψ_target|ρ|ψ_target⟩",
+        "reason": "將有效譜的旋度、順逆繞行終態和層析保真度並列，再以快速路徑尋找失效。",
+        "assumptions": "旋度符號依原文方向慣例；保真度附統計誤差。",
+        "sourceIds": [
+          "B01-014-P"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "加入未被後選排除的量子跳躍後，終態偏向與總成功機率是否仍有可用優勢？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-014-P"
+        ]
+      },
+      {
+        "question": "若路徑雜訊有長時間相關或逼近 EP，旋度與實驗保真度何時開始分離？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-014-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重建原文順逆繞行的時間解析態轉移",
+      "inputs": "原文／補充資料的 Δ(t)、J(t)、γ、演化週期、初態、態層析讀出校準；資料取得狀態待逐檔確認。",
+      "steps": [
+        "先依原文重建 PT 與 anti-PT 兩組生成元及共同衰減。",
+        "以複數 ODE 積分原始路徑，同時計算條件態及未歸一化範數。",
+        "在雙正交基底連續追蹤分支與非絕熱項，對照原文相同初態的順逆路徑。",
+        "按原文噪聲強度與週期重新掃描，逐點對照態層析及補充圖。"
+      ],
+      "baseline": "使用相同參數的完整 Schrödinger 積分，並與忽略非絕熱項的絕熱近似比較。",
+      "diagnostics": [
+        "時間步長減半後終態保真度與存活率的收斂。",
+        "分支交換、條件化規則和實驗讀出誤差的敏感度。"
+      ],
+      "deliverables": [
+        "逐路徑狀態軌跡、保真度與存活率表。",
+        "有效旋度與高速失效區域的對照圖。"
+      ],
+      "compute": "兩能級數值模型可用 CPU；實驗重現另需離子阱、雷射與態層析控制。",
+      "scope": "目標為原始實驗參數的理論曲線及資料重分析，不是自造例外點示意模型。",
+      "expectedOutcome": "預期產出可逐圖對照的數值與差異報告；本導讀尚未下載完整輸入、執行原始工作流程或重現原論文結果。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "B01-014-I",
+        "purpose": "辨明珠海學院、研究團隊與共同隸屬。"
+      },
+      {
+        "sourceId": "B01-014-P",
+        "purpose": "先讀模型、噪聲測試及討論中的速度限制。"
+      },
+      {
+        "sourceId": "B01-014-B",
+        "purpose": "比較同團隊較早的開放系統量子速度極限問題。"
+      }
+    ],
+    "tags": [
+      "非厄米",
+      "例外點",
+      "量子態層析",
+      "動力學旋度"
+    ],
+    "sources": [
+      {
+        "id": "B01-014-P",
+        "title": "Dynamical topology of chiral and nonreciprocal state transfers in a non-Hermitian quantum system",
+        "authors": [
+          "Pengfei Lu",
+          "Yang Liu",
+          "Qifeng Lao",
+          "Teng Liu",
+          "Xinxin Rao",
+          "Ji Bian",
+          "Hao Wu",
+          "Feng Zhu",
+          "Le Luo"
+        ],
+        "year": 2025,
+        "date": "2025-03-07",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s42005-025-01989-3",
+        "doi": "10.1038/s42005-025-01989-3",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "期刊直開轉登入；已由期刊索引全文擷取核對摘要、有效基底、噪聲測試、討論及作者隸屬，未逐頁讀補充資料。"
+      },
+      {
+        "id": "B01-014-I",
+        "title": "罗乐教授研究组在非厄米量子态拓扑调控的实验研究方面取得重要进展",
+        "authors": [
+          "中山大學物理與天文學院"
+        ],
+        "year": 2025,
+        "date": "2025-03-18",
+        "type": "institution",
+        "url": "https://spa.sysu.edu.cn/zh-hans/article/2598",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "直開 403；搜尋索引提供官方完整內文，核對作者、團隊與論文連結。"
+      },
+      {
+        "id": "B01-014-B",
+        "title": "开放系统中量子比特操控的速度极限被实现",
+        "authors": [
+          "中山大學物理與天文學院"
+        ],
+        "year": 2024,
+        "date": "2024-05-16",
+        "type": "institution",
+        "url": "https://spa.sysu.edu.cn/zh-hans/node/2370",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "核對官方索引內文的量子資訊與測控科研團隊、PT／anti-PT 操作背景；不是本篇額外實驗證據。"
+      }
+    ]
+  },
+  {
+    "id": "B01-015",
+    "batchId": "B01",
+    "focusDisciplineId": "C06",
+    "title": "植物水楊酸生合成：用遺傳互補與酵素重建閉合三步路徑",
+    "titleEn": "Causal Reconstruction of Three-Step Salicylic Acid Biosynthesis",
+    "group": "化學",
+    "disciplineIds": [
+      "C06",
+      "L01",
+      "L02",
+      "C04"
+    ],
+    "institutionKey": "ni2026-015",
+    "institutionName": "Sichuan University (SCU)",
+    "institutionRelation": "2025 原文及校方新聞確認四川大學生命科學學院劉亞楠、張陽、張躍林等參與，張躍林為通訊作者；徐璐、李昕的 UBC 關係另列，不將跨校合作算成四川大學分支。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-015"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-015",
+        "relation": "2025 原文及校方新聞確認四川大學生命科學學院劉亞楠、張陽、張躍林等參與，張躍林為通訊作者；徐璐、李昕的 UBC 關係另列，不將跨校合作算成四川大學分支。",
+        "sourceIds": [
+          "B01-015-P",
+          "B01-015-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "summary": "這篇研究把植物防禦訊號的來源問題拆成可驗證的酵素步驟：先形成苯甲酸苄酯，再羥化成水楊酸苄酯，最後水解釋出水楊酸。重點是生化可行性、活體必要性與跨物種保守性三種證據必須相互支持。",
+    "researchQuestion": "如何證明 BEBT、BBO、BSH 構成活體水楊酸供應路徑，而非只有體外酵素能接受人工底物？",
+    "whyFrontier": "擬南芥已知途徑不能直接代表所有種子植物。將酵素產物、突變體代謝表型和異源互補連起來，才能改寫跨植物類群的防禦代謝架構，並留下通量與組織分區問題。",
+    "prerequisites": [
+      "代謝網路與酵素動力學",
+      "植物正反向遺傳學、CRISPR 與互補設計",
+      "LC–MS 定性定量與轉錄體差異分析"
+    ],
+    "formalism": {
+      "equation": "benzoyl-CoA + benzyl alcohol → BB + CoA；BB → BS；BS + H₂O → SA + benzyl alcohol",
+      "notation": [
+        "BB：benzyl benzoate；BS：benzyl salicylate；SA：salicylic acid。",
+        "三箭頭依序由 BEBT、BBO、BSH 催化；中間羥化另需氧化還原輔因子。"
+      ],
+      "assumptions": [
+        "反應箭頭表示已識別的化學轉換，不預設各組織中的穩態通量。",
+        "同源序列存在不等於同一生理功能，必須用互補或敲除驗證。"
+      ],
+      "interpretation": "路徑化學計量與活體基因證據互補；終點 SA 下降本身無法定位受損步驟。"
+    },
+    "results": [
+      {
+        "claim": "作者在菸草模式植物中識別 BEBT→BBO→BSH 三步，並以中間產物與酵素試驗支持 SA 的形成。",
+        "sourceIds": [
+          "B01-015-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "不代表細胞中只有單一路徑；未在本輪重算所有質譜峰及酵素參數。"
+      },
+      {
+        "claim": "不同雙子葉植物及水稻同源基因可互補 SA 缺乏表型；水稻相關基因敲除支持其生理必要性。",
+        "sourceIds": [
+          "B01-015-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "跨物種結果針對實測基因與條件，不能擴張為每種植物、每個器官均有相同通量。"
+      }
+    ],
+    "methods": [
+      "把誘導轉錄體候選與 SA 缺乏突變表型交叉篩選。",
+      "使用底物、輔因子與無酵素對照的產物 LC–MS 鑑定。",
+      "用單／雙基因擾動、異源互補及水稻敲除區分功能冗餘與保守性。"
+    ],
+    "derivation": [
+      {
+        "title": "從誘導訊號縮小候選",
+        "equation": "log₂FC = log₂(expression₆ₕ / expression₀ₕ)",
+        "reason": "公開轉錄體包含病原刺激前後樣本，篩出候選但不把差異表達當作催化證明。",
+        "assumptions": "須做文庫正規化、多重檢定及生物重複；不能直接對原始計數取比。",
+        "sourceIds": [
+          "B01-015-P",
+          "B01-015-D"
+        ]
+      },
+      {
+        "title": "確立酯化底物來源",
+        "equation": "benzoyl-CoA + benzyl alcohol → BB + CoA",
+        "reason": "BEBT 產物與標準品對照，讓後續氧化步驟有明確化學起點。",
+        "assumptions": "需區分背景酯化、底物雜質與反應產物。",
+        "sourceIds": [
+          "B01-015-P"
+        ]
+      },
+      {
+        "title": "定位氧化中間體",
+        "equation": "BB + [O] → BS",
+        "reason": "BBO 的 P450 試驗把羥化定位到酯化中間物，並以缺少輔因子或酵素的對照測試。",
+        "assumptions": "[O] 為氧化轉換簡記，非完整輔因子化學計量。",
+        "sourceIds": [
+          "B01-015-P"
+        ]
+      },
+      {
+        "title": "閉合水解及回補",
+        "equation": "BS + H₂O → SA + benzyl alcohol",
+        "reason": "BSH 釋出 SA；將代謝缺口與基因互補相配，避免僅憑峰值推定反應方向。",
+        "assumptions": "產物需保留時間與質量雙重確認，且排除內源水解。",
+        "sourceIds": [
+          "B01-015-P"
+        ]
+      },
+      {
+        "title": "區分必要性與保守性",
+        "equation": "基因敲除 → SA↓；同源基因互補 → 表型回復",
+        "reason": "在不同遺傳背景與水稻測試功能，形成生化反應到活體途徑的因果鏈。",
+        "assumptions": "互補受啟動子、定位與表達量影響，過量表達不等於原生通量。",
+        "sourceIds": [
+          "B01-015-P"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "感染時各器官的 SA 有多少比例來自本途徑，能否用穩定同位素與通量模型區分其他來源？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-015-P"
+        ]
+      },
+      {
+        "question": "提高一個步驟會增加防禦訊號，還是累積中間酯並造成生長代價？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-015-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重分析誘導轉錄體並核對三步酵素證據矩陣",
+      "inputs": "PRJCA039746／CRA025483 的 0 h、6 h 六份 RNA-seq；LAB360 參考基因組；論文 Source Data 與標準品質譜。",
+      "steps": [
+        "記錄原始讀段、基因組及註釋版本與雜湊。",
+        "依原方法對齊、定量，檢查三個生物重複與批次品質。",
+        "重算候選基因差異表達及多重檢定，對照論文候選表。",
+        "逐一核對酵素產物、敲除及互補的原始數值，分開標註只有轉錄關聯與有功能證據者。"
+      ],
+      "baseline": "相同樣本及參考版本下復現作者差異表達方向；生化基線為空載體、無輔因子及標準品。",
+      "diagnostics": [
+        "樣本對應、讀段品質、比對率與重複一致性。",
+        "質譜峰歸屬、同源基因錯配與多重檢定敏感度。"
+      ],
+      "deliverables": [
+        "候選酵素差異表達表與證據矩陣。",
+        "各步驟缺失對照及未能取得資料清單。"
+      ],
+      "compute": "RNA-seq 需要多核心 CPU、足夠磁碟與記憶體；精確規格須依讀段量估算。酵素與植物重現需實驗平台。",
+      "scope": "優先重分析原始公開轉錄體；不以 RNA-seq 的成功重算冒稱完整代謝路徑實驗已重現。",
+      "expectedOutcome": "預期產出可逐圖對照的數值與差異報告；本導讀尚未下載完整輸入、執行原始工作流程或重現原論文結果。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "B01-015-I",
+        "purpose": "核對跨校作者與植物免疫研究背景。"
+      },
+      {
+        "sourceId": "B01-015-P",
+        "purpose": "按酯化、羥化、水解及跨物種互補順序閱讀。"
+      },
+      {
+        "sourceId": "B01-015-D",
+        "purpose": "核對樣本數、處理時間與資料提交單位。"
+      }
+    ],
+    "tags": [
+      "植物免疫",
+      "水楊酸",
+      "代謝路徑",
+      "功能遺傳"
+    ],
+    "sources": [
+      {
+        "id": "B01-015-P",
+        "title": "Three-step biosynthesis of salicylic acid from benzoyl-CoA in plants",
+        "authors": [
+          "Yanan Liu",
+          "Lu Xu",
+          "Mingsong Wu",
+          "Jingjie Wang",
+          "Dan Qiu",
+          "Jiameng Lan",
+          "Junxing Lu",
+          "Yang Zhang",
+          "Xin Li",
+          "Yuelin Zhang"
+        ],
+        "year": 2025,
+        "date": "2025-07-23",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41586-025-09185-7",
+        "doi": "10.1038/s41586-025-09185-7",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已查摘要、資料可用性、作者貢獻與延伸圖 3 圖說；未讀取所有主文、原始色譜及補充表。"
+      },
+      {
+        "id": "B01-015-I",
+        "title": "学术快讯：张跃林教授团队在Nature上发表高水平论文",
+        "authors": [
+          "四川大學學報（自然科學版）"
+        ],
+        "year": 2025,
+        "date": "2025-07-24",
+        "type": "institution",
+        "url": "https://science.scu.edu.cn/zh/news/232737/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀官方內文，確認生命科學學院與 SCU／UBC 作者關係。"
+      },
+      {
+        "id": "B01-015-D",
+        "title": "PRJCA039746: Pst.DC3000-responsive genes in Nicotiana benthamiana",
+        "authors": [
+          "Mingsong Wu"
+        ],
+        "year": 2025,
+        "date": "2025-05-07",
+        "type": "data",
+        "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA039746",
+        "doi": null,
+        "status": "author-deposited",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已核對官方資料目錄、六個 BioSample、CRA025483、處理時間及 Sichuan University 提交單位；未下載 reads。"
+      }
+    ]
+  },
+  {
+    "id": "B01-016",
+    "batchId": "B01",
+    "focusDisciplineId": "X05",
+    "title": "容錯量子電腦的時空開銷：把解碼等待時間放回門檻證明",
+    "titleEn": "Constant-Space and Polylogarithmic-Time Quantum Fault Tolerance",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X05",
+      "M08",
+      "X01"
+    ],
+    "institutionKey": "ni2026-016",
+    "institutionName": "The University of Tokyo (UTokyo)",
+    "institutionRelation": "原始預印本列 Tamiya、Koashi 於東京大學工學系應用物理，Koashi 兼 Photon Science Center；Yamasaki 列東京大學理學系物理。正式刊版增列資訊理工計算機科學關係；Nanofiber Quantum Technologies 是共同隸屬公司，不是大學分支。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-016"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-016",
+        "relation": "原始預印本列 Tamiya、Koashi 於東京大學工學系應用物理，Koashi 兼 Photon Science Center；Yamasaki 列東京大學理學系物理。正式刊版增列資訊理工計算機科學關係；Nanofiber Quantum Technologies 是共同隸屬公司，不是大學分支。",
+        "sourceIds": [
+          "B01-016-P",
+          "B01-016-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "summary": "把高碼率量子 LDPC 記憶與串接 Steane 碼的閘態準備結合，目標不是小型示範電路的低錯誤率，而是整族大型計算的可證明資源上界。導讀聚焦 partial circuit reduction 如何處理局部模組與周圍電路的錯誤相關。",
+    "researchQuestion": "在古典解碼也需要非零時間、等待期間仍會累積錯誤時，如何同時維持常數量子空間開銷和多對數時間開銷？",
+    "whyFrontier": "只證明單個糾錯模組成功，不足以證明全電路門檻。這項結果修補模組化錯誤分析的缺口，把高平行度閘操作、輔助態空間及解碼迴圈放進同一漸近證明。",
+    "prerequisites": [
+      "穩定子碼、CSS 碼與量子 LDPC",
+      "容錯電路 gadget、Pauli 錯誤與門檻定理",
+      "計算複雜度、局部隨機雜訊及機率界"
+    ],
+    "formalism": {
+      "equation": "W_FT/W = O(1)；D_FT/D = O(polylog(n/ε))；TV(P_FT,P_ideal) ≤ ε",
+      "notation": [
+        "W、D：原始電路寬度與深度；n：多項式大小電路族指標。",
+        "ε：允許的輸出分布總變差誤差；FT 表示容錯編譯。"
+      ],
+      "assumptions": [
+        "物理錯誤率低於構造的門檻，且符合論文局部隨機雜訊模型。",
+        "原文假設任意一對物理量子位可在單一時間步執行 CNOT，無幾何局域性限制；未證明二維最近鄰同樣開銷。"
+      ],
+      "interpretation": "O(1) 指不隨問題規模增長的漸近比例，不等於目前裝置只需很少物理量子位。"
+    },
+    "results": [
+      {
+        "claim": "論文建立非零古典處理時間下的常數空間、多對數時間容錯上界。",
+        "sourceIds": [
+          "B01-016-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "這是條件式漸近定理，不是實測處理速度或可直接採購的量子位數。"
+      },
+      {
+        "claim": "partial circuit reduction 將少數 gadget 的錯誤分析提升到全電路，並支援較高的閘平行度。",
+        "sourceIds": [
+          "B01-016-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "已讀主文定理、方法說明及預印本對應章節入口；未形式化機器檢查全部附錄證明。"
+      }
+    ],
+    "methods": [
+      "以非消失碼率 QLDPC 儲存邏輯資料，串接 Steane 碼準備閘傳送輔助態。",
+      "用部分電路縮約保持與未縮約電路之間的噪聲關係。",
+      "對解碼器的單次量測、迭代速度、殘餘錯誤抑制和總資源逐項計數。"
+    ],
+    "derivation": [
+      {
+        "title": "碼率固定記憶成本",
+        "equation": "K/N ≥ r₀ > 0",
+        "reason": "每個碼塊儲存 K 個邏輯量子位，使資料儲存的物理位元比例有常數上界。",
+        "assumptions": "碼族還需距離與可容錯解碼性，正碼率本身不充分。",
+        "sourceIds": [
+          "B01-016-P",
+          "B01-016-A"
+        ]
+      },
+      {
+        "title": "小碼塊控制失敗機率",
+        "equation": "p_fail ≲ exp(−c d)；N = polylog(n/ε)",
+        "reason": "由解碼失敗隨距離衰減，選出足夠小的碼塊，避免輔助態成本吞沒空間優勢。",
+        "assumptions": "符號式省略常數；距離與塊長關係必須依所選 expander code。",
+        "sourceIds": [
+          "B01-016-P"
+        ]
+      },
+      {
+        "title": "用閘傳送取得平行度",
+        "equation": "同時操作數 = Θ(W/polylog(n/ε))",
+        "reason": "限制同時消耗的輔助區塊，將串接碼準備成本攤入多對數排程。",
+        "assumptions": "不能假定所有邏輯閘無限並行，需把空閒及輸送計入。",
+        "sourceIds": [
+          "B01-016-P"
+        ]
+      },
+      {
+        "title": "縮約仍保留外部相關",
+        "equation": "局部 gadget + 邊界錯誤 → 等效較小電路",
+        "reason": "逐步替換功能模組並追蹤其與未縮約部分的關係，才可拼成整體門檻證明。",
+        "assumptions": "這是方法依存關係摘要；具體噪聲界依原引理，不以獨立性假設替代。",
+        "sourceIds": [
+          "B01-016-P",
+          "B01-016-A"
+        ]
+      },
+      {
+        "title": "等待與資源一併封口",
+        "equation": "p < p_th ⇒ TV ≤ ε",
+        "reason": "解碼器單次迭代使用 O(N) 古典平行處理，控制等待造成的錯誤，再合併寬度、深度及總失敗界。",
+        "assumptions": "古典處理器規模是額外資源；量子常數空間並未消除其成本。",
+        "sourceIds": [
+          "B01-016-P"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "在具體二維互連與受限控制線下，哪些路由成本會破壞原本的漸近上界？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-016-P"
+        ]
+      },
+      {
+        "question": "有限尺寸下輔助態工廠與解碼延遲的常數，何時才優於既有架構？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-016-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重建定理依存圖與有限尺寸資源帳本",
+      "inputs": "正式主文、完整補充證明、arXiv 2411.03683v2、指定 expander code 與 small-set-flip decoder 的原始定義。",
+      "steps": [
+        "列出每項噪聲、碼距與解碼假設，對照正式刊版和預印本差異。",
+        "逐個 gadget 建立輸入／輸出錯誤界及 partial reduction 的適用條件。",
+        "按文中參數選擇重算塊長、並行數、輔助態數、等待深度及總變差界。",
+        "以相同計算模型對照串接碼或既有常數空間方案，分開記錄已知常數與未指定常數。"
+      ],
+      "baseline": "復現論文的漸近界及引理依存；若未給可用常數，不擅自填入實際量子位數。",
+      "diagnostics": [
+        "每個推論有無偷換錯誤獨立性或把古典運算當零時間。",
+        "寬度、深度、解碼處理器數與通訊成本是否分開計數。"
+      ],
+      "deliverables": [
+        "可逐條追溯的證明依存圖。",
+        "有限尺寸參數表與尚未可數值化的常數清單。"
+      ],
+      "compute": "證明核對與符號資源估算主要使用 CPU；完整大規模量子態模擬不必要，也不能取代定理證明。",
+      "scope": "目標是原始理論結果的獨立推導核查，並非以短碼模擬宣稱證明大型系統門檻。",
+      "expectedOutcome": "預期產出可逐圖對照的數值與差異報告；本導讀尚未下載完整輸入、執行原始工作流程或重現原論文結果。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "B01-016-I",
+        "purpose": "先辨認大學團隊與設計動機。"
+      },
+      {
+        "sourceId": "B01-016-P",
+        "purpose": "讀正式版主定理、partial reduction 及解碼時間條件。"
+      },
+      {
+        "sourceId": "B01-016-A",
+        "purpose": "核對完整 gadget 構造與證明，注意版本隸屬差異。"
+      }
+    ],
+    "tags": [
+      "量子錯誤更正",
+      "QLDPC",
+      "門檻定理",
+      "資源估算"
+    ],
+    "sources": [
+      {
+        "id": "B01-016-P",
+        "title": "Fault-tolerant quantum computation with polylogarithmic time and constant space overheads",
+        "authors": [
+          "Shiro Tamiya",
+          "Masato Koashi",
+          "Hayata Yamasaki"
+        ],
+        "year": 2026,
+        "date": "2025-11-26",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41567-025-03102-5",
+        "doi": "10.1038/s41567-025-03102-5",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀期刊索引擷取的主定理、平行度、partial circuit reduction、古典解碼條件及隸屬；線上 2025、卷期 2026 分開記錄，未逐條驗證所有附錄。"
+      },
+      {
+        "id": "B01-016-I",
+        "title": "Resolving the dilemma between hardware scale and computational speed in fault-tolerant quantum computers",
+        "authors": [
+          "The University of Tokyo"
+        ],
+        "year": 2025,
+        "date": "2025-11-26",
+        "type": "institution",
+        "url": "https://www.t.u-tokyo.ac.jp/en/press/pr2025-11-26-002",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀工學系官方發布，核對作者、正式篇名及 DOI。"
+      },
+      {
+        "id": "B01-016-A",
+        "title": "Polylog-time- and constant-space-overhead fault-tolerant quantum computation with quantum low-density parity-check codes",
+        "authors": [
+          "Shiro Tamiya",
+          "Masato Koashi",
+          "Hayata Yamasaki"
+        ],
+        "year": 2024,
+        "date": "2024-12-05",
+        "type": "preprint",
+        "url": "https://arxiv.org/html/2411.03683v2",
+        "doi": "10.48550/arXiv.2411.03683",
+        "status": "preprint",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀作者隸屬、緒論與證明章節架構；屬 2024 v2，不冒充正式版完整附錄的逐式查證。"
+      }
+    ]
+  },
+  {
+    "id": "B01-017",
+    "batchId": "B01",
+    "focusDisciplineId": "P07",
+    "title": "高壓鎳酸鹽的雙能隙：Andreev 譜能支持多強的配對結論？",
+    "titleEn": "High-Pressure Andreev Spectroscopy and Two-Gap Inference in Nickelates",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "C04",
+      "X06"
+    ],
+    "institutionKey": "ni2026-017",
+    "institutionName": "Jilin University (JLU)",
+    "institutionRelation": "郭鑒寧、陳昱志等及黃曉麗的吉林大學物理學院關係由原文及校方新聞交叉確認；王猛團隊屬中山大學共同作者，並非吉林分支。本輪機構完成度只記吉林大學。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-017"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-017",
+        "relation": "郭鑒寧、陳昱志等及黃曉麗的吉林大學物理學院關係由原文及校方新聞交叉確認；王猛團隊屬中山大學共同作者，並非吉林分支。本輪機構完成度只記吉林大學。",
+        "sourceIds": [
+          "B01-017-P",
+          "B01-017-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "summary": "研究在金剛石對頂砧內建立微型接觸，從電阻轉變跨到能隙光譜。博士層級的關鍵是辨認接觸傳輸區間與背景正規化如何影響雙能隙擬合，並防止把較佳 s 波模型擬合直接升格為配對相位的唯一證明。",
+    "researchQuestion": "在接點介於準彈道與準擴散、樣品超導體積分率偏低的條件下，雙 BTK 模型的兩個能隙是否仍可穩健識別？",
+    "whyFrontier": "鎳酸鹽的高壓超導已由輸運推進到微觀配對尺度，但接點幾何、氧缺陷及展寬帶來反問題退化。建立能被替代模型挑戰的證據，才有機會約束非常規配對理論。",
+    "prerequisites": [
+      "Bogoliubov–de Gennes 散射與 Andreev 反射",
+      "BTK 模型、有限溫度卷積與多能帶超導",
+      "高壓輸運、非線性擬合及參數可識別性"
+    ],
+    "formalism": {
+      "equation": "G(V,T)=w G_BTK(V,T;Δ₁,Z₁,Γ₁)+(1−w)G_BTK(V,T;Δ₂,Z₂,Γ₂)",
+      "notation": [
+        "Δ：超導能隙；Z：界面障壁；Γ：譜展寬；w：兩通道權重。",
+        "G_BTK 包含熱分布導數對零溫散射電導的卷積。"
+      ],
+      "assumptions": [
+        "兩通道加權是有效模型；不預設兩條能帶的相位關係。",
+        "接觸未必為理想彈道，幾何及非超導通道必須納入限制。"
+      ],
+      "interpretation": "數個參數可共同改變峰形；最小殘差不能代替模型比較和誤差區間。"
+    },
+    "results": [
+      {
+        "claim": "原文報告可由約 23 meV 與 6 meV 的雙能隙描述高壓微分電導，較大能隙的耦合比約 7.41。",
+        "sourceIds": [
+          "B01-017-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "數值依特定接點及模型；強耦合比採對應的轉變溫度，不能混用其他樣品 Tc。"
+      },
+      {
+        "claim": "作者用 Nb 接點取得約 1.5 meV 校準能隙，並估計鎳酸鹽接點尺度約為平均自由程的五倍。",
+        "sourceIds": [
+          "B01-017-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "校準支持儀器功能，並不消除鎳酸鹽接點的準擴散、加熱或非均勻性疑慮。"
+      }
+    ],
+    "methods": [
+      "以多個壓力腔與磁場掃描檢查電阻轉變及接點可重複性。",
+      "將不同溫度微分電導正規化後，比較單／雙能隙與不同對稱性 BTK 模型。",
+      "用 Sharvin 估算、正常態電阻與 Nb 標準測試界定接點模型適用範圍。"
+    ],
+    "derivation": [
+      {
+        "title": "先驗證輸運背景",
+        "equation": "μ₀H_c2(0)=Φ₀/(2πξ²)",
+        "reason": "由轉變隨磁場的變化推估相干尺度，再和接點幾何共同判斷光譜是否來自超導。",
+        "assumptions": "H_c2 外插依模型；不可把外插 97.7 T 當成直接量測。",
+        "sourceIds": [
+          "B01-017-P"
+        ]
+      },
+      {
+        "title": "檢查接點區間",
+        "equation": "R_S=4ρl/(3πa²)",
+        "reason": "以電阻率及自由程估計有效半徑，指出 ideal ballistic BTK 的近似程度。",
+        "assumptions": "多條微小傳輸通道的有效半徑不等於肉眼看到的電極尺寸。",
+        "sourceIds": [
+          "B01-017-P"
+        ]
+      },
+      {
+        "title": "由反射機率到電導",
+        "equation": "g(E)=1+A(E)−B(E)",
+        "reason": "電子入射的 Andreev／正常反射共同形成低偏壓訊號，有限 Γ 與障壁改變峰形。",
+        "assumptions": "散射模型及背景需在所有溫度保持一致的定義。",
+        "sourceIds": [
+          "B01-017-P"
+        ]
+      },
+      {
+        "title": "納入熱展寬與兩通道",
+        "equation": "G(V,T)=∫g(E)[−∂f(E−eV,T)/∂E]dE",
+        "reason": "對兩組能隙分別熱卷積再加權，將溫度依賴和單條曲線的參數退化連結。",
+        "assumptions": "權重、展寬與能隙不可任意逐點變動後仍宣稱唯一解。",
+        "sourceIds": [
+          "B01-017-P"
+        ]
+      },
+      {
+        "title": "限制配對推論",
+        "equation": "χ²=Σ[(G_obs−G_fit)/σ]²；r=2Δ/(k_BT_c)",
+        "reason": "比較可觀測峰形及耦合尺度，明確把 s-like 光譜和 s± 相位辨識分開。",
+        "assumptions": "需要誤差、自由度及替代模型；本式為重分析的統計記帳。",
+        "sourceIds": [
+          "B01-017-P"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "允許接點加熱與非超導平行通道後，兩能隙的信賴區間是否仍分離？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-017-P"
+        ]
+      },
+      {
+        "question": "哪些相位敏感實驗可區分符號改變的 s±、s++ 與其他可擬合光譜的態？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-017-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重擬合原文 Andreev 電導與接點穩健性",
+      "inputs": "原文 Source Data／補充譜線、各壓力腔溫度及場值、背景正規化流程與完整 BTK 參數表。",
+      "steps": [
+        "逐接點對齊電壓、溫度、壓力及正規化參考，不混合不同腔體。",
+        "先復現 Nb 標準及原作者單條低溫譜擬合。",
+        "固定同一卷積及背景規則，聯合擬合溫度序列的單、雙能隙模型。",
+        "重抽樣與多初值評估 Δ、Γ、Z、w 的共變，測試額外非超導通道後差異。"
+      ],
+      "baseline": "原作者公布的兩能隙曲線與參數；替代基線為相同自由度控制下的單能隙及背景模型。",
+      "diagnostics": [
+        "能隙與展寬參數相關、邊界解及溫度連續性。",
+        "正規化、偏壓範圍、加熱假設對模型選擇的敏感度。"
+      ],
+      "deliverables": [
+        "逐接點原圖重建與參數共變表。",
+        "替代模型差異及無法識別的配對性質清單。"
+      ],
+      "compute": "譜線擬合可用 CPU；新實驗需高壓低溫磁場與微接點量測系統。",
+      "scope": "重現原始光譜分析與限制，不以擬合結果冒稱已直接確定配對機制。",
+      "expectedOutcome": "預期產出可逐圖對照的數值與差異報告；本導讀尚未下載完整輸入、執行原始工作流程或重現原論文結果。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "B01-017-I",
+        "purpose": "確認吉林與中山團隊分工。"
+      },
+      {
+        "sourceId": "B01-017-P",
+        "purpose": "先讀接點估計與 Nb 校準，再讀雙能隙比較。"
+      },
+      {
+        "sourceId": "B01-017-B",
+        "purpose": "了解高壓協同量測平台，避免把所有高壓成果當作同一實驗。"
+      }
+    ],
+    "tags": [
+      "鎳酸鹽",
+      "高壓超導",
+      "Andreev反射",
+      "參數可識別性"
+    ],
+    "sources": [
+      {
+        "id": "B01-017-P",
+        "title": "Revealing superconducting gap in La3Ni2O7−δ by Andreev reflection spectroscopy under high pressure",
+        "authors": [
+          "Jianning Guo",
+          "Yuzhi Chen",
+          "Yulong Wang",
+          "Hualei Sun",
+          "Deyuan Hu",
+          "Meng Wang",
+          "Xiaoli Huang",
+          "Tian Cui"
+        ],
+        "year": 2025,
+        "date": "2025-12-02",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41467-025-65865-y",
+        "doi": "10.1038/s41467-025-65865-y",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀期刊索引全文中的輸運、Nb 校準、接點尺寸、BTK 段落及原文 PDF 索引首頁；直開 PDF 轉登入，未逐圖分析補充數據。"
+      },
+      {
+        "id": "B01-017-I",
+        "title": "物理学院黄晓丽教授等人在高压超导能隙测量技术研究中取得重要进展",
+        "authors": [
+          "吉林大學"
+        ],
+        "year": 2025,
+        "date": "2025-12-12",
+        "type": "institution",
+        "url": "https://news.jlu.edu.cn/info/1021/60210.htm",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀官方報導，核對共同第一作者與吉林／中山通訊團隊。"
+      },
+      {
+        "id": "B01-017-B",
+        "title": "中心简介：吉林大学综合极端条件高压科学中心",
+        "authors": [
+          "吉林大學"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "url": "https://lvpecf.jlu.edu.cn/zxgk/zxjj.htm",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已核對官方高壓科學中心頁及高壓原位多物理量協同量測設施；此頁不證明本論文使用其中所有設備。"
+      }
+    ]
+  },
+  {
+    "id": "B01-018",
+    "batchId": "B01",
+    "focusDisciplineId": "C05",
+    "title": "純紅鈣鈦礦異質磊晶：從界面應變到可驗證的 LED 效率",
+    "titleEn": "Heterointerface Strain and Pure-Red Perovskite Light Emission",
+    "group": "化學",
+    "disciplineIds": [
+      "C05",
+      "P07",
+      "P03",
+      "C03"
+    ],
+    "institutionKey": "ni2026-018",
+    "institutionName": "Nankai University (NKU)",
+    "institutionRelation": "南開大學官方報導確認化學學院袁明鑒、陳軍、張偉團隊主導，南開為第一及唯一通訊作者單位；原文含多校合著。海河實驗室列為合作研究平台，不把它直接當成南開的獨立校內分支。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-018"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-018",
+        "relation": "南開大學官方報導確認化學學院袁明鑒、陳軍、張偉團隊主導，南開為第一及唯一通訊作者單位；原文含多校合著。海河實驗室列為合作研究平台，不把它直接當成南開的獨立校內分支。",
+        "sourceIds": [
+          "B01-018-P",
+          "B01-018-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "summary": "小尺寸 CsPbI₃ 量子點能發純紅光，卻容易在成膜時失去相穩定性。研究利用量子點與準二維鈣鈦礦的異質界面改變八面體傾斜，再把結構證據和發光、載子輸運、器件量測串起來。",
+    "researchQuestion": "如何辨別紅光效率改善主要來自界面誘發相穩定、缺陷鈍化或光取出率，而非僅憑最高 EQE 值推定單一機制？",
+    "whyFrontier": "材料的最佳溶液性質不會自動保留到導電固體。界面配體排列把奈米晶的熱力學、應變與電荷傳輸耦合；原子影像、理論能量與器件統計必須彼此相容。",
+    "prerequisites": [
+      "鹵化物鈣鈦礦相穩定與表面熱力學",
+      "電子顯微鏡、晶格應變與密度泛函理論",
+      "半導體發光動力學、載子平衡與量子效率"
+    ],
+    "formalism": {
+      "equation": "ΔG = G_δ − G_tilted；EQE = η_inj × η_rad × η_out；ε_xx=(a_x−a_ref)/a_ref",
+      "notation": [
+        "δ 為非發光相；tilted 為界面誘發傾斜的發光結構，此處明定 ΔG 正值有利後者。",
+        "η_inj、η_rad、η_out 分別為注入平衡、輻射效率與光取出；ε_xx 是相對晶格應變。"
+      ],
+      "assumptions": [
+        "自由能比較需相同化學組成及熱力學條件。",
+        "單張 TEM 圖無法代表整片膜；器件效率亦受面積和角分布校準影響。"
+      ],
+      "interpretation": "式子整理材料到器件的因果鏈；沒有把 DFT 總能量直接當成室溫完整自由能。"
+    },
+    "results": [
+      {
+        "claim": "論文報告以界面配體排列誘發八面體傾斜，製得發光可調於 600–710 nm 的導電量子點膜。",
+        "sourceIds": [
+          "B01-018-P",
+          "B01-018-R"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "已核對摘要與延伸結構圖說；未獨立重算 DFT，自由能機制仍依作者模型。"
+      },
+      {
+        "claim": "630 nm 器件的認證最高 EQE 為 24.6%；另報告 1 cm² 器件 20.5%。",
+        "sourceIds": [
+          "B01-018-P",
+          "B01-018-R"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "兩數值對應不同器件尺度，不能視為量產平均。壽命需同時列初始亮度與驅動條件，故此處不單獨轉述最高壽命。"
+      }
+    ],
+    "methods": [
+      "用單側／雙側邊緣附著界面作結構對照，配合電子斷層及低劑量原子影像。",
+      "將局部應變與八面體傾角帶入結構能量比較，檢查相穩定解釋。",
+      "將瞬態吸收、PLQY、J–V–L 與角分布量測分別連到載子動力學和 EQE。"
+    ],
+    "derivation": [
+      {
+        "title": "辨明真正三維界面",
+        "equation": "ε_xx=(a_x−a_ref)/a_ref",
+        "reason": "用電子斷層排除投影重疊，再從原子像取得量子點與準二維相的取向關係。",
+        "assumptions": "需一致晶格參考與低劑量條件，避免束流改變材料。",
+        "sourceIds": [
+          "B01-018-P"
+        ]
+      },
+      {
+        "title": "從配體到結構變形",
+        "equation": "δ_bond = 180° − φ；φ = angle(Pb−I−Pb)",
+        "reason": "比較單側及雙側附著造成的橋鍵偏折與原文傾角空間分布，使界面設計成為可測結構控制量。",
+        "assumptions": "δ_bond 是橋鍵偏折角，與個別八面體傾角依三維幾何及投影而定；僅對稱反向等角旋轉時 θ_oct≈δ_bond/2。",
+        "sourceIds": [
+          "B01-018-P"
+        ]
+      },
+      {
+        "title": "對照相穩定能量",
+        "equation": "ΔG=ΔE_DFT+ΔF_vib−TΔS_other",
+        "reason": "把作者的結構計算置於完整熱力學框架，清楚列出哪些項有計算、哪些仍未包含。",
+        "assumptions": "此分解是導讀檢核框架，不宣稱作者已計算所有熵與振動項。",
+        "sourceIds": [
+          "B01-018-P",
+          "B01-018-R"
+        ]
+      },
+      {
+        "title": "區分光物理通道",
+        "equation": "PLQY = k_r/(k_r+k_nr)",
+        "reason": "以功率依賴 PLQY 與瞬態吸收判斷能量轉移及非輻射損失，不能只從發光變亮推定輸運改善。",
+        "assumptions": "單一速率式僅作有效通道記帳；高注入與多相動力學需擴充。",
+        "sourceIds": [
+          "B01-018-P"
+        ]
+      },
+      {
+        "title": "接回外部效率",
+        "equation": "EQE=出射光子數/注入電子數",
+        "reason": "用 J–V–L、光譜與角分布核算外部效率，再比較面積擴大後的分布。",
+        "assumptions": "光取出、電流校準與樣本統計應與材料機制分開報告。",
+        "sourceIds": [
+          "B01-018-P",
+          "B01-018-R"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "匹配薄膜厚度、PLQY 與注入平衡後，界面應變本身能解釋多少效率和壽命提升？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-018-P"
+        ]
+      },
+      {
+        "question": "連續電流、熱與濕度共同作用下，配體排列和八面體傾斜是否發生不可逆鬆弛？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-018-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重建結構－光物理－器件的證據對照",
+      "inputs": "原文補充 Notes 1–8、原始 TEM／斷層與應變資料、計算結構與設定、PLQY 及 J–V–L／角分布／壽命記錄。",
+      "steps": [
+        "逐樣品核對單側與雙側磊晶的配體組成及尺寸分布。",
+        "按原影像處理重建晶格應變與傾角，對照延伸圖 6–7。",
+        "使用作者相同結構和計算設定重算相對能量並另列未包含的自由能項。",
+        "由原始光電資料重新積分 EQE，分開比較小面積與 1 cm² 器件及驅動條件。"
+      ],
+      "baseline": "原文 se-epitaxy／de-epitaxy 結構與器件對照；不得以外部最新紀錄替代本論文基線。",
+      "diagnostics": [
+        "影像區域選擇、參考晶格與電子劑量敏感度。",
+        "器件面積、角分布、初始亮度及重複器件統計。"
+      ],
+      "deliverables": [
+        "結構、光譜及效率的可追溯配對表。",
+        "相對能量與器件重算差異及資料缺口。"
+      ],
+      "compute": "影像與曲線分析可用 CPU；原文 DFT 規模需先取得設定再估算工作站／叢集，製程重現需材料與光電設備。",
+      "scope": "目標為原作的材料及器件證據重分析；未取得完整 DFT 與量測檔前不宣稱機制重現。",
+      "expectedOutcome": "預期產出可逐圖對照的數值與差異報告；本導讀尚未下載完整輸入、執行原始工作流程或重現原論文結果。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "B01-018-I",
+        "purpose": "核對主導團隊與海河平台的合作關係。"
+      },
+      {
+        "sourceId": "B01-018-P",
+        "purpose": "先讀結構延伸圖，再對照器件統計。"
+      },
+      {
+        "sourceId": "B01-018-R",
+        "purpose": "交叉核對摘要的效率、面積和出版資料。"
+      },
+      {
+        "sourceId": "B01-018-B",
+        "purpose": "以產業尺度與可靠度要求對照單一器件紀錄，留意該回顧的作者校正。"
+      }
+    ],
+    "tags": [
+      "鈣鈦礦",
+      "異質磊晶",
+      "八面體傾斜",
+      "純紅LED"
+    ],
+    "sources": [
+      {
+        "id": "B01-018-P",
+        "title": "Perovskite heteroepitaxy for high-efficiency and stable pure-red LEDs",
+        "authors": [
+          "Keyu Wei",
+          "Tong Zhou",
+          "Yuanzhi Jiang",
+          "Changjiu Sun",
+          "Yulong Liu",
+          "Saisai Li",
+          "Siyu Liu",
+          "Xinliang Fu",
+          "Cejun Hu",
+          "Shun Tian",
+          "Yingguo Yang",
+          "Xuewen Fu",
+          "Najla AlMasoud",
+          "Saif M. H. Qaid",
+          "Mohammad Khaja Nazeeruddin",
+          "Hsien Yi Hsu",
+          "Wen Di Li",
+          "Ji Tae Kim",
+          "Run Long",
+          "Wei Zhang",
+          "Jun Chen",
+          "Mingjian Yuan"
+        ],
+        "year": 2025,
+        "date": "2025-02-19",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41586-024-08503-9",
+        "doi": "10.1038/s41586-024-08503-9",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已查期刊摘要、延伸圖 1–10 圖說及出版資訊；未讀到完整付費主文與補充計算輸入，推導明示檢核式並非補造作者計算。"
+      },
+      {
+        "id": "B01-018-I",
+        "title": "NKU Team Cracks the Technical Problem of Pure Red Perovskite LEDs, and the Results Published in Nature",
+        "authors": [
+          "Nankai University"
+        ],
+        "year": 2025,
+        "date": "2025-02-27",
+        "type": "institution",
+        "url": "https://en.nankai.edu.cn/2025/0310/c23047a563822/page.htm",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀官方內文，確認化學學院、第一／通訊單位與三個研究平台名稱。"
+      },
+      {
+        "id": "B01-018-R",
+        "title": "KAIST institutional publication record: Perovskite heteroepitaxy for high-efficiency and stable pure-red LEDs",
+        "authors": [
+          "KAIST"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "institution",
+        "url": "https://pure.kaist.ac.kr/en/publications/perovskite-heteroepitaxy-for-high-efficiency-and-stable-pure-red-/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀合著機構保存的完整摘要、作者表、DOI 及出版紀錄；與 P 為同一研究，不算獨立重現或額外實驗。"
+      },
+      {
+        "id": "B01-018-B",
+        "title": "A roadmap for the commercialization of perovskite light emitters",
+        "authors": [
+          "Tae-Hee Han",
+          "Kyung Yeon Jang",
+          "Yitong Dong",
+          "Richard H. Friend",
+          "Edward H. Sargent",
+          "Tae-Woo Lee"
+        ],
+        "year": 2022,
+        "date": "2022-08-04",
+        "type": "review",
+        "url": "https://www.nature.com/articles/s41578-022-00459-4",
+        "doi": "10.1038/s41578-022-00459-4",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已核對期刊摘要、作者、題名及校正提示；作器件尺度與商業化限制的背景，不作 2025 器件結果的獨立驗證。"
+      }
+    ]
+  },
+  {
+    "id": "B01-019",
+    "batchId": "B01",
+    "focusDisciplineId": "P04",
+    "title": "用生成式分類器找相界：把量測機率模型轉成物理診斷",
+    "titleEn": "Phase Diagrams from Generative Classifiers and Measurement Statistics",
+    "group": "物理",
+    "disciplineIds": [
+      "P04",
+      "X02",
+      "X01",
+      "P05"
+    ],
+    "institutionKey": "ni2026-019",
+    "institutionName": "Massachusetts Institute of Technology (MIT)",
+    "institutionRelation": "原文列 Frank Schäfer 於 MIT CSAIL，Alan Edelman 於 CSAIL 及數學系；Julian Arnold、Christoph Bruder 於 University of Basel。MIT 官方新聞確認 Julia Lab 合作，本篇為 MIT 與 Basel 合著而非 MIT 單獨成果。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-019"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-019",
+        "relation": "原文列 Frank Schäfer 於 MIT CSAIL，Alan Edelman 於 CSAIL 及數學系；Julian Arnold、Christoph Bruder 於 University of Basel。MIT 官方新聞確認 Julia Lab 合作，本篇為 MIT 與 Basel 合著而非 MIT 單獨成果。",
+        "sourceIds": [
+          "B01-019-P",
+          "B01-019-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "summary": "相圖可以視為參數區域的分類問題，但研究的出發點是量測分布而非黑箱標籤。以 Boltzmann 分布或量子態測量機率構造生成式分類器，將物理先驗轉成可計算的後驗機率及相變指標。",
+    "researchQuestion": "在同樣樣本與參數網格下，已知或估計的量測分布能否比直接訓練分類器更有效辨認相界，並避免標籤不平衡產生假訊號？",
+    "whyFrontier": "生成模型未必用於產生圖片；它也可直接表示多體系統的統計量。前沿難點在於將有限尺寸、機率模型誤差和相界指標分開，而非把分類準確率當作新相的物理證明。",
+    "prerequisites": [
+      "統計系綜、配分函數與有限尺寸相變",
+      "Bayesian 分類與機率密度估計",
+      "量子基態、測量基底及數值多體方法"
+    ],
+    "formalism": {
+      "equation": "P(y|x)=P(x|y)P(y)/Σ_zP(x|z)P(z)；P(x|y)=|Γ_y|⁻¹Σ_{γ∈Γ_y}P(x|γ)",
+      "notation": [
+        "γ：哈密頓量或溫度參數；Γ_y：標籤 y 對應的參數點集合。",
+        "x：量測結果；每類先驗取相等時，需在類內除以點數。"
+      ],
+      "assumptions": [
+        "量測分布需歸一化或以一致方式估計，不能任意省略各參數的配分函數。",
+        "有限系統的急變是相界估計，不是熱力學極限的自動證明。"
+      ],
+      "interpretation": "把物理機率模型與標籤規則分開，才能測試分類器改善究竟來自何種先驗。"
+    },
+    "results": [
+      {
+        "claim": "研究將生成式分類框架應用於古典平衡系統與量子基態相圖。",
+        "sourceIds": [
+          "B01-019-P",
+          "B01-019-A"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "範例成功不代表未知量測分布可免費取得；模型建構和採樣成本須一併計算。"
+      },
+      {
+        "claim": "原文推導等類別先驗的後驗，指出未校正的類別點數不平衡會扭曲相界訊號。",
+        "sourceIds": [
+          "B01-019-A"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "已讀主文式 1–2 及分類架構；對具體任務仍需核對參數網格與資料切分。"
+      }
+    ],
+    "methods": [
+      "以量測統計生成 P(x|γ)，將參數點粗粒化為類別。",
+      "比較已知相區、局部二分類與參數預測等不同相界指標。",
+      "在 anisotropic Ising 與 cluster-Ising 原例對照生成式與判別式方法。"
+    ],
+    "derivation": [
+      {
+        "title": "由系統建立似然",
+        "equation": "P(x|γ)=exp[−βE_γ(x)]/Z_γ；或 P(x|γ)=|⟨x|ψ_γ⟩|²",
+        "reason": "古典與量子系統各用適合的機率表示，將物理模型誤差顯式保留。",
+        "assumptions": "量子式依指定測量基底；古典式適用相應平衡系綜。",
+        "sourceIds": [
+          "B01-019-A"
+        ]
+      },
+      {
+        "title": "類內平均避免樣本偏置",
+        "equation": "P(x|y)=Σ_{γ∈Γ_y}P(x|γ)/|Γ_y|",
+        "reason": "把參數點集合轉成類別似然，避免網格較密一側自動取得較高先驗。",
+        "assumptions": "類內均勻抽樣與類別均勻先驗是兩個不同選擇。",
+        "sourceIds": [
+          "B01-019-A"
+        ]
+      },
+      {
+        "title": "以 Bayes 規則封閉分類",
+        "equation": "P(y|x)∝P(x|y)P(y)",
+        "reason": "不另訓練判別器即可計算後驗；若似然靠神經網路近似，訓練成本仍需計入。",
+        "assumptions": "所有類別必須使用相同歸一化及數值精度。",
+        "sourceIds": [
+          "B01-019-A"
+        ]
+      },
+      {
+        "title": "將單次測量平均回參數空間",
+        "equation": "P(y|γ)=E_{x∼P(x|γ)}[P(y|x)]",
+        "reason": "相區的後驗隨參數急變提供邊界指標；有限 Monte Carlo 樣本應附不確定度。",
+        "assumptions": "自相關樣本不可當成同數量獨立樣本。",
+        "sourceIds": [
+          "B01-019-A"
+        ]
+      },
+      {
+        "title": "用可驗證相界檢查指標",
+        "equation": "各向異性 Ising：sinh(2βJ_x)sinh(2βJ_y)=1",
+        "reason": "原例的解析臨界線提供對照，另對量子鏈比較基態指標及有限尺寸效應。",
+        "assumptions": "解析線為無限系統基準；作者有限 L=20 資料允許偏移。",
+        "sourceIds": [
+          "B01-019-A",
+          "B01-019-C"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "當生成模型在稀有構型上有偏差時，相界指標會比平均似然更早失真嗎？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-019-A"
+        ]
+      },
+      {
+        "question": "在沒有解析相界的系統，能否用不同測量基底、尺寸與獨立物理可觀測量交叉驗證？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-019-A"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "執行作者 Julia 相圖程式與原始小系統資料",
+      "inputs": "作者 repo 的 source、data 及 package 環境；README 明列 anisotropic Ising L=20、cluster-Ising L=7，部分資料需解壓。",
+      "steps": [
+        "固定作者 repo commit、Julia 版本、環境及輸入資料雜湊。",
+        "按 README activate／instantiate，先執行原版 run_main_2D.jl。",
+        "重建原例相界圖，確認類別先驗、參數點集合及同一採樣資料。",
+        "用作者相同設定執行量子鏈及判別式對照，另外記錄牆鐘時間與資料生成成本。"
+      ],
+      "baseline": "原論文圖及各向異性 Ising 解析臨界線；以同一有限尺寸和資料切分比較。",
+      "diagnostics": [
+        "後驗歸一化、類別不平衡與樣本自相關。",
+        "相界定位誤差、亂數種子、模型近似及執行時間。"
+      ],
+      "deliverables": [
+        "原圖對照、相界點座標與誤差表。",
+        "固定版本的命令、環境和資料清單。"
+      ],
+      "compute": "作者提供 L=7 量子鏈及 L=20 古典例，為 CPU 重現候選；完整成本須實際量測，不預先保證所需時間。",
+      "scope": "使用作者原始程式與公開原例資料，目標為原研究圖表；本導讀未執行，也不以另寫教具替代。",
+      "expectedOutcome": "預期產出可逐圖對照的數值與差異報告；本導讀尚未下載完整輸入、執行原始工作流程或重現原論文結果。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "B01-019-I",
+        "purpose": "辨認 MIT／Basel 合著與 Julia Lab 關係。"
+      },
+      {
+        "sourceId": "B01-019-A",
+        "purpose": "讀式 1–2、三種相圖任務及資料生成補充。"
+      },
+      {
+        "sourceId": "B01-019-C",
+        "purpose": "依 README 取得原始例和環境，先做最小可行復現。"
+      },
+      {
+        "sourceId": "B01-019-P",
+        "purpose": "核對 2024 PRL 正式出版紀錄。"
+      }
+    ],
+    "tags": [
+      "生成式分類",
+      "相圖",
+      "統計物理",
+      "Julia",
+      "可重現研究"
+    ],
+    "sources": [
+      {
+        "id": "B01-019-P",
+        "title": "Mapping Out Phase Diagrams with Generative Classifiers",
+        "authors": [
+          "Julian Arnold",
+          "Frank Schäfer",
+          "Alan Edelman",
+          "Christoph Bruder"
+        ],
+        "year": 2024,
+        "date": "2024-05-16",
+        "type": "paper",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.207301",
+        "doi": "10.1103/PhysRevLett.132.207301",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "核對正式題名、摘要、DOI 與出版日期；方法閱讀使用 A 的 2023 v2，未聲稱逐字比對兩版本全部差異。"
+      },
+      {
+        "id": "B01-019-I",
+        "title": "Scientists use generative AI to answer complex questions in physics",
+        "authors": [
+          "Adam Zewe"
+        ],
+        "year": 2024,
+        "date": "2024-05-16",
+        "type": "institution",
+        "url": "https://news.mit.edu/2024/scientists-use-generative-ai-complex-questions-physics-0516",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀 MIT 官方報導，確認 CSAIL、Julia Lab、MIT 數學系與 Basel 作者分工。"
+      },
+      {
+        "id": "B01-019-A",
+        "title": "Mapping out phase diagrams with generative classifiers",
+        "authors": [
+          "Julian Arnold",
+          "Frank Schäfer",
+          "Alan Edelman",
+          "Christoph Bruder"
+        ],
+        "year": 2023,
+        "date": "2023-10-11",
+        "type": "preprint",
+        "url": "https://arxiv.org/html/2306.14894v2",
+        "doi": "10.48550/arXiv.2306.14894",
+        "status": "preprint",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀作者隸屬、Bayes 分類與參數粗粒化公式、方法及補充架構；HTML 另有動態排版日期，出版年以 arXiv 版本及 PRL 為準。"
+      },
+      {
+        "id": "B01-019-C",
+        "title": "Author Julia implementation: Mapping out phase diagrams with generative classifiers",
+        "authors": [
+          "Julian Arnold",
+          "Frank Schäfer",
+          "Alan Edelman",
+          "Christoph Bruder"
+        ],
+        "year": null,
+        "date": null,
+        "type": "code",
+        "url": "https://github.com/arnoldjulian/Mapping-out-phase-diagrams-with-generative-classifiers",
+        "doi": null,
+        "status": "author-deposited",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀作者 README，核對 L=20／L=7 範例、data 目錄及 Julia 執行方式；尚未 checkout 固定 commit 或執行。"
+      }
+    ]
+  },
+  {
+    "id": "B01-020",
+    "batchId": "B01",
+    "focusDisciplineId": "P07",
+    "title": "從常壓長晶到高壓體超導：96 K 鎳酸鹽需要哪些相互獨立證據？",
+    "titleEn": "Crystal Quality, Structural Phases and Bulk Superconductivity in Sm-Substituted Nickelates",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "C05",
+      "C04",
+      "X06"
+    ],
+    "institutionKey": "ni2026-020",
+    "institutionName": "Shandong University (SDU)",
+    "institutionRelation": "原文第一隸屬為 State Key Laboratory of Crystal Materials, Institute of Crystal Materials, Shandong University；李飛宇、陶緒堂、張俊杰等屬此單位。官方確認山東團隊牽頭，HPSTAR、SHARPS、中科院及其他合作者各自獨立；未將它們併為山東分支。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-020"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-020",
+        "relation": "原文第一隸屬為 State Key Laboratory of Crystal Materials, Institute of Crystal Materials, Shandong University；李飛宇、陶緒堂、張俊杰等屬此單位。官方確認山東團隊牽頭，HPSTAR、SHARPS、中科院及其他合作者各自獨立；未將它們併為山東分支。",
+        "sourceIds": [
+          "B01-020-P",
+          "B01-020-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "summary": "這篇工作把晶體生長品質、壓力介質、結構相與超導判據放在同一材料序列比較。導讀刻意分開最高電阻起始溫度、零電阻和 Meissner 訊號，讓讀者看見「體超導」是多種量測共同支撐的命題。",
+    "researchQuestion": "Sm 等價取代造成的晶格畸變，如何與氧缺陷、相夾雜和靜水壓條件分離，才能判斷 Tc 提升與體超導的來源？",
+    "whyFrontier": "高壓鎳酸鹽若只有局部導電通路轉變，尚不足以建立材料機制。常壓助熔劑長晶與多種體敏感表徵提高了可重複研究的可能，也把結構－超導的單一對稱性敘事推向更細緻檢驗。",
+    "prerequisites": [
+      "晶體繞射、局部結構與核四極共振",
+      "超導輸運、磁化率與退磁因子",
+      "氧化物缺陷化學及高壓相圖分析"
+    ],
+    "formalism": {
+      "equation": "v_Ni = 2.5−δ（La、Sm 均為 +3）；ρ=RA/L；T_c,onset ≠ T_c,zero ≠ T_c,mag",
+      "notation": [
+        "材料為 La₃₋ₓSmₓNi₂O₇₋δ；v_Ni 是電中性給出的平均形式價數。",
+        "onset、zero、mag 各指電阻開始偏離、達到零值判準及磁性轉變。"
+      ],
+      "assumptions": [
+        "等價取代不自動改變形式價數，但實際氧非化學計量可能改變。",
+        "不同壓力腔、壓力介質與樣品不能不加註便合成一條 Tc 曲線。"
+      ],
+      "interpretation": "化學壓力、實際外壓和載子濃度是不同控制量；題名的最高溫度須追溯到相應判據。"
+    },
+    "results": [
+      {
+        "claim": "La₂SmNi₂O₇ 在 21.6 GPa 報告電阻起始約 92 K、零電阻約 73 K；另在 20.6 GPa 出現約 60 K 的 Meissner 訊號。",
+        "sourceIds": [
+          "B01-020-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "這些溫度與壓力不相同，不可改寫為「92 K 完全抗磁」；磁性體積估算仍需背景及幾何校正。"
+      },
+      {
+        "claim": "La₁.₅₇Sm₁.₄₃Ni₂O₇₋δ 的電阻起始達 96 K；結構研究指出單斜及四方結構皆可支援超導。",
+        "sourceIds": [
+          "B01-020-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "96 K 是起始溫度；晶格畸變與 Tc 的相關不能單獨證明配對機制。"
+      }
+    ],
+    "methods": [
+      "結合成分分析、單晶繞射、NQR 及 STEM 排查非均勻性與層序夾雜。",
+      "在記錄介質與壓力歷史下比較四探針輸運及直流磁化率。",
+      "以低溫高壓同步輻射結構測定連接 T–P 相圖，避免只用室溫結構推論。"
+    ],
+    "derivation": [
+      {
+        "title": "先約束化學自由度",
+        "equation": "3(3−x)+3x+2v_Ni=2(7−δ)",
+        "reason": "電中性指出 Sm 取代與氧缺陷扮演不同角色，需用成分與氧含量證據限制材料比較。",
+        "assumptions": "形式價數不等於各軌域實際佔據；此式為化學檢核。",
+        "sourceIds": [
+          "B01-020-P"
+        ]
+      },
+      {
+        "title": "建立結構同一性",
+        "equation": "I_hkl ∝ |Σ_j f_j exp[2πi(hx_j+ky_j+lz_j)]|²",
+        "reason": "用繞射精修配合局部 STEM 和 NQR，交叉排查混合層序及局部環境差異。",
+        "assumptions": "反射強度需校正；單一平均精修不排除少量夾雜。",
+        "sourceIds": [
+          "B01-020-P"
+        ]
+      },
+      {
+        "title": "使輸運判據可追溯",
+        "equation": "T_c,onset：偏離正常態；T_c,zero：達儀器零值判準",
+        "reason": "逐樣品記錄轉變寬度與測量底限，區分起始、連通通道與整體轉變。",
+        "assumptions": "必須沿用作者的判準與壓力標定，不從平滑圖形另選最有利溫度。",
+        "sourceIds": [
+          "B01-020-P",
+          "B01-020-D"
+        ]
+      },
+      {
+        "title": "加入磁性獨立限制",
+        "equation": "χ_meas=M/H_app；H_int=H_app−N_d M",
+        "reason": "磁化率及 Meissner 響應提供與電流通道不同的體超導證據，同時檢查壓力腔背景。",
+        "assumptions": "N_d 為退磁因子；未校正前不把原始磁矩直接換成百分之百超導體積。",
+        "sourceIds": [
+          "B01-020-P"
+        ]
+      },
+      {
+        "title": "結合低溫結構相圖",
+        "equation": "T_c = T_c(P,x,δ,結構,壓力介質)",
+        "reason": "比較在超導溫區的實際結構，而非把室溫四方化壓力當成唯一必要條件。",
+        "assumptions": "這是受控變數清單，不是已知可分離的擬合函數。",
+        "sourceIds": [
+          "B01-020-P",
+          "B01-020-D"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "控制氧缺陷與壓力介質後，Sm 序列的晶格畸變與 Tc 關聯還有多大？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-020-P"
+        ]
+      },
+      {
+        "question": "單斜與四方超導區能否用同一軌域或磁漲落模型說明，哪些光譜最有區辨力？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-020-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "核對原文晶體品質與多判據 T–P 圖",
+      "inputs": "Zenodo 17310348 v1 及其後續版本、原文 Source Data、CCDC 2315725／2418256、各壓力介質和樣品對應表。",
+      "steps": [
+        "固定論文與資料版本，先比較 Zenodo v1 與新版的差異。",
+        "按作者樣品編號重算輸運起始、零值及轉變寬度，保留儀器底限。",
+        "重建磁性背景扣除與幾何假設，將磁性轉變單獨標在相圖。",
+        "將低溫高壓精修結果、成分及 STEM／NQR 證據與各條曲線配對，檢查 96 K 敘述的適用範圍。"
+      ],
+      "baseline": "原文各圖和同一樣品的起始／零值／磁性判準；與母材比較須對齊壓力與介質。",
+      "diagnostics": [
+        "資料版本、壓力標定、背景扣除及退磁校正。",
+        "不同判準、不同樣品的相圖差異是否被清楚呈現。"
+      ],
+      "deliverables": [
+        "逐樣品多判據相圖及原始數值來源表。",
+        "結構與超導關聯的替代解釋檢查表。"
+      ],
+      "compute": "表格、繞射及曲線重分析可在 CPU 工作站進行；原實驗需單晶生長、高壓磁性及同步輻射設施。",
+      "scope": "優先重建作者原數據的結構及轉變判據；不把常壓長晶誤寫成常壓超導。",
+      "expectedOutcome": "預期產出可逐圖對照的數值與差異報告；本導讀尚未下載完整輸入、執行原始工作流程或重現原論文結果。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "B01-020-I",
+        "purpose": "先確認山東與高壓合作團隊分工。"
+      },
+      {
+        "sourceId": "B01-020-P",
+        "purpose": "區分摘要中的三類轉變溫度和結構證據。"
+      },
+      {
+        "sourceId": "B01-020-D",
+        "purpose": "固定資料版本並對照原始圖表。"
+      },
+      {
+        "sourceId": "B01-020-U",
+        "purpose": "核對研究所與全國重點實驗室的母機構關係。"
+      }
+    ],
+    "tags": [
+      "鎳酸鹽",
+      "體超導",
+      "高壓相圖",
+      "晶體品質"
+    ],
+    "sources": [
+      {
+        "id": "B01-020-P",
+        "title": "Bulk superconductivity up to 96 K in pressurized nickelate single crystals",
+        "authors": [
+          "Feiyu Li",
+          "Zhenfang Xing",
+          "Di Peng",
+          "Jie Dou",
+          "Ning Guo",
+          "Liang Ma",
+          "Yulin Zhang",
+          "Lingzhen Wang",
+          "Jun Luo",
+          "Jie Yang",
+          "Jian Zhang",
+          "Tieyan Chang",
+          "Yu-Sheng Chen",
+          "Weizhao Cai",
+          "Jinguang Cheng",
+          "Yuzhu Wang",
+          "Yuxin Liu",
+          "Tao Luo",
+          "Naohisa Hirao",
+          "Takahiro Matsuoka",
+          "Hirokazu Kadobayashi",
+          "Zhidan Zeng",
+          "Qiang Zheng",
+          "Rui Zhou",
+          "Qiaoshi Zeng",
+          "Xutang Tao",
+          "Junjie Zhang"
+        ],
+        "year": 2026,
+        "date": "2025-12-02",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41586-025-09954-4",
+        "doi": "10.1038/s41586-025-09954-4",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "核對摘要、圖題、資料聲明、完整作者隸屬與貢獻；線上 2025、卷期 2026。合作者全文 PDF 超過工具上限，未聲稱已讀所有方法參數。"
+      },
+      {
+        "id": "B01-020-I",
+        "title": "Nature发文！张俊杰/陶绪堂团队镍基高温超导研究取得新突破",
+        "authors": [
+          "山東大學"
+        ],
+        "year": 2025,
+        "date": "2025-12-03",
+        "type": "institution",
+        "url": "https://www.view.sdu.edu.cn/info/1003/208440.htm",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀官方長晶及合作分工報導。"
+      },
+      {
+        "id": "B01-020-D",
+        "title": "Bulk superconductivity up to 96 K in pressurized nickelate single crystals — dataset v1",
+        "authors": [
+          "Junjie Zhang"
+        ],
+        "year": 2025,
+        "date": "2025-12-02",
+        "type": "data",
+        "url": "https://zenodo.org/records/17310348",
+        "doi": "10.5281/zenodo.17310348",
+        "status": "author-deposited",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已開作者資料登錄，核對 v1 日期、作者與新版本提示；未下載並重算資料。"
+      },
+      {
+        "id": "B01-020-U",
+        "title": "晶体材料研究院介绍",
+        "authors": [
+          "山東大學"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "url": "https://jty.sdu.edu.cn/yjygk/yjyjs.htm",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀官方機構介紹，確認實驗室依托山東大學、1984 基於晶體材料研究所設立及 2024 重組為全國重點實驗室。"
+      }
+    ]
+  },
+  {
+    "id": "B01-021",
+    "batchId": "B01",
+    "focusDisciplineId": "M06",
+    "title": "從預測到可信篩選：共形 p 值如何控制入選名單的假發現？",
+    "titleEn": "Selection by Prediction with Conformal p-values and False Discovery Control",
+    "group": "數學",
+    "disciplineIds": [
+      "M06",
+      "X02",
+      "X06"
+    ],
+    "institutionKey": "ni2026-021",
+    "institutionName": "Stanford University",
+    "institutionRelation": "JMLR 原文首頁列 Ying Jin 於 Stanford Department of Statistics，Emmanuel J. Candès 於 Statistics 與 Mathematics。校方人物頁亦列相關論文；隸屬以 2023 原文為準，不以作者後續職位回填。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-021"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-021",
+        "relation": "JMLR 原文首頁列 Ying Jin 於 Stanford Department of Statistics，Emmanuel J. Candès 於 Statistics 與 Mathematics。校方人物頁亦列相關論文；隸屬以 2023 原文為準，不以作者後續職位回填。",
+        "sourceIds": [
+          "B01-021-P",
+          "B01-021-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "summary": "預測準確或單點區間有效，不保證挑出的研究候選名單可靠。這篇工作把「尚未觀測結果超過門檻」寫成隨機虛無假設，利用共形分數和 BH 篩選控制平均假發現比例，特別處理共用校準資料造成的相依。",
+    "researchQuestion": "當每個候選的真實結果未知、所有 p 值共用校準集時，如何在有限樣本下控制入選名單的 FDR，而不是誤把個別預測覆蓋率當成選後保證？",
+    "whyFrontier": "科學篩選的錯誤定義是入選集合中的不合格比例。虛無集合本身隨資料變動，傳統固定假設檢定的條件 p 值論述不能直接套用，證明須處理排序、相依與隨機假設。",
+    "prerequisites": [
+      "交換性、次序統計及共形推論",
+      "BH 多重檢定、FDR 與 PRDS",
+      "條件機率、leave-one-out 證明及資料切分"
+    ],
+    "formalism": {
+      "equation": "H_j:Y_j≤c_j；p_j=[Σ_i1{V_i<v̂_j}+U_j(1+Σ_i1{V_i=v̂_j})]/(n+1)；FDR=E[|R∩H₀|/(|R|∨1)]",
+      "notation": [
+        "V_i=V(X_i,Y_i)；v̂_j=V(X_j,c_j)；V 對 y 單調不減。",
+        "U_j 為獨立均勻隨機數；R 是依 p 值產生的入選集合。"
+      ],
+      "assumptions": [
+        "預測器訓練與校準／測試資料分離；採原文定理 3 的 iid 及門檻相依條件。",
+        "一般交換資料須改用定理 6 的條件交換性、無 ties 與確定性 p 值，不能混用兩個定理。"
+      ],
+      "interpretation": "保證針對平均 FDR；不是每次名單都至多有 q 比例錯誤，也不是 P(H_j 真|p_j) 的後驗機率。"
+    },
+    "results": [
+      {
+        "claim": "定理 3 在其獨立性與單調分數條件下證明 cfBH 的有限樣本 FDR≤q。",
+        "sourceIds": [
+          "B01-021-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "只說「資料可交換」不足以概括所有門檻選法；訓練洩漏、族群轉移可能破壞條件。"
+      },
+      {
+        "claim": "定理 6 給出條件交換且無 ties 的確定性版本，適用於有限母體不放回抽樣等情境。",
+        "sourceIds": [
+          "B01-021-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "確定性 p 值和隨機 ties 處理不同；不能將一個版本的公式搭配另一版本的條件。"
+      }
+    ],
+    "methods": [
+      "以對結果單調的分數，把未觀測結果的門檻轉成可計算的共形排序。",
+      "使用 BH 資料相依截點，同時處理共用校準集造成的相依。",
+      "比較原文模擬設定、分數類型與預測器，量測 FDR 和入選效能。"
+    ],
+    "derivation": [
+      {
+        "title": "把科學篩選寫成隨機假設",
+        "equation": "H₀={j:Y_j≤c_j}",
+        "reason": "假發現是入選卻未超過門檻；先固定實際科學終點，避免用預測標籤取代真實結果。",
+        "assumptions": "門檻可隨資料變，但必須符合所用定理的相依條件。",
+        "sourceIds": [
+          "B01-021-P"
+        ]
+      },
+      {
+        "title": "用單調性比較可見與 oracle 分數",
+        "equation": "Y_j≤c_j ⇒ V(X_j,Y_j)≤v̂_j ⇒ p_j*≤p_j",
+        "reason": "在虛無事件上，可計算 p 值比真正結果的 oracle 排序更保守。",
+        "assumptions": "單調是對 y，而不是要求對 X 或模型預測單調。",
+        "sourceIds": [
+          "B01-021-P"
+        ]
+      },
+      {
+        "title": "保留正確的機率敘述",
+        "equation": "P(p_j≤α 且 j∈H₀)≤α",
+        "reason": "虛無事件和 p 值可能相依，所以不能改寫為一般條件虛無下的均勻性。",
+        "assumptions": "需對校準、測試及隨機化共同平均。",
+        "sourceIds": [
+          "B01-021-P"
+        ]
+      },
+      {
+        "title": "以 BH 選集合",
+        "equation": "k*=max{k:p_(k)≤qk/m}；R={j:p_j≤qk*/m}",
+        "reason": "排序後的截點會隨整個候選池改變；固定單點閾值無法提供同一選後結論。",
+        "assumptions": "沒有合格 k 時 R 為空，分母採 |R|∨1。",
+        "sourceIds": [
+          "B01-021-P"
+        ]
+      },
+      {
+        "title": "以相依論證完成 FDR 界",
+        "equation": "Σ_j E[1{j∈R∩H₀}/(|R|∨1)]≤q",
+        "reason": "原文以修改一座標後的 PRDS 與 leave-one-out 控制共用校準造成的相依；交換版另有證明。",
+        "assumptions": "不可把 p 值彼此獨立當成簡化假設跳過此步。",
+        "sourceIds": [
+          "B01-021-P"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "校準資料來自歷史候選，而新候選化學骨架或族群分布改變時，哪些重新加權條件仍足以控制 FDR？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-021-P"
+        ]
+      },
+      {
+        "question": "多輪篩選會回頭用已入選結果訓練模型，如何避免自適應更新破壞後續校準？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-021-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重跑作者 cfBH 模擬並檢查有限樣本假發現",
+      "inputs": "JMLR 連結的 ying531/selcf_paper；原文 Table 2 的八種資料機制；Python numpy、pandas、sklearn。公開 repo 此次查見 simulation／utils，未見完整藥物實測資料。",
+      "steps": [
+        "固定 repo commit 與 sklearn 版本，核對 README 目錄拼法和實際入口。",
+        "依原文設定選噪聲、測試量、q、分數及預測器，保留訓練／校準／測試分離。",
+        "執行獨立重複並保存每次入選數、假入選數及 FDP，平均得到 FDR。",
+        "與原文曲線及未校準篩選比較，另以交換性破壞情境標示方法失效而非混入主結果。"
+      ],
+      "baseline": "原文 Table 2 機制及相同 q；Monte Carlo 誤差須附上，單次 FDP 超過 q 不代表定理失敗。",
+      "diagnostics": [
+        "樣本切分、ties、分數單調性與空入選集合。",
+        "平均 FDP 的 Monte Carlo 誤差及選擇效能，禁止只看預測 MSE。"
+      ],
+      "deliverables": [
+        "原設定的 FDR／power 曲線與重複次數。",
+        "亂數、版本、參數與違反假設的反例紀錄。"
+      ],
+      "compute": "原作者 Python 模擬可用 CPU；全八設定與多種模型的大量重複可能需批次運算，實際耗時待量測。",
+      "scope": "使用原論文模擬機制及原碼，不把自行新增的藥物資料當成作者實驗重現。",
+      "expectedOutcome": "預期產出可逐圖對照的數值與差異報告；本導讀尚未下載完整輸入、執行原始工作流程或重現原論文結果。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "B01-021-I",
+        "purpose": "核對作者與 Stanford 統計／數學關係。"
+      },
+      {
+        "sourceId": "B01-021-P",
+        "purpose": "依式 4、定理 3、Lemma 5、定理 6 讀出不同保證。"
+      },
+      {
+        "sourceId": "B01-021-C",
+        "purpose": "核對原模擬入口、參數與公開資料範圍。"
+      }
+    ],
+    "tags": [
+      "共形推論",
+      "FDR",
+      "選後推論",
+      "有限樣本"
+    ],
+    "sources": [
+      {
+        "id": "B01-021-P",
+        "title": "Selection by Prediction with Conformal p-values",
+        "authors": [
+          "Ying Jin",
+          "Emmanuel J. Candès"
+        ],
+        "year": 2023,
+        "date": null,
+        "type": "paper",
+        "url": "https://www.jmlr.org/papers/volume24/22-1176/22-1176.pdf",
+        "doi": null,
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀原文首頁隸屬、方法第 2 節、式 4、定理 3／6 與 Lemma 5；未逐行驗證 41 頁所有證明。首頁只列 Published 4/23，未提供日，故 date 留空。"
+      },
+      {
+        "id": "B01-021-I",
+        "title": "Emmanuel Candes — Stanford Profiles",
+        "authors": [
+          "Stanford University"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "url": "https://profiles.stanford.edu/emmanuel-candes?tab=bio",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已核對官方人物頁的數學／統計任職及論文條目；歷史作者隸屬以 P 首頁為準。"
+      },
+      {
+        "id": "B01-021-C",
+        "title": "selcf_paper: code for Selection by Prediction with Conformal p-values",
+        "authors": [
+          "Ying Jin",
+          "Emmanuel J. Candès"
+        ],
+        "year": null,
+        "date": null,
+        "type": "code",
+        "url": "https://github.com/ying531/selcf_paper",
+        "doi": null,
+        "status": "author-deposited",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "由 JMLR 正式頁 code 連結到作者 repo；已讀 README 的模擬參數及依賴，未執行或宣稱有完整實測資料。"
+      }
+    ]
+  },
+  {
+    "id": "B01-022",
+    "batchId": "B01",
+    "focusDisciplineId": "X02",
+    "title": "Poseidon 偏微分方程基礎模型：半群增廣是否真的轉移到新物理？",
+    "titleEn": "Poseidon: Semigroup Training and Transfer across PDE Solution Operators",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X02",
+      "M07",
+      "X01",
+      "P01"
+    ],
+    "institutionKey": "ni2026-022",
+    "institutionName": "Swiss Federal Institute of Technology Zurich (ETH Zurich)",
+    "institutionRelation": "原文列七位作者於 ETH Zurich Seminar for Applied Mathematics；Bogdan Raonić、Siddhartha Mishra 另列 ETH AI Center。ETH 官方 SAM 報告 2024-38 收錄同作，兩者皆屬 ETH，並非兩家獨立機構。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-022"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-022",
+        "relation": "原文列七位作者於 ETH Zurich Seminar for Applied Mathematics；Bogdan Raonić、Siddhartha Mishra 另列 ETH AI Center。ETH 官方 SAM 報告 2024-38 收錄同作，兩者皆屬 ETH，並非兩家獨立機構。",
+        "sourceIds": [
+          "B01-022-P",
+          "B01-022-I",
+          "B01-022-A"
+        ]
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "summary": "Poseidon 學的是初始條件到解場的算子，以多尺度 transformer 和時間條件化層正規化表示時間演化。其重要設計是利用半群性從同一軌跡產生多個輸入輸出對，再測試少量下游樣本能否適應未預訓練過的方程。",
+    "researchQuestion": "如何區分預訓練帶來的可轉移物理表示、單純增加訓練配對數、模型容量與資料洩漏，並公平評估新 PDE 的樣本效率？",
+    "whyFrontier": "基礎模型通常需要巨大多樣資料；本作從少數流體方程出發，挑戰跨方程轉移是否可行。真正的研究問題不是一張漂亮流場圖，而是對未見算子、長時間誤差與計算成本的可重現比較。",
+    "prerequisites": [
+      "PDE 適定性、解算子及半群",
+      "數值離散誤差、時間推進與守恆律",
+      "神經算子、多尺度 attention 及遷移學習"
+    ],
+    "formalism": {
+      "equation": "S(t+s,a)=S(t,S(s,a))；S_θ(t_j−t_i,u_i)≈u_j；u_i=S(t_i,a)",
+      "notation": [
+        "S 是固定方程與邊界條件的解算子；a 是完整狀態。",
+        "S_θ 為時間條件化的 scOT；all2all 使用同軌跡的多組 i≤j 配對。"
+      ],
+      "assumptions": [
+        "半群性需狀態與固定參數足以決定未來；有外部時變強迫時須增廣狀態或限定條件。",
+        "同軌跡配對高度相關，資料切分應在軌跡層級進行。"
+      ],
+      "interpretation": "配對數增多改善監督訊號，但不等於產生同數量獨立初始條件。"
+    },
+    "results": [
+      {
+        "claim": "作者以 6 個流體解算子、77,840 條軌跡預訓練；每軌跡 11 個快照形成 66 對，約 511 萬訓練配對。",
+        "sourceIds": [
+          "B01-022-A"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這些配對並非獨立樣本；數值解的解析度和離散誤差仍是資料品質上限。"
+      },
+      {
+        "claim": "15 個下游任務含 9 個預訓練未見的方程／物理過程；原文跨任務摘要報告 Poseidon-L 以中位約 20 樣本達到 FNO 1024 樣本的誤差。",
+        "sourceIds": [
+          "B01-022-A"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這是特定模型和任務的摘要；Table 1 的效率增益基準在時變 PDE 用 FNO 1024 樣本、定常 PDE 用 4096，應逐任務核對，不能把 20／1024 套用所有列。預訓練成本仍需計入。"
+      }
+    ],
+    "methods": [
+      "以 shifted-window 多尺度 scOT 及時間條件化 normalization 表示解算子。",
+      "利用 all2all 配對共同預訓練流體方程，按軌跡分割資料。",
+      "重設或保留輸入輸出嵌入，分組調整學習率，與 FNO、從頭訓練 scOT 等對照。"
+    ],
+    "derivation": [
+      {
+        "title": "從 PDE 定義預測目標",
+        "equation": "∂ₜu+L(u,∇u,…)=0；u(0)=a；B(u)=0",
+        "reason": "固定算子、邊界和狀態通道，避免把不同物理問題無標識地混成同一映射。",
+        "assumptions": "高階時間方程與常數係數／源項可透過狀態增廣表示。",
+        "sourceIds": [
+          "B01-022-A"
+        ]
+      },
+      {
+        "title": "半群產生多時間配對",
+        "equation": "u_j=S(t_j−t_i,u_i)",
+        "reason": "同軌跡任何前後時間可作監督，11 個快照包含 i=j 時共有 66 組。",
+        "assumptions": "自治性與固定邊界是條件；identity 配對不能跨訓練測試洩漏。",
+        "sourceIds": [
+          "B01-022-A"
+        ]
+      },
+      {
+        "title": "多尺度算子參數化",
+        "equation": "S_θ=Recover ∘ scOT_t ∘ Embed",
+        "reason": "用局部視窗、跨尺度混合與時間條件化層正規化表示不同尺度的動力學。",
+        "assumptions": "網格泛化和物理守恆不是架構名稱自動保證，需實測。",
+        "sourceIds": [
+          "B01-022-A"
+        ]
+      },
+      {
+        "title": "跨算子平均訓練",
+        "equation": "θ*=argmin_θ mean_{λ,ξ,i≤j} ℓ(S_θ(Δt,u_i),u_j)",
+        "reason": "對方程 λ、初態分布 ξ 與時間對平衡損失，保留預訓練資料來源以解釋轉移。",
+        "assumptions": "損失範數、正規化及採樣權重必須對照原碼。",
+        "sourceIds": [
+          "B01-022-A",
+          "B01-022-C"
+        ]
+      },
+      {
+        "title": "把新通道與核心分開調適",
+        "equation": "θ=(θ_core,θ_embed,θ_time)；η_embed,η_time > η_core",
+        "reason": "新物理的輸入輸出嵌入可重新初始化，核心表示沿用，藉消融判斷知識是否可轉移。",
+        "assumptions": "哪些層重設依任務是否在預訓練方程中而變，不能統一凍結全部核心。",
+        "sourceIds": [
+          "B01-022-A"
+        ]
+      },
+      {
+        "title": "在共同終點評估",
+        "equation": "e=||u_pred−u_ref||/||u_ref||",
+        "reason": "按原文範數與時間點比較樣本效率，再檢查直接預測和自回歸長時間誤差。",
+        "assumptions": "參考解也有離散誤差；全域誤差小不保證局部激波正確。",
+        "sourceIds": [
+          "B01-022-A",
+          "B01-022-C"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "在不共享流體形態的剛性反應或複雜幾何中，哪些預訓練表示仍可轉移？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-022-A"
+        ]
+      },
+      {
+        "question": "把數值殘差、守恆與可信誤差估計加入評估後，原本的樣本效率排序是否保持？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-022-A"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "以作者權重重建一個下游算子樣本效率曲線",
+      "inputs": "camlab-ethz/poseidon 原碼、Hugging Face 作者權重與 PDEgym 資料、原文下游切分及訓練超參數。",
+      "steps": [
+        "固定 NeurIPS／arXiv v2、repo commit、模型 checkpoint 及資料雜湊。",
+        "選原文一個新 PDE 任務，按軌跡核對訓練驗證測試切分與通道正規化。",
+        "以原版 finetuning 設定執行多個樣本量，對照 FNO 與從頭訓練 scOT。",
+        "在相同終點及範數重算誤差分布，另報直接與 rollout、守恆及算力成本。"
+      ],
+      "baseline": "原文相同下游任務和 FNO 設定；不以未計預訓練成本的速度宣稱整體免費加速。",
+      "diagnostics": [
+        "軌跡洩漏、模型版本、正規化與樣本量。",
+        "長時間誤差、局部結構、守恆以及各基線的調參預算。"
+      ],
+      "deliverables": [
+        "樣本效率曲線及逐任務誤差分布。",
+        "版本、權重、資料、算力與未能重現項目表。"
+      ],
+      "compute": "完整預訓練屬 GPU 叢集任務；選定 checkpoint 的小批推論與部分微調需按模型尺寸估算 GPU 記憶體，未保證 CPU 可重建全部結果。",
+      "scope": "以原始權重、資料及設定重現指定下游結果；不以新寫有限差分教具取代。",
+      "expectedOutcome": "預期產出可逐圖對照的數值與差異報告；本導讀尚未下載完整輸入、執行原始工作流程或重現原論文結果。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "B01-022-I",
+        "purpose": "確認 ETH SAM 官方報告與作者。"
+      },
+      {
+        "sourceId": "B01-022-P",
+        "purpose": "確認 NeurIPS 正式論文。"
+      },
+      {
+        "sourceId": "B01-022-A",
+        "purpose": "讀半群、all2all、finetuning 及計算資源附錄。"
+      },
+      {
+        "sourceId": "B01-022-C",
+        "purpose": "對齊作者原碼、權重與 PDEgym 下載。"
+      }
+    ],
+    "tags": [
+      "PDE基礎模型",
+      "神經算子",
+      "半群",
+      "跨物理轉移"
+    ],
+    "sources": [
+      {
+        "id": "B01-022-P",
+        "title": "Poseidon: Efficient Foundation Models for PDEs",
+        "authors": [
+          "Maximilian Herde",
+          "Bogdan Raonić",
+          "Tobias Rohner",
+          "Roger Käppeli",
+          "Roberto Molinaro",
+          "Emmanuel de Bézenac",
+          "Siddhartha Mishra"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "paper",
+        "url": "https://papers.nips.cc/paper/2024/file/84e1b1ec17bb11c57234e96433022a9a-Paper-Conference.pdf",
+        "doi": null,
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已核對 NeurIPS 官方論文入口與題名；具體方法查讀 A 的 2024 v2，未逐頁比較兩檔。"
+      },
+      {
+        "id": "B01-022-I",
+        "title": "ETH SAM Research Reports 2024 — Report 2024-38",
+        "authors": [
+          "ETH Zurich, Seminar for Applied Mathematics"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "url": "https://math.ethz.ch/sam/research/reports/.ethz_search.html?year=2024",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀官方報告名錄，核對七名作者、報告編號及 Poseidon 題名；報告 PDF 超過工具大小限制。"
+      },
+      {
+        "id": "B01-022-A",
+        "title": "Poseidon: Efficient Foundation Models for PDEs",
+        "authors": [
+          "Maximilian Herde",
+          "Bogdan Raonić",
+          "Tobias Rohner",
+          "Roger Käppeli",
+          "Roberto Molinaro",
+          "Emmanuel de Bézenac",
+          "Siddhartha Mishra"
+        ],
+        "year": 2024,
+        "date": "2024-11-05",
+        "type": "preprint",
+        "url": "https://arxiv.org/html/2405.19101v2",
+        "doi": "10.48550/arXiv.2405.19101",
+        "status": "preprint",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀作者隸屬、方法第 2 節與實驗資料／下游任務段落；未執行預訓練或逐一核對全部附錄表格。"
+      },
+      {
+        "id": "B01-022-C",
+        "title": "Poseidon author implementation, pretrained models and PDEgym data links",
+        "authors": [
+          "CAMLab, ETH Zurich"
+        ],
+        "year": null,
+        "date": null,
+        "type": "code",
+        "url": "https://github.com/camlab-ethz/poseidon",
+        "doi": null,
+        "status": "author-deposited",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已核對原文連結的官方作者 repo、模型與資料入口；未下載全部權重與訓練集。"
+      }
+    ]
+  },
+  {
+    "id": "B01-023",
+    "batchId": "B01",
+    "focusDisciplineId": "C04",
+    "title": "磁響應奈米網感測：把力學刺激與一氧化氮讀出分開校準",
+    "titleEn": "Magneto-Responsive Nanomesh Biosensing of Mechanically Evoked Nitric Oxide",
+    "group": "化學",
+    "disciplineIds": [
+      "C04",
+      "C05",
+      "X03",
+      "L01"
+    ],
+    "institutionKey": "ni2026-023",
+    "institutionName": "Wuhan University (WHU)",
+    "institutionRelation": "原文十位作者的隸屬均為武漢大學：化學與分子科學學院、土木建築工程學院及科研公共服務平台。金凱琪為第一作者、劉艷玲為通訊作者；校方新聞與原文相符，不涉及 Wuhan University of Technology。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-023"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-023",
+        "relation": "原文十位作者的隸屬均為武漢大學：化學與分子科學學院、土木建築工程學院及科研公共服務平台。金凱琪為第一作者、劉艷玲為通訊作者；校方新聞與原文相符，不涉及 Wuhan University of Technology。",
+        "sourceIds": [
+          "B01-023-P",
+          "B01-023-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "summary": "磁場驅動的柔性網膜同時承載細胞、施加形變和量測電流，研究難點是把機械動作造成的電化學假訊號與細胞真正釋放的分子分開。這篇工作結合磁性奈米纖維、導電聚合物與催化層，測試成骨前驅細胞的力學訊號轉導。",
+    "researchQuestion": "在電極同時變形與偵測時，如何證明暫態電流主要反映 NO 生成，而非有效面積、導電性或磁場直接造成的變動？",
+    "whyFrontier": "量測與刺激裝置整合後，兩者的誤差也會耦合。只有獨立的形變校準、無細胞電化學對照及生物路徑擾動同時成立，才有資格把訊號連結到 Piezo1／鈣離子／NOS。",
+    "prerequisites": [
+      "電催化、電流積分與傳質限制",
+      "磁性軟材料、連續介質力學及有限元素",
+      "細胞力學訊號轉導與因果對照設計"
+    ],
+    "formalism": {
+      "equation": "ε=(L_arc−L_chord)/L_chord；Q_NO=∫(I_cell−I_background)dt；n_detected=Q_NO/(zF)",
+      "notation": [
+        "ε 是網膜幾何伸長估計；z 為反應電子數，F 為 Faraday 常數。",
+        "n_detected 是電極偵測量，若收集效率未知不能直接稱為全部細胞釋放量。"
+      ],
+      "assumptions": [
+        "電流背景包含機械擾動，且校準須在相同變形與介質下進行。",
+        "電量換算要求指定反應、法拉第效率和收集效率，不能默認皆為一。"
+      ],
+      "interpretation": "把力、電與生物的量測鏈拆開，有助於辨認一個看似漂亮的即時曲線是否可定量。"
+    },
+    "results": [
+      {
+        "claim": "網膜在 0–10% 形變及 200 次 10% 形變後，作者報告電化學探針氧化峰電流變化很小。",
+        "sourceIds": [
+          "B01-023-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "是特定測試條件的穩定性；不能外推為任意組織或長期植入都無漂移。"
+      },
+      {
+        "claim": "NO 校準範圍為 20 nM–2 μM，偵測極限報告 5 nM（S/N=3）；細胞刺激訊號受 NOS 及機械敏感通道相關處理影響。",
+        "sourceIds": [
+          "B01-023-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "體外校準偵測極限不等於體內實用極限；藥理抑制不是 Piezo1 唯一路徑的基因因果證明。"
+      }
+    ],
+    "methods": [
+      "以弦弧幾何與有限元素交叉校準磁場造成的網膜形變。",
+      "比較 FeTCP／sorbitol／PEDOT 組合的催化與拉伸穩定性。",
+      "使用無細胞、固定網膜、NOS 抑制與 Ca²⁺／通道擾動分離來源。"
+    ],
+    "derivation": [
+      {
+        "title": "材料結構限定驅動",
+        "equation": "磁化 M(B) + 應力應變曲線 → 力學模型輸入",
+        "reason": "PU/Fe₃O₄ 網膜提供磁響應與柔性，量測材料參數後才能建立變形模型。",
+        "assumptions": "不能只用外加 B 就推定細胞受力，幾何和邊界同樣重要。",
+        "sourceIds": [
+          "B01-023-P"
+        ]
+      },
+      {
+        "title": "用幾何與 FEA 交叉定量",
+        "equation": "ε=(L_arc−L_chord)/L_chord",
+        "reason": "磁場下形狀近似圓弧，並以有限元素比較 100–450 mT 的位移與變形幅度。",
+        "assumptions": "圓弧是近似；局部應力場仍需模型和影像支持。",
+        "sourceIds": [
+          "B01-023-P"
+        ]
+      },
+      {
+        "title": "先驗證電極自身穩定",
+        "equation": "I_probe(ε,N_cycle)/I_probe(0)",
+        "reason": "以標準電化學探針測試變形及循環，將催化讀出穩定性和細胞訊號分開。",
+        "assumptions": "標準探針穩定不保證所有生物介質都無污染或傳質改變。",
+        "sourceIds": [
+          "B01-023-P"
+        ]
+      },
+      {
+        "title": "定量分子訊號並扣背景",
+        "equation": "I−I₀=kC_NO；Q=∫ΔI dt",
+        "reason": "在校準範圍建立靈敏度，再扣除機械擾動後積分；區分瞬時濃度估計與總偵測量。",
+        "assumptions": "線性濃度校準不直接給完整細胞釋放通量。",
+        "sourceIds": [
+          "B01-023-P",
+          "B01-023-D"
+        ]
+      },
+      {
+        "title": "用路徑擾動排除替代解釋",
+        "equation": "形變 → Ca²⁺變化 → NOS／NO",
+        "reason": "比較無細胞、限制形變、L-NMMA、Yoda1、GsMTx4 和鈣離子條件，檢查每個環節。",
+        "assumptions": "藥理工具可能有非特異作用；細胞存活與接觸面積是必要對照。",
+        "sourceIds": [
+          "B01-023-P"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若加入 Piezo1 基因擾動及回補，機械刺激對 NO 的效應能否仍被同一路徑解釋？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-023-P"
+        ]
+      },
+      {
+        "question": "組織蛋白吸附、慢性發炎與反覆形變會如何改變電極收集效率和校準斜率？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-023-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重建原文形變校準、NO 校準與細胞電流積分",
+      "inputs": "PMC 提供的 Source Data XLSX（約 955 KB）、Supplementary Information、原始電流時間序列、FEA 幾何與材料參數。",
+      "steps": [
+        "對照原圖和資料工作表，核對單位、重複數及誤差條定義。",
+        "重算弦弧伸長並和作者 FEA／磁場資料比較。",
+        "重擬 NO 校準及空白噪聲，核對 5 nM 的 S/N 判準。",
+        "使用同一背景、積分窗與對照重算細胞訊號，再檢查收集效率和非特異擾動限制。"
+      ],
+      "baseline": "原文圖 2 的形變曲線、圖 4 校準及圖 5–6 細胞對照；零細胞與限制形變為必要基線。",
+      "diagnostics": [
+        "校準線性範圍、空白方差、背景扣除及積分窗。",
+        "細胞數、存活、電極面積和形變局部不均勻性。"
+      ],
+      "deliverables": [
+        "逐圖重算表與形變／濃度／電量單位檢核。",
+        "藥理對照效應及不能識別的因果環節。"
+      ],
+      "compute": "原表與曲線可用 CPU 分析；有限元素需相容求解器及完整輸入，原實驗需微製程、電化學與細胞平台。",
+      "scope": "先重現論文量測與統計鏈；不宣稱已重新製作感測器、完成細胞或動物實驗。",
+      "expectedOutcome": "預期產出可逐圖對照的數值與差異報告；本導讀尚未下載完整輸入、執行原始工作流程或重現原論文結果。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "B01-023-I",
+        "purpose": "確認武漢大學三個單位和作者角色。"
+      },
+      {
+        "sourceId": "B01-023-P",
+        "purpose": "按材料、形變、電化學穩定和細胞對照順序讀。"
+      },
+      {
+        "sourceId": "B01-023-D",
+        "purpose": "對齊原圖與工作表；資料可取得不等於分析已執行。"
+      }
+    ],
+    "tags": [
+      "電化學生物感測",
+      "磁響應材料",
+      "NO",
+      "細胞力學"
+    ],
+    "sources": [
+      {
+        "id": "B01-023-P",
+        "title": "A magneto-responsive nanomesh biosensor for simultaneous mechanical stimulation and electrochemical detection",
+        "authors": [
+          "Kai-Qi Jin",
+          "Tian-Cai Sun",
+          "Zi-Xing Zhou",
+          "Jing-Du Li",
+          "Yi Zhao",
+          "Wen-Ting Fan",
+          "Jing Yan",
+          "Guo-You Huang",
+          "Wei-Hua Huang",
+          "Yan-Ling Liu"
+        ],
+        "year": 2025,
+        "date": "2025-09-02",
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12405483/",
+        "doi": "10.1038/s41467-025-63623-8",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀 PMC 原文作者隸屬、材料製備、形變、電化學校準與細胞機制結果段落；未下載全部補充影片或重算資料。"
+      },
+      {
+        "id": "B01-023-I",
+        "title": "黄卫华/刘艳玲团队在柔性电化学生物传感方面取得新进展",
+        "authors": [
+          "武漢大學"
+        ],
+        "year": 2025,
+        "date": "2025-09-05",
+        "type": "institution",
+        "url": "https://news.whu.edu.cn/info/1015/485297.htm",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀官方報導，核對唯一署名大學、第一／通訊作者及土木團隊支持。"
+      },
+      {
+        "id": "B01-023-D",
+        "title": "Source Data for magneto-responsive nanomesh biosensor",
+        "authors": [
+          "Kai-Qi Jin",
+          "Yan-Ling Liu"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "data",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/12405483/bin/41467_2025_63623_MOESM9_ESM.xlsx",
+        "doi": null,
+        "status": "author-deposited",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "從原文 Source Data 連結核對檔名及約 955 KB 大小；工具直取回報 cache miss，未驗證檔案內容或重新分析。"
+      }
+    ]
+  },
+  {
+    "id": "B01-024",
+    "batchId": "B01",
+    "focusDisciplineId": "E03",
+    "title": "亞馬孫毀林與降水：局地與非局地水汽為何在乾濕季逆轉？",
+    "titleEn": "Seasonal Reversal of Amazon Deforestation–Precipitation Responses",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E03",
+      "X04",
+      "L04",
+      "X01"
+    ],
+    "institutionKey": "ni2026-024",
+    "institutionName": "Southern University of Science and Technology (SUSTech)",
+    "institutionRelation": "原文及南科大科研部報導確認環境科學與工程學院覃穎祚為第一作者、曾振中為通訊作者，王大山為南科大合作者。Alan D. Ziegler、傅伯杰屬其他機構；太乙超算／計算平台是校內計算支援，不另算一家機構。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-024"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-024",
+        "relation": "原文及南科大科研部報導確認環境科學與工程學院覃穎祚為第一作者、曾振中為通訊作者，王大山為南科大合作者。Alan D. Ziegler、傅伯杰屬其他機構；太乙超算／計算平台是校內計算支援，不另算一家機構。",
+        "sourceIds": [
+          "B01-024-P",
+          "B01-024-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "summary": "毀林同時改變蒸散發、地表熱量和中尺度環流，局部雨量增加與區域乾燥可以並存。研究使用帶水汽追蹤和次網格植被表示的區域模式，將降水拆成亞馬孫內部與外部水汽來源，並按季節與距離比較。",
+    "researchQuestion": "在相同外部氣候強迫下，如何區分蒸散減少造成的直接乾化與局地升溫誘發的外部水汽補償，並檢驗其季節及空間尺度依賴？",
+    "whyFrontier": "觀測的空間相關與模式的反事實差異回答不同問題。以在線水汽標記追蹤來源，可以把「毀林讓雨量增或減」拆成水量收支、環流重分配和季節背景的可測機制。",
+    "prerequisites": [
+      "陸氣耦合、蒸散及區域氣候動力學",
+      "Eulerian 水汽示蹤與守恆預算",
+      "遙測資料、空間統計與多重檢定"
+    ],
+    "formalism": {
+      "equation": "P=P_tag+P_untag；r_recycle=P_tag/P；ΔP=P(S2020)−P(S2000)",
+      "notation": [
+        "tag：亞馬孫區域蒸散來源水汽形成的降水；untag：其餘來源。",
+        "S2000、S2020 為不同森林覆蓋情境，氣候強迫配對。"
+      ],
+      "assumptions": [
+        "標記水汽與主模式同時演算並遵守相同物理轉換。",
+        "固定情境差異是指定模式內的反事實；不能直接視為所有未來毀林路徑的線性係數。"
+      ],
+      "interpretation": "局部蒸散來源減少可以被外部水汽暫時補償；局部增加不等於整個流域水資源增加。"
+    },
+    "results": [
+      {
+        "claim": "作者報告濕季毀林區的非局地水汽補償可使局地降水增加，乾季則由蒸散減少造成的乾化主導。",
+        "sourceIds": [
+          "B01-024-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "已讀機制與方法段落；結果依模式、森林情境、季節與空間尺度，不能解讀為鼓勵毀林。"
+      },
+      {
+        "claim": "研究檢查不同氣候年份、森林覆蓋資料與擴大模式區域，並指出尚未包含乾旱反過來促進植被退化的完整回饋。",
+        "sourceIds": [
+          "B01-024-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這些敏感度檢查不是跨所有模式的一致性證明，未來情境不可只作線性外推。"
+      }
+    ],
+    "methods": [
+      "將 WRF-ARW 4.3.3、在線水汽追蹤與 CLM-tiling 結合。",
+      "配對森林覆蓋情境，在乾濕季分解局地／非局地降水與垂直水汽、風場。",
+      "以距離緩衝區、遙測移動視窗及氣候年份敏感度交叉檢查。"
+    ],
+    "derivation": [
+      {
+        "title": "由遙測建立次網格情境",
+        "equation": "地表通量 F_grid=Σ_k f_k F_k；Σ_k f_k=1",
+        "reason": "用森林覆蓋比例改變植被分塊，不把部分砍伐網格全數改成同一地表類型。",
+        "assumptions": "地表參數與分塊定義依 CLM-tiling，情境需相同網格。",
+        "sourceIds": [
+          "B01-024-P"
+        ]
+      },
+      {
+        "title": "用配對模擬隔離覆蓋效應",
+        "equation": "ΔX=X(S2020,forcing_y)−X(S2000,forcing_y)",
+        "reason": "相同年份與邊界強迫下相減，降低把不同氣候年誤認為森林效應的風險。",
+        "assumptions": "模式內因果對照仍受參數化與邊界條件制約。",
+        "sourceIds": [
+          "B01-024-P"
+        ]
+      },
+      {
+        "title": "在線追蹤水汽來源",
+        "equation": "∂ₜq_tag+∇·(u q_tag)=來源−匯",
+        "reason": "複製水分預報變數並同步處理輸送與相變，產生來源可分的降水。",
+        "assumptions": "此式是守恆概念式，實作需包含各水物種及微物理過程。",
+        "sourceIds": [
+          "B01-024-P",
+          "B01-024-C"
+        ]
+      },
+      {
+        "title": "分解季節競爭",
+        "equation": "ΔP=ΔP_tag+ΔP_untag",
+        "reason": "乾季看內部蒸散損失，濕季另看升溫與環流所帶來的外部水汽，對照 600–800 hPa 水汽變化。",
+        "assumptions": "不能僅從相關風向判定來源，需示蹤結果共同支持。",
+        "sourceIds": [
+          "B01-024-P"
+        ]
+      },
+      {
+        "title": "按距離與觀測方法查核",
+        "equation": "ΔP̄(r,season)=area-weighted mean of ΔP",
+        "reason": "在毀林網格與鄰近緩衝區比較，再用移動視窗觀測分析檢查方向和尺度差異。",
+        "assumptions": "移動視窗偏重局地效應，與模式全量差分不是同一估計量；空間顯著性需校正。",
+        "sourceIds": [
+          "B01-024-P",
+          "B01-024-D"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "加入乾旱導致植被退化的雙向回饋後，季節反轉與區域乾化會如何改變？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "B01-024-P"
+        ]
+      },
+      {
+        "question": "更換區域模式、微物理與陸面方案後，局地／非局地水汽分解的符號是否仍一致？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "B01-024-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重建作者季節與距離尺度的降水分解圖",
+      "inputs": "作者 figshare 24911454 v4 分析腳本；WRF 4.3.3 與 WVT／CLM-tiling 修改；GLAD 覆蓋、ERA5 強迫、GSOD 及衛星降水；原始模式輸出。",
+      "steps": [
+        "固定作者腳本版本與情境、網格、邊界強迫、spin-up 定義。",
+        "先從既有模式輸出重算 P_tag、P_untag 及水汽收支，避免先重跑所有年份。",
+        "照原文季節與距離緩衝定義，重建差分、回歸和場顯著性結果。",
+        "再以另一森林資料與擴大邊界情境檢查穩健性；完整 WRF 重跑另列成本。"
+      ],
+      "baseline": "原文 S2000／S2020 成對輸出與相同氣候年；觀測移動視窗僅作不同估計量的比較。",
+      "diagnostics": [
+        "水汽收支閉合、單位、季節日數及面積權重。",
+        "邊界水汽、森林資料、空間自相關與多重檢定敏感度。"
+      ],
+      "deliverables": [
+        "逐季節局地／非局地降水與距離曲線。",
+        "原碼版本、模式修改、輸入資料及方法差異表。"
+      ],
+      "compute": "既有輸出的選區分析可用多核心 CPU；2001–2022 多情境 WRF 重跑需要 HPC 與大量儲存，不能視為筆電小模型。",
+      "scope": "目標是原始模式與觀測分析鏈，尚未取得所有模式輸出或重跑；不以簡化水桶模型取代。",
+      "expectedOutcome": "預期產出可逐圖對照的數值與差異報告；本導讀尚未下載完整輸入、執行原始工作流程或重現原論文結果。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "B01-024-I",
+        "purpose": "確認環境學院與校內超算支援。"
+      },
+      {
+        "sourceId": "B01-024-P",
+        "purpose": "先讀來源示蹤及模式／觀測估計量差異。"
+      },
+      {
+        "sourceId": "B01-024-D",
+        "purpose": "核對作者分析版本及實際可取得的輸出。"
+      },
+      {
+        "sourceId": "B01-024-C",
+        "purpose": "區分上游 WRF 與作者修改，避免誤用最新版。"
+      }
+    ],
+    "tags": [
+      "陸氣耦合",
+      "水汽示蹤",
+      "亞馬孫",
+      "尺度效應"
+    ],
+    "sources": [
+      {
+        "id": "B01-024-P",
+        "title": "Impact of Amazonian deforestation on precipitation reverses between seasons",
+        "authors": [
+          "Yingzuo Qin",
+          "Dashan Wang",
+          "Alan D. Ziegler",
+          "Bojie Fu",
+          "Zhenzhong Zeng"
+        ],
+        "year": 2025,
+        "date": "2025-03-05",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41586-024-08570-y",
+        "doi": "10.1038/s41586-024-08570-y",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀期刊／PMC 索引的機制、WRF-WVT 與 CLM-tiling 方法、敏感度、討論及資料程式聲明；期刊直開轉登入、PMC 直開有驗證頁，未聲稱下載完整輸出。"
+      },
+      {
+        "id": "B01-024-I",
+        "title": "Nature：南科大环境学院曾振中团队研究首次揭示亚马孙森林砍伐影响降水新机制",
+        "authors": [
+          "南方科技大學科研部"
+        ],
+        "year": 2025,
+        "date": "2025-03-06",
+        "type": "institution",
+        "url": "https://osrp.sustech.edu.cn/news/1671.html",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀官方正文，確認南科大第一單位、作者、環境學院與太乙超算支持。"
+      },
+      {
+        "id": "B01-024-D",
+        "title": "Analysis and figure scripts for Amazonian deforestation–precipitation study, version 4",
+        "authors": [
+          "Yingzuo Qin"
+        ],
+        "year": null,
+        "date": null,
+        "type": "code",
+        "url": "https://doi.org/10.6084/m9.figshare.24911454.v4",
+        "doi": "10.6084/m9.figshare.24911454.v4",
+        "status": "author-deposited",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "由原文 Code availability 核對 DOI 與版本；工具無法開啟 DOI 落地頁，未檢查檔案內容或授權。"
+      },
+      {
+        "id": "B01-024-C",
+        "title": "WRF official model repository",
+        "authors": [
+          "WRF development team"
+        ],
+        "year": null,
+        "date": null,
+        "type": "code",
+        "url": "https://github.com/wrf-model/WRF",
+        "doi": null,
+        "status": "author-deposited",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已核對官方上游 repo；原文使用 v4.3.3 及作者耦合修改，未確認標準版包含全部 WVT／CLM-tiling 改動。"
+      }
+    ]
+  },
+  {
+    "id": "B01-025",
+    "batchId": "B01",
+    "focusDisciplineId": "M06",
+    "title": "Prediction-powered inference：用少量真實標籤修正大量 AI 預測",
+    "titleEn": "Prediction-Powered Inference with Empirical Bias Rectification",
+    "group": "數學",
+    "disciplineIds": [
+      "M06",
+      "X02",
+      "X06",
+      "X04"
+    ],
+    "institutionKey": "ni2026-025",
+    "institutionName": "University of California, Berkeley (UC Berkeley)",
+    "institutionRelation": "2023 原文作者 Anastasios N. Angelopoulos、Stephen Bates、Clara Fannjiang、Michael I. Jordan、Tijana Zrnic 均署名 UC Berkeley；Science 作者版列 EECS。校方新聞亦確認 Berkeley 團隊及 Jordan 的 EECS／統計共同任職。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-025"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-025",
+        "relation": "2023 原文作者 Anastasios N. Angelopoulos、Stephen Bates、Clara Fannjiang、Michael I. Jordan、Tijana Zrnic 均署名 UC Berkeley；Science 作者版列 EECS。校方新聞亦確認 Berkeley 團隊及 Jordan 的 EECS／統計共同任職。",
+        "sourceIds": [
+          "B01-025-P",
+          "B01-025-I",
+          "B01-025-A"
+        ]
+      }
+    ],
+    "checkedOn": "2026-11-23",
+    "status": "研究導讀，尚未重現",
+    "summary": "AI 預測可以擴大樣本，也會把系統偏差帶進科學結論。PPI 用一批有真實標籤的樣本估計預測誤差，再校正大量未標註樣本的估計，讓不確定度同時包含模型輸出與偏差修正的抽樣波動。",
+    "researchQuestion": "在標籤昂貴而預測大量可得時，如何增加平均值或迴歸係數的推論精度，同時避免把模型預測當成真實觀測而得到過窄且偏移的區間？",
+    "whyFrontier": "模型準確度與科學推論有效性是不同要求。原版方法容許任意固定預測器，但保證依賴抽樣、資料分割和估計量的正則性；其價值是可審核的偏差修正，而非宣稱 AI 不會犯錯。",
+    "prerequisites": [
+      "中央極限定理、漸近推論與 M-estimation",
+      "半監督推論、控制變量與樣本切分",
+      "凸損失梯度、sandwich 變異數與區間覆蓋"
+    ],
+    "formalism": {
+      "equation": "θ̂_PP=mean_N f(X̃)−mean_n[f(X)−Y]；SE²=s²_(f−Y)/n+s²_f/N；CI=θ̂_PP±z_(1−α/2)SE",
+      "notation": [
+        "n：有真標籤的校正樣本；N：未標籤樣本；f：預先固定的預測器。",
+        "此為原版 λ=1 的平均值估計與常態近似區間；不是後續自適應權重 PPI++。"
+      ],
+      "assumptions": [
+        "兩批樣本具有相應的同分布、獨立抽樣條件，預測器訓練不洩漏校正標籤。",
+        "有限二階動差及適用的漸近條件；有限母體或分布移轉須採原文對應延伸，不能沿用獨立兩樣本 SE。"
+      ],
+      "interpretation": "偏差項以真標籤校正；模型差也可維持漸近有效性，但不保證原版區間一定短於純標籤方法。"
+    },
+    "results": [
+      {
+        "claim": "原文 Algorithm 1 用預測均值減去經驗預測誤差，並把兩部分變異數合併形成區間。",
+        "sourceIds": [
+          "B01-025-A"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "常態近似是漸近保證；小樣本、強偏態或不正確切分可能影響實際覆蓋。"
+      },
+      {
+        "claim": "原文以蛋白體、星系、基因表達、森林與人口資料比較；Table 2 的森林案例報告 PPI 21 個標籤、傳統方法 35 個標籤達到指定發現判準。",
+        "sourceIds": [
+          "B01-025-A"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "是作者特定檢定、重複切分及版本結果，並非任意種子都得到同一最小 n；本導讀不把該數字當成本地已重現。"
+      }
+    ],
+    "methods": [
+      "將預測估計與標籤上的 rectifier 配對，分開估計兩部分不確定度。",
+      "把平均值推廣為凸損失梯度的零點／信賴集合，另處理迴歸結構。",
+      "以作者封裝的小型真實資料和固定版本程式，檢查區間寬度、涵蓋及原表發現門檻。"
+    ],
+    "derivation": [
+      {
+        "title": "寫出無偏修正恆等式",
+        "equation": "E[Y]=E[f(X)]−E[f(X)−Y]",
+        "reason": "同一母體下預測均值的偏差由標籤樣本殘差補回，無須假設 f 是正確模型。",
+        "assumptions": "兩個期望必須對同一目標分布，不能忽略標籤選取偏差。",
+        "sourceIds": [
+          "B01-025-A"
+        ]
+      },
+      {
+        "title": "建立兩樣本估計",
+        "equation": "θ̂_PP=N⁻¹Σf(X̃_i)−n⁻¹Σ(f(X_i)−Y_i)",
+        "reason": "大量廉價預測降低第一項變異，少量真標籤決定偏差修正精度。",
+        "assumptions": "固定原版 λ=1；加入最佳化權重屬不同方法版本。",
+        "sourceIds": [
+          "B01-025-A",
+          "B01-025-C"
+        ]
+      },
+      {
+        "title": "合併不確定度",
+        "equation": "Var(θ̂_PP)=Var(f)/N+Var(f−Y)/n",
+        "reason": "獨立樣本時交叉共變為零，再用經驗變異及常態分位數形成區間。",
+        "assumptions": "樣本重疊或錯誤索引會產生未計入的共變，須核對資料列對應。",
+        "sourceIds": [
+          "B01-025-A"
+        ]
+      },
+      {
+        "title": "推廣到凸估計",
+        "equation": "E[∇ℓ_θ(X,Y)]=E[∇ℓ_θ(X,f(X))]+E[∇ℓ_θ(X,Y)−∇ℓ_θ(X,f(X))]",
+        "reason": "將 rectifier 放在梯度而非直接替代目標值，反演包含零的集合以得到參數區間。",
+        "assumptions": "凸性、梯度與正則性條件須依平均值、分位數或迴歸各自確認。",
+        "sourceIds": [
+          "B01-025-A"
+        ]
+      },
+      {
+        "title": "以實際覆蓋和成本評估",
+        "equation": "coverage=mean(1{θ*∈CI})；width=upper−lower",
+        "reason": "在作者真實資料反覆切分，與純標籤和直接插補比較，避免只看區間變短。",
+        "assumptions": "有限資料的母體真值與實際未知總體不同；Table 2 還需原檢定和重複規則。",
+        "sourceIds": [
+          "B01-025-A",
+          "B01-025-C"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "真實標籤若只出現在容易量測的個體，何種取樣或重加權設計能恢復目標總體的推論？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-025-A"
+        ]
+      },
+      {
+        "question": "自適應訓練或後續模型更新如何與校正集分離，並維持長期有效的區間？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "B01-025-A"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "對齊 Science 版森林案例及 Table 2 原值",
+      "inputs": "arXiv 2301.09633v4／Science 版、作者 ppi_py 歷史 commit、forest.npz、小型真值與預測陣列、原 Notebook 的 n 網格和發現判準。",
+      "steps": [
+        "固定 2023 歷史版本而非最新預設，明確設定原版權重 1（歷史參數名可能為 lhat）。",
+        "核對資料與亂數切分索引，保證已標註及未標註陣列對應同一置換且互斥。",
+        "依原 Notebook 的假設、α、目標拒絕比例及重複次數重算原表；另記所有可追溯的版本差異。",
+        "將觀察到的 n、區間寬度及涵蓋與 Table 2 的 21／35 比較；不吻合就保留差異，不改種子追逐成功。"
+      ],
+      "baseline": "原 Table 2 森林 PPI n=21、classical n=35，並保留連續的拒絕比例曲線；數值容差須事先依重複抽樣定義。",
+      "diagnostics": [
+        "歷史 lhat／現行 lam 是否固定為 1，是否誤跑 PPI++。",
+        "隨機切分索引、未標籤集合、重複次數及拒絕門檻的版本差異。"
+      ],
+      "deliverables": [
+        "作者程式、公開資料、固定版本與執行命令。",
+        "原值／重算值對照及未吻合原因，包含 Monte Carlo 不確定度。"
+      ],
+      "compute": "作者封裝資料適合 CPU 筆電；不需重新訓練森林遙測神經網路。時間與版本應以實際執行紀錄為準。",
+      "scope": "此導讀提供原研究的重現目標；專案若另有執行紀錄，是否重現以其逐項原值比對狀態為準，不由本導讀預告成功。",
+      "expectedOutcome": "原表的部分重算已另存 reports/ppi-reproduction.json：預定種子得到 PPI／classical 26／35，原表為 21／35，狀態 not-reproduced；本篇不將方法函式吻合或傳統基線吻合視為 PPI 原結果已重現。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "B01-025-I",
+        "purpose": "理解 Berkeley 團隊希望避免的科學偏差。"
+      },
+      {
+        "sourceId": "B01-025-P",
+        "purpose": "核對正式 Science 篇名、日期與 DOI。"
+      },
+      {
+        "sourceId": "B01-025-A",
+        "purpose": "讀 Algorithm 1、凸估計推導、Fig. 1／Table 2 及實驗細節。"
+      },
+      {
+        "sourceId": "B01-025-C",
+        "purpose": "固定原版程式與資料，區別後續 PPI++ 預設。"
+      }
+    ],
+    "tags": [
+      "PPI",
+      "偏差校正",
+      "科學推論",
+      "不確定度",
+      "原值重現"
+    ],
+    "sources": [
+      {
+        "id": "B01-025-P",
+        "title": "Prediction-powered inference",
+        "authors": [
+          "Anastasios N. Angelopoulos",
+          "Stephen Bates",
+          "Clara Fannjiang",
+          "Michael I. Jordan",
+          "Tijana Zrnic"
+        ],
+        "year": 2023,
+        "date": "2023-11-09",
+        "type": "paper",
+        "url": "https://www.science.org/doi/10.1126/science.adi6000",
+        "doi": "10.1126/science.adi6000",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已核對 Science／PubMed 出版資訊及原文作者版首頁隸屬；方法以 A 的 2023-11-09 v4 查讀，未宣稱 Science 網頁完整可讀。"
+      },
+      {
+        "id": "B01-025-I",
+        "title": "How to use AI for discovery — without leading science astray",
+        "authors": [
+          "Kara Manke"
+        ],
+        "year": 2023,
+        "date": "2023-11-09",
+        "type": "institution",
+        "url": "https://news.berkeley.edu/2023/11/09/how-to-use-ai-for-discovery-without-leading-science-astray/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀 Berkeley 官方新聞與 Jordan EECS／統計共同任職。"
+      },
+      {
+        "id": "B01-025-A",
+        "title": "Prediction-Powered Inference",
+        "authors": [
+          "Anastasios N. Angelopoulos",
+          "Stephen Bates",
+          "Clara Fannjiang",
+          "Michael I. Jordan",
+          "Tijana Zrnic"
+        ],
+        "year": 2023,
+        "date": "2023-11-09",
+        "type": "preprint",
+        "url": "https://arxiv.org/html/2301.09633v4",
+        "doi": "10.48550/arXiv.2301.09633",
+        "status": "preprint",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "已讀 v4 Algorithm 1、均值／凸估計架構及 Table 2；未把較早 v2 的圖號與案例直接混用。"
+      },
+      {
+        "id": "B01-025-C",
+        "title": "ppi_py: prediction-powered inference author code and datasets",
+        "authors": [
+          "Anastasios N. Angelopoulos",
+          "PPI contributors"
+        ],
+        "year": null,
+        "date": null,
+        "type": "code",
+        "url": "https://github.com/aangelopoulos/ppi_py",
+        "doi": null,
+        "status": "author-deposited",
+        "verifiedOn": "2026-11-23",
+        "verificationScope": "由原文 v4 code 連結核對作者 repo、資料載入與 notebook 入口；目前版本含後續方法，重現需固定歷史 commit 及原版權重。"
+      }
+    ]
+  }
+]

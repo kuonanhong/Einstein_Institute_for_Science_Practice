@@ -1,0 +1,679 @@
+[
+  {
+    "id": "R-M01",
+    "title": "MIT 18.01SC Single Variable Calculus（2010）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "M01"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-M02",
+    "title": "MIT 18.06SC Linear Algebra（2011）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "M02"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-M03",
+    "title": "MIT 18.701 Algebra I（2010）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "M03"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-M04",
+    "title": "MIT 18.901 Introduction to Topology（2004）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "M04"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-M05",
+    "title": "MIT 18.785 Number Theory I（2021，研究所）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "M05"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-M06",
+    "title": "MIT 18.05 Introduction to Probability and Statistics（2022）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "M06"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-M07",
+    "title": "MIT 18.03SC Differential Equations（2011）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "M07"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-M08",
+    "title": "MIT 6.042J Mathematics for Computer Science（2015）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "M08"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-P01",
+    "title": "MIT 8.01SC Classical Mechanics（2016）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "P01"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-P02",
+    "title": "MIT 8.02 Physics II: Electricity and Magnetism（2019）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "P02"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-P03",
+    "title": "MIT 8.03SC Physics III: Vibrations and Waves（2016）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "P03"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-P04",
+    "title": "MIT 8.044 Statistical Physics I（2013）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "P04"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-P05",
+    "title": "MIT 8.04 Quantum Physics I（2016）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "P05"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-P06",
+    "title": "MIT 8.962 General Relativity（2020，研究所）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "P06"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-P07",
+    "title": "MIT 8.231 Physics of Solids I（2006）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/8-231-physics-of-solids-i-fall-2006/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "P07"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-P08",
+    "title": "CERN Open Data Portal",
+    "institution": "CERN",
+    "url": "https://opendata.cern.ch/",
+    "kind": "開放研究資料",
+    "language": "英文",
+    "disciplineIds": [
+      "P08"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-C01",
+    "title": "MIT 5.111SC Principles of Chemical Science（2014）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "C01"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-C02",
+    "title": "MIT 5.12 Organic Chemistry I（2003）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2003/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "C02"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-C03",
+    "title": "MIT 5.60 Thermodynamics & Kinetics（2008）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "C03"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-C04",
+    "title": "NIST Chemistry WebBook, SRD 69",
+    "institution": "National Institute of Standards and Technology",
+    "url": "https://webbook.nist.gov/chemistry/",
+    "kind": "標準參考資料",
+    "language": "英文",
+    "disciplineIds": [
+      "C04"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-C05",
+    "title": "MIT 3.091SC Introduction to Solid State Chemistry（2010）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "C05"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-C06",
+    "title": "RCSB Protein Data Bank",
+    "institution": "RCSB PDB",
+    "url": "https://www.rcsb.org/",
+    "kind": "開放研究資料",
+    "language": "英文",
+    "disciplineIds": [
+      "C06"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-E01",
+    "title": "MIT 12.001 Introduction to Geology（2013）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/12-001-introduction-to-geology-fall-2013/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "E01"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-E02",
+    "title": "USGS Search Earthquake Catalog",
+    "institution": "U.S. Geological Survey",
+    "url": "https://earthquake.usgs.gov/earthquakes/search/",
+    "kind": "開放研究資料",
+    "language": "英文",
+    "disciplineIds": [
+      "E02"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-E03",
+    "title": "NOAA Weather and Atmosphere 教育資源",
+    "institution": "National Oceanic and Atmospheric Administration",
+    "url": "https://www.noaa.gov/education/resource-collections/weather-atmosphere",
+    "kind": "官方教育資源",
+    "language": "英文",
+    "disciplineIds": [
+      "E03"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-E04",
+    "title": "NOAA National Ocean Service Education",
+    "institution": "National Oceanic and Atmospheric Administration",
+    "url": "https://oceanservice.noaa.gov/education/",
+    "kind": "官方教育資源",
+    "language": "英文",
+    "disciplineIds": [
+      "E04"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-E05",
+    "title": "NASA Science: Universe",
+    "institution": "NASA",
+    "url": "https://science.nasa.gov/universe/",
+    "kind": "官方研究與教育入口",
+    "language": "英文",
+    "disciplineIds": [
+      "E05"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-E06",
+    "title": "NASA Planetary Data System",
+    "institution": "NASA",
+    "url": "https://pds.nasa.gov/",
+    "kind": "開放研究資料",
+    "language": "英文",
+    "disciplineIds": [
+      "E06"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-L01",
+    "title": "MIT 7.01SC Fundamentals of Biology（2011）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "L01"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-L02",
+    "title": "NCBI Datasets：基因體、序列與註解",
+    "institution": "National Center for Biotechnology Information",
+    "url": "https://www.ncbi.nlm.nih.gov/datasets/",
+    "kind": "開放研究資料",
+    "language": "英文",
+    "disciplineIds": [
+      "L02"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-L03",
+    "title": "Understanding Evolution",
+    "institution": "University of California, Berkeley",
+    "url": "https://evolution.berkeley.edu/",
+    "kind": "官方教育資源",
+    "language": "英文",
+    "disciplineIds": [
+      "L03"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-L04",
+    "title": "NEON Open Ecological Data",
+    "institution": "NSF National Ecological Observatory Network",
+    "url": "https://www.neonscience.org/data",
+    "kind": "開放研究資料",
+    "language": "英文",
+    "disciplineIds": [
+      "L04"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-L05",
+    "title": "OpenStax Microbiology：開放教科書",
+    "institution": "OpenStax, Rice University",
+    "url": "https://openstax.org/books/microbiology/pages/1-introduction",
+    "kind": "開放教科書",
+    "language": "英文",
+    "disciplineIds": [
+      "L05"
+    ],
+    "access": "免費教科書；部分閱讀功能可能要求免費帳號，重製依 OpenStax 當前授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-L06",
+    "title": "Allen Brain Map / Brain Knowledge Platform",
+    "institution": "Allen Institute",
+    "url": "https://brain-map.org/",
+    "kind": "開放研究資料",
+    "language": "英文",
+    "disciplineIds": [
+      "L06"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-X01",
+    "title": "MIT 18.335J Introduction to Numerical Methods（2019）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "X01"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-X02",
+    "title": "MIT 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning（2018）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "X02"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-X03",
+    "title": "MIT 8.592J Statistical Physics in Biology（2011，研究所）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "X03"
+    ],
+    "access": "課程頁與其開放教材可免費瀏覽；指定商業教科書不代表免費，使用條件依 MIT OCW 與各素材授權。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-X04",
+    "title": "NASA Science: Earth",
+    "institution": "NASA",
+    "url": "https://science.nasa.gov/earth/",
+    "kind": "官方研究與教育入口",
+    "language": "英文",
+    "disciplineIds": [
+      "X04"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-X05",
+    "title": "IBM Quantum Learning",
+    "institution": "IBM Quantum",
+    "url": "https://quantum.cloud.ibm.com/learning/en",
+    "kind": "官方開放教材",
+    "language": "英文",
+    "disciplineIds": [
+      "X05"
+    ],
+    "access": "學習內容公開；量子運算服務或部分功能可能需帳號及額外服務條件。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-X06",
+    "title": "NIST/SEMATECH e-Handbook：Exploratory Data Analysis",
+    "institution": "National Institute of Standards and Technology",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/eda.htm",
+    "kind": "方法與參考手冊",
+    "language": "英文",
+    "disciplineIds": [
+      "X06"
+    ],
+    "access": "公開瀏覽；外連教材、個別資料及再利用條件依來源規定。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-M05-START",
+    "title": "MIT 18.781 Theory of Numbers（2012，入門）",
+    "institution": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/",
+    "kind": "開放課程",
+    "language": "英文",
+    "disciplineIds": [
+      "M05"
+    ],
+    "access": "公開瀏覽；個別資料存取、引用及再利用依來源條件。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-E03-DATA",
+    "title": "NOAA GHCN-Daily 全球測站氣候資料",
+    "institution": "NOAA National Centers for Environmental Information",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+    "kind": "開放研究資料",
+    "language": "英文",
+    "disciplineIds": [
+      "E03",
+      "X04"
+    ],
+    "access": "公開瀏覽；個別資料存取、引用及再利用依來源條件。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-E04-DATA",
+    "title": "Argo 海洋剖面資料入口",
+    "institution": "Argo Program / Scripps Institution of Oceanography",
+    "url": "https://argo.ucsd.edu/data/",
+    "kind": "開放研究資料",
+    "language": "英文",
+    "disciplineIds": [
+      "E04"
+    ],
+    "access": "公開瀏覽；個別資料存取、引用及再利用依來源條件。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-E05-DATA",
+    "title": "Gaia 恆星資料與存取指南",
+    "institution": "Space Telescope Science Institute / MAST",
+    "url": "https://archive.stsci.edu/missions-and-data/gaia",
+    "kind": "開放研究資料",
+    "language": "英文",
+    "disciplineIds": [
+      "E05"
+    ],
+    "access": "公開瀏覽；個別資料存取、引用及再利用依來源條件。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  },
+  {
+    "id": "R-C06-EDU",
+    "title": "PDB-101 結構生物學教育與資料指南",
+    "institution": "RCSB PDB",
+    "url": "https://pdb101.rcsb.org/",
+    "kind": "官方教育資源",
+    "language": "英文",
+    "disciplineIds": [
+      "C06",
+      "X03"
+    ],
+    "access": "公開瀏覽；個別資料存取、引用及再利用依來源條件。",
+    "verificationStatus": "verified",
+    "checkedOn": "2026-11-15",
+    "verificationNote": "已開啟官方頁面並確認主題與入口；尚未逐一驗證所有下載檔、作業、資料集或完成學術內容審查。"
+  }
+]

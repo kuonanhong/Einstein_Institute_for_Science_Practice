@@ -1,0 +1,107 @@
+# 愛因斯坦理科實踐學院 · 全球前沿研究與 GitHub 發布版
+
+Einstein Science Academy — Frontiers of Science · **4.1.0 / 2026-11-23**
+
+以原始論文、核心推導、未解問題及可執行實作建立理學知識體系。網站、研究資料、實作紀錄與匯出文件由同一批來源建置。
+
+## 本版新增
+
+- **全球前沿精選 G01：10 份新導讀**，涵蓋 Stanford、UC Berkeley、IP Paris／École polytechnique、TUM、LMU、東京、大阪、清華及北京大學。新增選題尚未執行原始結果重現。
+- 每篇附至少五步核心推導、未解問題、證據限制、重現方案及原始來源。公開材料先保存在本機 `sources/global-frontier/`，逐檔記錄來源、授權及 SHA-256，再同步到 GitHub。
+- 「全球前沿精選」入口、10 份導讀篩選、公開材料下載、87 份全站研究導讀合輯；巴黎補充入口不改寫 Nature Index 排名。
+
+## 已完成的第 1–25 名研究
+
+- **第 1–25 名逐家首輪盤點**：每家至少兩個官方研究單位入口、一篇博士級代表論文、至少四步核心推導、至少兩個未解／延伸問題及具體重現方案。
+- **原始結果重現**：已執行三篇公開資料分析，Harvard 與 SEVtras 的指定子結果通過；Berkeley PPI 的原表尚未完全一致，保留實際方法與差異。依作者公開資料重算指定論文圖表／數值，保留目標、容許誤差、實際觀測、程式版本、資料 SHA-256 與授權。詳見 `exports/original-reproductions.json`、`reproductions/README.md`。
+- 網頁新增「第 1–25 名逐家研究」與「原始結果重現」。研究目錄可分開篩選 25 份新專題、40 份學門專題與 12 份延伸導讀。
+- 25 家是選定研究群的首輪盤點，並非全機構所有成果均已整理。原始結果驗收只涵蓋報告指定範圍。
+
+## 持續保留的內容
+
+- **40 份學門專屬研究檔案**：數學 8、物理 8、化學 6、地球與行星 6、生命科學 6、交叉理學 6。每門至少一份指定原始論文、四步核心推導、兩個未解／延伸問題、重現研究設計。
+- 主要專題共 **219 個推導步驟、80 個未解／延伸問題**；全站文獻依 DOI／網址去重並保留來源版本與查閱紀錄。
+- **40 個已執行 Python 縮小模型基準**：160 項檢查通過，固定種子同環境執行兩次一致；保留參數、數值、檢查、時間、版本與程式 SHA-256。
+- **500 家機構的證據帳冊與 20 批研究路線**：以 Nature Index 2026 自然科學榜（資料年 2025）為固定名冊，實際證據連結與首輪機構盤點分開統計，見機構帳冊。
+- **12 份延伸研究導讀**：保留 IAS、MIT、Harvard、中央研究院的原版專題與網址。
+- 文獻索引、個別／完整 Markdown、JSON、CSV、LINE 草稿與可獨立下載的實作套件。
+- 搜尋、學群／機構篩選、分步推導、實作結果、個人研究筆記與備份。
+
+**每學門完成的是一個前沿切入點，並非該學門全部研究的綜述。縮小模型通過驗收不等於原始論文完整重現；500 家機構的全面研究群盤點尚未完成。** 專題連結與全機構完成分別統計。個人筆記不會自行改寫證據狀態。
+
+## 開啟網站與實作
+
+完整解壓縮 4.1.0 套件後，開啟 `index.html`。網站不依賴 CDN、外部字型或額外安裝套件；原始文獻連結需網路。也可使用本機伺服器：
+
+```sh
+npm run dev
+```
+
+開啟 http://127.0.0.1:8765 。個人筆記沿用舊版本機儲存 key；更換網址、瀏覽器或裝置前請匯出備份。
+
+Python 標準函式庫即可重跑縮小模型：
+
+```sh
+python3 practices/run_all.py
+python3 practices/run_all.py --discipline M01
+```
+
+詳見 [實作與可重現性](docs/reproducibility.md)。網站展示已存檔結果，不在瀏覽器執行 Python。
+
+## 維護
+
+網站建置需要 Node.js 20 以上；縮小模型需要 Python 3.9 以上。原始結果重算的實測環境與直接依賴鎖定另見 `reproductions/requirements-tested.txt`：
+
+```sh
+npm run reproduce
+npm run check
+npm test
+npm run build
+```
+
+原始結果與 PPI 未一致案例另以 `npm run reproduce:original` 重跑。GitHub Pages 工作流程會重跑 40 份標準函式庫縮小基準，並核對已存原始結果的資料及程式雜湊；不會在部署時另安裝科學分析環境。
+
+變更實作後須先重跑；驗證器會拒絕來源雜湊不符的舊結果。建置更新離線 `assets/dataset.js`、`exports/` 與 `dist/`。不要直接編輯生成檔。
+
+| 路徑 | 內容 |
+| --- | --- |
+| data/complete-math-physics.json | M01–M08、P01–P06 的 14 份專題 |
+| data/complete-materials-earth.json | P07–P08、C01–C06、E01–E06 的 14 份專題 |
+| data/complete-life-computation.json | L01–L06、X01–X06 的 12 份專題 |
+| data/batch01-institutions-*.json | 第 1–25 名官方研究群、範圍與下一輪問題 |
+| data/batch01-dossiers-*.json | 25 份機構代表論文與推導 |
+| data/global-frontier-*.json | 全球前沿精選 G01 的 10 份新專題 |
+| sources/global-frontier/ | 來源清單、有授權的公開材料及本地雜湊 |
+| exports/global-frontier.md | 本輪全球前沿研究合輯 |
+| exports/global-source-materials.zip | 可獨立下載的來源與研究資料包 |
+| reproductions/ | 原始結果重算腳本、公開來源資料、授權及產物 |
+| reports/original-reproductions.json | 原始目標、觀測、誤差與資料雜湊驗收 |
+| data/frontier-*.json | 原有 12 份延伸導讀 |
+| practices/modules/ | 40 個領域專屬縮小模型 |
+| reports/practice-results.json | 實際執行紀錄、參數、數值與驗收 |
+| exports/frontier-dossiers.md | 10 份全球精選、25 份機構專題、40 份學門專題及 12 份延伸導讀合輯 |
+| exports/dossiers/ | 逐篇 Markdown，含推導與實作數值 |
+| exports/discipline-research-coverage.csv | 40 學門逐門覆蓋與實作狀態 |
+| exports/institution-research-ledger.json | 500 機構進度、作者隸屬及來源證據 |
+| exports/research-batches.json | 20 批固定機構清單與進度 |
+| exports/research-practices.zip | 可單獨解壓執行的實作套件 |
+| docs/research-audit-*.md | 本輪選題、來源核對與內容限制 |
+
+## 發布與來源
+
+指定儲存庫：[kuonanhong/Einstein_Institute_for_Science_Practice](https://github.com/kuonanhong/Einstein_Institute_for_Science_Practice)。網站入口：[愛因斯坦理科實踐學院](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/)。實際發布狀態以該儲存庫 Actions 的部署結果為準。
+
+`.github/workflows/pages.yml` 會在 main 推送後重新執行模型、驗證並建置，部署 `dist/`。先在本機完成資料與網站，再同步 GitHub。詳見 [發布說明](docs/publishing.md)。
+
+LINE 的 TXT／JSONL 是草稿與自訂內容交換格式，目標帳號 [郭南宏（官方帳號） @530pgchc](https://line.me/R/ti/p/@530pgchc)；尚未匯入或發送。
+
+- [博士級內容與證據標準](docs/doctoral-research-standard.md)
+- [Nature Index 收錄方法](docs/institution-methodology.md)
+- [分批深挖路線](docs/roadmap.md)
+- [來源與授權](docs/credits.md)
+- [v4.1 驗證紀錄](docs/validation-v4.1.md)
+- [全球前沿選題與材料方法](docs/global-frontier-methodology.md)
+- [版本 4 驗證紀錄](docs/validation-v4.md)
+- [原始結果重現審核](docs/original-reproduction-audit.md)
+
+舊版 ZIP 與已解壓目錄保留，根目錄為目前版本。IAS 是獨立高等研究院，與 Princeton University 分開標示；母機構與分支的論文關係依各篇證據註明。

@@ -1,0 +1,1594 @@
+{
+  "schemaVersion": 1,
+  "scope": "Reduced model benchmarks only; original paper results are not reproduced.",
+  "executedAt": "2026-11-22T15:48:17.281807+00:00",
+  "environment": {
+    "python": "3.9.12",
+    "platform": "macOS-10.16-x86_64-i386-64bit",
+    "dependencies": "Python standard library only"
+  },
+  "runnerSha256": "c33235f19ce1b216550a59871721e965a5bcd2e661a4f87b75304bea823abc3d",
+  "seed": 20261122,
+  "total": 40,
+  "passed": 40,
+  "records": [
+    {
+      "disciplineId": "M01",
+      "artifact": "practices/modules/M01.py",
+      "sha256": "139079018adcbde09a47d74ab18dc822408a741cb5f17bdd19892c8150ea8494",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "initial": "u0(a)=-sin(a)",
+        "blowup_time": 1,
+        "times": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.9
+        ]
+      },
+      "metrics": {
+        "minimum_slopes": [
+          -1.0,
+          -1.3333333333333333,
+          -2.0,
+          -4.0,
+          -10.000000000000002
+        ],
+        "finite_difference_errors": [
+          0.0016055427006689271,
+          0.00040154282222637505,
+          0.00010039553192076056
+        ],
+        "halving_ratios": [
+          3.998434567369209,
+          3.9996084939646694
+        ]
+      },
+      "checks": {
+        "initial_gradient": true,
+        "riccati_identity": true,
+        "second_order": true
+      },
+      "limitations": "1D inviscid Burgers before shock only. No pressure, vortex stretching, boundary-assisted Euler proof or Navier–Stokes claim."
+    },
+    {
+      "disciplineId": "M02",
+      "artifact": "practices/modules/M02.py",
+      "sha256": "af26c68bdafd7aeb269b3fe6d87b1214b4411eabd580254d13b740a735a43e94",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "n": 24,
+        "d": 3,
+        "switches": 500
+      },
+      "metrics": {
+        "accepted": 375,
+        "eigenvalues": [
+          2.121320343559644,
+          1.747840267284978,
+          1.661461787564653,
+          1.412095134965155,
+          1.329207951864777,
+          1.297886844197557,
+          1.0803775448737112,
+          0.7694709962806204,
+          0.640327235078763,
+          0.46531504808224927,
+          0.34808906811499457,
+          0.024550650557644424,
+          -0.04745224028229597,
+          -0.3085545269466875,
+          -0.5659114441695039,
+          -0.6366984663530688,
+          -0.9247546330964562,
+          -1.0484289283277852,
+          -1.2269625920529865,
+          -1.423221064616492,
+          -1.4651783962237008,
+          -1.5342834412236346,
+          -1.768086479858942,
+          -1.948410659273185
+        ],
+        "second_moment": 1.4999999999999998,
+        "finite_ramanujan": true
+      },
+      "checks": {
+        "regular": true,
+        "top_eigenvalue": true,
+        "trace_zero": true,
+        "trace_square": true
+      },
+      "limitations": "One small switched graph; mixing and uniform sampling not certified. No Tracy–Widom convergence or 69% frequency inference."
+    },
+    {
+      "disciplineId": "M03",
+      "artifact": "practices/modules/M03.py",
+      "sha256": "acc7dbc186472e40d6f0e03d89a8e0e8e08efe64411df79b5208fb2a7f719624",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "cyclic_group_order": 11,
+        "translation": 3
+      },
+      "metrics": {
+        "inversion_error": 2.835419185914153e-15,
+        "hecke_intertwining_error": 4.805022452216912e-15,
+        "parseval_error": 1.7763568394002505e-15
+      },
+      "checks": {
+        "inverse": true,
+        "intertwining": true,
+        "unitarity": true
+      },
+      "limitations": "Finite abelian function spaces only; no D-modules, derived stacks, singular support or nonabelian categorical equivalence."
+    },
+    {
+      "disciplineId": "M04",
+      "artifact": "practices/modules/M04.py",
+      "sha256": "b7c01ebb452bce8ff7e7ffa7ab95d94c531f97f77ffce559370315ee83526513",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "cells_per_direction": 3,
+        "coefficient_field": "F2"
+      },
+      "metrics": {
+        "chain_dimensions": [
+          9,
+          18,
+          9
+        ],
+        "boundary_ranks": [
+          8,
+          8
+        ],
+        "betti_numbers": [
+          1,
+          2,
+          1
+        ],
+        "euler_characteristic": 0
+      },
+      "checks": {
+        "boundary_squared_zero": true,
+        "torus_homology": true,
+        "euler_zero": true
+      },
+      "limitations": "Cellular homology audit only. It does not compute pseudo-holomorphic polygons, Floer products, A-infinity operations or sectorial descent."
+    },
+    {
+      "disciplineId": "M05",
+      "artifact": "practices/modules/M05.py",
+      "sha256": "cfb1f6cb3af4a5750a3967167e380ae016bf5c0eb12777d6a1646a5f66b5df40",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "curve": "y^2=x^3-x",
+        "discriminant": 64
+      },
+      "metrics": {
+        "local_factors": [
+          {
+            "p": 5,
+            "points": 8,
+            "a_p": -2,
+            "euler_coefficients": [
+              1,
+              2,
+              5
+            ],
+            "points_over_p2": 32
+          },
+          {
+            "p": 7,
+            "points": 8,
+            "a_p": 0,
+            "euler_coefficients": [
+              1,
+              0,
+              7
+            ],
+            "points_over_p2": 64
+          },
+          {
+            "p": 11,
+            "points": 12,
+            "a_p": 0,
+            "euler_coefficients": [
+              1,
+              0,
+              11
+            ],
+            "points_over_p2": 144
+          },
+          {
+            "p": 13,
+            "points": 8,
+            "a_p": 6,
+            "euler_coefficients": [
+              1,
+              -6,
+              13
+            ],
+            "points_over_p2": 160
+          },
+          {
+            "p": 17,
+            "points": 16,
+            "a_p": 2,
+            "euler_coefficients": [
+              1,
+              -2,
+              17
+            ],
+            "points_over_p2": 320
+          },
+          {
+            "p": 19,
+            "points": 20,
+            "a_p": 0,
+            "euler_coefficients": [
+              1,
+              0,
+              19
+            ],
+            "points_over_p2": 400
+          },
+          {
+            "p": 23,
+            "points": 24,
+            "a_p": 0,
+            "euler_coefficients": [
+              1,
+              0,
+              23
+            ],
+            "points_over_p2": 576
+          },
+          {
+            "p": 29,
+            "points": 40,
+            "a_p": -10,
+            "euler_coefficients": [
+              1,
+              10,
+              29
+            ],
+            "points_over_p2": 800
+          },
+          {
+            "p": 31,
+            "points": 32,
+            "a_p": 0,
+            "euler_coefficients": [
+              1,
+              0,
+              31
+            ],
+            "points_over_p2": 1024
+          }
+        ]
+      },
+      "checks": {
+        "good_reduction": true,
+        "hasse": true,
+        "cm_inert_trace": true,
+        "known_count_p5": true
+      },
+      "limitations": "Exact finite-field invariants only; no construction of prismatic sites, crystalline lattices, local-system equivalences, conductor at p=2, or L-function special values."
+    },
+    {
+      "disciplineId": "M06",
+      "artifact": "practices/modules/M06.py",
+      "sha256": "9307b6186590d8e8242d85d638ec15afe8974476dcf54ebdaeeaa6157a84b473",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "strata_probability": [
+          0.5,
+          0.5
+        ],
+        "propensity": [
+          0.2,
+          0.8
+        ],
+        "outcome_control": [
+          0.0,
+          2.0
+        ],
+        "outcome_treated": [
+          1.0,
+          5.0
+        ]
+      },
+      "metrics": {
+        "true_ate": 2.0,
+        "aipw_population": {
+          "both_correct": 2.0,
+          "propensity_correct": 2.0,
+          "outcome_correct": 2.0,
+          "both_wrong": 3.8000000000000003
+        },
+        "unadjusted_contrast": 3.8000000000000003,
+        "both_wrong_bias": 1.8000000000000003
+      },
+      "checks": {
+        "double_robust": true,
+        "detects_joint_misspecification": true,
+        "confounding_visible": true
+      },
+      "limitations": "Analytic population expectation in two observed strata; no Bayesian posterior, interval coverage, hidden-confounder identification or finite-sample robustness theorem."
+    },
+    {
+      "disciplineId": "M07",
+      "artifact": "practices/modules/M07.py",
+      "sha256": "4b020d6bf65a0578ae508c74c63e64f5ff0357336f87cc0fbadf27264c2f1ad4",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "draws": 30000,
+        "mass": 1,
+        "cutoffs": [
+          2,
+          4,
+          8,
+          16
+        ]
+      },
+      "metrics": {
+        "cutoff_results": [
+          {
+            "cutoff": 2,
+            "variance": 0.1750604895153725,
+            "wick_square_mean": 0.00032122554991798465,
+            "z_score": 0.22473337411035135,
+            "wick_fourth_mean": -0.0013169842596328254
+          },
+          {
+            "cutoff": 4,
+            "variance": 0.26115368150957075,
+            "wick_square_mean": -0.0010459906539463733,
+            "z_score": -0.49054322402780537,
+            "wick_fourth_mean": -0.0013221943125087277
+          },
+          {
+            "cutoff": 8,
+            "variance": 0.359776784661775,
+            "wick_square_mean": -0.0019402916776691947,
+            "z_score": -0.6605101781270124,
+            "wick_fourth_mean": -0.00073519343828112
+          },
+          {
+            "cutoff": 16,
+            "variance": 0.4645793208298767,
+            "wick_square_mean": 0.00589212430388144,
+            "z_score": 1.5533082725012355,
+            "wick_fourth_mean": 0.003982366017055237
+          }
+        ]
+      },
+      "checks": {
+        "variance_grows": true,
+        "wick_centered": true,
+        "log_not_power_growth": true
+      },
+      "limitations": "One-point Gaussian contraction diagnostic, not a spatial SPDE solver. Counterterm coefficients depend on Fourier/noise normalization; no nonlinear homogenisation or path-space convergence proved."
+    },
+    {
+      "disciplineId": "M08",
+      "artifact": "practices/modules/M08.py",
+      "sha256": "13662f868b751dd995807de6db47294b56fcbe80e51c606dfab08548a04e16d5",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "n": 24
+      },
+      "metrics": {
+        "answer": 46368,
+        "memo_calls": 47,
+        "recompute_calls": 150049,
+        "memo_value_slots": 25,
+        "recursive_peak_frames": 24,
+        "rolling_value_slots": 2,
+        "answer_bits": 16
+      },
+      "checks": {
+        "equal_outputs": true,
+        "recompute_cost": true,
+        "space_accounting": true
+      },
+      "limitations": "Value slots and Python call frames are separately reported, not bit complexity. Fibonacci has special algebraic structure; this is not the general O(sqrt(t log t)) Turing-machine simulation."
+    },
+    {
+      "disciplineId": "P01",
+      "artifact": "practices/modules/P01.py",
+      "sha256": "e7a37ea4c5d77f6c3ca22e13b2991cff03d302791e74e8f6e0fc0776c58a320d",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "steps": 3000,
+        "K": [
+          0,
+          1.2
+        ]
+      },
+      "metrics": {
+        "finite_time_exponents": [
+          0.0,
+          0.2043336331657963
+        ],
+        "inverse_error": 5.551115123125783e-17,
+        "determinant_error": 2.220446049250313e-16
+      },
+      "checks": {
+        "symplectic": true,
+        "reversible": true,
+        "integrable_no_exponential_growth": true,
+        "chaotic_orbit_positive": true
+      },
+      "limitations": "One orbit of a classical driven map; Lyapunov growth is not a thermal OTOC average, quantum scrambling bound, or proof of many-body ergodicity. Kicked energy need not be conserved."
+    },
+    {
+      "disciplineId": "P02",
+      "artifact": "practices/modules/P02.py",
+      "sha256": "4b35e6f12b14c2436d6402a87a6de84fbea9d323e47fd8e9150b2254377de3c6",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "sites": 2,
+        "m": 0.4,
+        "g": 0.8,
+        "w": 0.6,
+        "background_flux": 0.0,
+        "time": 2.3
+      },
+      "metrics": {
+        "pair_probability": 0.48254742295580133,
+        "analytic_probability": 0.4825474228597406,
+        "norm": 0.9999999999979411,
+        "probability_error": 9.606071493806212e-11,
+        "energy_detuning": 1.12
+      },
+      "checks": {
+        "gauss_law": true,
+        "analytic_dynamics": true,
+        "unit_norm": true
+      },
+      "limitations": "Closed two-site zero-total-charge sector; no continuum Schwinger rate, heat bath, neural density operator, string interaction or 32-site reproduction."
+    },
+    {
+      "disciplineId": "P03",
+      "artifact": "practices/modules/P03.py",
+      "sha256": "7e0db61fdfb5767110e31aaba9aace5a40d9c0cc5443edb1038d50de97f109cf",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "gamma": 0.8,
+        "time": 1.2,
+        "trajectories": 50000,
+        "initial_state": "|+>"
+      },
+      "metrics": {
+        "jump_probability": 0.30855355701244397,
+        "empirical_jump": 0.31042,
+        "excited_population": 0.19092966562232333,
+        "exact_population": 0.19144644298755603,
+        "coherence": 0.3085565452314852,
+        "exact_coherence": 0.3093916959030704,
+        "conditional_no_jump_population": 0.2768781948756102
+      },
+      "checks": {
+        "trace_preserved": true,
+        "positive_density": true,
+        "trajectory_sampling": true,
+        "unconditional_not_no_jump": true
+      },
+      "limitations": "Single-qubit Markov amplitude damping; no many-body measurement-induced transition, no finite-size critical exponent. Conditional pure states and averaged mixed states are distinct."
+    },
+    {
+      "disciplineId": "P04",
+      "artifact": "practices/modules/P04.py",
+      "sha256": "57bf896163ae8e8fa107c1e590ff4744278b9c00e34ce1f6d264b07b6cbe59cf",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "sizes": [
+          2,
+          3
+        ],
+        "boundary": "periodic right/down bonds; L=2 has parallel bonds"
+      },
+      "metrics": {
+        "exact_results": [
+          {
+            "L": 2,
+            "T": 0.5,
+            "m2": 0.9999994373244938,
+            "m4": 0.9999993529231698,
+            "binder": 0.6666665072418654
+          },
+          {
+            "L": 2,
+            "T": 2.269,
+            "m2": 0.8742949973626356,
+            "m4": 0.855549577919737,
+            "binder": 0.6269148699336621
+          },
+          {
+            "L": 2,
+            "T": 1000,
+            "m2": 0.25100200266130346,
+            "m4": 0.15725275265930344,
+            "binder": 0.16800133683204588
+          },
+          {
+            "L": 3,
+            "T": 0.5,
+            "m2": 0.9999995992030817,
+            "m4": 0.9999993569848905,
+            "binder": 0.6666666138071021
+          },
+          {
+            "L": 3,
+            "T": 2.269,
+            "m2": 0.8094879290037127,
+            "m4": 0.7466854134641828,
+            "binder": 0.6201644067321415
+          },
+          {
+            "L": 3,
+            "T": 1000,
+            "m2": 0.11155689230386351,
+            "m4": 0.03454707642481131,
+            "binder": 0.07466874588611017
+          }
+        ]
+      },
+      "checks": {
+        "ordered_limit": true,
+        "independent_spin_limit": true,
+        "moment_inequality": true,
+        "no_negative_variance": true
+      },
+      "limitations": "Equilibrium classical finite-size benchmark only. No thermodynamic singularity or exponent fit from L=2,3; no Rydberg openness, quantum boundary universality or non-equilibrium phase proof."
+    },
+    {
+      "disciplineId": "P05",
+      "artifact": "practices/modules/P05.py",
+      "sha256": "9d1f670817b8710dc89fa950fb2f64df75b8c1eddc6b083cf7a981258b848d4d",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "particles": 3,
+        "sites": 4,
+        "flux": 0,
+        "hopping": 1
+      },
+      "metrics": {
+        "basis_size": 20,
+        "results": [
+          {
+            "U": 0.0,
+            "energy": -6.0,
+            "residual": 3.728762992537918e-15,
+            "site_entropy": 1.0690360214806136,
+            "site_probabilities": [
+              0.42187500000000017,
+              0.42187499999999994,
+              0.14062499999999997,
+              0.01562500000000007
+            ],
+            "triple_factorial_moment": 0.37500000000000167
+          },
+          {
+            "U": 8.0,
+            "energy": -3.3263832292536795,
+            "residual": 2.5608937202913e-15,
+            "site_entropy": 0.7288596121526509,
+            "site_probabilities": [
+              0.28270493058645063,
+              0.6847114373065476,
+              0.03246233362755236,
+              0.00012129847944919472
+            ],
+            "triple_factorial_moment": 0.0029111635067806734
+          }
+        ]
+      },
+      "checks": {
+        "bosonic_dimension": true,
+        "free_ground_energy": true,
+        "eigen_residual": true,
+        "repulsion_suppresses_triples": true,
+        "reduced_density_trace": true
+      },
+      "limitations": "Four-site zero-flux chain calibrates occupation factors and one-site entanglement. It does not prepare a Pfaffian state, match the 25-site experimental geometry, establish braiding or reproduce 93.9% overlap."
+    },
+    {
+      "disciplineId": "P06",
+      "artifact": "practices/modules/P06.py",
+      "sha256": "a56f1151a8a9eaddb5f2132d27a17260813a83f5063a02da374a3e8ebdcbb38f",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "total_qubits": 10,
+        "G": 0.02,
+        "c": 2.0,
+        "saddle_offset": 5.0
+      },
+      "metrics": {
+        "page_curve": [
+          {
+            "radiation_qubits": 0,
+            "mean_entropy_nats": 0.0,
+            "max_entropy": 0.0,
+            "mean_purity": 1.0
+          },
+          {
+            "radiation_qubits": 1,
+            "mean_entropy_nats": 0.6916825752284117,
+            "max_entropy": 0.6931471805599453,
+            "mean_purity": 0.5014634146341463
+          },
+          {
+            "radiation_qubits": 2,
+            "mean_entropy_nats": 1.378971334460851,
+            "max_entropy": 1.3862943611198906,
+            "mean_purity": 0.25365853658536586
+          },
+          {
+            "radiation_qubits": 3,
+            "mean_entropy_nats": 2.048684829688958,
+            "max_entropy": 2.0794415416798357,
+            "mean_purity": 0.1326829268292683
+          },
+          {
+            "radiation_qubits": 4,
+            "mean_entropy_nats": 2.6480972685723643,
+            "max_entropy": 2.772588722239781,
+            "mean_purity": 0.07804878048780488
+          },
+          {
+            "radiation_qubits": 5,
+            "mean_entropy_nats": 2.9663054768416117,
+            "max_entropy": 3.4657359027997265,
+            "mean_purity": 0.0624390243902439
+          },
+          {
+            "radiation_qubits": 6,
+            "mean_entropy_nats": 2.6480972685723643,
+            "max_entropy": 2.772588722239781,
+            "mean_purity": 0.07804878048780488
+          },
+          {
+            "radiation_qubits": 7,
+            "mean_entropy_nats": 2.048684829688958,
+            "max_entropy": 2.0794415416798357,
+            "mean_purity": 0.1326829268292683
+          },
+          {
+            "radiation_qubits": 8,
+            "mean_entropy_nats": 1.378971334460851,
+            "max_entropy": 1.3862943611198906,
+            "mean_purity": 0.25365853658536586
+          },
+          {
+            "radiation_qubits": 9,
+            "mean_entropy_nats": 0.6916825752284117,
+            "max_entropy": 0.6931471805599453,
+            "mean_purity": 0.5014634146341463
+          },
+          {
+            "radiation_qubits": 10,
+            "mean_entropy_nats": 0.0,
+            "max_entropy": 0.0,
+            "mean_purity": 1.0
+          }
+        ],
+        "toy_island_location": 0.2,
+        "toy_generalized_entropy": 9.218875824868201,
+        "stationary_residual": 0.0
+      },
+      "checks": {
+        "pure_endpoints": true,
+        "page_symmetry": true,
+        "entropy_bound": true,
+        "saddle_minimum": true
+      },
+      "limitations": "Finite Haar ensemble Page formula and an editorial convex entropy toy. Neither computes a gravitational path integral nor derives the exterior-island distance of the 2024 paper."
+    },
+    {
+      "disciplineId": "P07",
+      "artifact": "practices/modules/P07.py",
+      "sha256": "50de5ae7d06e50cb70dc47fa66b1117001c2dc60ff03605683161877fd5337a8",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "m_topological": -1,
+        "m_trivial": 3,
+        "grids": [
+          18,
+          36
+        ]
+      },
+      "metrics": {
+        "chern_coarse": -0.9999999999999993,
+        "chern_fine": -1.0000000000000009,
+        "chern_trivial": 1.8515273292156865e-17
+      },
+      "checks": {
+        "nontrivial_integer": true,
+        "trivial_integer": true,
+        "mesh_agreement": true
+      },
+      "limitations": "非交互作用兩能帶 QWZ 模型；只驗證離散 Berry 曲率與整數 Chern，未計算 R5G、分數霍爾態或非阿貝爾統計。"
+    },
+    {
+      "disciplineId": "P08",
+      "artifact": "practices/modules/P08.py",
+      "sha256": "8731af1139597fbb07a02d1b5f94f74abaec54bb6b5d5e06cfa530eb7d009ad7",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "external_legs": 5,
+        "coupling": 1,
+        "planar_terms": 5
+      },
+      "metrics": {
+        "cut": 0.45,
+        "factorized": 0.45,
+        "residue_error": 1.638888888888889e-09,
+        "compatible_double_cut": 1.0
+      },
+      "checks": {
+        "single_cut_factorizes": true,
+        "compatible_double_cut": true,
+        "crossing_diagonals_excluded": true,
+        "pole_limit": true
+      },
+      "limitations": "僅五點樹級單色 φ³ 平面多項式與極點留數；未建立一般曲面 mapping class quotient、迴圈積分或規範理論振幅。"
+    },
+    {
+      "disciplineId": "C01",
+      "artifact": "practices/modules/C01.py",
+      "sha256": "594e17ffc0c1b2173d443cd7bb5aebd950779058e3fa9bf0d0c4cb9a414df914",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "generation": 2.0,
+        "linear_loss": 0.7,
+        "bimolecular_loss": 0.3,
+        "productive_rate": 0.2
+      },
+      "metrics": {
+        "steady_state": 1.6666666666666636,
+        "analytic_density": 1.6666666666666667,
+        "apparent_quantum_yield": 0.16666666666666638,
+        "high_intensity_yield": 0.02467956667163193,
+        "balance_residual": 5.218048215738236e-15
+      },
+      "checks": {
+        "analytic_steady_state": true,
+        "charge_balance": true,
+        "physical_yield": true,
+        "intensity_quenching": true
+      },
+      "limitations": "無因次均勻載子模型、線性損失含有效利用；未擬合聚合物、犧牲劑、散射或實際量子效率，不等於整體水分解。"
+    },
+    {
+      "disciplineId": "C02",
+      "artifact": "practices/modules/C02.py",
+      "sha256": "5989e9b7f18324282d5f59b0d9f12035b3fd916a8eb6fe2bf017619868395897",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "lambda_eV": 1.0,
+        "kBT_eV": 0.02585,
+        "quenching_relative_rate": 0.01
+      },
+      "metrics": {
+        "peak_driving_energy_eV": -1.0,
+        "yield_normal": 0.10088994155843956,
+        "yield_inverted": 0.8298246362123599,
+        "slope_error": 5.073097497643175e-11
+      },
+      "checks": {
+        "barrierless_peak": true,
+        "inverted_decay_slows": true,
+        "productive_competition_improves": true,
+        "analytic_log_slope": true
+      },
+      "limitations": "經典非絕熱 Marcus 與固定耦合模型；不是鈷配位化合物的實際壽命或合成收率，忽略高頻振動、溶劑及底物選擇性。"
+    },
+    {
+      "disciplineId": "C03",
+      "artifact": "practices/modules/C03.py",
+      "sha256": "cc6c3744d899dc2ae63184ffa83e8fcf06fbebdabbe9f0215ed45d71c7aeadf6",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "closed_loop_points": 400,
+        "gap_mass": 0.5
+      },
+      "metrics": {
+        "conical_phase_abs": 3.1415926535897927,
+        "gapped_phase_signed": 1.7366065962683497,
+        "reverse_phase_signed": -1.7366065962683497,
+        "solid_angle_error": 2.3111113298446284e-05,
+        "gauge_error": 2.220446049250313e-16
+      },
+      "checks": {
+        "pi_phase": true,
+        "signed_solid_angle_agreement": true,
+        "loop_reversal_changes_sign": true,
+        "gauge_invariant": true,
+        "gap_changes_phase": true
+      },
+      "limitations": "採 A=i⟨u|∇u⟩ 與 γ=−arg重疊積的兩態 Berry holonomy，沒有囚禁離子、核波包傳播或實際分子動力學；π 相位不代表已重現原論文的密度干涉圖。"
+    },
+    {
+      "disciplineId": "C04",
+      "artifact": "practices/modules/C04.py",
+      "sha256": "2d189cdfb6e3b8c64531f38aeeb8bbd00ca9862ac5ee768fad8ff31c3e300442",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "bins": 700,
+        "photons_per_bin": 12,
+        "switch_probability": 0.04,
+        "fret_efficiencies": [
+          0.2,
+          0.8
+        ]
+      },
+      "metrics": {
+        "state_accuracy": 0.9957142857142857,
+        "forward_bruteforce_error": 3.1763735522036263e-22,
+        "slow_variance": 0.10333333333333333,
+        "fast_variance": 0.020833333333333332
+      },
+      "checks": {
+        "state_recovery": true,
+        "forward_matches_enumeration": true,
+        "exchange_changes_histogram": true
+      },
+      "limitations": "合成固定光子數二狀態 HMM；不含染劑 blinking、背景、光物理、MD 或 ApoE4 原始 photon trajectories；快交換會使同一平均 FRET 隱藏多態。"
+    },
+    {
+      "disciplineId": "C05",
+      "artifact": "practices/modules/C05.py",
+      "sha256": "9b0915e9729dfa26081dd4c3d2f73286a294fdf9f8f76b46be14f83d85c41964",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "grid_sizes": [
+          20,
+          40
+        ],
+        "active_mass_fraction": 0.2,
+        "active_capacity_mAh_g": 310.0,
+        "illustrative_voltage_V": 2.05
+      },
+      "metrics": {
+        "coarse_error": 0.00012377673750041396,
+        "fine_error": 3.0965783413217096e-05,
+        "error_ratio": 3.9972099477897416,
+        "cathode_capacity_mAh_g": 62.0,
+        "active_energy_Wh_kg": 635.5,
+        "cathode_energy_Wh_kg": 127.1
+      },
+      "checks": {
+        "explicit_diffusion_stable": true,
+        "grid_convergence": true,
+        "correct_mass_denominator": true,
+        "energy_dilution": true
+      },
+      "limitations": "理想一維 Fick 擴散與示例質量換算；310 mAh/g 活性物質只是所選研究工況參照，2.05 V 為示例，沒有模擬 TAQ 晶體、LPSCl 或完整電池。"
+    },
+    {
+      "disciplineId": "C06",
+      "artifact": "practices/modules/C06.py",
+      "sha256": "333b2a721b3feef15e0e7cb0df40cf2ee3af16dab1b7d4a76d2cb27382ad2083",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "conformer_energy_kcal_mol": [
+          0.0,
+          2.0
+        ],
+        "kBT_kcal_mol": 0.6,
+        "conformer_Kd_uM": [
+          100.0,
+          0.01
+        ]
+      },
+      "metrics": {
+        "minor_state_population": 0.034445195666211174,
+        "effective_Kd_uM": 0.2895047201731525,
+        "half_occupancy_Kd_uM": 0.28950472017315243,
+        "single_major_state_Kd_uM": 100.0,
+        "curve_error": 2.220446049250313e-16,
+        "boltz_label_for_1uM_IC50": 0.0
+      },
+      "checks": {
+        "partition_matches_binding_curve": true,
+        "half_occupancy_root": true,
+        "rare_strong_binder_matters": true,
+        "population_normalized": true
+      },
+      "limitations": "二構形平衡配分函數；不是 Boltz-2 推論或其預測校準。假設配體只結合單一位點且構形交換達平衡；IC50、Kd、Ki 不可直接視為同一標籤。"
+    },
+    {
+      "disciplineId": "E01",
+      "artifact": "practices/modules/E01.py",
+      "sha256": "56ef39187fb95927cb3d1d52592be23071a61422c9842bd45db5f432090b303c",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "synthetic_proxies": 30,
+        "prior_mean_C": 15.0,
+        "prior_variance": 25.0,
+        "proxy_sigma_C": 2.0
+      },
+      "metrics": {
+        "posterior_mean_C": 21.48902785897759,
+        "posterior_sd_C": 0.36417852036461495,
+        "batch_mean_error": 3.552713678800501e-15,
+        "prior_error_C": 7.0,
+        "posterior_error_C": 0.5109721410224104,
+        "calibration_aware_sd_C": 0.6526486011571606
+      },
+      "checks": {
+        "sequential_equals_batch": true,
+        "posterior_contracts": true,
+        "synthetic_accuracy_improves": true,
+        "calibration_uncertainty_widens": true
+      },
+      "limitations": "單一時片的獨立高斯合成代理資料；不含古地理、年代誤差、海水同位素、PhanDA 真實資料或空間模式，不能重建 4.85 億年氣候。"
+    },
+    {
+      "disciplineId": "E02",
+      "artifact": "practices/modules/E02.py",
+      "sha256": "0cd1dcefba62dddbd3d828c50dcb190cd082213a42e06cf389169084b3140974",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "subfaults": 2,
+        "observations": 6,
+        "synthetic_noise_m": 0.02
+      },
+      "metrics": {
+        "slip_m": [
+          2.01039995802133,
+          3.9905039365995423
+        ],
+        "noise_free_error": 8.881784197001252e-16,
+        "residual_rmse_m": 0.01769473646241433,
+        "normal_matrix_determinant": 6.191999999999998,
+        "poor_geometry_determinant": 0.00010500000000490672
+      },
+      "checks": {
+        "noise_free_recovery": true,
+        "noisy_recovery": true,
+        "geometry_controls_resolution": true,
+        "residual_consistent": true
+      },
+      "limitations": "兩子斷層線性靜態滑移合成反演，Green 函數為教學指定；沒有真實地震波、破裂速度或動態應力，不能驗證土耳其超剪切觸發結論。"
+    },
+    {
+      "disciplineId": "E03",
+      "artifact": "practices/modules/E03.py",
+      "sha256": "d7c020a58362c2411c52ed322f806a385c7ef01a708558fdc75c0f9c1809b34e",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "solar_constant_W_m2": 1361.0,
+        "albedo_change": -0.002,
+        "capacity_W_year_m2_K": 8.0,
+        "feedback_W_m2_K": 1.2,
+        "duration_years": 20
+      },
+      "metrics": {
+        "forcing_W_m2": 0.6805,
+        "temperature_K": 0.5388562690857218,
+        "analytic_temperature_K": 0.5388499166463905,
+        "energy_closure": 0.0,
+        "equilibrium_K": 0.5670833333333334
+      },
+      "checks": {
+        "lower_albedo_positive_forcing": true,
+        "analytic_transient": true,
+        "energy_conserved": true,
+        "transient_below_equilibrium": true
+      },
+      "limitations": "全球零維線性能量平衡且反照率階躍為合成指定；未分離雲、氣膠、內部變率或估計原文 2023 歸因，不能把平衡升溫當年溫度。"
+    },
+    {
+      "disciplineId": "E04",
+      "artifact": "practices/modules/E04.py",
+      "sha256": "7bc91a0a04a004b983f42ec729565c832ad0b20d69698b69f4c5d25a93b90561",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "time_steps": 120,
+        "dt": 0.1,
+        "heat_capacity": 5.0,
+        "units": "dimensionless flux and heat"
+      },
+      "metrics": {
+        "reconstruction_rmse": 4.824469437623984e-16,
+        "ignoring_storage_rmse": 0.18708286933869706,
+        "heat_budget_closure": 4.440892098500626e-16,
+        "final_temperature_anomaly": 0.24
+      },
+      "checks": {
+        "budget_recovers_transport": true,
+        "storage_omission_detected": true,
+        "integrated_conservation": true,
+        "nonzero_storage": true
+      },
+      "limitations": "單箱合成海洋熱收支，沒有 CMIP6 或再分析，未由熱輸送轉成實際 Sv；只驗證儲熱項省略的偏差，不能判斷 AMOC 歷史趨勢或崩潰時間。"
+    },
+    {
+      "disciplineId": "E05",
+      "artifact": "practices/modules/E05.py",
+      "sha256": "4f02571c76f6b1da89a139d88b0ff3b1b0dcb0d840e0ddb057351bd3091a042a",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "stations": 3,
+        "sky_components": 3,
+        "baselines": [
+          [
+            1.1,
+            0.3
+          ],
+          [
+            -0.2,
+            0.8
+          ],
+          [
+            -0.9,
+            -1.1
+          ]
+        ]
+      },
+      "metrics": {
+        "sky_closure_radians": 0.01619970997349777,
+        "observed_closure_radians": 0.01619970997349783,
+        "gain_invariance_error": 5.898059818321144e-17,
+        "translation_invariance_error": 4.85722573273506e-17,
+        "raw_phase_change": 0.9413225161536264
+      },
+      "checks": {
+        "station_phases_cancel": true,
+        "translation_degeneracy": true,
+        "raw_phase_is_corrupted": true
+      },
+      "limitations": "純量總強度的三站合成閉合相位，不含偏振 Jones 矩陣、洩漏、散射、時間變動或 EHT 原始資料；不能由此重現磁場圖。"
+    },
+    {
+      "disciplineId": "E06",
+      "artifact": "practices/modules/E06.py",
+      "sha256": "7abec0c1466aefe590112aba194c19ace6a4e9924515f2c2a54d909df1476321",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "spectral_bins": 100,
+        "noise_sd": 0.2,
+        "injected_amplitude": 3.0,
+        "fitted_continuum": true
+      },
+      "metrics": {
+        "recovered_amplitude": 3.1731438702573995,
+        "amplitude_sd": 0.2330010920368777,
+        "chi2_reduced": 0.5745847307840576,
+        "wrong_template_delta_chi2": 180.2819936084937,
+        "broad_template_sd": 64.3475331549602,
+        "narrow_known_continuum_sd": 0.20000000000000007,
+        "broad_known_continuum_sd": 0.20000000000000007,
+        "narrow_continuum_inflation": 1.165005460184388,
+        "broad_continuum_inflation": 321.7376657748009
+      },
+      "checks": {
+        "injection_recovery": true,
+        "noise_scale_consistent": true,
+        "wrong_molecule_penalized": true,
+        "equal_template_norm": true,
+        "known_continuum_equal_error": true,
+        "continuum_degeneracy_inflates_error": true
+      },
+      "limitations": "相同 L2 範數之合成線性譜線與常數雲連續背景；比較已知和擬合背景的誤差膨脹；未用 JWST 光譜、分子截面或非線性輻射傳輸，Δχ² 不等於 Bayes factor，不能判定 DMS、DMDS 或生命存在。"
+    },
+    {
+      "disciplineId": "L01",
+      "artifact": "practices/modules/L01.py",
+      "sha256": "e0462fec3a93cee9ed1b3716c440978f12bcabe63a1a82eb745b0e02319c37b9",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "n_times": 51,
+        "noise_sd": 0.002,
+        "dark_truth": [
+          0.8,
+          8.0
+        ],
+        "light_truth": [
+          0.42,
+          20.0
+        ]
+      },
+      "metrics": {
+        "dark_mobile_fraction": 0.7996076295054328,
+        "dark_tau": 8.0,
+        "light_mobile_fraction": 0.41906216536770524,
+        "light_tau": 19.85,
+        "dark_sse": 0.0001235765890021535,
+        "light_sse": 9.106628780392362e-05
+      },
+      "checks": {
+        "mobile_recovery": true,
+        "tau_recovery": true,
+        "light_lower_mobile_fraction": true,
+        "finite_nonnegative_residual": true
+      },
+      "limitations": "合成單指數 FRAP；未載入 FUS 影像，未估計光漂白、液滴幾何或細胞間變異；恢復率不能單獨證明液態或致病因果。"
+    },
+    {
+      "disciplineId": "L02",
+      "artifact": "practices/modules/L02.py",
+      "sha256": "dfae70827fa10721095d4b08b0f46b8bed9f381ad203daa932f3b046b91bbdf6",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "reference_length": 140,
+        "insertion_length": 13,
+        "read_length": 25,
+        "read_count": 130,
+        "mismatch_threshold": 1
+      },
+      "metrics": {
+        "linear_mapped_fraction": 0.7230769230769231,
+        "two_haplotype_mapped_fraction": 1.0,
+        "junction_linear_mapped_fraction": 0.02702702702702703,
+        "junction_two_haplotype_mapped_fraction": 1.0,
+        "linear_mean_mismatches": 2.3615384615384616
+      },
+      "checks": {
+        "graph_contains_linear_reference": true,
+        "all_true_haplotype_reads_map": true,
+        "reference_bias_detected": true,
+        "junction_bias_detected": true
+      },
+      "limitations": "兩條已知單倍型路徑的無錯誤合成 reads；未實作生產級圖索引、長讀長組裝、重複區分相或臨床變異判讀。參考包含真實測試單倍型，故只示範表示偏差而非泛化。"
+    },
+    {
+      "disciplineId": "L03",
+      "artifact": "practices/modules/L03.py",
+      "sha256": "9745e3d51fb93dc94a6a2ea0b12ecc2f014e6cdaeff2e5982a5b0a9f5ad3303a",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "sites": 2400,
+        "true_rate": 0.2,
+        "internal_branch": 0.3,
+        "terminal_branch": 0.4,
+        "model": "JC69, fixed balanced tree"
+      },
+      "metrics": {
+        "estimated_rate": 0.2,
+        "log_likelihood_mle": -7610.544266538907,
+        "log_likelihood_neutral": -9495.919567179579,
+        "twice_log_likelihood_gain": 3770.750601281343,
+        "observed_patterns": 136
+      },
+      "checks": {
+        "transition_stochastic": true,
+        "recovers_constrained_rate": true,
+        "rejects_neutral_in_this_simulation": true,
+        "site_count_preserved": true
+      },
+      "limitations": "固定四葉樹、單一 JC69 速率及獨立合成位點；非 Zoonomia 240 物種資料，未建模比對錯誤、GC 偏差、枝長不確定度或多重檢定。此 likelihood gain 不直接當作校準 p 值。"
+    },
+    {
+      "disciplineId": "L04",
+      "artifact": "practices/modules/L04.py",
+      "sha256": "774894a4089e5694b24c5acedc57b19f3153a8717a552f7890cf9b7a52014638",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "true_lapse_C_per_m": -0.004,
+        "true_warming_C_per_year": 0.03,
+        "elevation_samples": 31,
+        "years": 50
+      },
+      "metrics": {
+        "fitted_lapse_C_per_m": -0.003998357264464263,
+        "fitted_warming_C_per_year": 0.030294554504082735,
+        "velocity_m_per_year": 7.576750275251324,
+        "velocity_standard_uncertainty": 0.07501653800589714,
+        "fixed_lapse_velocity_m_per_year": 4.660700692935806,
+        "species_tracking_ratio_example": 0.5279308218809308
+      },
+      "checks": {
+        "lapse_recovery": true,
+        "warming_recovery": true,
+        "velocity_recovery": true,
+        "fixed_lapse_bias_visible": true,
+        "finite_positive_uncertainty": true
+      },
+      "limitations": "合成海拔溫度及年溫序列，忽略空間相關與降水；delta 法只在線性、非零遞減率附近有效。氣候等溫面速度不是物種遷移的因果預測，也未重現全球山區遙測研究。"
+    },
+    {
+      "disciplineId": "L05",
+      "artifact": "practices/modules/L05.py",
+      "sha256": "3d8fcd9416b08920d83f123bf45b84f523b165107ea356ed611b7739f61d705d",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "growth_scale": 2,
+        "threshold": 0.3,
+        "capacity": 1,
+        "initial_densities": [
+          0.1,
+          0.6
+        ],
+        "dt": 0.02,
+        "duration": 100
+      },
+      "metrics": {
+        "low_initial_final": 1.4937560546618015e-27,
+        "high_initial_final": 0.999999999999998,
+        "supplemented_low_initial_final": 0.9999999999999988,
+        "step_refinement_error": 1.887379141862766e-15,
+        "jacobian_at_extinction": -0.6,
+        "jacobian_at_threshold": 0.42,
+        "jacobian_at_capacity": -1.4
+      },
+      "checks": {
+        "two_attractors": true,
+        "threshold_unstable": true,
+        "supplementation_removes_extinction_attractor": true,
+        "step_refinement": true,
+        "nonnegative_populations": true
+      },
+      "limitations": "單一群體的無因次 Allee 正回饋模型；閾值降低是編輯反事實，不是原論文 glutamate 劑量擬合。未包含六物種競爭、培養稀釋週期與代謝物，因此不宣稱重現四個群落穩態。"
+    },
+    {
+      "disciplineId": "L06",
+      "artifact": "practices/modules/L06.py",
+      "sha256": "7c5c32badf90e7fb40372f70ff1eae65203e3ff2e4e38e87ad69e61714362ecf",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "neurons": 35,
+        "recall": 0.8,
+        "null_repeats": 80,
+        "strong_pair_threshold": 4
+      },
+      "metrics": {
+        "true_synapses": 175,
+        "observed_synapses": 145,
+        "recall_corrected_synapses": 181.25,
+        "strong_pairs": 10,
+        "null_mean_strong_pairs": 0.15,
+        "permutation_p_plus_one": 0.012345679012345678
+      },
+      "checks": {
+        "thinning_does_not_add_synapses": true,
+        "recall_correction_within_tolerance": true,
+        "multiplicity_exceeds_spatial_null": true,
+        "null_sample_resolution_reported": true
+      },
+      "limitations": "合成有向多重圖；零模型保留距離權重與總突觸數，未保留每個神經元的度數。召回率假定均一且已知，沒有執行 H01 分割或功能推論，突觸多重性不等於強度或記憶。"
+    },
+    {
+      "disciplineId": "X01",
+      "artifact": "practices/modules/X01.py",
+      "sha256": "44d565c69cff301f6f74270548cd1f4fdc4a7ac542b2c5f4d08517dfdd1e3265",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "diffusivity": 0.15,
+        "time": 0.4,
+        "modes": 5,
+        "train_samples_per_mode": 24,
+        "evaluation_grid": 64
+      },
+      "metrics": {
+        "max_transfer_error": 4.440892098500626e-16,
+        "mean_mass_error": 0.0,
+        "energy_before": 0.7318055555555554,
+        "energy_after": 0.5452517693596628,
+        "gradient_relative_error": 5.626837547035029e-10
+      },
+      "checks": {
+        "mode_map_identified": true,
+        "resolution_transfer_exact_for_retained_modes": true,
+        "mass_conservation": true,
+        "energy_dissipation": true,
+        "gradient_check": true
+      },
+      "limitations": "可解析熱方程的線性 Fourier 乘子學習；不是 FNO 網路訓練。只在固定擴散係數、週期邊界及保留頻帶內驗證，未保證非線性 PDE、未知頻率、不同邊界或分布外穩定性。"
+    },
+    {
+      "disciplineId": "X02",
+      "artifact": "practices/modules/X02.py",
+      "sha256": "89d1914c3ed52c8a1dc0ba343e1dc7a4f8b7d16a041caeae4585aba61c53f29b",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "families": 24,
+        "members_per_family": 20,
+        "true_slope": 0.5,
+        "noise_sd": 0.12,
+        "family_offset_sd": 2
+      },
+      "metrics": {
+        "random_split_rmse": 0.11198689768177458,
+        "group_holdout_rmse": 1.1755162359943603,
+        "optimism_ratio": 10.496908659214254,
+        "random_split_shared_families": 24,
+        "held_out_families": 6
+      },
+      "checks": {
+        "group_split_is_disjoint": true,
+        "random_split_leaks_family_identity": true,
+        "distribution_shift_detected": true,
+        "in_distribution_residual_small": true
+      },
+      "limitations": "合成化學系列與家族截距回歸，已知斜率用來隔離切分影響；沒有下載 Boltz 權重或實驗親和力。此結果不衡量 Boltz-2 成績，也無法排除任何大型模型的預訓練洩漏。"
+    },
+    {
+      "disciplineId": "X03",
+      "artifact": "practices/modules/X03.py",
+      "sha256": "094de270197acc98acefb81acd5dbe38567f30ae81ed79790f8a6a655105e208",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "wave_number": 1,
+        "diffusive_decay": 0.2,
+        "antisymmetric_coupling": 1.3,
+        "dt": 0.01,
+        "duration": 5
+      },
+      "metrics": {
+        "mode_a": 0.3592665105060771,
+        "mode_b": -0.07913822066049456,
+        "exact_solution_error": 6.044112512153507e-10,
+        "eigenvalue_real_part": -0.2,
+        "eigenvalue_imaginary_magnitude": 1.3,
+        "norm_squared": 0.13533528354052232,
+        "predicted_norm_squared": 0.1353352832366127,
+        "reciprocal_control_eigenvalues": [
+          1.1,
+          -1.5
+        ]
+      },
+      "checks": {
+        "rk4_matches_exact": true,
+        "damped_not_unstable": true,
+        "norm_decay_identity": true,
+        "nonreciprocal_eigenvalues_complex": true,
+        "reciprocal_control_has_growing_real_mode": true
+      },
+      "limitations": "兩物種密度擾動的單一線性 Fourier 模態；沒有自推進粒子、非線性飽和或有限波數不穩定性，所以不能生成或宣稱重現原文追逐條帶。非互易本身不保證成長，這組參數只是衰減振盪。"
+    },
+    {
+      "disciplineId": "X04",
+      "artifact": "practices/modules/X04.py",
+      "sha256": "bf51e2a4e2acbb550aa62cb5e33d3638c49534a8231dcc947a4971ede736dd80",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "sample_count_per_scenario": 80000,
+        "baseline_rate": 0.4,
+        "slow_rate": 0.1,
+        "baseline_sigma": 0.3,
+        "noise_control_sigma": 0.6,
+        "time_step": 1
+      },
+      "metrics": {
+        "baseline_variance": 0.11238854641571602,
+        "baseline_ar1": 0.670524753935563,
+        "slow_variance": 0.44955248877422327,
+        "slow_ar1": 0.9036987039132318,
+        "noise_only_variance": 0.44713129708351124,
+        "noise_only_ar1": 0.6673409843289014,
+        "theory_baseline_ar1": 0.6703200460356393,
+        "theory_slow_ar1": 0.9048374180359595
+      },
+      "checks": {
+        "baseline_autocorrelation_calibrated": true,
+        "slow_autocorrelation_calibrated": true,
+        "slowing_increases_both_indicators": true,
+        "noise_increases_variance_without_slowing": true
+      },
+      "limitations": "三個平穩合成 OU 區段；未載入 AMOC 海溫代理，沒有估計或預測崩潰年份。實際系統的有色噪音、觀測誤差與非平穩強迫也會改變自相關，故兩指標仍不足以確立臨界點。"
+    },
+    {
+      "disciplineId": "X05",
+      "artifact": "practices/modules/X05.py",
+      "sha256": "dfd772292967b924bfc897cb3e4e0b0748e648c1888da6b1d90b762c4903f31d",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "physical_bit_flip_probability": 0.05,
+        "common_flip_probability": 0.02,
+        "code": "classical three-bit repetition; bit-flip sector only"
+      },
+      "metrics": {
+        "corrected_logical_error": 0.007250000000000001,
+        "analytic_logical_error": 0.007250000000000001,
+        "postselection_acceptance": 0.8574999999999999,
+        "conditional_accepted_error": 0.00014577259475218664,
+        "correlated_logical_error": 0.02696,
+        "discard_fraction": 0.14250000000000007
+      },
+      "checks": {
+        "enumeration_matches_polynomial": true,
+        "independent_error_suppression": true,
+        "postselection_yield_accounted": true,
+        "conditional_error_matches_formula": true,
+        "correlation_harms_code": true
+      },
+      "limitations": "只精確列舉三位元 bit-flip 模型，無相位錯誤、量子態、測量故障或邏輯閘。非 Harvard [[8,3,2]]、surface code 或 48 邏輯量子位元重現；低條件錯誤必須連同丟棄率報告。"
+    },
+    {
+      "disciplineId": "X06",
+      "artifact": "practices/modules/X06.py",
+      "sha256": "2cfcdf2486a21be0e7dc671e500723650db1dc6e660b17411121e3902f0c7960",
+      "seed": 20261122,
+      "executionKind": "reduced-model-benchmark",
+      "status": "passed",
+      "repeatIdentical": true,
+      "parameters": {
+        "seed": 20261122,
+        "atoms": 20,
+        "spin": 10.0,
+        "model": "collective H=chi*Jz^2",
+        "chi_t_grid_step": 0.001
+      },
+      "metrics": {
+        "coherent_state_xi_squared": 1.0,
+        "best_chi_t": 0.134,
+        "best_xi_squared": 0.19789719394878572,
+        "metrological_gain_dB": 7.035603637582227,
+        "mean_Jx": 8.427415489571036,
+        "minimum_transverse_variance": 0.7027461140213411,
+        "phase_standard_deviation": 0.0994729093645063,
+        "state_norm": 1.0,
+        "uncertainty_determinant_margin": 4.807466216005583
+      },
+      "checks": {
+        "state_normalized": true,
+        "coherent_state_sql": true,
+        "spin_squeezing": true,
+        "robertson_bound": true,
+        "improved_phase_sensitivity": true
+      },
+      "limitations": "無耗散、全連接單軸扭轉的二十一維精確計算；非有限距離 Rydberg dressing 模型。未含原子損失、雷射相位噪音、光鐘系統偏差或 SI 可追溯校正，故只驗證量子投影噪音收益。"
+    }
+  ]
+}

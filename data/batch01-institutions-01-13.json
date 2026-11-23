@@ -1,0 +1,379 @@
+[
+  {
+    "institutionId": "ni2026-001",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://english.cas.cn/",
+    "scope": "限定高能所 LHAASO 與天文觀測的資料路線。",
+    "units": [
+      {
+        "name": "Institute of High Energy Physics",
+        "url": "https://english.ihep.cas.cn/",
+        "researchFocus": "LHAASO、宇宙射線與粒子天體物理"
+      },
+      {
+        "name": "National Astronomical Observatories",
+        "url": "https://www.nao.cas.cn/",
+        "researchFocus": "天文觀測、大型設施與巡天資料；本輪延伸單位，非本篇主要署名證據"
+      }
+    ],
+    "dossierIds": [
+      "B01-001"
+    ],
+    "selectionRationale": "選可把觀測、粒子輸運與多信使限制串起來的原始成果。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "能取得哪些響應與事件級資料？",
+      "後續應優先擴展到哪個不同中科院研究所？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-002",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.ustc.edu.cn/",
+    "scope": "限定表面碼與洩漏控制研究群。",
+    "units": [
+      {
+        "name": "School of Physical Sciences",
+        "url": "https://physics.ustc.edu.cn/main.htm",
+        "researchFocus": "量子資訊、超導電路及基礎物理"
+      },
+      {
+        "name": "Hefei National Research Center for Physical Sciences at the Microscale",
+        "url": "https://www.hfnl.ustc.edu.cn/zxjs/list.htm",
+        "researchFocus": "微尺度物質、量子物理與交叉實驗"
+      }
+    ],
+    "dossierIds": [
+      "B01-002"
+    ],
+    "selectionRationale": "以一項具量化錯誤抑制證據的實驗區分硬體進步與容錯運算目標。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "逐輪 syndrome 與校準資料是否可公開？",
+      "下一輪如何擴展到邏輯閘而非記憶體？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-003",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.ucas.ac.cn/",
+    "scope": "限定 UCAS 署名的系統生物學與胞外囊泡計算研究。",
+    "units": [
+      {
+        "name": "School of Life Sciences",
+        "url": "https://bio.ucas.ac.cn/",
+        "researchFocus": "生命科學與科教融合培養"
+      },
+      {
+        "name": "Hangzhou Institute for Advanced Study, UCAS",
+        "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0C5EE6E2-3029-4855-BB6A-8C0E6C43CC74/8021632027",
+        "researchFocus": "生命健康與系統生物學；官方招生資料列重點實驗平台"
+      }
+    ],
+    "dossierIds": [
+      "B01-003"
+    ],
+    "selectionRationale": "公開小資料便於從研究假設落實到可核對計算。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "tests 能重現哪些圖表而非僅成功啟動？",
+      "受控原始資料與純化對照可否合法取得？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-004",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.nju.edu.cn/",
+    "scope": "限定物理學院量子霍爾與偏振散射研究。",
+    "units": [
+      {
+        "name": "School of Physics",
+        "url": "https://physics.nju.edu.cn/",
+        "researchFocus": "凝態物理與量子輸運"
+      },
+      {
+        "name": "Du Lab",
+        "url": "https://du.nju.edu.cn/research/",
+        "researchFocus": "量子霍爾、拓撲物態與手性集體模"
+      }
+    ],
+    "dossierIds": [
+      "B01-004"
+    ],
+    "selectionRationale": "選能清楚區分理論自由度、實驗選擇律與宣稱邊界的研究。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "原始偏振光譜及儀器校準可否重分析？",
+      "後續如何連結晶格分數拓撲態？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-005",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.mpg.de/",
+    "scope": "限定兩所合作的重力波 Bayesian 推論。",
+    "units": [
+      {
+        "name": "Max Planck Institute for Gravitational Physics",
+        "url": "https://www.aei.mpg.de/",
+        "researchFocus": "重力波波形、資料分析與基本引力"
+      },
+      {
+        "name": "Max Planck Institute for Intelligent Systems, Tübingen",
+        "url": "https://www.mpg.de/1342929/intelligent-systems-tuebingen",
+        "researchFocus": "機率機器學習、神經密度估計與智慧系統"
+      }
+    ],
+    "dossierIds": [
+      "B01-005"
+    ],
+    "selectionRationale": "選可逐式核查偏差、效率與物理誤差來源的研究。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "哪個 checkpoint 與 2023 事件表完全對應？",
+      "重尾及訓練外事件應使用何種失敗判準？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-006",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.pku.edu.cn/",
+    "scope": "限定 Deep Potential 與軟體共同開發相關研究。",
+    "units": [
+      {
+        "name": "Academy for Advanced Interdisciplinary Studies",
+        "url": "https://www.aais.pku.edu.cn/",
+        "researchFocus": "機器學習與交叉計算科學"
+      },
+      {
+        "name": "College of Engineering",
+        "url": "https://www.coe.pku.edu.cn/",
+        "researchFocus": "計算力學、材料模擬與高能量密度物理"
+      }
+    ],
+    "dossierIds": [
+      "B01-006"
+    ],
+    "selectionRationale": "選可從理論對稱一路核對至可執行原始軟體的論文。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "哪個歷史 tag 與選定表格完全一致？",
+      "後續如何加入長程項及分布外認證？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-007",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.zju.edu.cn/",
+    "scope": "限定超導量子處理器與多體相干研究。",
+    "units": [
+      {
+        "name": "School of Physics",
+        "url": "https://physics.zju.edu.cn/",
+        "researchFocus": "量子多體、凝態與超導量子處理器"
+      },
+      {
+        "name": "Institute of Optics and Quantum Information",
+        "url": "https://physics.zju.edu.cn/2023/0907/c77282a2798817/page.htm",
+        "researchFocus": "量子資訊、量子操控與光學"
+      }
+    ],
+    "dossierIds": [
+      "B01-007"
+    ],
+    "selectionRationale": "選有原始程式與資料、可清楚區分製備和保護的成果。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "哪些圖可只以原始公開資料在 CPU 重算？",
+      "如何定義對任意初態而非 GHZ 的保護基準？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-008",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.tsinghua.edu.cn/",
+    "scope": "限定 scFoundation 合作群與單細胞機器學習。",
+    "units": [
+      {
+        "name": "Department of Automation — Life Foundation Model Laboratory",
+        "url": "https://www.au.tsinghua.edu.cn/info/1062/3677.htm",
+        "researchFocus": "生命系統與單細胞基礎模型"
+      },
+      {
+        "name": "Institute for AI Industry Research (AIR)",
+        "url": "https://air.tsinghua.edu.cn/ndbg/newsletter2024zhongwen.pdf",
+        "researchFocus": "AI for Science；2024 官方年刊記載 scFoundation 合作"
+      }
+    ],
+    "dossierIds": [
+      "B01-008"
+    ],
+    "selectionRationale": "以代表性大模型檢查資料規模、科學問題及可重現評估之間的差距。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "能否取得完整預訓練來源去重名單？",
+      "哪些外部分割能檢查真正未見研究的轉移？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-009",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.cnrs.fr/",
+    "scope": "限定 IJCLab／LLR 的量子多體核計算。",
+    "units": [
+      {
+        "name": "Laboratoire de physique des 2 infinis — Irène Joliot-Curie (IJCLab)",
+        "url": "https://www.in2p3.cnrs.fr/fr/recherche",
+        "researchFocus": "核理論、粒子與天體物理；UMR 9012"
+      },
+      {
+        "name": "Laboratoire Leprince-Ringuet (LLR)",
+        "url": "https://llr.in2p3.fr/annuaire",
+        "researchFocus": "粒子物理與相關量子計算；École polytechnique／CNRS 共同單位"
+      }
+    ],
+    "dossierIds": [
+      "B01-009"
+    ],
+    "selectionRationale": "選能逐式核查量子資源節省究竟來自哪個模型結構的工作。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "可否取得原始測量核及協方差？",
+      "哪種非可因子化多體模型適合下一輪？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-010",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.sjtu.edu.cn/",
+    "scope": "限定附屬醫院合作的空間免疫研究與計算整合。",
+    "units": [
+      {
+        "name": "Shanghai Immune Therapy Institute",
+        "url": "https://www.shsmu.edu.cn/english/info/1247/1552.htm",
+        "researchFocus": "腫瘤免疫、慢性炎症與免疫治療；醫學院／仁濟合作單位"
+      },
+      {
+        "name": "Renji Hospital — tumor microenvironment research",
+        "url": "https://www.shsmu.edu.cn/english/info/1335/4028.htm",
+        "researchFocus": "附屬仁濟醫院腫瘤微環境與免疫細胞研究；GUI Jun 官方研究頁"
+      }
+    ],
+    "dossierIds": [
+      "B01-010"
+    ],
+    "selectionRationale": "以具體作者署名建立跨機構合作路徑，避免誤認演算法主導機構。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "原始切片與模態配準資訊是否完整公開？",
+      "如何以獨立空間實驗核實新推定子群？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-011",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.helmholtz.de/",
+    "scope": "限定 Helmholtz Munich 計算生物與計算健康群。",
+    "units": [
+      {
+        "name": "Institute of Computational Biology, Helmholtz Munich",
+        "url": "https://www.helmholtz-munich.de/en/icb",
+        "researchFocus": "單細胞、計算生物與多組學機器學習"
+      },
+      {
+        "name": "Computational Health Center, Helmholtz Munich",
+        "url": "https://www.helmholtz-munich.de/en/computational-health-center",
+        "researchFocus": "計算健康、AI 與跨尺度生醫資料"
+      }
+    ],
+    "dossierIds": [
+      "B01-011"
+    ],
+    "selectionRationale": "以參照映射和供者層次分析示範母機構內一個明確研究群。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "哪個原版環境可完整重跑圖表？",
+      "下一輪應擴展到 Helmholtz 的哪個不同研究中心？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-012",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.harvard.edu/",
+    "scope": "限定 MIR／SEAS 的機器學習原子模擬。",
+    "units": [
+      {
+        "name": "Materials Intelligence Research group",
+        "url": "https://mir.g.harvard.edu/",
+        "researchFocus": "等變機器學習、第一原理材料與原子動力學"
+      },
+      {
+        "name": "Harvard John A. Paulson School of Engineering and Applied Sciences",
+        "url": "https://seas.harvard.edu/person/boris-kozinsky",
+        "researchFocus": "應用物理與計算材料；Boris Kozinsky 官方研究頁"
+      }
+    ],
+    "dossierIds": [
+      "B01-012"
+    ],
+    "selectionRationale": "用可追溯數值基準區分局部等變架構的精度與可擴展性。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "論文版權重與完整訓練設定是否仍可取得？",
+      "應如何將長程作用納入而保持清楚的成本模型？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-013",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.fudan.edu.cn/",
+    "scope": "限定 FuXi-S2S 與復旦資料科學合作群。",
+    "units": [
+      {
+        "name": "Artificial Intelligence Innovation and Incubation Institute",
+        "url": "https://ai3.fudan.edu.cn/info/1050/1724.htm",
+        "researchFocus": "AI for Science、氣象預報與機率模型"
+      },
+      {
+        "name": "School of Data Science",
+        "url": "https://sds.fudan.edu.cn/17428/list.htm",
+        "researchFocus": "資料科學、能源氣候系統及統計建模；官方師資名錄核對吴力波"
+      }
+    ],
+    "dossierIds": [
+      "B01-013"
+    ],
+    "selectionRationale": "選可由原始機率建模推導到資料單位和公平回報驗證的研究。",
+    "limitations": "本輪是限定研究群盤點與一篇論文導讀，不代表全機構、所有分支或全部學門的成果已完成深挖。各單位與本篇的作者關係以 institutionLinks 為準；名單中的延伸單位不計為額外完成機構。",
+    "nextQuestions": [
+      "可取得哪些小型預報切片與對照回報？",
+      "同成員數及跨年代評估會如何改變優勢？"
+    ],
+    "status": "scoped-profile-complete"
+  }
+]

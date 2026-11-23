@@ -1,0 +1,15 @@
+{
+  "version": "4.0.0",
+  "checkedOn": "2026-11-23",
+  "method": "Actual browser navigation and DOM inspection through CUA; responsive screenshots",
+  "dossierRoutes": {"first": "B01-001", "last": "B01-025", "checked": 25, "derivationSteps": 127, "allHaveOpenQuestions": true, "allHaveSources": true, "undefinedTextFound": false},
+  "institutionRoutes": {"first": "ni2026-001", "last": "ni2026-025", "checked": 25, "officialUnitLinksPerProfile": 2, "undefinedTextFound": false},
+  "catalogFilters": {"batch": 25, "primary": 40, "legacy": 12, "all": 77, "SEVtrasSearch": 1},
+  "institutionFilters": {"B01": 25, "scopedProfiles": 25, "HarvardFullTextSearch": ["ni2026-012", "ni2026-019"]},
+  "originalResults": {"records": 3, "partiallyPassed": 2, "notReproduced": 1, "loadedImages": 3, "methodDisclosureInspected": true, "secondary322PercentMismatchVisible": true},
+  "mobile": {"width": 390, "height": 844, "checks": [{"route": "#/reproductions", "scrollWidth": 390}, {"route": "#/frontier/B01-003", "scrollWidth": 390}, {"route": "#/batch/B01", "scrollWidth": 390}], "fixedIssue": "Long English check identifiers overflowed; added overflow-wrap:anywhere to original-run."},
+  "desktop": {"width": 1280, "height": 900, "route": "#/batch/B01", "scrollWidth": 1280},
+  "screenshots": ["artifacts/batch01-v4-desktop.jpg", "artifacts/batch01-v4-mobile.jpg"],
+  "browserConsoleErrors": [],
+  "remotePublicationVerified": false
+}

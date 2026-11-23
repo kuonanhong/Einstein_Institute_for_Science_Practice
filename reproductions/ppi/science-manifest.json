@@ -1,0 +1,68 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/ppi_py/18e80dc1a46474deb4076c0fcbe65f85733fd0f1/LICENSE",
+    "path": "reproductions/ppi/vendor/science/LICENSE",
+    "sha256": "ef3c1a27540ae1a133179415bbfb7ca08f3ae5045dbb86bd870be2a1519d3783",
+    "bytes": 1080
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/ppi_py/18e80dc1a46474deb4076c0fcbe65f85733fd0f1/README.md",
+    "path": "reproductions/ppi/vendor/science/README.md",
+    "sha256": "89f061edf91b645c89c354ae3a3e75821a6257aa252324ac3a9b92d6ded4de24",
+    "bytes": 9923
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/ppi_py/18e80dc1a46474deb4076c0fcbe65f85733fd0f1/examples/forest.ipynb",
+    "path": "reproductions/ppi/vendor/science/examples/forest.ipynb",
+    "sha256": "0725e2717e88cfb243268e0acc478d258f240ac1d06f43c8ae69e2210f1aa4cf",
+    "bytes": 31454
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/ppi_py/18e80dc1a46474deb4076c0fcbe65f85733fd0f1/examples/utils.py",
+    "path": "reproductions/ppi/vendor/science/examples/utils.py",
+    "sha256": "848589d9b54e535bd7445ab153a07bb08567c2135094670e0844f182e276ec83",
+    "bytes": 6986
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/ppi_py/18e80dc1a46474deb4076c0fcbe65f85733fd0f1/examples/plots/forest.pdf",
+    "path": "reproductions/ppi/vendor/science/examples/plots/forest.pdf",
+    "sha256": "02957401da8fb5206506f4448459b36bbb04c36da508769cc881e0591e2e8d4f",
+    "bytes": 12756
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/ppi_py/18e80dc1a46474deb4076c0fcbe65f85733fd0f1/ppi_py/ppi.py",
+    "path": "reproductions/ppi/vendor/science/ppi_py/ppi.py",
+    "sha256": "05878ad9e02cf00b984f2216908cf5dfb4d1599ed4b1e6378f33475a9dc3ab89",
+    "bytes": 43614
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/ppi_py/18e80dc1a46474deb4076c0fcbe65f85733fd0f1/ppi_py/baselines.py",
+    "path": "reproductions/ppi/vendor/science/ppi_py/baselines.py",
+    "sha256": "87b97d4c452a11592ff22b9de35b11e1d9953065c64df2a8ce9363942bf6f163",
+    "bytes": 11820
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/ppi_py/18e80dc1a46474deb4076c0fcbe65f85733fd0f1/ppi_py/utils/dataset_utils.py",
+    "path": "reproductions/ppi/vendor/science/ppi_py/utils/dataset_utils.py",
+    "sha256": "7706ab0634c5cbe9ef44dd0ccba65ad465dfcf03c5fea4737644571339025618",
+    "bytes": 1050
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/ppi_py/18e80dc1a46474deb4076c0fcbe65f85733fd0f1/ppi_py/utils/concentration.py",
+    "path": "reproductions/ppi/vendor/science/ppi_py/utils/concentration.py",
+    "sha256": "76b1d982086ac4eae56eb595401a3eff25f4cfca716fb21da3df2555e3f2940e",
+    "bytes": 1021
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/ppi_py/18e80dc1a46474deb4076c0fcbe65f85733fd0f1/ppi_py/datasets/datasets.py",
+    "path": "reproductions/ppi/vendor/science/ppi_py/datasets/datasets.py",
+    "sha256": "9dad088e0a89cbe3bae5ed70d05bca2cac20a53759f227e72d1dbddd7439772a",
+    "bytes": 1518
+  },
+  {
+    "url": "https://drive.google.com/uc?export=download&id=1Vqi1wSmVnWh_2lLQuDwrhkGcipvoWBc0",
+    "path": "reproductions/ppi/data/forest.npz",
+    "sha256": "9708f3be14850a55d03f88dad235c87b4a3b6c6e8cb81173cc580de8f7386ade",
+    "bytes": 26032
+  }
+]

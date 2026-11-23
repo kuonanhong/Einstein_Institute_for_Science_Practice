@@ -1,0 +1,3227 @@
+[
+  {
+    "id": "D-L01",
+    "title": "FUS 光控相分離：FRAP 動力學能辨識細胞內的可逆交換嗎？",
+    "titleEn": "Photocontrolled FUS condensates: phase behavior, fibrillization and causality",
+    "group": "生命科學",
+    "disciplineIds": [
+      "L01",
+      "X03",
+      "C06",
+      "L06"
+    ],
+    "institutionKey": "ni2026-232",
+    "institutionName": "Academia Sinica",
+    "institutionRelation": "2024 年原文 Chuang、Shie、Joseph Jen-Tse Huang 等署名中央研究院化學所，Hwang 署名中研院物理所；本題以中研院合作團隊成果為主，並非臨床研究。",
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "summary": "JSF1胜肽把光可裂解連接基、FUS片段與聚精胺酸組合，用來調控FUS凝聚體狀態。本題將相分離、流動性與纖維化視為可分別量測的物理性質，探討如何用干預與控制組判斷細胞效應，而非把所有凝聚斑點都稱作病理聚集。",
+    "researchQuestion": "JSF1光啟動後造成的FUS流動性降低與細胞存活差異，如何與光毒性、胜肽濃度、表達量及不可逆纖維化分離？FRAP本身能支持多強的相態判斷？",
+    "whyFrontier": "凝聚體研究正在從觀察關聯轉向可控制的相態干預。研究工具同時改變多種交互作用，因而需要材料表徵、細胞控制組與動力學量測共同支持因果解釋；液滴、凝膠及類澱粉纖維不可只憑外觀或單一恢復曲線互換名稱。",
+    "prerequisites": [
+      "聚合物統計物理與多組分相平衡",
+      "蛋白質無序區與多價相互作用",
+      "FRAP擴散／交換模型及光物理",
+      "細胞影像定量與因果實驗設計"
+    ],
+    "formalism": {
+      "equation": "f(t) = f₀ + M(1−e^(−t/τ))；K_p = c_dense / c_dilute",
+      "notation": [
+        "f(t)：扣背景並校正整體漂白後的相對螢光",
+        "M：此模型中的可恢復幅度；τ：表觀恢復時間",
+        "K_p：濃相／稀相分配係數，不直接等於擴散係數"
+      ],
+      "assumptions": [
+        "單指數為導讀擬合起點，不是所有凝聚體皆適用的機制模型。",
+        "漂白範圍、觀測窗、整體漂白及表達量需一致，M才可比較。",
+        "無恢復可能來自緩慢交換、光損傷或不可逆聚集，需其他量測判別。"
+      ],
+      "interpretation": "K_p描述分配，FRAP描述動力學；兩者不能互相替代。需加入結構與溶解性證據，才能把液態樣行為改變連到纖維化。"
+    },
+    "results": [
+      {
+        "claim": "2024研究報告JSF1在暗中形成液滴，光啟動後轉為類澱粉纖維，並能調節純化FUS及細胞中FUS凝聚體。",
+        "sourceIds": [
+          "AS3-P",
+          "AS3-I"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這是特定胜肽、濃度與模型系統的研究工具，不能推論所有FUS相關疾病皆有同一機制。"
+      },
+      {
+        "claim": "在表達FUS R522G的N2a細胞中，光啟動JSF1降低FRAP恢復並增加不溶性FUS；細胞效應與凝聚體狀態相關。",
+        "sourceIds": [
+          "AS3-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "細胞模型與過度表達可能影響結果；不能從此直接推出人類療效或臨床因果。"
+      },
+      {
+        "claim": "作者於2024-08-22更正圖2b的24小時Eppendorf照片。",
+        "sourceIds": [
+          "AS3-E"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "閱讀及重分析應使用更正後圖；更正不等於已獨立驗證其他數據。"
+      }
+    ],
+    "methods": [
+      "將相分配、FRAP流動性、AFM／TEM形態及光譜結構證據並列，避免單指標定相。",
+      "以有無JSF1及有無光照的二因子設計，加上未轉染與序列對照，分離光及胜肽效應。",
+      "區分細胞、獨立培養批次及影像視野，統計時避免把每個液滴當作獨立生物重複。"
+    ],
+    "openQuestions": [
+      {
+        "question": "改變漂白半徑時恢復時間如何縮放，能否區分內部擴散與跨界面交換？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "AS3-P"
+        ]
+      },
+      {
+        "question": "在內源性表達與不同RNA環境下，相態干預能否保持相同方向及可逆性？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "AS3-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "合成 FRAP 的流動比例與交換時間識別",
+      "inputs": "兩組單指數恢復曲線：暗態 M=0.80、τ=8，光態 M=0.42、τ=20；51 個時間點及獨立高斯量測噪音。",
+      "steps": [
+        "以已知真值產生暗態與光態恢復曲線，兩組採同一時間範圍和噪音尺度，避免把取樣長短誤當相態差異。",
+        "在 τ 網格逐點求線性最小平方法的 M，再比較殘差平方和；保留最小值與真值差異。",
+        "檢查恢復終點是否接近平台，並用 M 與 τ 各自的驗收門檻測試識別，而非僅觀察曲線形狀。",
+        "把暗光差異寫成參數比較，列出原實驗需要的背景校正、持續光漂白對照及細胞間重複；合成誤差不當作生物變異。"
+      ],
+      "baseline": "已知單指數真值；固定 τ 的線性解提供可核對基準。",
+      "diagnostics": [
+        "M 回復誤差",
+        "τ 回復誤差",
+        "暗光條件的參數方向",
+        "非負有限殘差"
+      ],
+      "deliverables": [
+        "終端 JSON：參數、數值指標、布林驗收與限制",
+        "由公式到程式的假設對照及正式重現所缺資料"
+      ],
+      "compute": "Python 3 標準庫、CPU，無網路、無外部套件；固定 seed=20261122。",
+      "scope": "只驗證 FRAP 參數推論的縮小問題。未讀取原文細胞影像，沒有執行光照、生物樣本或藥效測試。",
+      "expectedOutcome": "本次已實際執行縮小模型且所有 checks 為 True；具體數值見研究核查報告。正式論文的資料分析與完整實驗尚未重現。",
+      "artifact": "practices/modules/L01.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "AS3-E",
+        "purpose": "先確認圖像更正，避免沿用舊版。"
+      },
+      {
+        "sourceId": "AS3-P",
+        "purpose": "研讀分子設計、相態量測與N2a細胞控制組。"
+      },
+      {
+        "sourceId": "AS3-I",
+        "purpose": "核對中研院研究團隊及成果歸屬。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "AS3-P",
+        "title": "Engineered droplet-forming peptide as photocontrollable phase modulator for fused in sarcoma protein",
+        "authors": [
+          "Hao-Yu Chuang",
+          "Ruei-Yu He",
+          "Yung-An Huang",
+          "Wan-Ting Hsu",
+          "Ya-Jen Cheng",
+          "Zheng-Rong Guo",
+          "Niaz Wali",
+          "Ing-Shouh Hwang",
+          "Jiun-Jie Shie",
+          "Joseph Jen-Tse Huang"
+        ],
+        "year": 2024,
+        "date": "2024-07-06",
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11227587/",
+        "doi": "10.1038/s41467-024-50025-5",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "閱讀主文結果、FRAP方法、細胞控制與資料聲明；補充資料入口已核對，未下載重分析。"
+      },
+      {
+        "id": "AS3-I",
+        "title": "Institute of Chemistry, Academia Sinica — Research Results",
+        "authors": [
+          "Institute of Chemistry, Academia Sinica"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "url": "https://www.chem.sinica.edu.tw/result_list.php",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對Jiun-Jie Shie與Joseph Jen-Tse Huang之成果收錄；機構關係另由原文作者單位核對。"
+      },
+      {
+        "id": "AS3-E",
+        "title": "Author Correction: Engineered droplet-forming peptide as photocontrollable phase modulator for fused in sarcoma protein",
+        "authors": [
+          "Hao-Yu Chuang",
+          "Joseph Jen-Tse Huang",
+          "et al."
+        ],
+        "year": 2024,
+        "date": "2024-08-22",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41467-024-51665-3.pdf",
+        "doi": "10.1038/s41467-024-51665-3",
+        "status": "published-correction",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "讀取正式更正：圖2b的24h Eppendorf照片誤植，已更正。"
+      }
+    ],
+    "tags": [
+      "FUS",
+      "液液相分離",
+      "FRAP",
+      "光控胜肽",
+      "蛋白質凝聚體"
+    ],
+    "primaryDisciplineId": "L01",
+    "institutionIds": [
+      "ni2026-232"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-232",
+        "relation": "2024 年原文 Chuang、Shie、Joseph Jen-Tse Huang 等署名中央研究院化學所，Hwang 署名中研院物理所；本題以中研院合作團隊成果為主，並非臨床研究。",
+        "sourceIds": [
+          "AS3-P",
+          "AS3-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "從可交換族群建立質量平衡",
+        "equation": "dF/dt = (M − F)/τ；F(0)=0",
+        "reason": "編輯推導：令漂白區可交換螢光以單一有效速率返回。M 是可移動比例，並不等同濃相中全部蛋白質的濃度；交換、擴散與幾何會共同進入有效時間常數。",
+        "assumptions": [
+          "漂白後已做背景與前漂白強度正規化",
+          "單一指數是可被殘差否定的模型"
+        ],
+        "sourceIds": [
+          "AS3-P"
+        ]
+      },
+      {
+        "title": "解常微分方程並檢查觀測尺度",
+        "equation": "F(t)=M[1−exp(−t/τ)]",
+        "reason": "以積分因子求解，長時間極限為 M，初始斜率為 M/τ。若觀測只涵蓋 t≪τ，資料只能穩定限制比值，兩參數會互相補償。",
+        "assumptions": [
+          "初始漂白殘餘已扣除",
+          "交換速率在觀測期間固定"
+        ],
+        "sourceIds": [
+          "AS3-P"
+        ]
+      },
+      {
+        "title": "剖面化最小平方估計",
+        "equation": "bᵢ(τ)=1−e^(−tᵢ/τ)；M̂(τ)=Σ bᵢFᵢ / Σ bᵢ²",
+        "reason": "先固定 τ，對 M 微分令殘差平方和的一階導數為零，再掃描 τ。這比同時任意調兩參數更容易檢查邊界解與未識別區域。",
+        "assumptions": [
+          "加性、等變異量測噪音",
+          "未對生物重複作獨立性宣稱"
+        ],
+        "sourceIds": [
+          "AS3-P"
+        ]
+      },
+      {
+        "title": "從參數差異返回因果界線",
+        "equation": "ΔM=M_light−M_dark；Δτ=τ_light−τ_dark",
+        "reason": "光態低恢復可能符合交換受阻，但仍須蛋白表達量、光毒性、可溶比例與纖維影像等對照。FRAP 是運動學證據；不直接證明特定液態相或神經退化機制。",
+        "assumptions": [
+          "暗光條件以相同影像流程量測",
+          "須閱讀 2024 年圖像更正"
+        ],
+        "sourceIds": [
+          "AS3-P",
+          "AS3-E"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "泛基因體圖：參考路徑的缺口如何製造變異偵測偏差？",
+    "titleEn": "Pangenome Graphs, Haplotype Representation and Reference Bias",
+    "disciplineIds": [
+      "L02",
+      "X02",
+      "M04"
+    ],
+    "summary": "以 HPRC 的 2023 年草稿為起點，研究對象從單一座標序列轉成帶有多條單倍型路徑的圖。博士級問題不只在增加序列數，而是如何把結構變異、相位及比對不確定度一起保存，讓不同祖源樣本接受可比較的錯誤評估。",
+    "researchQuestion": "當真實樣本攜帶線性參考未包含的插入時，讀段的無法比對、錯位與等位基因比例各如何改變？圖參考改善的是表示能力，還是可外推到未知單倍型的統計推論？",
+    "whyFrontier": "圖參考降低以單一路徑為中心的偏差，但節點增加也產生路徑歧義與索引成本。長讀長相位錯誤、重複序列及群體不均衡會同時影響基因型；真正研究應把組裝、比對、分型三層誤差拆開，不能以更高比對率替代更正確的變異。",
+    "prerequisites": [
+      "序列動態規劃、編輯距離與圖演算法",
+      "單倍型分相、結構變異與長讀長錯誤模型",
+      "貝氏基因型似然及族群抽樣偏差",
+      "實驗設計、校準與多層次基準"
+    ],
+    "formalism": {
+      "equation": "P(h|r,G) ∝ P(r|h,G)P(h)；d_G(r)=min_{h∈Paths(G)} d(r,h)",
+      "notation": [
+        "G：含單倍型路徑的參考圖",
+        "r：觀測讀段；h：候選單倍型",
+        "d：本實作使用定長 Hamming 距離，正式比對須含插入刪除"
+      ],
+      "assumptions": [
+        "候選路徑有明確樣本版本及相位定義",
+        "比對先驗不能由待評估樣本偷渡",
+        "高比對率與正確座標／基因型是不同目標"
+      ],
+      "interpretation": "加入真實路徑使最小距離不增，是集合包含的數學結果；它不證明未知群體準確率或消除倫理與抽樣問題。"
+    },
+    "results": [
+      {
+        "claim": "2023 初版由 47 位個體的分相二倍體組裝建立多樣化參考，展示圖參考改善部分變異分析。",
+        "sourceIds": [
+          "L02-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "47 人不是全球所有遺傳變異；論文測試條件與後續版本不能混為一談。"
+      },
+      {
+        "claim": "原文短讀長基準相對 GRCh38 流程，小型變異發現錯誤減少 34%，每單倍型偵測的結構變異數增加 104%。",
+        "sourceIds": [
+          "L02-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "為原文指定資料與流程的相對變化，不是本學院重跑；增加偵測數不等同每個新增變異都已獨立驗證。"
+      }
+    ],
+    "methods": [
+      "先區分序列表示偏差與比對演算法錯誤，依結構變異類型分層評分。",
+      "用留出樣本及留出單倍型測試圖建構洩漏；重複區須同時報召回率與錯置率。",
+      "保留參考圖、節點座標及原線性座標的對照版本，以便重新註解。"
+    ],
+    "openQuestions": [
+      {
+        "question": "當圖不包含測試個體的單倍型時，插入鄰近區的準確率收益是否仍存在？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "L02-P"
+        ]
+      },
+      {
+        "question": "如何持續擴充多樣性並改善泛基因體表示及應用？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "L02-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "插入變異下的雙單倍型比對縮小模型",
+      "inputs": "固定種子生成 140 bp 參考，再插入 13 bp 得到另一單倍型；沿真實單倍型切出所有 25 bp 無錯讀段。",
+      "steps": [
+        "以相同長度與讀段集合建立線性參考與兩路徑參考，避免用不同輸入比較。",
+        "逐位置窮舉 Hamming 距離；圖參考取兩路徑的最小值，並將插入交界讀段單獨標記。",
+        "比較全體及交界區的門檻比對率，驗證擴充候選集合不會增加最小距離。",
+        "明確記錄圖包含測試單倍型；後續正式研究需另做樣本留出及定序錯誤敏感度。"
+      ],
+      "baseline": "線性參考、同一門檻與相同讀段。",
+      "diagnostics": [
+        "最小距離單調性",
+        "真路徑讀段的零距離",
+        "交界區比對率"
+      ],
+      "deliverables": [
+        "終端 JSON：參數、數值指標、布林驗收與限制",
+        "由公式到程式的假設對照及正式重現所缺資料"
+      ],
+      "compute": "Python 3 標準庫、CPU，無網路、無外部套件；固定 seed=20261122。",
+      "scope": "兩條已知路徑示範表示偏差；沒有執行 HPRC 組裝、圖索引或變異分型。",
+      "expectedOutcome": "本次已實際執行縮小模型且所有 checks 為 True；具體數值見研究核查報告。正式論文的資料分析與完整實驗尚未重現。",
+      "artifact": "practices/modules/L02.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "L02-P",
+        "purpose": "追蹤原文的組裝、圖與基準三層設計"
+      },
+      {
+        "sourceId": "L02-I",
+        "purpose": "核對 UCSC 作者與合作聯盟"
+      },
+      {
+        "sourceId": "L02-D",
+        "purpose": "學習如何固定單倍型資料版本"
+      }
+    ],
+    "sources": [
+      {
+        "id": "L02-P",
+        "title": "A draft human pangenome reference",
+        "authors": [
+          "Wen-Wei Liao",
+          "Mobin Asri",
+          "Jana Ebler",
+          "Benedict Paten",
+          "et al."
+        ],
+        "year": 2023,
+        "date": "2023-05-10",
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10172123/",
+        "doi": "10.1038/s41586-023-05896-x",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原論文題名、作者、47 人初版設計與 UCSC 作者隸屬；搜尋可檢索全文及官方原文互證。"
+      },
+      {
+        "id": "L02-I",
+        "title": "Human pangenome reference will enable more complete and equitable understanding of genomic diversity",
+        "authors": [
+          "Emily Cerf",
+          "UC Santa Cruz"
+        ],
+        "year": 2023,
+        "date": "2023-05-10",
+        "type": "institution",
+        "url": "https://genomics.ucsc.edu/news/2023/05/human-pangenome-reference-will-enable-more-complete-and-equitable-understanding-of-genomic-diversity/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方新聞搜尋可讀內容與 UCSC 發布之 EurekAlert 同文核對 Paten、Miga 的 HPRC 共同領導；直接頁此次回傳 502。"
+      },
+      {
+        "id": "L02-D",
+        "title": "HPRC Human Pangenome Reference Consortium assembly hub",
+        "authors": [
+          "UCSC Genome Browser",
+          "Human Pangenome Reference Consortium"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "data",
+        "url": "https://hgdownload.soe.ucsc.edu/hubs/HPRC/index.html",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "開啟官方組裝清單，核對版本、BioSample、單倍型與下載入口；動態頁包括後續版本，未冒充 2023 資料快照。"
+      }
+    ],
+    "tags": [
+      "泛基因體",
+      "結構變異",
+      "長讀長",
+      "參考偏差"
+    ],
+    "id": "D-L02",
+    "primaryDisciplineId": "L02",
+    "group": "生命科學",
+    "institutionKey": "ni2026-330",
+    "institutionName": "University of California, Santa Cruz (UCSC)",
+    "institutionRelation": "原文 Mobin Asri、Glenn Hickey、Benedict Paten 等作者隸屬 UC Santa Cruz Genomics Institute；HPRC 為跨機構聯盟，UCSC 為共同領導之一。",
+    "institutionIds": [
+      "ni2026-330"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-330",
+        "relation": "原文 Mobin Asri、Glenn Hickey、Benedict Paten 等作者隸屬 UC Santa Cruz Genomics Institute；HPRC 為跨機構聯盟，UCSC 為共同領導之一。",
+        "sourceIds": [
+          "L02-P",
+          "L02-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "以長讀長和親本資訊形成分相組裝",
+        "equation": "reads + parental k-mers → maternal/paternal assembly → graph paths",
+        "reason": "原研究先以 Trio-Hifiasm 處理 HiFi 與親本短讀長，再評估組裝可靠性。圖不是從未驗證讀段直接建立：錯誤相位若進入路徑，後續高比對率仍可能支持錯誤單倍型。",
+        "assumptions": [
+          "親本資料與長讀長品質可得",
+          "此流程是原文方法摘要，非本地執行"
+        ],
+        "sourceIds": [
+          "L02-P"
+        ]
+      },
+      {
+        "title": "把覆蓋異常視為組裝可靠性的隱變量",
+        "equation": "P(class|coverage) ∝ P(coverage|class)P(class)",
+        "reason": "原文 Flagger 以分相讀段回貼和覆蓋混合模型標記可疑組裝。此式是其判別邏輯的概括，類別與分布需以原程式固定；不能把平均覆蓋達標當成所有重複區都正確。",
+        "assumptions": [
+          "haplotype-aware mapping",
+          "保留可靠與不可靠區域作後續分層"
+        ],
+        "sourceIds": [
+          "L02-P"
+        ]
+      },
+      {
+        "title": "把線性參考提升為候選路徑集合",
+        "equation": "H_linear={h₀} ⊂ H_graph={h₀,h₁,…}",
+        "reason": "同一觀測的候選空間從單序列擴充為多個單倍型。先固定真實變異與讀段，才能把效能差異歸因於參考表示。",
+        "assumptions": [
+          "路徑保留有生物意義的相位",
+          "本例只有兩條完整路徑"
+        ],
+        "sourceIds": [
+          "L02-P"
+        ]
+      },
+      {
+        "title": "由讀段錯誤模型到距離分數",
+        "equation": "P(r|h)=(1−ε)^(L−d)(ε/3)^d",
+        "reason": "在獨立替換錯誤下，最大似然等價於最小 Hamming 距離。跨插入讀段需要 gap 模型，故本實作刻意只用定長距離暴露線性參考缺口。",
+        "assumptions": [
+          "每位點相同替換率",
+          "本例無錯誤，非真實長讀長噪音"
+        ],
+        "sourceIds": [
+          "L02-P"
+        ]
+      },
+      {
+        "title": "證明擴充參考的距離單調性",
+        "equation": "min_{h∈H_graph}d(r,h) ≤ d(r,h₀)",
+        "reason": "因舊路徑仍在候選集中，新最小值不可能更大；這是程式必須通過的結構檢查。但多個路徑同分時，定位可能仍無法識別。",
+        "assumptions": [
+          "候選集合確實包含舊參考",
+          "使用相同比對與門檻"
+        ],
+        "sourceIds": [
+          "L02-P"
+        ]
+      },
+      {
+        "title": "分開覆蓋與泛化的驗收",
+        "equation": "R_junction = mapped junction reads / all junction reads",
+        "reason": "按插入交界分層避免普通區域淹沒主要錯誤；再建立留出單倍型測試，才可評估對未知樣本的收益。真路徑全命中僅是實作一致性。",
+        "assumptions": [
+          "測試單位是讀段而非獨立病人",
+          "正式研究需相位與比對真值"
+        ],
+        "sourceIds": [
+          "L02-P",
+          "L02-D"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "title": "Zoonomia 演化約束：低替換率如何轉成可檢驗的功能假說？",
+    "titleEn": "Phylogenetic Constraint, Neutral Models and Functional Identifiability",
+    "disciplineIds": [
+      "L03",
+      "L02",
+      "M06"
+    ],
+    "summary": "數百種哺乳類比較提供了自然選擇長時間累積的訊號，也讓比對錯誤、樹上相關與中性率失配成為主導風險。本題以 2023 Zoonomia 為證據背景，從樹似然推導縮小模型，理解為何序列保守只能提出功能候選，不能直接確認適應機制。",
+    "researchQuestion": "觀測到一段低替換率時，應如何區分淨化選擇、局部突變率下降與系統發育取樣造成的相似性？若把近緣物種當獨立重複，證據會被放大多少？",
+    "whyFrontier": "完整基因體比較把視野擴展到非編碼調控，但保守與創新在不同枝、不同組織可能採相反方向。博士研究需將中性模型、枝長、缺失與功能驗證銜接，特別避免把人類疾病關聯反推為整個哺乳類共同的適應價值。",
+    "prerequisites": [
+      "連續時間馬可夫鏈與矩陣指數",
+      "系統發育樹、同源比對與基因樹差異",
+      "族群遺傳學的選擇與中性理論",
+      "似然比、邊界參數與多重檢定"
+    ],
+    "formalism": {
+      "equation": "P_same(t)=1/4+3e^(−4rt/3)/4；L_site=Σ_root π_root ∏_branches P_r(t)",
+      "notation": [
+        "r：相對中性替換率",
+        "t：固定枝長；π：根部鹼基分布",
+        "L_site：對未觀測祖先狀態加總的位點似然"
+      ],
+      "assumptions": [
+        "縮小模型採 JC69、固定樹與獨立位點",
+        "r<1 僅相對指定中性模型解讀",
+        "真資料需檢查組裝、旁系同源與缺失"
+      ],
+      "interpretation": "樹剪枝消去祖先狀態，不是把葉端當獨立抽樣；原論文的大規模約束分析比此單參數模型完整。"
+    },
+    "results": [
+      {
+        "claim": "Zoonomia 主文整合 240 種胎盤哺乳類全基因體比較，另有 427 種的蛋白編碼比對，擴充約束與創新研究。",
+        "sourceIds": [
+          "L03-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "兩個物種數代表不同資料集合，不能互換；功能推論仍需實驗驗證。"
+      },
+      {
+        "claim": "作者發現 48.5% 的約束鹼基不在當時 ENCODE3 註解範圍，提出未註解調控候選的重要空間。",
+        "sourceIds": [
+          "L03-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "未註解不表示沒有功能，也不證明全部候選具有已確定功能；數值依當時資料與約束門檻。"
+      }
+    ],
+    "methods": [
+      "以枝長及中性位點建立背景模型，保留物種缺失模式。",
+      "將樹似然與逐葉獨立模型比較，檢查有效資訊量而不是只數物種。",
+      "把約束位點與調控標記交集當作候選排序，再設計細胞型別特定的功能干預。"
+    ],
+    "openQuestions": [
+      {
+        "question": "在非編碼候選區，哪些約束訊號能在特定細胞型別中獲得可干預功能支持？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "L03-P"
+        ]
+      },
+      {
+        "question": "當樹枝長、GC 偏差與比對缺失同時不確定，速率比的可信區間能否保持校準？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "L03-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "四葉系統樹上的替換率似然估計",
+      "inputs": "固定平衡樹、內枝 0.3、末枝 0.4；以真實相對速率 0.2 產生 2400 個合成位點。",
+      "steps": [
+        "由根部均勻抽樣鹼基，依 JC69 轉移分布沿樹生成葉端資料，保存位點圖樣頻數。",
+        "對每個候選速率用剪枝遞迴加總祖先狀態，計算所有位點的 log likelihood。",
+        "網格求最大值並與 r=1 的中性控制比較；驗證轉移列和為一與樣本數守恆。",
+        "報告估計偏差與對數似然增益，拒絕把未校準的統計量直接標成真資料顯著性。"
+      ],
+      "baseline": "同一棵樹下的中性率 r=1。",
+      "diagnostics": [
+        "速率回復",
+        "轉移機率歸一",
+        "樣本數守恆",
+        "似然增益"
+      ],
+      "deliverables": [
+        "終端 JSON：參數、數值指標、布林驗收與限制",
+        "由公式到程式的假設對照及正式重現所缺資料"
+      ],
+      "compute": "Python 3 標準庫、CPU，無網路、無外部套件；固定 seed=20261122。",
+      "scope": "只驗證四葉樹的縮小推論，不下載或重現 Zoonomia 多物種比對與 phyloP。",
+      "expectedOutcome": "本次已實際執行縮小模型且所有 checks 為 True；具體數值見研究核查報告。正式論文的資料分析與完整實驗尚未重現。",
+      "artifact": "practices/modules/L03.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "L03-P",
+        "purpose": "分辨約束、創新與資料集合"
+      },
+      {
+        "sourceId": "L03-I",
+        "purpose": "核對 Uppsala 作者角色"
+      },
+      {
+        "sourceId": "L03-I2",
+        "purpose": "追蹤跨國資料與分析基礎設施"
+      }
+    ],
+    "sources": [
+      {
+        "id": "L03-P",
+        "title": "Evolutionary constraint and innovation across hundreds of placental mammals",
+        "authors": [
+          "Matthew J. Christmas",
+          "Irene M. Kaplow",
+          "Kerstin Lindblad-Toh",
+          "Elinor K. Karlsson",
+          "Zoonomia Consortium",
+          "et al."
+        ],
+        "year": 2023,
+        "date": "2023-04-28",
+        "type": "paper",
+        "url": "https://doi.org/10.1126/science.abn3943",
+        "doi": "10.1126/science.abn3943",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原文摘要、作者／隸屬清單、240 全基因體與 427 蛋白編碼比較的差別；不將 phyloP 誤寫成本地 JC69 程式。"
+      },
+      {
+        "id": "L03-I",
+        "title": "Genomes from 240 mammal species explain human disease risks",
+        "authors": [
+          "Uppsala University"
+        ],
+        "year": 2023,
+        "date": "2023-04-27",
+        "type": "institution",
+        "url": "https://uu-uk.mynewsdesk.com/pressreleases/genomes-from-240-mammal-species-explain-human-disease-risks-3249265",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "Uppsala 官方新聞發布帳號，核對共同領導機構、Lindblad-Toh 及 Christmas 隸屬。"
+      },
+      {
+        "id": "L03-I2",
+        "title": "SciLifeLab researchers and infrastructure in major international research project, resulting in 11 Science articles",
+        "authors": [
+          "SciLifeLab"
+        ],
+        "year": 2023,
+        "date": "2023-04-27",
+        "type": "institution",
+        "url": "https://www.scilifelab.se/news/scilifelab-researchers-and-infrastructure-drove-a-major-international-research-project-resulting-in-11-science-articles/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "機構報告核對 Uppsala 分析團隊、UPPMAX 及跨國研究範圍；不以新聞代替選擇推論。"
+      }
+    ],
+    "tags": [
+      "演化約束",
+      "系統發育",
+      "淨化選擇",
+      "Zoonomia"
+    ],
+    "id": "D-L03",
+    "primaryDisciplineId": "L03",
+    "group": "生命科學",
+    "institutionKey": "ni2026-136",
+    "institutionName": "Uppsala University (UU)",
+    "institutionRelation": "2023 原文第一共同作者 Matthew J. Christmas 與共同通訊作者 Kerstin Lindblad-Toh 署名 Uppsala University 醫學生化與微生物學單位；Lindblad-Toh 亦有 Broad 隸屬，並非 Uppsala 單獨成果。",
+    "institutionIds": [
+      "ni2026-136"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-136",
+        "relation": "2023 原文第一共同作者 Matthew J. Christmas 與共同通訊作者 Kerstin Lindblad-Toh 署名 Uppsala University 醫學生化與微生物學單位；Lindblad-Toh 亦有 Broad 隸屬，並非 Uppsala 單獨成果。",
+        "sourceIds": [
+          "L03-P",
+          "L03-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "以生成矩陣定義中性替換過程",
+        "equation": "Q_ab=r/3 (a≠b)；Q_aa=−r；P(t)=exp(Qt)",
+        "reason": "JC69 對稱性給出一個常數特徵模態與三個衰減模態，因此可寫出閉式轉移機率。把枝長和速率同時自由估計會出現尺度不可識別。",
+        "assumptions": [
+          "四鹼基平衡比例相等",
+          "本例固定枝長以識別 r"
+        ],
+        "sourceIds": [
+          "L03-P"
+        ]
+      },
+      {
+        "title": "利用條件獨立消去祖先狀態",
+        "equation": "L_v(a)=∏_{child c} Σ_b P_ab(t_c)L_c(b)",
+        "reason": "給定父節點狀態後子樹獨立，逐層累積即可避免枚舉所有整樹狀態；葉端觀測以指示函數初始化，缺失應給全一向量。",
+        "assumptions": [
+          "樹拓樸已知",
+          "無重組造成的樹切換"
+        ],
+        "sourceIds": [
+          "L03-P"
+        ]
+      },
+      {
+        "title": "把位點圖樣轉成速率估計",
+        "equation": "ℓ(r)=Σ_pattern n_pattern log L_pattern(r)；r̂=argmax ℓ(r)",
+        "reason": "相同葉端圖樣只需計算一次，頻數是此縮小模型的充分統計。網格上回復真值是程式檢查，不替代對連續參數區間和模型失配的分析。",
+        "assumptions": [
+          "位點獨立同分布",
+          "未混入不同中性率區段"
+        ],
+        "sourceIds": [
+          "L03-P"
+        ]
+      },
+      {
+        "title": "把約束統計轉成全基因體候選集合",
+        "equation": "p_(k) ≤ kq/m；q=0.05",
+        "reason": "原文使用 phyloP 約束及 FDR 門檻；此式說明 BH 型控制的基本邏輯，非宣稱本模組實作原文完整校準。局部中性模型及相關位點仍影響真陽性解釋，候選需再與 ENCODE 資料相交。",
+        "assumptions": [
+          "m 為實際檢定數",
+          "正式門檻與位點缺失規則以原文為準"
+        ],
+        "sourceIds": [
+          "L03-P"
+        ]
+      },
+      {
+        "title": "把統計約束與生物機制分開",
+        "equation": "Λ=2[ℓ(r̂)−ℓ(1)]；constraint ≠ causal function",
+        "reason": "似然增益只否定特定中性基準。枝長誤差、局部突變偏低和錯誤比對也能造成相同方向，需置換、分層及實驗干預才能提出機制。",
+        "assumptions": [
+          "多重檢定另行控制",
+          "不把保守等同正向適應"
+        ],
+        "sourceIds": [
+          "L03-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "title": "山地氣候速度：溫度遞減率如何改變物種追蹤的推論？",
+    "titleEn": "Mountain Climate Velocity, Lapse Rates and Species Tracking",
+    "disciplineIds": [
+      "L04",
+      "E04",
+      "X04"
+    ],
+    "summary": "以 2024 年全球山地研究為起點，將每年的升溫換成等溫面需要上移的距離。這個量看似只是除法，卻同時依賴遙測、地形、熱力學與生物監測尺度；本題要求追蹤誤差傳播、近零梯度及物種遷移能力之間的可辨識性。",
+    "researchQuestion": "若各山區的溫度遞減率並不固定，用全球單一常數計算氣候速度會如何誤判物種追蹤落後？物種分布變化與氣候速度的相關，又有多少可歸因於偵測、地形連通和其他環境限制？",
+    "whyFrontier": "跨區域研究需整合衛星地表溫度、氣溫熱力學估計與生物紀錄；這些觀測不是同一物理量。研究價值在建立可對照的尺度轉換與失效條件，讓保育排序不被分母不穩定或監測偏差主導。",
+    "prerequisites": [
+      "大氣熱力學與乾／濕絕熱遞減率",
+      "空間統計、遙測誤差與地形尺度",
+      "生態位追蹤、偵測機率與物種分布模型",
+      "誤差傳播、比值估計及階層回歸"
+    ],
+    "formalism": {
+      "equation": "v_z = −(∂T/∂t)/(∂T/∂z) = w/γ；R_track = v_species/v_z",
+      "notation": [
+        "w：升溫率，°C/year",
+        "γ=−∂T/∂z：正的溫度遞減率，°C/m",
+        "v_z：垂直氣候速度，m/year"
+      ],
+      "assumptions": [
+        "在局部時空區間以線性梯度近似",
+        "地表遞減率與濕絕熱遞減率須分開計算",
+        "γ 接近零時比值與 delta 誤差近似失效"
+      ],
+      "interpretation": "v_z 是維持相同溫度所需的垂直速度，不等於某物種可達或必然採取的遷移速度。"
+    },
+    "results": [
+      {
+        "claim": "研究比較不同遞減率估計以辨識全球山區氣候速度差異，並與物種海拔移動資料對照，指出 17 個高速度山區。",
+        "sourceIds": [
+          "L04-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "高速度分類依估計方法與閾值；不能把地表與濕絕熱結果混成同一數值。"
+      },
+      {
+        "claim": "作者公開氣候速度資料與分析程式，並列出所依賴的遙測及氣候來源。",
+        "sourceIds": [
+          "L04-D"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "資料公開不等於本學院已重跑；正式驗證需要大範圍下載與多軟體環境。"
+      }
+    ],
+    "methods": [
+      "在同一山區建立升溫率與垂直梯度的版本、尺度和單位表。",
+      "用分層模型控制物種類群、取樣努力與地形連通，避免所有觀測點視為獨立。",
+      "對低梯度區採比值分布或 bootstrap，並報替代遞減率模型的敏感度。"
+    ],
+    "openQuestions": [
+      {
+        "question": "扣除調查努力、土地利用及連通度後，氣候速度對追蹤落後的解釋是否穩健？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "L04-P"
+        ]
+      },
+      {
+        "question": "局部逆溫與季節性梯度會否改變原先高風險山區排序？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "L04-P",
+          "L04-D"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "合成海拔溫度的速度估計與不確定度",
+      "inputs": "31 個海拔點的線性溫度梯度，以及 50 年升溫序列；真值 γ=0.004 °C/m、w=0.03 °C/year。",
+      "steps": [
+        "分別以最小平方法估計垂直斜率和升溫率，保留各斜率標準誤。",
+        "以明確符號與單位計算 v=w/γ，對比常用固定梯度的示範值 0.0065 °C/m。",
+        "用獨立誤差的 delta 法傳播速度標準不確定度，並檢查 γ 遠離零。",
+        "另列一個假設物種速度的追蹤比例，清楚標示它不是原文的物種觀測。"
+      ],
+      "baseline": "已知真值 v=7.5 m/year 與固定遞減率控制。",
+      "diagnostics": [
+        "升溫率回復",
+        "遞減率回復",
+        "速度與單位",
+        "比值標準不確定度"
+      ],
+      "deliverables": [
+        "終端 JSON：參數、數值指標、布林驗收與限制",
+        "由公式到程式的假設對照及正式重現所缺資料"
+      ],
+      "compute": "Python 3 標準庫、CPU，無網路、無外部套件；固定 seed=20261122。",
+      "scope": "僅為局部線性合成模型，沒有重現全球遙測地圖或物種資料回歸。",
+      "expectedOutcome": "本次已實際執行縮小模型且所有 checks 為 True；具體數值見研究核查報告。正式論文的資料分析與完整實驗尚未重現。",
+      "artifact": "practices/modules/L04.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "L04-P",
+        "purpose": "先核對速度定義及兩類遞減率"
+      },
+      {
+        "sourceId": "L04-I",
+        "purpose": "核對中研院主導與國際合作"
+      },
+      {
+        "sourceId": "L04-D",
+        "purpose": "追蹤資料版本及正式重現需求"
+      }
+    ],
+    "sources": [
+      {
+        "id": "L04-P",
+        "title": "Climate velocities and species tracking in global mountain regions",
+        "authors": [
+          "Wei-Ping Chan",
+          "Jonathan Lenoir",
+          "Guan-Shuo Mai",
+          "Hung-Chi Kuo",
+          "I-Ching Chen",
+          "Sheng-Feng Shen"
+        ],
+        "year": 2024,
+        "date": "2024-03-27",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41586-024-07264-9",
+        "doi": "10.1038/s41586-024-07264-9",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原文可檢索全文／PDF、PubMed 作者隸屬、遞減率定義與資料聲明；Nature 直接存取此次有驗證轉址。"
+      },
+      {
+        "id": "L04-I",
+        "title": "Discovery: Severe Warming Found in 17 Mountain Regions Worldwide",
+        "authors": [
+          "Academia Sinica"
+        ],
+        "year": 2024,
+        "date": "2024-03-28",
+        "type": "institution",
+        "url": "https://www.sinica.edu.tw/en/news_content/55/2530",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對中研院生物多樣性研究中心 Shen 主導的國際團隊與研究範圍；不以新聞標題代替速度定義。"
+      },
+      {
+        "id": "L04-D",
+        "title": "Climate velocities and species tracking in global mountain regions [Dataset]",
+        "authors": [
+          "Wei-Ping Chan",
+          "Jonathan Lenoir",
+          "Guan-Shuo Mai",
+          "et al."
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "data",
+        "url": "https://datadryad.org/dataset/doi%3A10.5061/dryad.1rn8pk0wm",
+        "doi": "10.5061/dryad.1rn8pk0wm",
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對作者資料與程式清單、MALRT_SLRT_Climate_Velocity 位置及軟體要求；未下載全資料。"
+      }
+    ],
+    "tags": [
+      "氣候速度",
+      "山地生態",
+      "遙測",
+      "誤差傳播"
+    ],
+    "id": "D-L04",
+    "primaryDisciplineId": "L04",
+    "group": "生命科學",
+    "institutionKey": "ni2026-232",
+    "institutionName": "Academia Sinica",
+    "institutionRelation": "2024 原文 Chan、Mai、Shen 的單位包含 Academia Sinica Biodiversity Research Center；Sheng-Feng Shen 為共同通訊作者，與 I-Ching Chen 及國際合作者共同研究。",
+    "institutionIds": [
+      "ni2026-232"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-232",
+        "relation": "2024 原文 Chan、Mai、Shen 的單位包含 Academia Sinica Biodiversity Research Center；Sheng-Feng Shen 為共同通訊作者，與 I-Ching Chen 及國際合作者共同研究。",
+        "sourceIds": [
+          "L04-P",
+          "L04-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "沿等溫面使用全微分",
+        "equation": "0=dT=(∂T/∂t)dt+(∂T/∂z)dz",
+        "reason": "固定等溫值，將時間升溫與海拔降溫相抵，才得到需要上移的速度；不能直接以氣溫變化率當作遷移距離。",
+        "assumptions": [
+          "局部可微且水平梯度暫時忽略",
+          "同一觀測變數的時空導數"
+        ],
+        "sourceIds": [
+          "L04-P"
+        ]
+      },
+      {
+        "title": "用回歸估計兩個梯度",
+        "equation": "b̂=Σ(xᵢ−x̄)(Tᵢ−T̄)/Σ(xᵢ−x̄)²；γ̂=−b̂_z",
+        "reason": "海拔和年份分別進入兩個線性回歸。這是編輯縮小推導；正式研究不可忽略空間相關或把衛星表面溫度當作空氣溫度。",
+        "assumptions": [
+          "殘差在此例獨立同變異",
+          "海拔單位為公尺"
+        ],
+        "sourceIds": [
+          "L04-P"
+        ]
+      },
+      {
+        "title": "對非零分母傳播不確定度",
+        "equation": "Var(v)≈Var(w)/γ²+w²Var(γ)/γ⁴−2wCov(w,γ)/γ³",
+        "reason": "以對 w、γ 的偏導形成協方差二次型。實作採獨立合成資料所以共變異為零；真實觀測共享資料來源時必須保留此項。",
+        "assumptions": [
+          "一階 Taylor 展開有效",
+          "γ 的分布不跨零"
+        ],
+        "sourceIds": [
+          "L04-P",
+          "L04-D"
+        ]
+      },
+      {
+        "title": "把物種追蹤轉成可檢驗而非因果指標",
+        "equation": "R_track=v_species/v_z；R_track<1 ⇒ thermal lag candidate",
+        "reason": "比例小於一只表示相對等溫面落後的候選訊號，仍需控制微棲地、非溫度限制及調查方法。物種可存留或適應，不能由此直接推出滅絕。",
+        "assumptions": [
+          "觀測時間與地理區域可比",
+          "生物速度含監測誤差"
+        ],
+        "sourceIds": [
+          "L04-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "title": "微生物合作何以造成多穩態：Allee 閾值與群落歷史依賴",
+    "titleEn": "Cooperative Microbial Growth, Allee Thresholds and Multistability",
+    "disciplineIds": [
+      "L05",
+      "L04",
+      "X03"
+    ],
+    "summary": "合作不一定使群落只有一個穩定終點。2024 年的跨界微生物群落研究提供一條實驗與理論對照路徑：低密度正回饋可以引入建立門檻，讓相同外部環境下的初始條件導向不同結局。本題從一維 Allee 模型推導吸引域，再辨識它距離六物種實驗有多遠。",
+    "researchQuestion": "哪些密度依賴生長曲線足以產生雙穩態？加入代謝物後穩態數目減少，究竟支持合作門檻下降，還是也可能由一般生長率、競爭與培養週期改變造成？",
+    "whyFrontier": "群落設計常以兩兩抑制推斷穩態，但可交換代謝物讓互作符號隨密度和環境變化。要從可描述走向可控制，必須測量入侵、稀釋與擾動後恢復，而不是只以某一時點組成差異宣稱不同吸引子。",
+    "prerequisites": [
+      "非線性動力系統、平衡點與吸引域",
+      "微生物生長、代謝交換及序列稀釋",
+      "廣義 Lotka–Volterra 與高階互作",
+      "擾動設計、可辨識性與模型選擇"
+    ],
+    "formalism": {
+      "equation": "dX_i/dt=r_i X_i[(X_i−a_i)(1−X_i)−α_ijX_j]；孤立極限為 dn/dt=rn(n−A)(1−n)",
+      "notation": [
+        "n：以承載量正規化的密度",
+        "A：合作建立門檻；r：有效生長尺度",
+        "f′(n*)：平衡點附近的恢復或離開速率"
+      ],
+      "assumptions": [
+        "這是編輯的一維縮小模型，不是原文完整六物種方程",
+        "環境與代謝物被折合為固定參數",
+        "n≥0 且不討論空間移動與隨機滅絕"
+      ],
+      "interpretation": "正回饋使低密度族群衰退，高於門檻則建立；門檻的生物來源必須用額外實驗定位。"
+    },
+    "results": [
+      {
+        "claim": "作者在六種呼吸道相關微生物構成的跨界群落中觀察四種替代穩態，且兩兩共培養呈現廣泛雙穩態。",
+        "sourceIds": [
+          "L05-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這是特定培養條件下的體外系統，不等同人體呼吸道普遍具有四穩態。"
+      },
+      {
+        "claim": "補充 glutamate 在部分物種降低合作生長，且減少兩物種雙穩態與全群落多穩態，支持合作驅動的解釋。",
+        "sourceIds": [
+          "L05-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "代謝補充可能同時改變其他參數；本縮小模型沒有擬合實驗濃度或唯一確定機制。"
+      }
+    ],
+    "methods": [
+      "以多個起始密度量測單物種與共培養生長，而非只擬合高密度段。",
+      "用定向入侵和稀釋擾動測吸引域，區分緩慢暫態與真正穩態。",
+      "對補充物建立營養、滲透壓及一般生長率控制，檢查合作門檻解釋是否必要。"
+    ],
+    "openQuestions": [
+      {
+        "question": "合作生長在真實人類呼吸道微生物群中有多普遍，又能解釋多少多穩態？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "L05-P"
+        ]
+      },
+      {
+        "question": "能否用最小代謝物干預跨越吸引域邊界，同時避免不可逆多樣性損失？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "L05-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "Allee 閾值兩側的吸引子與補充反事實",
+      "inputs": "r=2、A=0.3、初始密度 0.1 或 0.6；補充控制以 A=−0.1 表示取消低密度負成長。",
+      "steps": [
+        "解析求出 0、A、1 三個平衡點與 Jacobian 符號，預先標記穩定性。",
+        "以 RK4 積分兩組初始密度至 t=100，記錄低密度與高密度終點。",
+        "將高密度步長減半檢查結果穩定，避免數值振盪造成假吸引子。",
+        "在補充反事實中降低 A，檢查原低密度起點是否建立；不把 A 換算成真實 glutamate 劑量。"
+      ],
+      "baseline": "解析平衡點、局部穩定性與步長減半控制。",
+      "diagnostics": [
+        "雙吸引子",
+        "閾值不穩定",
+        "步長誤差",
+        "補充反事實方向"
+      ],
+      "deliverables": [
+        "終端 JSON：參數、數值指標、布林驗收與限制",
+        "由公式到程式的假設對照及正式重現所缺資料"
+      ],
+      "compute": "Python 3 標準庫、CPU，無網路、無外部套件；固定 seed=20261122。",
+      "scope": "單物種合作正回饋縮小模型，未重現原論文六物種及四穩態。",
+      "expectedOutcome": "本次已實際執行縮小模型且所有 checks 為 True；具體數值見研究核查報告。正式論文的資料分析與完整實驗尚未重現。",
+      "artifact": "practices/modules/L05.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "L05-P",
+        "purpose": "比較實驗、模型與機制限制"
+      },
+      {
+        "sourceId": "L05-I",
+        "purpose": "核對 MIT 作者與研究方向"
+      },
+      {
+        "sourceId": "L05-C",
+        "purpose": "標示正式程式取得入口及本次未執行範圍"
+      }
+    ],
+    "sources": [
+      {
+        "id": "L05-P",
+        "title": "Cooperative growth in microbial communities is a driver of multistability",
+        "authors": [
+          "William Lopes",
+          "Daniel R. Amor",
+          "Jeff Gore"
+        ],
+        "year": 2024,
+        "date": "2024-06-03",
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11148146/",
+        "doi": "10.1038/s41467-024-48521-9",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "開啟全文，核對三作者 MIT 隸屬、六物種／四穩態結果、合作生長解釋與資料程式聲明。"
+      },
+      {
+        "id": "L05-I",
+        "title": "Jeff Gore — MIT Physics faculty and research",
+        "authors": [
+          "MIT Department of Physics"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "institution",
+        "url": "https://physics.mit.edu/faculty/jeff-gore/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方作者頁核對教授、Physics of Living Systems 與微生物穩態研究；頁面更新日未提供，year 為查核年。"
+      },
+      {
+        "id": "L05-C",
+        "title": "Code for cooperative-growth phase diagrams and stochastic simulations",
+        "authors": [
+          "William Lopes",
+          "Daniel R. Amor",
+          "Jeff Gore"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "code",
+        "url": "https://doi.org/10.5281/zenodo.10975215",
+        "doi": "10.5281/zenodo.10975215",
+        "status": "author-released",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "由原文 Code availability 核對此 DOI；直接 Zenodo 存取此次受限，未下載或執行作者程式。"
+      }
+    ],
+    "tags": [
+      "微生物群落",
+      "合作生長",
+      "Allee效應",
+      "多穩態"
+    ],
+    "id": "D-L05",
+    "primaryDisciplineId": "L05",
+    "group": "生命科學",
+    "institutionKey": "ni2026-019",
+    "institutionName": "Massachusetts Institute of Technology (MIT)",
+    "institutionRelation": "2024 原文 Lopes、Amor、Gore 均列 MIT Department of Physics／Physics of Living Systems；Amor 另有 Graz 與後續法國單位。本篇以 MIT 合著及實驗研究為主。",
+    "institutionIds": [
+      "ni2026-019"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-019",
+        "relation": "2024 原文 Lopes、Amor、Gore 均列 MIT Department of Physics／Physics of Living Systems；Amor 另有 Graz 與後續法國單位。本篇以 MIT 合著及實驗研究為主。",
+        "sourceIds": [
+          "L05-P",
+          "L05-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "從合作單物種增長推進至原文的兩物種模型",
+        "equation": "dX_i/dt=r_i X_i[(X_i−a_i)(1−X_i)−α_ijX_j]",
+        "reason": "原文在有 Allee 效應的物種加入密度依賴增長，再疊加跨物種作用。a_i>0 是強 Allee，a_i<0 仍可為弱 Allee；負值不等於合作機制全部消失。",
+        "assumptions": [
+          "X_i 以承載量正規化",
+          "無 Allee 物種另採 logistic/gLV"
+        ],
+        "sourceIds": [
+          "L05-P"
+        ]
+      },
+      {
+        "title": "求非滅絕零成長曲線",
+        "equation": "α_ij X_j=(X_i−a_i)(1−X_i)",
+        "reason": "右側二次曲線與另一物種的零成長曲線相交，可增加平衡點；因此即使單培養低密度仍正增長，弱 Allee 加上競爭也能改變雙穩態區域。",
+        "assumptions": [
+          "另保留 X_i=0 的邊界平衡",
+          "相交不自動意味穩定"
+        ],
+        "sourceIds": [
+          "L05-P"
+        ]
+      },
+      {
+        "title": "以 Jacobian 而非交點數判定穩定",
+        "equation": "J_ij=∂f_i/∂X_j；2D stable ⇔ tr(J)<0 and det(J)>0",
+        "reason": "在各平衡點評估局部線性化，再追蹤吸引域。若只觀察不同起始組成在有限時間分開，還需排除慢暫態；實驗的序列稀釋也須納入對照。",
+        "assumptions": [
+          "二維連續模型且非退化平衡",
+          "培養週期不是此條件自動包含的"
+        ],
+        "sourceIds": [
+          "L05-P"
+        ]
+      },
+      {
+        "title": "以補充干預區分門檻與普通生長加速",
+        "equation": "a_i changes nullcline geometry；r_i rescales growth speed",
+        "reason": "改變 a_i 會移動零成長曲線；單純改 r_i 不會移動其位置。這提供可反駁的機制比較，但多物種 r_i 比例仍會影響暫態，不能只憑一張終點圖決定原因。",
+        "assumptions": [
+          "原文 glutamate 效應為實驗證據",
+          "參數並非唯一代謝機制"
+        ],
+        "sourceIds": [
+          "L05-P"
+        ]
+      },
+      {
+        "title": "線性化決定吸引域邊界",
+        "equation": "f′(0)=−rA；f′(A)=rA(1−A)；f′(1)=−r(1−A)",
+        "reason": "兩端負特徵值代表局部穩定，中間正特徵值為不穩定閾值。此一維相線將小擾動與跨門檻的大擾動清楚分開。",
+        "assumptions": [
+          "局部線性判定不等於多物種穩定性",
+          "A 不在退化邊界"
+        ],
+        "sourceIds": [
+          "L05-P"
+        ]
+      },
+      {
+        "title": "把補充干預寫成可反駁參數改變",
+        "equation": "A<0 ⇒ f′(0)>0；0<n<1 時 f(n)>0",
+        "reason": "降低門檻可使滅絕態失穩，原低密度起點轉向容量。若實驗補充只增 r 而不改 A，一維模型仍保有同樣吸引域，可作機制區分。",
+        "assumptions": [
+          "補充門檻效應是編輯反事實",
+          "正式研究須同時擬合 r 與互作"
+        ],
+        "sourceIds": [
+          "L05-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-L06",
+    "title": "H01 人類連結體：多重突觸的結構訊號如何通過量測偏差檢驗？",
+    "titleEn": "Human H01 connectomics: inference under segmentation and sampling error",
+    "group": "生命科學",
+    "disciplineIds": [
+      "L06",
+      "X02",
+      "M06",
+      "X03"
+    ],
+    "institutionKey": "ni2026-012",
+    "institutionName": "Harvard University",
+    "institutionRelation": "2024 原文 Shapson-Coe、Berger、Lichtman 等隸屬 Harvard 分子與細胞生物學團隊，並與 Google Research 及其他醫學／研究單位合作；一份人類皮質樣本不是 Harvard 單獨完成或全腦圖譜。",
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "summary": "H01 以奈米尺度序列電子顯微影像重建約一立方毫米人類皮質，產生可研究多重突觸與細胞形態的資料。博士級分析必須把影像分割、突觸辨識及取樣邊界視為推論模型的一部分，避免將自動重建圖當作無誤的生物真相。",
+    "researchQuestion": "在已知分割合併／斷裂、突觸漏檢及體積截斷下，少數神經元間強多重連接的富集程度，是否仍高於保留空間與細胞類型的零假設？",
+    "whyFrontier": "資料的價值不僅是規模，而是同時保留微觀形態與網路結構，使「偶然接觸」與特異連接可以被統計區分。困難在於演算法錯誤可能集中在細小神經突或特定類型，造成非隨機偏差；單一患者的一小塊組織也不能代表所有人腦。",
+    "prerequisites": [
+      "序列電顯成像與神經突觸形態",
+      "圖模型、隨機網路與空間統計",
+      "機器學習分割及精確率／召回率",
+      "階層式重抽樣與測量誤差模型"
+    ],
+    "formalism": {
+      "equation": "A_ij = Σ_s 1(pre(s)=i, post(s)=j)；E[A_obs,ij | A_true,ij] = r_ij A_true,ij + λ_ij",
+      "notation": [
+        "A_ij：由 i 到 j 的突觸計數，不是生理突觸效能",
+        "r_ij：辨識召回率；λ_ij：錯誤連接期望數",
+        "pre／post：突觸前後分割物件識別碼"
+      ],
+      "assumptions": [
+        "第二式是本導讀的簡化誤差模型；真實合併／斷裂造成的相關偏差需另建模。",
+        "同一神經元的多個突觸不視為完全獨立樣本。",
+        "只在已選體積、可辨識細胞與既定版本中比較，明示邊界截斷。"
+      ],
+      "interpretation": "計數網路必須帶有品質與可觀測性資訊。若高連接度細胞更容易被完整追蹤，觀察到的尾部分布可能同時反映生物結構與重建選樣。"
+    },
+    "results": [
+      {
+        "claim": "2024 論文公開約一立方毫米人類顳葉皮質的重建，包含約 57,000 個細胞及約 1.5 億個自動辨識突觸。",
+        "sourceIds": [
+          "HAR3-P",
+          "HAR3-I"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這是細胞數而非全為神經元；突觸辨識存在錯誤，資料亦非所有結構均完成逐一人工校對。"
+      },
+      {
+        "claim": "作者指出稀有的多重突觸連接與其他形態特徵，並公開瀏覽、資料及校對工具。",
+        "sourceIds": [
+          "HAR3-P",
+          "HAR3-D",
+          "HAR3-C"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "結構連接不直接提供動態、記憶內容或因果功能；部分作者腳本需要未公開 BigQuery 資料庫，需改讀公開下載資料。"
+      }
+    ],
+    "methods": [
+      "使用公開版本的分割與突觸表建立有向多重圖，保留每個節點的細胞類型與體積邊界標記。",
+      "採分層人工校對評估誤差，避免僅校對容易辨識的粗大神經突。",
+      "以距離、層位、細胞類型與可觀測神經突長度建立約束零模型；以細胞或區塊重抽樣。"
+    ],
+    "openQuestions": [
+      {
+        "question": "多重突觸的富集可否在不同校對層級及邊界排除範圍下維持？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "HAR3-P"
+        ]
+      },
+      {
+        "question": "在不取得新樣本前，哪些結論能跨患者泛化，哪些只能列作待驗假說？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "HAR3-P",
+          "HAR3-D"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "合成突觸多重圖與距離控制零模型",
+      "inputs": "35 個合成神經元；距離衰減背景連結、10 組植入多重突觸，並以已知 0.8 召回率稀疏觀測。",
+      "steps": [
+        "產生帶空間距離權重的有向突觸計數，另植入多重連結；保留真值與觀測值分開。",
+        "以二項 thinning 模擬漏檢，計算總量與已知召回率修正，指出均一召回假設。",
+        "固定觀測總突觸數，按距離權重重新分配 80 次，建立強多重連結數的空間零分布。",
+        "使用加一置換 p 值，報告有限模擬解析度與未保留神經元度數的限制，不外推到 H01 生物結論。"
+      ],
+      "baseline": "同距離權重與總突觸數的隨機配置，及已知合成真值。",
+      "diagnostics": [
+        "召回率修正誤差",
+        "觀測強連結數",
+        "零模型最大值",
+        "置換 p 值解析度"
+      ],
+      "deliverables": [
+        "終端 JSON：參數、數值指標、布林驗收與限制",
+        "由公式到程式的假設對照及正式重現所缺資料"
+      ],
+      "compute": "Python 3 標準庫、CPU，無網路、無外部套件；固定 seed=20261122。",
+      "scope": "只驗證量測與空間零模型的推論結構；沒有下載、分割或校對 H01 真實影像。",
+      "expectedOutcome": "本次已實際執行縮小模型且所有 checks 為 True；具體數值見研究核查報告。正式論文的資料分析與完整實驗尚未重現。",
+      "artifact": "practices/modules/L06.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "HAR3-P",
+        "purpose": "先讀樣本來源、重建與錯誤評估，查更正版本。"
+      },
+      {
+        "sourceId": "HAR3-D",
+        "purpose": "理解公開資料分層與可下載範圍。"
+      },
+      {
+        "sourceId": "HAR3-C",
+        "purpose": "檢查腳本依賴及不可公開的資料庫，再設計替代流程。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "HAR3-P",
+        "title": "A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution",
+        "authors": [
+          "Alexander Shapson-Coe",
+          "Michal Januszewski",
+          "Daniel R. Berger",
+          "Viren Jain",
+          "Jeff W. Lichtman",
+          "et al."
+        ],
+        "year": 2024,
+        "date": "2024-05-09",
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11718559/",
+        "doi": "10.1126/science.adk4858",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "檢視可檢索全文之樣本、成像及分類錯誤段落；直接頁偶遇驗證。以更正後版本為準。"
+      },
+      {
+        "id": "HAR3-I",
+        "title": "Epic science inside a cubic millimeter of brain",
+        "authors": [
+          "Anne J. Manning"
+        ],
+        "year": 2024,
+        "date": "2024-05-09",
+        "type": "institution",
+        "url": "https://news.harvard.edu/gazette/story/2024/05/the-brain-as-weve-never-seen-it/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "Harvard官方成果說明及合作關係。"
+      },
+      {
+        "id": "HAR3-D",
+        "title": "H01 Release — A Browsable Petascale Reconstruction of the Human Cortex",
+        "authors": [
+          "Google Research",
+          "Lichtman Lab"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "data",
+        "url": "https://h01-release.storage.googleapis.com/landing.html",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對官方發布入口與資料／程式連結；未下載整個資料集。"
+      },
+      {
+        "id": "HAR3-C",
+        "title": "H01 paper code and releases",
+        "authors": [
+          "Alexander Shapson-Coe",
+          "contributors"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "code",
+        "url": "https://github.com/ashapsoncoe/h01/releases",
+        "doi": null,
+        "status": "author-released",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對作者程式與資料存取限制；release年份不代表全部檔案最後更新年份。"
+      }
+    ],
+    "tags": [
+      "connectomics",
+      "電子顯微鏡",
+      "H01",
+      "測量誤差",
+      "神經網路"
+    ],
+    "primaryDisciplineId": "L06",
+    "institutionIds": [
+      "ni2026-012"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-012",
+        "relation": "2024 原文 Shapson-Coe、Berger、Lichtman 等隸屬 Harvard 分子與細胞生物學團隊，並與 Google Research 及其他醫學／研究單位合作；一份人類皮質樣本不是 Harvard 單獨完成或全腦圖譜。",
+        "sourceIds": [
+          "HAR3-P",
+          "HAR3-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "從影像轉成有向多重圖",
+        "equation": "A_ij = number of annotated synapses from i to j",
+        "reason": "節點必須先定義是神經元、片段還是所有細胞；邊的方向與重複次數來自分割及突觸分類。切片邊界截斷會使節點數與連結數依觀測窗而變。",
+        "assumptions": [
+          "每個突觸只計一次",
+          "細胞與神經元分類分開"
+        ],
+        "sourceIds": [
+          "HAR3-P"
+        ]
+      },
+      {
+        "title": "用觀測模型表達漏檢",
+        "equation": "Y_ij|A_ij ~ Binomial(A_ij,q_ij)；E[Y_ij]=q_ij A_ij",
+        "reason": "若召回率未知或依大小／細胞類型改變，觀測到的多重性不能直接視為真實連結分布。均一已知 q 時，Y/q 才是簡單的不偏總量修正。",
+        "assumptions": [
+          "本地模型忽略假陽性",
+          "原資料須獨立抽樣人工校對"
+        ],
+        "sourceIds": [
+          "HAR3-P"
+        ]
+      },
+      {
+        "title": "建立與研究問題一致的零假說",
+        "equation": "P_null(i,j) ∝ exp(−distance(i,j)/ℓ)",
+        "reason": "以距離控制零模型防止把近鄰自然接觸當作特殊連結。此示範不保留節點度數；正式分析須比較度數、體積和神經元類型等更嚴格條件。",
+        "assumptions": [
+          "距離定義與神經突幾何不同",
+          "零模型是編輯選擇"
+        ],
+        "sourceIds": [
+          "HAR3-P",
+          "HAR3-D"
+        ]
+      },
+      {
+        "title": "計算有限置換證據並限制功能解讀",
+        "equation": "p_MC=(1+#{T_null≥T_obs})/(B+1)",
+        "reason": "加一修正避免宣稱零機率；B=80 時最小可報值為 1/81。即使拒絕此零模型，也只代表結構富集，不能推出突觸強度、資訊流或記憶。",
+        "assumptions": [
+          "各零配置依相同機制生成",
+          "沒有把多個突觸當獨立個體"
+        ],
+        "sourceIds": [
+          "HAR3-P"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "從神經算子到結構保留：解析熱半群的跨網格與梯度驗收",
+    "titleEn": "Neural Operators, Heat Semigroups and Structure-Preserving Verification",
+    "disciplineIds": [
+      "X01",
+      "M01",
+      "X02"
+    ],
+    "summary": "神經算子把研究對象從固定網格上的輸出向量，提升為函數空間間的映射。以 2023 JMLR 系統性論文為主線，本題不以網格加密後仍能輸出數字當作成功，而要求守恆、能量衰減、梯度及截斷頻帶同時可檢查。",
+    "researchQuestion": "資料學得的算子在更細網格上保有什麼不變量？當它作為反問題或控制問題的可微分代理時，低解誤差是否足以保證參數梯度正確，或能量不會在反覆推進後累積？",
+    "whyFrontier": "離散參數共享提供跨解析度的可能，但不自動消除頻率截斷、aliasing、邊界失配及分布外係數。博士研究必須把近似定理的條件、資料涵蓋與長時間穩定分開；最小可解析案例能定位錯誤，再推進到非線性方程。",
+    "prerequisites": [
+      "泛函分析與半群理論",
+      "Fourier／譜方法、截斷與混疊",
+      "算子近似、積分核及神經網路",
+      "伴隨法、可微分計算與誤差分析"
+    ],
+    "formalism": {
+      "equation": "v_(l+1)(x)=σ[W_l v_l(x)+∫κ_l(x,y)v_l(y)dy+b_l(x)]；Gθ=Q∘V_L∘…∘V_1∘P",
+      "notation": [
+        "ν：正擴散係數",
+        "k：週期區間 [0,2π] 的整數頻率",
+        "G_t：熱方程解算子，與取樣網格分開定義",
+        "P、Q：輸入提升與輸出投影；κ_l：可學積分核；W_l：局部線性項"
+      ],
+      "assumptions": [
+        "本實作只學線性頻率乘子，並非訓練 FNO",
+        "輸入僅含 k≤5 的有限頻帶",
+        "固定週期邊界及 ν，未宣稱不同 PDE 的泛化"
+      ],
+      "interpretation": "解析半群讓參數共享、質量及能量都有獨立答案，可分離模型誤差與數值實作錯誤。"
+    },
+    "results": [
+      {
+        "claim": "原文以積分算子和非線性組合定義神經算子，提出通用近似結果及多種有效參數化，並在 PDE 代理問題示範。",
+        "sourceIds": [
+          "X01-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "存在性／近似定理不是有限資料訓練保證，也不自動保證守恆或 OOD 穩定。"
+      },
+      {
+        "claim": "文中以共享參數處理不同離散化，並提出圖、multipole、低秩與 Fourier 等參數化，應用於不同 PDE 解算子。",
+        "sourceIds": [
+          "X01-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "跨網格參數共享不等於離散誤差為零；速度與準確率依方程、資料及比較求解器而定。"
+      }
+    ],
+    "methods": [
+      "先選有解析解與守恆律的 PDE，逐項建立代理模型驗收。",
+      "把頻率截斷、取樣網格及係數分布分開變動，定位泛化來源。",
+      "檢查解誤差、能量和參數導數，再評估多步 rollout 是否放大偏差。"
+    ],
+    "openQuestions": [
+      {
+        "question": "如何在算子架構中保證耗散與質量，同時維持非線性近似能力？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "X01-P"
+        ]
+      },
+      {
+        "question": "在保留頻帶外出現細尺度擾動時，代理能否提供可校準的誤差界？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "X01-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "熱算子的頻率乘子識別與精細網格評估",
+      "inputs": "k=0…5 的合成振幅對，ν=0.15、t=0.4；每模態 24 筆資料，64 點網格評估。",
+      "steps": [
+        "依解析熱半群產生各模態輸入輸出，分模態以最小平方法估計乘子。",
+        "將相同乘子用在 64 點網格，與解析場逐點比較，不新增自由參數。",
+        "驗證零頻保持及非零頻能量衰減，明列這些特性在本例已知而非由一般神經模型保證。",
+        "對輸出能量關於 ν 的解析導數做中央差分比對；報告梯度相對誤差。"
+      ],
+      "baseline": "解析 Fourier 熱半群、質量與能量公式。",
+      "diagnostics": [
+        "跨網格最大誤差",
+        "零頻守恆",
+        "能量衰減",
+        "參數梯度相對誤差"
+      ],
+      "deliverables": [
+        "終端 JSON：參數、數值指標、布林驗收與限制",
+        "由公式到程式的假設對照及正式重現所缺資料"
+      ],
+      "compute": "Python 3 標準庫、CPU，無網路、無外部套件；固定 seed=20261122。",
+      "scope": "線性可解析算子縮小基準；沒有訓練原文神經網路或重跑湍流基準。",
+      "expectedOutcome": "本次已實際執行縮小模型且所有 checks 為 True；具體數值見研究核查報告。正式論文的資料分析與完整實驗尚未重現。",
+      "artifact": "practices/modules/X01.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "X01-P",
+        "purpose": "區分算子定義、理論條件與數值示範"
+      },
+      {
+        "sourceId": "X01-I",
+        "purpose": "核對 Caltech 作者團隊"
+      },
+      {
+        "sourceId": "X01-C",
+        "purpose": "查明正式程式入口與版本固定需求"
+      }
+    ],
+    "sources": [
+      {
+        "id": "X01-P",
+        "title": "Neural Operator: Learning Maps Between Function Spaces With Applications to PDEs",
+        "authors": [
+          "Nikola Kovachki",
+          "Zongyi Li",
+          "Burigede Liu",
+          "Kamyar Azizzadenesheli",
+          "Kaushik Bhattacharya",
+          "Andrew Stuart",
+          "Anima Anandkumar"
+        ],
+        "year": 2023,
+        "date": null,
+        "type": "paper",
+        "url": "https://jmlr.org/papers/volume24/21-1524/21-1524.pdf",
+        "doi": null,
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "開啟 97 頁原文，核對首頁作者隸屬、算子架構與理論摘要；JMLR 卷 24 標 2023，PDF header Published 12/22，未把查核日當發表日。"
+      },
+      {
+        "id": "X01-I",
+        "title": "AI4Science at Caltech: Neural Operator — Solving PDEs",
+        "authors": [
+          "Caltech AI4Science"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "institution",
+        "url": "https://www.ai4science.caltech.edu/projects/neural-operator.html",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方專題頁核對 Anandkumar、Stuart、Bhattacharya 與算子研究；頁面無明確發表日，year 為查核年。"
+      },
+      {
+        "id": "X01-C",
+        "title": "NeuralOperator official organization and research code",
+        "authors": [
+          "NeuralOperator contributors"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "code",
+        "url": "https://github.com/neuraloperator",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "由 JMLR 原文 code 連結開啟官方組織；僅查入口，未安裝網路或固定某次發布。"
+      }
+    ],
+    "tags": [
+      "神經算子",
+      "可微分計算",
+      "熱半群",
+      "結構保留"
+    ],
+    "id": "D-X01",
+    "primaryDisciplineId": "X01",
+    "group": "交叉理學",
+    "institutionKey": "ni2026-045",
+    "institutionName": "California Institute of Technology (Caltech)",
+    "institutionRelation": "2023 JMLR 原文 Zongyi Li、Kaushik Bhattacharya、Andrew Stuart、Anima Anandkumar 署名 Caltech；另有 NVIDIA 與 Cambridge 作者，不是單一機構論文。",
+    "institutionIds": [
+      "ni2026-045"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-045",
+        "relation": "2023 JMLR 原文 Zongyi Li、Kaushik Bhattacharya、Andrew Stuart、Anima Anandkumar 署名 Caltech；另有 NVIDIA 與 Cambridge 作者，不是單一機構論文。",
+        "sourceIds": [
+          "X01-P",
+          "X01-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "把解映射定義在函數空間",
+        "equation": "G:A→U；Gθ=Q∘V_L∘…∘V_1∘P",
+        "reason": "原文先區分連續算子與其網格取樣。提升 P、反覆的非局部層及投影 Q 共同近似輸入函數到解函數；固定維度向量網路沒有自動獲得這個一致性。",
+        "assumptions": [
+          "輸入與輸出屬指定函數空間",
+          "近似定理有連續性及緊集條件"
+        ],
+        "sourceIds": [
+          "X01-P"
+        ]
+      },
+      {
+        "title": "用積分核表示非局部層",
+        "equation": "V_l(v)(x)=σ[W_l v(x)+∫κ_l(x,y)v(y)dy+b_l(x)]",
+        "reason": "核積分傳遞不同位置的資訊，局部線性項補充同點變換。這是原文架構的一般形式；可近似不代表有限資料最佳化一定找到該參數。",
+        "assumptions": [
+          "核與激活滿足對應理論條件",
+          "正則性和測度需指定"
+        ],
+        "sourceIds": [
+          "X01-P"
+        ]
+      },
+      {
+        "title": "Fourier 參數化與截斷的誤差來源",
+        "equation": "K_l v=F⁻¹[R_l(k)F(v)(k)]；|k|≤K",
+        "reason": "對平移型核以頻域乘法降低計算成本，保留模態數限制可表示的高頻。非線性會產生新頻率，所以跨解析度共享 R_l 不保證混疊或細尺度誤差消失。",
+        "assumptions": [
+          "此為 Fourier 算子子類",
+          "不同幾何／邊界需對應表示"
+        ],
+        "sourceIds": [
+          "X01-P"
+        ]
+      },
+      {
+        "title": "由積分離散化銜接結構保留驗收",
+        "equation": "∫κ(x,y)v(y)dy ≈ Σ_j w_j κ(x,y_j)v(y_j)",
+        "reason": "相同核參數在不同網格仍需正確權重。守恆與耗散不是通用近似定理的結論，因此以解析熱半群校準零頻、能量和梯度，才知道代理是否尊重任務結構。",
+        "assumptions": [
+          "數值求積必須收斂",
+          "熱模型僅為原架構的線性縮小特例"
+        ],
+        "sourceIds": [
+          "X01-P",
+          "X01-C"
+        ]
+      },
+      {
+        "title": "由 PDE 對角化得到精確解算子",
+        "equation": "dû_k/dt=−νk²û_k ⇒ g_k(t)=e^(−νk²t)",
+        "reason": "週期 Fourier 基底使 Laplacian 對角化，每個模態獨立衰減。零頻特徵值為零，因此平均值守恆有解析理由。",
+        "assumptions": [
+          "週期邊界",
+          "ν>0 且常數"
+        ],
+        "sourceIds": [
+          "X01-P"
+        ]
+      },
+      {
+        "title": "解析檢查耗散與參數導數",
+        "equation": "E(t)=½Σ_(k=1)^K k^(−2)e^(−2νk²t)；∂_νE=−tΣ e^(−2νk²t)",
+        "reason": "選定 cos 模態振幅 1/k 後利用正交性消去交叉項。能量導數可直接計算，差分僅驗證程式而不是提供物理定律。",
+        "assumptions": [
+          "採去平均的平方能量",
+          "網格足以解析保留頻帶"
+        ],
+        "sourceIds": [
+          "X01-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-X02",
+    "title": "Boltz-2：結構生成模型能否可靠預測分子結合強度？",
+    "titleEn": "Boltz-2: Affinity Prediction, Generalization and Auditable Benchmarking",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X02",
+      "C06",
+      "X03",
+      "M06"
+    ],
+    "institutionKey": "ni2026-019",
+    "institutionName": "Massachusetts Institute of Technology (MIT)",
+    "institutionRelation": "2025 Boltz-2 預印本 Passaro、Corso、Wohlwend 等署名 MIT CSAIL／Jameel Clinic，Jaakkola、Barzilay 亦為 MIT 作者；合作含 Valence／Recursion 等，本題不把模型視為 MIT 單獨成果。",
+    "level": "博士／研究",
+    "summary": "Boltz-2 把分子複合體結構生成與小分子親和力預測放入同一模型。本題採 2025 年預印本與作者官方程式為研究對象，將問題從「預測形狀像不像」推進至「在未知化學系列上能否排出可信的活性順序」。重點是資料切分、輸出語義、量化誤差與外推邊界。",
+    "researchQuestion": "在蛋白質同源性、配體骨架與測定條件受到控制後，模型的親和力分數是否仍能排序同系列配體？結構姿態錯誤與標籤異質性，各會造成多少性能下降？",
+    "whyFrontier": "結合自由能取決於溶劑、構象族群與熵，單一漂亮結構不保證能估計它。這類模型讓大規模候選排序變得可行，也把核心研究難題移到哪些資料分布可信、哪些錯誤能被診斷，以及何時需要物理計算與實驗補證。",
+    "prerequisites": [
+      "統計力學的標準結合自由能與配分函數",
+      "分數匹配、擴散模型與分子幾何表示",
+      "蛋白質結構、配體質子化與構象取樣",
+      "分群驗證、資料洩漏、校正與階層式統計"
+    ],
+    "formalism": {
+      "equation": "L=0.9 L_diff+0.1 L_abs+L_binary；L_diff=Huber[(ŷ_i−ŷ_j)−(y_i−y_j)]（同測定、非刪失情形）",
+      "notation": [
+        "Kd：解離常數；c°=1 mol/L：標準濃度；R：氣體常數；T：絕對溫度",
+        "y_IC50：官方連續輸出的標示尺度，數值越低代表較低的預測 IC50",
+        "r_assay：在同一測定或靶點內計算的 Pearson 相關，而非全部樣本直接混合"
+      ],
+      "assumptions": [
+        "Kd、Ki 與 IC50 的實驗意義不同；沒有反應機構與測定條件，不得直接互換或全部轉成自由能。",
+        "結合者機率與連續親和力輸出是不同任務；模型信心分數也不是實驗親和力。",
+        "結構資料時間切分與序列去重仍不足以保證新骨架泛化，須另檢查相似配體及相同測定洩漏。"
+      ],
+      "interpretation": "熱力學等式是研究比較基準，不是宣稱模型直接計算了配分函數。正式評估須先統一分數方向與單位，再比較排序和絕對誤差。"
+    },
+    "results": [
+      {
+        "claim": "預印本表11中，OpenFE 子集的平均相關為 Boltz-2 0.62、OpenFE 0.63、FEP+ 0.72；四靶點子集 Boltz-2 為0.66。",
+        "sourceIds": [
+          "MIT02-P1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "為作者基準報告，非本學院獨立重跑；不同子集、平均方式及誤差指標不可混用。"
+      },
+      {
+        "claim": "八個內部測定的平均相關降至0.39，作者亦指出錯誤口袋、大構象改變及必要輔因子會限制親和力判斷。",
+        "sourceIds": [
+          "MIT02-P1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "內部資料無法由本導讀獨立稽核；不能將公開基準成績當所有靶點的保證。"
+      },
+      {
+        "claim": "官方程式把 affinity_probability_binary 與 affinity_pred_value 分別用於結合者辨識和連續親和力排序。",
+        "sourceIds": [
+          "MIT02-C1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "查驗的是當日 README；預設版本會更新，重現時必須固定 commit、權重及設定。"
+      }
+    ],
+    "methods": [
+      "以結構生成與親和力模組的資料流程追蹤訊號，分開檢查姿態品質、二元辨識和連續排序。",
+      "依靶點與測定分層評估，再按配體骨架和資料時間重切分；用無結構基準檢查是否僅靠化學相似性。",
+      "對重複取樣、口袋約束與輸入構象進行敏感度分析，同步記錄失敗樣本而不是只留下高信心結果。"
+    ],
+    "openQuestions": [
+      {
+        "question": "跨測定性能差異主要源自結構錯誤、蛋白家族泛化，還是分布外配體？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "MIT02-P1"
+        ]
+      },
+      {
+        "question": "在同一靶點內按骨架與時間嚴格留出後，加入結構資訊相對於配體指紋究竟貢獻多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "MIT02-P1",
+          "MIT02-C1"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "化學系列截距造成的驗證洩漏縮小基準",
+      "inputs": "24 個合成家族，每家族 20 個分子；標籤由已知斜率、家族截距與小量測噪音組成。",
+      "steps": [
+        "固定同一資料生成過程，建立逐家族交錯的隨機樣本切分與六家族完整留出。",
+        "只用訓練資料估計家族截距；未見家族用訓練全體截距，已知斜率用來隔離分群效應。",
+        "以相同 RMSE 比較兩種切分，直接檢查訓練／測試家族交集是否為空。",
+        "將性能落差解讀為合成分布轉移，明列它不是 Boltz-2 的效能估計，也未排除任何預訓練資料洩漏。"
+      ],
+      "baseline": "已知斜率及訓練均值回退；同模型、不同切分。",
+      "diagnostics": [
+        "隨機切分家族重疊",
+        "留出家族互斥",
+        "兩種 RMSE",
+        "性能樂觀比值"
+      ],
+      "deliverables": [
+        "終端 JSON：參數、數值指標、布林驗收與限制",
+        "由公式到程式的假設對照及正式重現所缺資料"
+      ],
+      "compute": "Python 3 標準庫、CPU，無網路、無外部套件；固定 seed=20261122。",
+      "scope": "只實作資料切分與家族效應的縮小基準；沒有 Boltz 權重、實驗分子或 GPU 推論。",
+      "expectedOutcome": "本次已實際執行縮小模型且所有 checks 為 True；具體數值見研究核查報告。正式論文的資料分析與完整實驗尚未重現。",
+      "artifact": "practices/modules/X02.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "MIT02-I1",
+        "purpose": "確認 MIT CSAIL／Jameel 與開源模型的研究脈絡。"
+      },
+      {
+        "sourceId": "MIT02-P1",
+        "purpose": "先讀資料整理和架構，再讀表11–12與限制章，辨認比較單位。"
+      },
+      {
+        "sourceId": "MIT02-C1",
+        "purpose": "查驗輸入、兩類輸出與版本控制需求，避免把發布宣傳當成完整重現套件。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "MIT02-P1",
+        "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+        "authors": [
+          "Saro Passaro",
+          "Gabriele Corso",
+          "Jeremy Wohlwend",
+          "Mateo Reveiz",
+          "Stephan Thaler",
+          "Vignesh Ram Somnath",
+          "Noah Getz",
+          "Tally Portnoi",
+          "Julien Roy",
+          "Hannes Stark",
+          "David Kwabi-Addo",
+          "Dominique Beaini",
+          "Tommi Jaakkola",
+          "Regina Barzilay"
+        ],
+        "year": 2025,
+        "date": "2025-06-18",
+        "type": "preprint",
+        "url": "https://jeremywohlwend.com/assets/boltz2.pdf",
+        "doi": "10.1101/2025.06.14.659707",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀作者提供的55頁PDF之資料、架構、評估、限制章及表11–12；作者、日期與DOI由PubMed交叉確認。本次來源仍按預印本標示，未查得足以變更狀態的期刊紀錄。"
+      },
+      {
+        "id": "MIT02-C1",
+        "title": "Official repository for the Boltz biomolecular interaction models",
+        "authors": [
+          "Boltz team"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "code",
+        "url": "https://github.com/jwohlwend/boltz",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀官方README、推論用法與親和力輸出說明；未安裝或執行模型。README仍有Boltz-2訓練／評估更新待發布提示，不能聲稱已取得完整重訓管線。"
+      },
+      {
+        "id": "MIT02-I1",
+        "title": "Jameel Clinic Research Affiliate Gabriele Corso Named to MIT Technology Review’s 2026 Innovators Under 35",
+        "authors": [
+          "MIT Jameel Clinic"
+        ],
+        "year": 2026,
+        "date": "2026-09-08",
+        "type": "institution",
+        "url": "https://jclinic.mit.edu/gabriele-corso-2026-innovators-under-35/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀機構報導並確認Boltz系列與MIT研究人員關係；不以採用率或獎項作為模型準確性證據。"
+      }
+    ],
+    "tags": [
+      "AI for science",
+      "Boltz-2",
+      "結合親和力",
+      "擴散模型",
+      "資料洩漏",
+      "2025"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "primaryDisciplineId": "X02",
+    "institutionIds": [
+      "ni2026-019"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-019",
+        "relation": "2025 Boltz-2 預印本 Passaro、Corso、Wohlwend 等署名 MIT CSAIL／Jameel Clinic，Jaakkola、Barzilay 亦為 MIT 作者；合作含 Valence／Recursion 等，本題不把模型視為 MIT 單獨成果。",
+        "sourceIds": [
+          "MIT02-P1",
+          "MIT02-I1"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "由預測結構與 trunk 表徵建立親和力輸入",
+        "equation": "z←z_trunk + single features + predicted-distance conditioning",
+        "reason": "原文 B.5 使用結構 trunk 的 pair 表徵、single 特徵及預測座標距離；遮罩保留蛋白—配體與配體內部作用。結構口袋錯誤因此會傳入親和力，不可只看最後分數。",
+        "assumptions": [
+          "依作者 Algorithm 1 的輸入與遮罩",
+          "此為流程摘要，非重新實作 PairFormer"
+        ],
+        "sourceIds": [
+          "MIT02-P1"
+        ]
+      },
+      {
+        "title": "把二元與連續任務分成兩個輸出",
+        "equation": "g=masked mean pooling(PairFormer(z))；p_bind=head_class(g)，ŷ=head_reg(g)",
+        "reason": "共享表徵經池化後接兩個不同頭；結合者辨識與同系列強弱排序並非同一分數。回歸標籤統一為 μM 的對數尺度，混合 Ki、Kd、IC50 等測定仍存在異質性。",
+        "assumptions": [
+          "模型輸出尺度按官方文件解讀",
+          "不能直接將回歸輸出轉成精確 ΔG"
+        ],
+        "sourceIds": [
+          "MIT02-P1",
+          "MIT02-C1"
+        ]
+      },
+      {
+        "title": "以同測定差分降低共同測定偏移",
+        "equation": "y_i=θ_i+c_assay ⇒ y_i−y_j=θ_i−θ_j；L=0.9L_diff+0.1L_abs+L_binary",
+        "reason": "作者用 Huber 的絕對值／差分損失，加上 focal 二元損失。共用加性偏移在差分中抵銷；只有在同測定與可共用修正條件下才成立。刪失標籤另用單側門控，不能當精確值。",
+        "assumptions": [
+          "同測定成對抽樣",
+          "抵銷只針對共同偏移而非所有實驗偏差"
+        ],
+        "sourceIds": [
+          "MIT02-P1"
+        ]
+      },
+      {
+        "title": "將訓練目標與部署評估分開",
+        "equation": "r_assay=Corr(ŷ,y)；report per-assay error + held-out generalization",
+        "reason": "同測定排序改善不等於未知骨架泛化；原文另比較公開與內部測定、物理基準並討論口袋和輔因子限制。評估應保留測定分層，不能用混合相關掩蓋失敗靶點。",
+        "assumptions": [
+          "比較相同配體子集與分數方向",
+          "預訓練重疊需另查"
+        ],
+        "sourceIds": [
+          "MIT02-P1"
+        ]
+      },
+      {
+        "title": "把群組共變異寫入資料模型",
+        "equation": "y_gi=βx_gi+b_g+ε_gi；Cov(y_gi,y_gj|x)=Var(b_g)",
+        "reason": "同一家族共享截距，故樣本層隨機切分讓模型透過家族身分預知測試標籤的一部分。這是合法內分布資訊，但與未知家族部署目標不同。",
+        "assumptions": [
+          "此階層式模型是編輯合成設計",
+          "不宣稱 Boltz 使用家族截距"
+        ],
+        "sourceIds": [
+          "MIT02-P1"
+        ]
+      },
+      {
+        "title": "建立分群驗收與外推邊界",
+        "equation": "groups(train)∩groups(test)=∅；RMSE=√mean((ŷ−y)²)",
+        "reason": "分群互斥是必要檢查，仍需另控制骨架相似性、蛋白同源、測定與時間。公開推論測試後重新分組，不能撤銷模型預訓練期間已見過的樣本。",
+        "assumptions": [
+          "所有可學習基準只在訓練集估計",
+          "分群界線須預先指定"
+        ],
+        "sourceIds": [
+          "MIT02-P1",
+          "MIT02-C1"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "非互易活性混合物：追逐作用何時只振盪，何時形成圖樣？",
+    "titleEn": "Nonreciprocal Active Mixtures and the Difference between Oscillation and Instability",
+    "disciplineIds": [
+      "X03",
+      "P04",
+      "L05"
+    ],
+    "summary": "2023 年雙物種 quorum-sensing 模型指出，自推進與不對稱跨物種耦合能帶來追逐條帶。本題把核心博士問題縮成可檢驗的線性模態：複數特徵值只表示旋轉或振盪，必須再有正實部及非線性機制，才可能形成持續圖樣。",
+    "researchQuestion": "個體速度依周圍物種密度改變時，跨物種回應不互易如何進入粗粒化算子？哪些微觀不對稱在大尺度留下可觀測效應，哪些會在消去快變數後不再主導？",
+    "whyFrontier": "非互易系統缺少一般平衡自由能的保證，模態可以非正交並呈現複數頻率。然而名稱本身不足以解釋集體行為；研究必須銜接速度調控、守恆密度、有限波數選擇與非線性飽和，同時檢驗尺度依賴。",
+    "prerequisites": [
+      "非平衡統計力學與活性布朗粒子",
+      "守恆場粗粒化與線性穩定分析",
+      "非厄米矩陣、特徵模態與暫態成長",
+      "分岔、反應擴散及有限尺寸分析"
+    ],
+    "formalism": {
+      "equation": "ṙ_i,S=v_S[ρ̃_A,ρ̃_B]u_i,S；θ̇_i,S=√(2D_r)ξ_i；η_SS′=ρ_S∂ln(v_S)/∂ρ_S′；χ=η_ABη_BA",
+      "notation": [
+        "a,b：兩物種密度的某一 Fourier 擾動振幅",
+        "D>0：有效擴散；α：反對稱耦合",
+        "q：波數，零波數因守恆保持"
+      ],
+      "assumptions": [
+        "本地模型是編輯構造的穩定線性特例，非原文完整色散關係",
+        "只保留密度與固定耦合，未顯式保留極化",
+        "無非線性飽和或粒子排斥"
+      ],
+      "interpretation": "當實部為負時，即使兩物種互相追逐也只產生衰減振盪。真正條帶需要檢查全模型中的不穩定模態及非線性選態。"
+    },
+    "results": [
+      {
+        "claim": "原文結合微觀模擬與粗粒化線性分析，發現自推進及跨物種非互易作用可在無物種內自吸引時形成追逐條帶。",
+        "sourceIds": [
+          "X03-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "這是特定模型的結果；非互易矩陣本身不能推出所有參數下都會形成條帶。"
+      },
+      {
+        "claim": "同年另一原始研究探討非互易性跨尺度的存續，指出粗粒化後的有效描述需逐條件推導。",
+        "sourceIds": [
+          "X03-P2"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "屬獨立模型對照，不是對主論文的否定，也不能把兩模型參數直接對接。"
+      }
+    ],
+    "methods": [
+      "由粒子運動規則寫密度與極化守恆方程，再明列消去快變數的條件。",
+      "計算隨波數改變的複數譜，分開振盪頻率、成長率和暫態放大。",
+      "對照互易極限、無自推進極限與有限尺寸，判別條帶來源及粗化速率。"
+    ],
+    "openQuestions": [
+      {
+        "question": "在噪音、非均勻密度與有限速度回應時間下，哪些非互易耦合仍能控制大尺度圖樣？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "X03-P",
+          "X03-P2"
+        ]
+      },
+      {
+        "question": "從線性振盪模態進入追逐條帶時，最小必需的非線性項及可測量飽和尺度是什麼？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "X03-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "兩物種非互易模態的解析解與 RK4 對照",
+      "inputs": "單一波數 q=1、D=0.2、α=1.3，初始振幅 (1,0)，積分至 t=5。",
+      "steps": [
+        "建構反對稱跨物種耦合的二階實矩陣，先解析計算特徵值。",
+        "用 RK4 逐步積分並與衰減旋轉解比較，保留向量誤差。",
+        "檢查振幅平方依 exp(−2Dt) 衰減，證明振盪不等於不穩定。",
+        "改為同號互易耦合，計算實特徵值作對照；指出此控制有成長模態但仍未含非線性圖樣。"
+      ],
+      "baseline": "可解析矩陣指數與互易矩陣的實譜。",
+      "diagnostics": [
+        "數值解誤差",
+        "振幅衰減",
+        "複數頻率",
+        "互易控制譜"
+      ],
+      "deliverables": [
+        "終端 JSON：參數、數值指標、布林驗收與限制",
+        "由公式到程式的假設對照及正式重現所缺資料"
+      ],
+      "compute": "Python 3 標準庫、CPU，無網路、無外部套件；固定 seed=20261122。",
+      "scope": "只驗證非互易線性動力學，未生成原文的粒子、追逐條帶或慢粗化。",
+      "expectedOutcome": "本次已實際執行縮小模型且所有 checks 為 True；具體數值見研究核查報告。正式論文的資料分析與完整實驗尚未重現。",
+      "artifact": "practices/modules/X03.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "X03-P",
+        "purpose": "定位主模型及研究證據層級"
+      },
+      {
+        "sourceId": "X03-I",
+        "purpose": "核對 MPI-DS 作者與模型動機"
+      },
+      {
+        "sourceId": "X03-P2",
+        "purpose": "比較粗粒化後非互易性是否保留"
+      }
+    ],
+    "sources": [
+      {
+        "id": "X03-P",
+        "title": "Dynamical Pattern Formation without Self-Attraction in Quorum-Sensing Active Matter: The Interplay between Nonreciprocity and Motility",
+        "authors": [
+          "Yu Duan",
+          "Jaime Agudo-Canalejo",
+          "Ramin Golestanian",
+          "Benoît Mahault"
+        ],
+        "year": 2023,
+        "date": "2023-10-03",
+        "type": "paper",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.131.148301",
+        "doi": "10.1103/PhysRevLett.131.148301",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "開啟原文頁，核對作者 MPI-DS／Oxford 隸屬、摘要的模型及追逐條帶結論；未重跑微觀模擬。"
+      },
+      {
+        "id": "X03-I",
+        "title": "How bacteria can organize themselves",
+        "authors": [
+          "Max Planck Institute for Dynamics and Self-Organization"
+        ],
+        "year": 2023,
+        "date": "2023-10-06",
+        "type": "institution",
+        "url": "https://www.ds.mpg.de/4028176/231006_collective",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對官方專題新聞、研究者及原文對應關係；細菌例子是模型動機，非直接菌株實驗結果。"
+      },
+      {
+        "id": "X03-P2",
+        "title": "Non-reciprocity across scales in active mixtures",
+        "authors": [
+          "Alberto Dinelli",
+          "Jérémy O’Byrne",
+          "Agnese Curatolo",
+          "Yongfeng Zhao",
+          "Peter Sollich",
+          "Julien Tailleur"
+        ],
+        "year": 2023,
+        "date": "2023-11-03",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41467-023-42713-5",
+        "doi": "10.1038/s41467-023-42713-5",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原始論文摘要及作者儲存庫全文索引；用作非互易性粗粒化限制的對照，不將其作者算成本篇 MPI 原文作者。"
+      },
+      {
+        "id": "X03-F",
+        "title": "Dynamical Pattern Formation without Self-Attraction in Quorum-Sensing Active Matter: The Interplay between Nonreciprocity and Motility",
+        "authors": [
+          "Yu Duan",
+          "Jaime Agudo-Canalejo",
+          "Ramin Golestanian",
+          "Benoît Mahault"
+        ],
+        "year": 2023,
+        "date": "2023-09-13",
+        "type": "preprint",
+        "url": "https://arxiv.org/html/2306.07904v2",
+        "doi": "10.1103/PhysRevLett.131.148301",
+        "status": "author-manuscript-of-peer-reviewed-paper",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "開啟作者 v2 全文及補充，核對粒子規則、耦合定義、保留密度／極化的閉合；HTML 顯示轉換日期不作論文發表日。"
+      }
+    ],
+    "tags": [
+      "非互易",
+      "活性物質",
+      "線性穩定",
+      "集體行為"
+    ],
+    "id": "D-X03",
+    "primaryDisciplineId": "X03",
+    "group": "交叉理學",
+    "institutionKey": "ni2026-005",
+    "institutionName": "Max Planck Society",
+    "institutionRelation": "2023 PRL 四位作者均署名 Max Planck Institute for Dynamics and Self-Organization，為 Max Planck Society 下屬研究所；Golestanian 另署名 Oxford。本題名冊以母機構映射，未把研究所重複計數。",
+    "institutionIds": [
+      "ni2026-005"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-005",
+        "relation": "2023 PRL 四位作者均署名 Max Planck Institute for Dynamics and Self-Organization，為 Max Planck Society 下屬研究所；Golestanian 另署名 Oxford。本題名冊以母機構映射，未把研究所重複計數。",
+        "sourceIds": [
+          "X03-P",
+          "X03-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "由速度調控定義非互易來源",
+        "equation": "ṙ_i,S=v_S[ρ̃_A,ρ̃_B]u_i,S；θ̇_i,S=√(2D_r)ξ_i",
+        "reason": "原文粒子速度依有限範圍局部密度變化，方向受旋轉擴散；不需要先假定非互易兩體力。瞬時 quorum-sensing 要求訊號與調控時間夠快。",
+        "assumptions": [
+          "兩物種相同旋轉擴散",
+          "本模型略去近距離排斥"
+        ],
+        "sourceIds": [
+          "X03-F"
+        ]
+      },
+      {
+        "title": "將密度回應無因次化",
+        "equation": "η_SS′=ρ_S∂ln(v_S)/∂ρ_S′；χ=η_ABη_BA<0",
+        "reason": "一正一負的跨物種速度回應造成追逐；互易條件還涉及密度權重，不能只看兩個係數是否相等。原文以自推進強度與 χ 掃描穩定性。",
+        "assumptions": [
+          "耦合在均勻背景密度評估",
+          "負 χ 表示追逐而非充分不穩定條件"
+        ],
+        "sourceIds": [
+          "X03-F"
+        ]
+      },
+      {
+        "title": "由 Fokker–Planck 的角向矩閉合",
+        "equation": "∂_t ρ_S=−∇·(v_S p_S)；f_2,S≈−∇(v_S f_1,S)/(8D_r)",
+        "reason": "原文保留密度及極化，對二階角模態採快變近似並截斷更高模態。若過早消去全部極化，可能漏掉與自推進共同形成的短波振盪不穩定。",
+        "assumptions": [
+          "角模態截斷為近似",
+          "需檢查快慢時間尺度"
+        ],
+        "sourceIds": [
+          "X03-F"
+        ]
+      },
+      {
+        "title": "用完整色散關係判定短波振盪失穩",
+        "equation": "det[M(q)−λI]=0；Re λ(q)>0 and Im λ(q)≠0",
+        "reason": "先線性化密度—極化系統，再找有限波數的成長頻率；非線性粒子模擬才檢驗飽和條帶與粗化。附屬二維程式只驗證振盪與成長的區別，不能替代原文 M(q)。",
+        "assumptions": [
+          "保留對應背景與 Pe",
+          "有限尺寸會限制允許波數"
+        ],
+        "sourceIds": [
+          "X03-F"
+        ]
+      },
+      {
+        "title": "求特徵值並區分兩種條件",
+        "equation": "det(M−λI)=(λ+Dq²)²+α²q⁴=0",
+        "reason": "特徵值有虛部表示振盪，有正實部才表示線性不穩定。本例實部固定負值，故不能從非互易推出會自發形成條帶。",
+        "assumptions": [
+          "D>0",
+          "分析僅限均勻態附近"
+        ],
+        "sourceIds": [
+          "X03-P"
+        ]
+      },
+      {
+        "title": "用解析旋轉建立數值驗收",
+        "equation": "a=e^(−Dq²t)cos(αq²t)；b=−e^(−Dq²t)sin(αq²t)",
+        "reason": "將解析解代回微分方程，得範數平方等於 exp(−2Dq²t)。這同時核對積分器、耦合符號和能量方向；正式圖樣研究需另加物理非線性。",
+        "assumptions": [
+          "初始條件 (1,0)",
+          "本段推導是編輯縮小基準"
+        ],
+        "sourceIds": [
+          "X03-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "title": "AMOC 臨界減速：如何區分穩定性下降與外部噪音改變？",
+    "titleEn": "AMOC Early Warnings, Stochastic Stability and Identifiability",
+    "disciplineIds": [
+      "X04",
+      "E04",
+      "M06"
+    ],
+    "summary": "本題將 2023 年具爭議的 AMOC 推論與 2025 年嵌套自迴歸方法並讀，重點是統計識別，不是預告崩潰年份。變異與自相關同時增加可符合恢復率下降，但代理變數、噪音顏色及外部強迫也能改寫觀測；博士級分析須明列替代模型。",
+    "researchQuestion": "從短而非平穩的海表溫度代理中，能否辨識 AMOC 的恢復率下降，而不是僅辨識更強或更持久的外部擾動？即使檢出警訊，哪些額外假設才容許外推轉折時間？",
+    "whyFrontier": "地球系統不可直接重複受控實驗，且觀測量常是動力狀態的間接投影。難題在把統計警訊、物理機制、模型結構與排放路徑的不確定度分開；一條擬合漂亮的趨勢並不能唯一決定未來分岔。",
+    "prerequisites": [
+      "隨機微分方程與 OU 過程",
+      "動力系統分岔、恢復率與臨界減速",
+      "時間序列、狀態空間及貝氏模型比較",
+      "海洋環流、代理觀測與外部強迫"
+    ],
+    "formalism": {
+      "equation": "y_t=μ_t+x_t；x_(t+1)=φ(t)x_t+v_(t+1)；v_(t+1)=ρ(t)v_t+σ_v ξ_t；φ=e^(−κΔ)",
+      "notation": [
+        "κ>0：局部恢復率；κ 下降表示恢復變慢",
+        "σ：白噪音強度；Δ：取樣間隔",
+        "x：平衡附近擾動，不直接等同海表溫度或完整 AMOC",
+        "ρ：外部有色噪音的記憶係數，與系統恢復對應的 φ 分開",
+        "μ_t：外部強迫的平均回應"
+      ],
+      "assumptions": [
+        "OU 近似要求局部線性與區段平穩",
+        "白噪音及直接觀測是假設，不是海洋事實",
+        "警訊不提供無模型依賴的崩潰日期"
+      ],
+      "interpretation": "變異可以由 κ 減少或 σ 增加造成；自相關提供額外限制，但有色噪音會再次混淆。"
+    },
+    "results": [
+      {
+        "claim": "2023 論文以海溫代理與統計模型提出 AMOC 接近臨界轉變的推論和條件式時間估計。",
+        "sourceIds": [
+          "X04-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "外推依代理、模型與未來強迫假設，不能當作已確定日期或氣候學界共識。"
+      },
+      {
+        "claim": "2025 原始研究用時間變動的嵌套自迴歸框架分開外部變異與內部穩定性，在指定 AMOC 代理上仍找到警訊。",
+        "sourceIds": [
+          "X04-P2"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "仍依代理構造與模型結構；此結果沒有把臨界時間變成可直接觀測量。"
+      }
+    ],
+    "methods": [
+      "以多個代理、去趨勢與取樣尺度做敏感度分析，避免只選顯著流程。",
+      "同時比較恢復率變化、噪音振幅變化及有色噪音替代模型。",
+      "以模擬校準假陽性，再將參數不確定度與結構不確定度分開報告。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若把有色外部擾動、非線性強迫及代理誤差同時納入，恢復率下降是否仍可辨識？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "X04-P",
+          "X04-P2"
+        ]
+      },
+      {
+        "question": "哪些直接海洋觀測能對代理模型的 κ 施加獨立限制，而非重複同一海溫訊號？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "X04-P2"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "臨界減速與噪音增強的三情境對照",
+      "inputs": "三個平穩合成 OU 區段各 80000 點：基準 κ=0.4、σ=0.3；減速 κ=0.1；噪音控制 σ=0.6。",
+      "steps": [
+        "採 OU 精確離散轉移生成資料，先捨棄暖機段，避免 Euler 步長誤差混入。",
+        "各自估計變異與一階自相關，與解析值比較而非只比較曲線。",
+        "檢查減速同時提高兩指標，而單純增強白噪音主要提高變異。",
+        "列出有色噪音與非平穩強迫會破壞此識別的條件；不對真實海洋估計年份。"
+      ],
+      "baseline": "解析 OU 方差與自相關，及噪音振幅增加的替代機制。",
+      "diagnostics": [
+        "自相關解析校準",
+        "方差比",
+        "噪音混淆控制",
+        "長樣本統計偏差"
+      ],
+      "deliverables": [
+        "終端 JSON：參數、數值指標、布林驗收與限制",
+        "由公式到程式的假設對照及正式重現所缺資料"
+      ],
+      "compute": "Python 3 標準庫、CPU，無網路、無外部套件；固定 seed=20261122。",
+      "scope": "只驗證警訊的局部隨機理論，未下載 AMOC 代理或預測崩潰時間。",
+      "expectedOutcome": "本次已實際執行縮小模型且所有 checks 為 True；具體數值見研究核查報告。正式論文的資料分析與完整實驗尚未重現。",
+      "artifact": "practices/modules/X04.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "X04-P",
+        "purpose": "辨識時間外推依賴的假設"
+      },
+      {
+        "sourceId": "X04-I",
+        "purpose": "核對作者與研究爭論"
+      },
+      {
+        "sourceId": "X04-P2",
+        "purpose": "研究外部變異與內部穩定性的分離"
+      },
+      {
+        "sourceId": "X04-D",
+        "purpose": "辨認正式代理資料入口"
+      }
+    ],
+    "sources": [
+      {
+        "id": "X04-P",
+        "title": "Warning of a forthcoming collapse of the Atlantic meridional overturning circulation",
+        "authors": [
+          "Peter Ditlevsen",
+          "Susanne Ditlevsen"
+        ],
+        "year": 2023,
+        "date": "2023-07-25",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41467-023-39810-w",
+        "doi": "10.1038/s41467-023-39810-w",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對原文與 arXiv 2304.09160 的作者、模型假設及統計警訊；Nature 直接開啟有轉址限制。"
+      },
+      {
+        "id": "X04-I",
+        "title": "Still debate about Ditlevsen’s AMOC research",
+        "authors": [
+          "University of Copenhagen Department of Mathematical Sciences"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "url": "https://www.math.ku.dk/english/news/still-debate-about-ditlevsens-amoc-research/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對 Copenhagen 作者與研究後續爭論；官方亦呈現結果受質疑，不把新聞當共識。"
+      },
+      {
+        "id": "X04-P2",
+        "title": "Assessing AMOC stability using a Bayesian nested time-dependent autoregressive model",
+        "authors": [
+          "Luc Hallali",
+          "Eirik Myrvoll-Nilsen",
+          "Christian L. E. Franzke"
+        ],
+        "year": 2025,
+        "date": "2025-10-20",
+        "type": "paper",
+        "url": "https://npg.copernicus.org/articles/32/383/2025/index.html",
+        "doi": "10.5194/npg-32-383-2025",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "開啟全文，核對 nested AR 模型、外部變異與穩定性區分、作者及資料程式入口；此論文作者不是 Copenhagen 團隊。"
+      },
+      {
+        "id": "X04-D",
+        "title": "AMOC fingerprint data archive associated with Ditlevsen and Ditlevsen",
+        "authors": [
+          "Peter Ditlevsen",
+          "Susanne Ditlevsen"
+        ],
+        "year": 2023,
+        "date": null,
+        "type": "data",
+        "url": "https://erda.ku.dk/archives/afce4e1c3ac6f0db61c27cb45c2e9b14/published-archive.html",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "由 2025 原文 Data availability 核對 Copenhagen 的 2023 資料存檔 URL；本題未下載代理序列。"
+      }
+    ],
+    "tags": [
+      "AMOC",
+      "臨界減速",
+      "可辨識性",
+      "地球系統"
+    ],
+    "id": "D-X04",
+    "primaryDisciplineId": "X04",
+    "group": "交叉理學",
+    "institutionKey": "ni2026-076",
+    "institutionName": "University of Copenhagen (UCPH)",
+    "institutionRelation": "2023 原文 Peter Ditlevsen 隸屬 University of Copenhagen Niels Bohr Institute，Susanne Ditlevsen 隸屬同校 Department of Mathematical Sciences；2025 對照論文來自其他機構，不列作 Copenhagen 成果。",
+    "institutionIds": [
+      "ni2026-076"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-076",
+        "relation": "2023 原文 Peter Ditlevsen 隸屬 University of Copenhagen Niels Bohr Institute，Susanne Ditlevsen 隸屬同校 Department of Mathematical Sciences；2025 對照論文來自其他機構，不列作 Copenhagen 成果。",
+        "sourceIds": [
+          "X04-P",
+          "X04-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "在穩定平衡附近線性化",
+        "equation": "dx=f′(x*)x dt+σdW；κ=−f′(x*)>0",
+        "reason": "只在平衡附近用線性恢復率取代全非線性漂移。接近鞍結分岔時恢復率可能下降，但其他分岔或突發外力不必呈相同警訊。",
+        "assumptions": [
+          "局部穩定且擾動小",
+          "快慢尺度足以分離"
+        ],
+        "sourceIds": [
+          "X04-P"
+        ]
+      },
+      {
+        "title": "用嵌套狀態分開兩種記憶",
+        "equation": "x_(t+1)=φ(t)x_t+v_(t+1)；v_(t+1)=ρ(t)v_t+σ_vξ_t",
+        "reason": "2025 原文讓系統擾動受另一個 AR(1) 噪音驅動；φ 與恢復率相連，ρ 描述外部擾動記憶。只擬合單一 AR(1) 可能把 ρ 增加歸給穩定性下降。",
+        "assumptions": [
+          "0<φ(t),ρ(t)<1",
+          "噪音狀態是隱變量而非直接觀測"
+        ],
+        "sourceIds": [
+          "X04-P2"
+        ]
+      },
+      {
+        "title": "消去噪音狀態看見識別問題",
+        "equation": "constant case: x_(t+1)=(φ+ρ)x_t−φρx_(t−1)+σ_vξ_t",
+        "reason": "此為編輯代數推導：固定參數、無外部均值資訊時，兩個根互換可產生相同 AR(2) 係數。故把根命名為系統或噪音仍需模型限制、強迫資訊與校準，不能聲稱僅憑巢狀形式就完全識別。",
+        "assumptions": [
+          "此交換對稱僅指固定參數特例",
+          "時間變動及強迫回應可能增加資訊"
+        ],
+        "sourceIds": [
+          "X04-P2"
+        ]
+      },
+      {
+        "title": "以階層後驗估計恢復記憶的趨勢",
+        "equation": "φ(t)=a_φ+b_φt；ρ(t)=a_ρ+b_ρt；P(b_φ>0|y)",
+        "reason": "原文用線性時間結構、先驗與潛在高斯模型，由 INLA 積分其他參數。警訊看 b_φ 的後驗而非只看總自相關斜率；須報先驗、強迫處理和模擬假陽性的敏感度。",
+        "assumptions": [
+          "參數在整段保持 (0,1)",
+          "模型式線性趨勢不是觀測事實"
+        ],
+        "sourceIds": [
+          "X04-P2"
+        ]
+      },
+      {
+        "title": "精確離散化以避開數值假警訊",
+        "equation": "x_(t+Δ)=φx_t+η；φ=e^(−κΔ)；Var(η)=σ²(1−φ²)/(2κ)",
+        "reason": "解積分形式並計算隨機積分方差，得到無時間截斷偏差的 AR(1)。樣本自相關應接近 φ，可用來獨立核對程式。",
+        "assumptions": [
+          "Δ 固定",
+          "η 與舊狀態獨立"
+        ],
+        "sourceIds": [
+          "X04-P2"
+        ]
+      },
+      {
+        "title": "建立最小替代模型及外推界線",
+        "equation": "κ↓ ⇒ V↑,φ↑；σ↑ with κ fixed ⇒ V↑,φ unchanged",
+        "reason": "此對照證明單一警訊的多解性，但不保證兩指標在真資料可唯一識別。若噪音有記憶或觀測誤差變化，須升級為狀態空間／嵌套模型再比較。",
+        "assumptions": [
+          "合成控制只有白噪音",
+          "不能把局部 κ 趨勢直接換成崩潰年份"
+        ],
+        "sourceIds": [
+          "X04-P",
+          "X04-P2"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  },
+  {
+    "id": "D-X05",
+    "title": "邏輯量子處理器：錯誤抑制、後選取產率與相關故障的資源代價",
+    "titleEn": "Logical processing and the cost of postselection in reconfigurable atom arrays",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X05",
+      "P05",
+      "M08",
+      "X06"
+    ],
+    "institutionKey": "ni2026-012",
+    "institutionName": "Harvard University",
+    "institutionRelation": "論文 2023 年線上發表、2024 年刊於 Nature 626；Bluvstein、Evered、Geim、Lukin 等署名 Harvard，並有 MIT、QuEra 等合作。本題只將核對過的 Harvard 主作者關係列入名冊。",
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現",
+    "summary": "從實體閘保真度跨到演算法層級，需要同時核算邏輯錯誤、偵測後保留率及控制成本。本題研讀 48 個邏輯量子位元的原子陣列實驗，重點是區分錯誤偵測後的條件式改善與可長時間運作的容錯電腦，並將結果轉成可檢驗的資源比較。",
+    "researchQuestion": "在包含原子遺失、相關閘錯誤及量測錯誤的模型中，編碼加後選擇何時仍能比同等實體資源的未編碼取樣獲得較低估計誤差？",
+    "whyFrontier": "這項實驗把可搬移原子、橫向邏輯閘與中途讀出組成可程式化架構。博士級問題不只是能否增加邏輯位元，而是控制分區、編碼選擇與後選擇如何共同影響總成本；不能用成功樣本的漂亮曲線取代所有實驗次數的核算。",
+    "prerequisites": [
+      "穩定子碼、邏輯算符與碼距",
+      "Clifford／非 Clifford 閘與橫向操作",
+      "量子通道、Pauli 噪音與相關錯誤",
+      "Monte Carlo 估計、條件機率與信賴區間"
+    ],
+    "formalism": {
+      "equation": "p_L,cond = P(L ∩ A) / P(A)；N_attempt ≈ N_accepted / P(A)",
+      "notation": [
+        "L：指定邏輯觀測量發生錯誤的事件",
+        "A：通過事先定義之症候篩選的事件",
+        "P(A)：保留率，必須與條件式錯誤率一同報告"
+      ],
+      "assumptions": [
+        "公式是本導讀的資源核算框架，不是原文宣稱的通用閾值定律。",
+        "對不同碼與解碼器使用相同目標觀測量；每次實驗成本可先等權，進階版再加入時間。",
+        "後選擇規則須在分析前固定，且不能用答案本身選樣。"
+      ],
+      "interpretation": "即使條件式 p_L 很低，若 P(A) 隨電路深度快速下降，產生足夠有效樣本仍可能昂貴。比較必須同時畫出錯誤率、保留率及達到固定精度所需總次數。"
+    },
+    "results": [
+      {
+        "claim": "論文使用最多 280 個實體量子位元；不同編碼實驗包含表面碼碼距 3 至 7 的邏輯閘測試，以及 [[8,3,2]] 區塊支援的最多 48 個邏輯位元取樣。",
+        "sourceIds": [
+          "HAR1-P"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "不同碼與位元數來自不同實驗設定，不能拼成同一次 48 位元碼距 7 的持續糾錯。"
+      },
+      {
+        "claim": "取樣電路以錯誤偵測改善交叉熵等指標；架構分為儲存、糾纏與讀出區，利用原子重排實作邏輯操作。",
+        "sourceIds": [
+          "HAR1-F",
+          "HAR1-I"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "讀取了架構與結果段落；不等於逐項重現補充材料。後選擇的改善不是任意演算法的無條件量子優勢證明。"
+      }
+    ],
+    "methods": [
+      "由穩定子生成元推導可偵測錯誤集合，分開檢查碼距與實際電路距離。",
+      "將搬移、雙位元閘、讀出與原子遺失分成獨立噪音通道，再加入一項相關錯誤作模型敏感度分析。",
+      "同時以邏輯觀測量、交叉熵與有效樣本數評估；非 Clifford 電路避免套用不適用的純穩定子模擬。"
+    ],
+    "openQuestions": [
+      {
+        "question": "對固定總運行時間，後選擇的收益在何種相關噪音下消失？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "HAR1-P"
+        ]
+      },
+      {
+        "question": "如何擴展操作種類，並從手動循環推進到持續運作？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "HAR1-I"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "位元翻轉碼的精確列舉與後選取帳本",
+      "inputs": "三位元重複碼、獨立 bit-flip p=0.05，另加機率 c=0.02 的全體共同翻轉。",
+      "steps": [
+        "列舉三位元全部 8 種錯誤圖樣及其機率，依多數決計算邏輯錯誤。",
+        "把零或三次翻轉視為無檢出訊號的接受事件，分開計算接受率及接受後條件錯誤。",
+        "與解析多項式逐項比較，避免把條件化後低錯誤當成每次嘗試均成功。",
+        "加入共同翻轉通道，量化獨立故障假設失效的代價；明列沒有處理相位錯誤或邏輯閘。"
+      ],
+      "baseline": "精確二項式結果與共同翻轉混合通道。",
+      "diagnostics": [
+        "列舉與解析吻合",
+        "接受率帳本",
+        "條件錯誤",
+        "相關噪音敏感度"
+      ],
+      "deliverables": [
+        "終端 JSON：參數、數值指標、布林驗收與限制",
+        "由公式到程式的假設對照及正式重現所缺資料"
+      ],
+      "compute": "Python 3 標準庫、CPU，無網路、無外部套件；固定 seed=20261122。",
+      "scope": "只測三位元 classical bit-flip 部分，不重現 Harvard [[8,3,2]] 或 surface code 量子處理器。",
+      "expectedOutcome": "本次已實際執行縮小模型且所有 checks 為 True；具體數值見研究核查報告。正式論文的資料分析與完整實驗尚未重現。",
+      "artifact": "practices/modules/X05.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "HAR1-I",
+        "purpose": "先確認團隊、實驗範圍與後續挑戰。"
+      },
+      {
+        "sourceId": "HAR1-P",
+        "purpose": "核對不同編碼實驗，避免混用位元數與碼距。"
+      },
+      {
+        "sourceId": "HAR1-F",
+        "purpose": "研讀分區架構、控制方法與後選擇分析。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "HAR1-P",
+        "title": "Logical quantum processor based on reconfigurable atom arrays",
+        "authors": [
+          "Dolev Bluvstein",
+          "Simon J. Evered",
+          "Alexandra A. Geim",
+          "Mikhail D. Lukin",
+          "et al."
+        ],
+        "year": 2024,
+        "date": "2023-12-06",
+        "type": "paper",
+        "url": "https://arxiv.org/abs/2312.03982",
+        "doi": "10.1038/s41586-023-06927-3",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "以作者 arXiv 摘要與期刊書目核對；2023 online、Nature 626 (2024)。"
+      },
+      {
+        "id": "HAR1-F",
+        "title": "Logical quantum processor based on reconfigurable atom arrays — open full text",
+        "authors": [
+          "Dolev Bluvstein",
+          "et al."
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10830422/",
+        "doi": "10.1038/s41586-023-06927-3",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "檢視可檢索的全文架構與結果段落；直接開啟時偶遇驗證頁。同一論文，不當作獨立驗證。"
+      },
+      {
+        "id": "HAR1-I",
+        "title": "Researchers create first logical quantum processor",
+        "authors": [
+          "Anne J. Manning"
+        ],
+        "year": 2023,
+        "date": "2023-12-08",
+        "type": "institution",
+        "url": "https://news.harvard.edu/gazette/story/2023/12/researchers-create-first-logical-quantum-processor/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對 Harvard 團隊及合作機構；新聞中的前景不等於已完成能力。"
+      }
+    ],
+    "tags": [
+      "量子糾錯",
+      "neutral atoms",
+      "postselection",
+      "logical qubits"
+    ],
+    "primaryDisciplineId": "X05",
+    "institutionIds": [
+      "ni2026-012"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-012",
+        "relation": "論文 2023 年線上發表、2024 年刊於 Nature 626；Bluvstein、Evered、Geim、Lukin 等署名 Harvard，並有 MIT、QuEra 等合作。本題只將核對過的 Harvard 主作者關係列入名冊。",
+        "sourceIds": [
+          "HAR1-F",
+          "HAR1-I"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "由穩定子投影定義邏輯空間",
+        "equation": "Π_code=∏_a(I+S_a)/2；dim(code)=2^k",
+        "reason": "原文各碼族使用不同穩定子及邏輯算符。共同本質是把物理空間限制到檢查算符的共同正本徵空間；必須先分清 surface-code 距離實驗與 [[8,3,2]] 邏輯電路。",
+        "assumptions": [
+          "S_a 互相對易且獨立生成",
+          "不同實驗碼族不能混報 qubit 與 distance"
+        ],
+        "sourceIds": [
+          "HAR1-F"
+        ]
+      },
+      {
+        "title": "將 syndrome 轉成錯誤等價類推論",
+        "equation": "P(E|s)∝P(s|E)P(E)；E₁∼E₂ iff E₁E₂ belongs to stabilizer group",
+        "reason": "相同症候可對應多種物理錯誤，需要按邏輯等價類判讀。獨立故障權重只是某種噪音近似，相關控制或量測故障會改變適當解碼器。",
+        "assumptions": [
+          "本式為原研究糾錯流程的通用推理框架",
+          "未宣稱替代作者實際解碼器"
+        ],
+        "sourceIds": [
+          "HAR1-F"
+        ]
+      },
+      {
+        "title": "以碼空間映射界定邏輯操作",
+        "equation": "UΠ_codeU†=Π_code；U X̄ U† and U Z̄ U† determine logical action",
+        "reason": "原子重排、區塊間操作與 transversal 結構讓實作邏輯操作成為可能；保持碼空間還不足以保證單一故障不擴散，需逐電路檢查故障傳播與量測。",
+        "assumptions": [
+          "邏輯算符依碼族指定",
+          "非 Clifford 能力不能由單純多數決推導"
+        ],
+        "sourceIds": [
+          "HAR1-F"
+        ]
+      },
+      {
+        "title": "同時估計接受率與接受後邏輯觀測",
+        "equation": "ρ_acc=Π_accρΠ_acc/Tr(Π_accρ)；a=Tr(Π_accρ)",
+        "reason": "原文部分示範使用錯誤偵測及後選取，條件態表現必須連同 a 評估。低條件錯誤不能直接換成持續容錯運算；每個有效輸出的嘗試成本至少含 1/a。",
+        "assumptions": [
+          "接受投影是量測／篩選的理想表達",
+          "原文具體規則以電路為準"
+        ],
+        "sourceIds": [
+          "HAR1-F"
+        ]
+      },
+      {
+        "title": "精確計算多數決邏輯錯誤",
+        "equation": "p_L=C(3,2)p²(1−p)+p³=3p²−2p³",
+        "reason": "兩次或三次翻轉導致多數錯誤；小 p 時由一階降為二階，但常數、量測故障及相關錯誤會改變收益。",
+        "assumptions": [
+          "只計資料位元噪音",
+          "未包含完整容錯週期"
+        ],
+        "sourceIds": [
+          "HAR1-F"
+        ]
+      },
+      {
+        "title": "加入相關故障檢查獨立假設",
+        "equation": "p_L,c=(1−c)p_L+c(1−p_L)",
+        "reason": "共同翻轉把多數決結果反相，形成不隨碼長簡單消失的故障來源。原子移動、雷射與測量可共享噪音，正式資源估算需納入通道相關結構。",
+        "assumptions": [
+          "共同翻轉與獨立通道依序作用",
+          "c 是編輯示範參數，非原實驗擬合"
+        ],
+        "sourceIds": [
+          "HAR1-F"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Rydberg 光鐘與自旋壓縮：量子噪音收益如何進入完整不確定度預算？",
+    "titleEn": "Rydberg Spin Squeezing, Clock Metrology and Uncertainty Budgets",
+    "disciplineIds": [
+      "X06",
+      "P05",
+      "X05"
+    ],
+    "summary": "光鐘的可用精度不只取決於原子數，也取決於集體自旋的雜訊幾何與平均訊號對比。2023 JILA 實驗把 Rydberg 作用與光學時鐘轉移結合；本題推導 Wineland 指標，並以小系統精確計算檢查壓縮能降低哪一部分誤差、不能保證哪些計量性質。",
+    "researchQuestion": "有限距離作用產生的壓縮，在平均自旋縮短、原子損失和本地振盪器噪音存在時還有多少頻率穩定度收益？局部量子投影噪音改善如何與系統偏差及 SI 可追溯性分別報告？",
+    "whyFrontier": "原子陣列提供可編程幾何及單粒子控制，讓糾纏和量測任務共同設計成為可能。但過度擠壓會犧牲對比或增加反壓縮噪音，且有限距離相互作用與全連接集體模型不同，必須用實際任務的誤差而非最低方差評分。",
+    "prerequisites": [
+      "角動量代數、Dicke 基底與集體自旋",
+      "量子估計、投影噪音及 Fisher 資訊",
+      "Rydberg dressing、Ising 作用與去相干",
+      "頻率穩定度、Allan 變異及不確定度預算"
+    ],
+    "formalism": {
+      "equation": "ξ_R²=N min_θ Var(J_y cosθ+J_z sinθ)/⟨J_x⟩²；δφ=√Var(J_⊥)/|⟨J_x⟩|",
+      "notation": [
+        "Jα=½Σ_i σα_i：集體自旋",
+        "ξ_R²<1：相同原子數下低於相干自旋態的相位投影噪音",
+        "δφ：局部小相位誤差，不等於全頻率系統誤差"
+      ],
+      "assumptions": [
+        "小相位線性化、指定量測軸與有效對比",
+        "本地計算採全連接 H=χJ_z²，原實驗為有限距離 Rydberg 作用",
+        "未包含校正鏈、黑體位移與雷射噪音"
+      ],
+      "interpretation": "只減小方差仍可能因平均自旋下降而沒有計量收益；ξ 同時考慮噪音與訊號斜率。"
+    },
+    "results": [
+      {
+        "claim": "在 N=16 與 N=70 子陣列，原文報告 Wineland 壓縮約 −3.8(6) dB 與 −3.4(3) dB。",
+        "sourceIds": [
+          "X06-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "態壓縮評估包含對比，不能直接視為完整光鐘的系統不確定度改善。"
+      },
+      {
+        "claim": "70 原子壓縮子陣列的差分頻率比較低於 SQL 1.94(1) dB，一秒平均時的分數頻率穩定度為 1.087(1)×10⁻¹⁵。",
+        "sourceIds": [
+          "X06-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "此為指定同步比較協定的穩定度；不同於約 4 dB 的態壓縮，也不是 SI 時間標準完整校正結果。"
+      }
+    ],
+    "methods": [
+      "由測量掃角重建橫向協方差矩陣，計算最小特徵值與平均自旋。",
+      "把理想集體模型、有限距離作用、損失及讀出噪音逐層加入，避免混合誤差來源。",
+      "同時報態準備收益、差分頻率穩定度及完整系統誤差，列出參考標準與校正鏈。"
+    ],
+    "openQuestions": [
+      {
+        "question": "在固定原子數與總測量時間下，有限距離耦合的幾何最佳化能否優於單純增加壓縮時間？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "X06-P"
+        ]
+      },
+      {
+        "question": "當雷射噪音與讀出誤差主導，最優壓縮方向及時間會如何偏離理想集體模型？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "X06-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "20 原子集體自旋的精確單軸扭轉基準",
+      "inputs": "N=20，相干自旋沿 x；在 21 維 Dicke 基底施加 exp(−iχtJ_z²)，掃描 χt=0.001…0.200。",
+      "steps": [
+        "由二項係數建立相干自旋態，驗證歸一並確認 t=0 時 ξ²=1。",
+        "用 J+、J−、Jz 的矩陣作用計算平均值與橫向二階矩，建立二乘二協方差。",
+        "取協方差最小特徵值求 ξ²，掃描時間找本網格最優值，同時檢查 Robertson 不確定關係。",
+        "將最小相位誤差與 1/√N 比較；報告理想模型不含任何 SI 可追溯校正。"
+      ],
+      "baseline": "相干自旋 SQL、態歸一與角動量不確定關係。",
+      "diagnostics": [
+        "ξ² 初態等於一",
+        "壓縮收益",
+        "Robertson 下界",
+        "相位靈敏度"
+      ],
+      "deliverables": [
+        "終端 JSON：參數、數值指標、布林驗收與限制",
+        "由公式到程式的假設對照及正式重現所缺資料"
+      ],
+      "compute": "Python 3 標準庫、CPU，無網路、無外部套件；固定 seed=20261122。",
+      "scope": "理想全連接單軸扭轉的精確縮小模型，未重現有限距離 Rydberg dressing 或真實光鐘。",
+      "expectedOutcome": "本次已實際執行縮小模型且所有 checks 為 True；具體數值見研究核查報告。正式論文的資料分析與完整實驗尚未重現。",
+      "artifact": "practices/modules/X06.py",
+      "executionKind": "reduced-model-benchmark"
+    },
+    "readingPath": [
+      {
+        "sourceId": "X06-P",
+        "purpose": "核對有限距離 Hamiltonian 與量測定義"
+      },
+      {
+        "sourceId": "X06-I",
+        "purpose": "確認書目和原文版本"
+      },
+      {
+        "sourceId": "X06-I2",
+        "purpose": "核對聯合機構及不同實驗脈絡"
+      }
+    ],
+    "sources": [
+      {
+        "id": "X06-P",
+        "title": "Realizing spin squeezing with Rydberg interactions in an optical clock",
+        "authors": [
+          "William J. Eckner",
+          "Nelson Darkwah Oppong",
+          "Alec Cao",
+          "Aaron W. Young",
+          "William R. Milner",
+          "John M. Robinson",
+          "Jun Ye",
+          "Adam M. Kaufman"
+        ],
+        "year": 2023,
+        "date": "2023-08-30",
+        "type": "paper",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936513",
+        "doi": "10.1038/s41586-023-06360-6",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "開啟 NIST 保存的 Nature 全文，核對全部作者、JILA 聯合隸屬、Hamiltonian、Wineland 參數及兩種不同收益數值。"
+      },
+      {
+        "id": "X06-I",
+        "title": "Realizing spin squeezing with Rydberg interactions in an optical clock — NIST publication record",
+        "authors": [
+          "NIST"
+        ],
+        "year": 2023,
+        "date": "2023-08-30",
+        "type": "institution",
+        "url": "https://www.nist.gov/publications/realizing-spin-squeezing-rydberg-interactions-optical-clock",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "官方書目與原文下載互相核對；非獨立實驗證據。"
+      },
+      {
+        "id": "X06-I2",
+        "title": "New Spin-Squeezing Techniques Let Atoms Work Together for Better Quantum Measurements",
+        "authors": [
+          "NIST"
+        ],
+        "year": 2023,
+        "date": "2023-09-25",
+        "type": "institution",
+        "url": "https://www.nist.gov/news-events/news/2023/09/new-spin-squeezing-techniques-let-atoms-work-together-better-quantum",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "核對 JILA 為 CU Boulder 與 NIST 聯合機構、陣列量測與研究脈絡；不把同頁另一離子實驗與本篇混為同一成果。"
+      }
+    ],
+    "tags": [
+      "自旋壓縮",
+      "量子計量",
+      "光鐘",
+      "不確定度"
+    ],
+    "id": "D-X06",
+    "primaryDisciplineId": "X06",
+    "group": "交叉理學",
+    "institutionKey": "ni2026-087",
+    "institutionName": "University of Colorado Boulder (CU-Boulder)",
+    "institutionRelation": "2023 Nature 全部作者署名 JILA, University of Colorado and NIST，以及 University of Colorado Department of Physics；JILA 是 CU Boulder 與 NIST 聯合機構，為同一篇共同成果。",
+    "institutionIds": [
+      "ni2026-087",
+      "ni2026-335"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-087",
+        "relation": "2023 Nature 全部作者署名 JILA, University of Colorado and NIST，以及 University of Colorado Department of Physics；JILA 是 CU Boulder 與 NIST 聯合機構，為同一篇共同成果。",
+        "sourceIds": [
+          "X06-P",
+          "X06-I2"
+        ]
+      },
+      {
+        "id": "ni2026-335",
+        "relation": "NIST 為原文全部作者所列 JILA 聯合單位之一；與 CU Boulder 同一合作成果，並非另一次獨立實驗。",
+        "sourceIds": [
+          "X06-P",
+          "X06-I2"
+        ]
+      }
+    ],
+    "derivation": [
+      {
+        "title": "從弱 dressing 推得有限距離 Ising 作用",
+        "equation": "H_Ryd=¼Σ_(i<j)V_ijσ_z^iσ_z^j+½Σ_iδ_iσ_z^i；V_ij≈V₀/[1+(r_ij/R_b)^6]",
+        "reason": "原文離共振 Rydberg 耦合給出有限作用半徑，並實測距離依賴；弱 dressing 近似有定量偏差，因此不應直接用全連接 χJz² 擬合所有原子對。",
+        "assumptions": [
+          "|Δ|≫Ω_r 是近似條件",
+          "δ_i 為單粒子縱向位移"
+        ],
+        "sourceIds": [
+          "X06-P"
+        ]
+      },
+      {
+        "title": "以 echo 隔離交互作用並建立量測軸",
+        "equation": "π_x: σ_z^i→−σ_z^i；σ_z^iσ_z^j→σ_z^iσ_z^j",
+        "reason": "理想 echo 反轉單體位移卻保留兩體作用，使壓縮與不均勻位移分離。脈衝誤差和有限作用範圍仍會影響平均自旋與協方差，需實驗控制。",
+        "assumptions": [
+          "echo 對稱且單體位移在序列中近似固定",
+          "不宣稱消除所有去相干"
+        ],
+        "sourceIds": [
+          "X06-P"
+        ]
+      },
+      {
+        "title": "由小相位訊號斜率建立誤差傳播",
+        "equation": "⟨J_z⟩_φ≈φ⟨J_x⟩ ⇒ δφ²=Var(J_z)/⟨J_x⟩²",
+        "reason": "相位繞適當軸微小旋轉時，輸出平均值的斜率由集體對比決定。只報最小雜訊而忽略對比，可能誇大精度。",
+        "assumptions": [
+          "局部無偏估計",
+          "量測操作與旋轉方向已指定"
+        ],
+        "sourceIds": [
+          "X06-P"
+        ]
+      },
+      {
+        "title": "以相干自旋態定義標準量子極限",
+        "equation": "⟨J_x⟩=N/2；Var(J_y)=Var(J_z)=N/4 ⇒ δφ_SQL²=1/N",
+        "reason": "獨立二能階原子的二項分布給出方差。Wineland 參數就是實際相位方差相對此基準的比例，並非任意單軸方差比。",
+        "assumptions": [
+          "原子數已知",
+          "理想讀出且無損失"
+        ],
+        "sourceIds": [
+          "X06-P"
+        ]
+      },
+      {
+        "title": "在有限 Dicke 空間精確演化",
+        "equation": "c_m(t)=2^(−N/2)√C(N,N/2+m)e^(−iχtm²)",
+        "reason": "集體 J_z² 在 m 基底對角，因此不需大型數值指數。這是全連接單軸扭轉極限；原文有限距離 V_ij 一般不能完全限於此簡化描述。",
+        "assumptions": [
+          "對稱集體子空間",
+          "χt 為無因次時間"
+        ],
+        "sourceIds": [
+          "X06-P"
+        ]
+      },
+      {
+        "title": "由協方差特徵值到量測及完整預算",
+        "equation": "V_min=(V_y+V_z−√[(V_y−V_z)²+4C_yz²])/2；u_total²=u_QPN²+u_other²+2Cov",
+        "reason": "旋轉橫向量測軸等價於找最小特徵值，再除以訊號斜率平方。此處只算量子投影項；加入共同系統偏差時不能假定所有項獨立或會隨平均時間消失。",
+        "assumptions": [
+          "共變異矩陣正半定",
+          "完整預算須外部校正證據"
+        ],
+        "sourceIds": [
+          "X06-P"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-11-22",
+    "status": "縮小模型基準已執行；原論文尚未完整重現"
+  }
+]

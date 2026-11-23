@@ -1,0 +1,163 @@
+{
+  "created": "2024-08-28T05:44:10.076414+00:00",
+  "modified": "2024-08-28T05:44:10.278998+00:00",
+  "id": 13382234,
+  "conceptrecid": "13382233",
+  "doi": "10.5281/zenodo.13382234",
+  "conceptdoi": "10.5281/zenodo.13382233",
+  "doi_url": "https://doi.org/10.5281/zenodo.13382234",
+  "metadata": {
+    "title": "Computational results for the publication \"Carbon dioxide capture from open air using covalent organic frameworks\".",
+    "doi": "10.5281/zenodo.13382234",
+    "publication_date": "2024-08-28",
+    "description": "<p>This upload contains the computationally obtained adsorption structures of COF-999 series.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Zhou, Zihui",
+        "affiliation": null
+      },
+      {
+        "name": "Ma, Tianqiong",
+        "affiliation": null
+      },
+      {
+        "name": "Zhang, Heyang",
+        "affiliation": null
+      },
+      {
+        "name": "Chheda, Saumil",
+        "affiliation": null
+      },
+      {
+        "name": "Li, Haozhe",
+        "affiliation": null
+      },
+      {
+        "name": "Wang, Kaiyu",
+        "affiliation": null
+      },
+      {
+        "name": "Ehrling, Sebastian",
+        "affiliation": null
+      },
+      {
+        "name": "Giovine, Raynald",
+        "affiliation": null
+      },
+      {
+        "name": "Li, Chuanshuai",
+        "affiliation": null
+      },
+      {
+        "name": "Alawadhi, Ali H.",
+        "affiliation": null
+      },
+      {
+        "name": "Abduljawad, Marwan M.",
+        "affiliation": null
+      },
+      {
+        "name": "Alawad, Majed O.",
+        "affiliation": null
+      },
+      {
+        "name": "Gagliardi, Laura",
+        "affiliation": null
+      },
+      {
+        "name": "Sauer, Joachim",
+        "affiliation": null
+      },
+      {
+        "name": "Yaghi, Omar M.",
+        "affiliation": null
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "13382233"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Computational results for the publication \"Carbon dioxide capture from open air using covalent organic frameworks\".",
+  "links": {
+    "self": "https://zenodo.org/api/records/13382234",
+    "self_html": "https://zenodo.org/records/13382234",
+    "preview_html": "https://zenodo.org/records/13382234?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.13382234",
+    "self_doi": "https://doi.org/10.5281/zenodo.13382234",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13382234",
+    "reserve_doi": "https://zenodo.org/api/records/13382234/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/13382233",
+    "parent_html": "https://zenodo.org/records/13382233",
+    "parent_doi": "https://doi.org/10.5281/zenodo.13382233",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13382233",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13382234/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13382234/sequence/default",
+    "files": "https://zenodo.org/api/records/13382234/files",
+    "media_files": "https://zenodo.org/api/records/13382234/media-files",
+    "latest": "https://zenodo.org/api/records/13382234/versions/latest",
+    "latest_html": "https://zenodo.org/records/13382234/latest",
+    "versions": "https://zenodo.org/api/records/13382234/versions",
+    "draft": "https://zenodo.org/api/records/13382234/draft",
+    "access_links": "https://zenodo.org/api/records/13382234/access/links",
+    "access_grants": "https://zenodo.org/api/records/13382234/access/grants",
+    "access_users": "https://zenodo.org/api/records/13382234/access/users",
+    "access_request": "https://zenodo.org/api/records/13382234/access/request",
+    "access": "https://zenodo.org/api/records/13382234/access",
+    "communities": "https://zenodo.org/api/records/13382234/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/13382234/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/13382234/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/13382234/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/13382234/quota-increase",
+    "requests": "https://zenodo.org/api/records/13382234/requests"
+  },
+  "updated": "2024-08-28T05:44:10.278998+00:00",
+  "recid": "13382234",
+  "revision": 4,
+  "files": [
+    {
+      "id": "b4503e05-55fd-4ed8-b475-9c7b2c876a99",
+      "key": "DFT_optimized_structures.zip",
+      "size": 77166,
+      "checksum": "md5:5772142ac8520884a9d04925bd50d649",
+      "links": {
+        "self": "https://zenodo.org/api/records/13382234/files/DFT_optimized_structures.zip/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1180591"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 343,
+    "unique_downloads": 321,
+    "views": 1305,
+    "unique_views": 1198,
+    "version_downloads": 343,
+    "version_unique_downloads": 321,
+    "version_unique_views": 1198,
+    "version_views": 1305
+  },
+  "state": "done",
+  "submitted": true
+}

@@ -1,0 +1,605 @@
+[
+  {
+    "id": "F-MIT-01",
+    "title": "零磁場分數量子霍爾：交互作用如何重建五層石墨烯的拓樸能帶",
+    "titleEn": "Interaction-Induced Chern Bands and Fractional Quantum Anomalous Hall States in Pentalayer Graphene",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P05",
+      "X05",
+      "M04"
+    ],
+    "institutionKey": "mit",
+    "institutionName": "麻省理工學院 MIT",
+    "institutionRelation": "2024 實驗由 MIT Long Ju 團隊與 MIT Liang Fu、日本 NIMS 合著；配套微觀理論由當時均署名 MIT 物理系的 Zhihuan Dong、Adarsh S. Patri、T. Senthil 提出。",
+    "level": "博士／研究",
+    "summary": "五層菱方石墨烯與 hBN 的弱莫爾勢提供一個研究交互作用與拓樸共同生成的模型系統。本題以 2024 年實驗及理論為主線，追問單粒子能帶、平均場重整化與真正多體拓樸序各能解釋什麼；核心成果是可被反駁的診斷流程，而非把分數霍爾訊號直接等同於非阿貝爾量子計算。",
+    "researchQuestion": "在固定 hBN 對準幾何下，屏蔽庫倫作用如何產生孤立的 |C|=1 能帶？部分填充後，哪些有限尺寸診斷足以把分數 Chern 絕緣體候選態與電荷密度波、極化金屬區分？",
+    "whyFrontier": "難點不是把自由電子放進既有平帶，而是先解釋交互作用如何改寫能帶的拓樸，再檢查投影後的多體相。若只展示霍爾平臺或一組近簡併能階，仍無法確定激發的交換統計；研究必須同時面對能帶混合、屏蔽模型、自旋與有限尺寸。",
+    "prerequisites": [
+      "二次量子化、Hartree–Fock 與變分原理",
+      "Berry 曲率、Chern 數與規範協變離散化",
+      "量子霍爾多體態、磁通插入與拓樸簡併",
+      "動量分區精確對角化、Lanczos 方法及糾纏譜"
+    ],
+    "formalism": {
+      "equation": "H = H₀ + H_M + (1/2A) Σ_q V_sc(q) :ρ_q ρ_−q:；C = (1/2π) ∫_BZ Ω(k) d²k；理想分數霍爾極限 R_xy = h/(νe²)",
+      "notation": [
+        "H₀：五層石墨烯單粒子模型；H_M：hBN 引入的莫爾勢",
+        "ρ_q：密度算符；A：樣品面積；V_sc：閘極屏蔽作用",
+        "Ω(k)：孤立能帶 Berry 曲率；ν：莫爾能帶填充數",
+        "u_d：相鄰層位能差，不能不經電容與屏蔽模型便等同實驗位移場 D"
+      ],
+      "assumptions": [
+        "能帶投影前需確認目標帶與遠端帶分離；帶接觸時不應替單一能帶指定 Chern 數。",
+        "單自旋、單谷計算是受限基線；理論附錄在 ν=2/3 允許自旋單態，不能把全極化當成已確立事實。",
+        "R_xy 理想值要求適當量測幾何與低耗散；有限 R_xx、接點混合與磁滯分支需另處理。"
+      ],
+      "interpretation": "這是本導讀整理的模型框架。C 是單粒子能帶不變量，分數態則需多體證據；兩者的物理層次不可互換。"
+    },
+    "results": [
+      {
+        "claim": "實驗在零外加磁場報告 ν=2/3、3/5、4/7、4/9、3/7、2/5 的分數霍爾平臺及縱向電阻谷值。",
+        "sourceIds": [
+          "MIT01-P1"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "已查摘要和延伸圖說，未逐圖審核全部原始量測；不構成非阿貝爾編織證明。"
+      },
+      {
+        "claim": "理論在 u_d=−36 meV、相對介電常數 8 的示例中得到約 4 meV 帶寬、17 meV 全域帶隙及 |C|=1。",
+        "sourceIds": [
+          "MIT01-P2"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這是特定截斷模型的數值結果，不是實驗直接量到的能帶參數；本文與圖說的保留帶數須逐項核對。"
+      },
+      {
+        "claim": "理論以低能簡併、磁通譜流及粒子糾纏譜支持分數態辨識。",
+        "sourceIds": [
+          "MIT01-P2"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "有限系統與能帶投影仍有限制，不能據此聲稱所有填充分數都已在熱力學極限確證。"
+      }
+    ],
+    "methods": [
+      "先分別求無交互作用與自洽 Hartree–Fock 能帶，再以離散 Berry 相位計算 Chern 數，掃描 u_d 和介電常數。",
+      "將相互作用投影到重整化帶，按粒子數與晶格動量分區進行精確對角化，追蹤低能態。",
+      "插入扭轉邊界相位並比較能譜、粒子糾纏譜與密度結構因子；將候選態同電荷有序替代模型對照。"
+    ],
+    "openQuestions": [
+      {
+        "question": "傾斜磁場能否辨識不同分數態的自旋極化？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "MIT01-P2"
+        ]
+      },
+      {
+        "question": "若同時放寬能帶截斷、自旋限制與屏蔽長度，原先的分數態參數區是否仍連通？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "MIT01-P2"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從 Chern 能帶到 ν=2/3 多體候選態的分層重現",
+      "inputs": "作者 v3 稿主文、附錄模型參數與圖說；自建參數表及版本鎖定的線性代數環境。原作者完整數值程式與實驗原始檔尚未確認可取得。",
+      "steps": [
+        "逐項抄錄跳躍、莫爾、閘距與位能差的單位及符號；先驗證矩陣 Hermiticity、週期性與無作用極限。",
+        "以多組初始密度矩陣求自洽解，逐步增加動量網格、倒格向量截斷與保留能帶，記錄能量最低解及其他亞穩態。",
+        "以規範不變的鏈變數方法計算 Chern 數；同步輸出帶寬、直接帶隙及全域帶隙，帶接觸的參數點標為不可判定。",
+        "先在 18 個軌域、12 個電子的受限小系統驗證投影與動量分區，再視資源升至 24 個軌域、16 個電子；每一步檢查本徵殘差。",
+        "掃描 0 至 2π 邊界扭角，比較候選基態間分裂與到激發態的間隙；加入密度結構因子與自旋允許性的反例測試。",
+        "把參數與大小掃描彙成相圖，分開標示數值失敗、模型內支持與仍無法排除的替代解釋。"
+      ],
+      "baseline": "同幾何下的非交互作用能帶、不同 Hartree–Fock 初態，以及有電荷有序的競爭解；不能只用較粗網格結果當基線。",
+      "diagnostics": [
+        "建議自訂初始驗收：相對 Hermiticity 誤差小於 10⁻¹⁰；所有閾值需隨精度驗證。",
+        "Chern 整數偏差與網格加密漂移、能帶截斷敏感性、每粒子自洽能量差。",
+        "記錄基態分裂／多體間隙比及扭角全程最小間隙；近簡併本身不足以定相。"
+      ],
+      "deliverables": [
+        "參數來源與符號對照表",
+        "能帶／Berry 曲率／截斷收斂圖",
+        "多體譜流、失敗案例與替代相比較報告"
+      ],
+      "compute": "小規模試算可由多核心 CPU 起步；18 軌域選12電子的基底為18,564態，24選16為735,471態。稀疏矩陣或矩陣自由實作的記憶體差異很大，先量測小案例再估算工作站或叢集需求。",
+      "scope": "重現理論診斷的一部分；不製作低溫器件，不宣稱重現非阿貝爾激發或編織。",
+      "expectedOutcome": "預計得到可檢查的參數窗口與有限尺寸敏感度；目前未執行計算，亦不預設一定重現論文相圖。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "MIT01-I1",
+        "purpose": "確認實驗團隊、材料系統與新聞敘事邊界。"
+      },
+      {
+        "sourceId": "MIT01-P1",
+        "purpose": "辨認實際量測的霍爾與縱向訊號，不將展望當成果。"
+      },
+      {
+        "sourceId": "MIT01-P2",
+        "purpose": "依模型、Hartree–Fock、投影、精確對角化與自旋附錄的順序閱讀。"
+      },
+      {
+        "sourceId": "MIT01-I2",
+        "purpose": "交叉核對理論工作與實驗的關係。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "MIT01-P1",
+        "title": "Fractional quantum anomalous Hall effect in multilayer graphene",
+        "authors": [
+          "Zhengguang Lu",
+          "Tonghang Han",
+          "Yuxuan Yao",
+          "Aidan P. Reddy",
+          "Jixiang Yang",
+          "Junseok Seo",
+          "Kenji Watanabe",
+          "Takashi Taniguchi",
+          "Liang Fu",
+          "Long Ju"
+        ],
+        "year": 2024,
+        "date": "2024-02-21",
+        "type": "paper",
+        "url": "https://www.nature.com/articles/s41586-023-07010-7",
+        "doi": "10.1038/s41586-023-07010-7",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "查驗 Nature 索引摘要、作者、DOI與延伸圖說；直接頁面遇存取重新導向，未完成主文及全部原始資料審查。"
+      },
+      {
+        "id": "MIT01-P2",
+        "title": "Theory of Quantum Anomalous Hall Phases in Pentalayer Rhombohedral Graphene Moiré Structures",
+        "authors": [
+          "Zhihuan Dong",
+          "Adarsh S. Patri",
+          "T. Senthil"
+        ],
+        "year": 2024,
+        "date": "2024-11-12",
+        "type": "paper",
+        "url": "https://arxiv.org/html/2311.03445v3",
+        "doi": "10.1103/PhysRevLett.133.206502",
+        "status": "peer-reviewed（PRL 期刊版；連結為作者 v3 稿）",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀作者 v3 全文中模型、Hartree–Fock、精確對角化、自旋與譜流附錄；期刊日期及 DOI 經 APS 與 MIT DSpace 查證。v3 修訂日為2024-09-14，HTML生成日期不作出版日。"
+      },
+      {
+        "id": "MIT01-I1",
+        "title": "Electrons become fractions of themselves in graphene, study finds",
+        "authors": [
+          "Jennifer Chu"
+        ],
+        "year": 2024,
+        "date": "2024-02-21",
+        "type": "institution",
+        "url": "https://news.mit.edu/2024/electrons-become-fractions-graphene-study-finds-0221",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀 MIT News 官方報導，僅用於研究背景與機構關係。"
+      },
+      {
+        "id": "MIT01-I2",
+        "title": "How can electrons split into fractions of themselves?",
+        "authors": [
+          "Jennifer Chu"
+        ],
+        "year": 2024,
+        "date": "2024-11-18",
+        "type": "institution",
+        "url": "https://news.mit.edu/2024/how-can-electrons-can-split-into-fractions-1118",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀 MIT News 官方報導並追蹤至 PRL 與 MIT DSpace 原始論文。"
+      }
+    ],
+    "tags": [
+      "FQAH",
+      "強關聯電子",
+      "Chern band",
+      "Hartree–Fock",
+      "精確對角化",
+      "2024"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "研究導讀，尚未重現"
+  },
+  {
+    "id": "F-MIT-02",
+    "title": "Boltz-2：結構生成模型能否可靠預測分子結合強度？",
+    "titleEn": "Boltz-2: Affinity Prediction, Generalization and Auditable Benchmarking",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X02",
+      "C06",
+      "X03",
+      "M06"
+    ],
+    "institutionKey": "mit",
+    "institutionName": "麻省理工學院 MIT",
+    "institutionRelation": "Boltz-2 原始論文主要作者來自 MIT CSAIL 與 Jameel Clinic，並與 Valence Labs／Recursion、ETH Zurich 合作；模型與評估並非 MIT 單一機構獨立完成。",
+    "level": "博士／研究",
+    "summary": "Boltz-2 把分子複合體結構生成與小分子親和力預測放入同一模型。本題採 2025 年預印本與作者官方程式為研究對象，將問題從「預測形狀像不像」推進至「在未知化學系列上能否排出可信的活性順序」。重點是資料切分、輸出語義、量化誤差與外推邊界。",
+    "researchQuestion": "在蛋白質同源性、配體骨架與測定條件受到控制後，模型的親和力分數是否仍能排序同系列配體？結構姿態錯誤與標籤異質性，各會造成多少性能下降？",
+    "whyFrontier": "結合自由能取決於溶劑、構象族群與熵，單一漂亮結構不保證能估計它。這類模型讓大規模候選排序變得可行，也把核心研究難題移到哪些資料分布可信、哪些錯誤能被診斷，以及何時需要物理計算與實驗補證。",
+    "prerequisites": [
+      "統計力學的標準結合自由能與配分函數",
+      "分數匹配、擴散模型與分子幾何表示",
+      "蛋白質結構、配體質子化與構象取樣",
+      "分群驗證、資料洩漏、校正與階層式統計"
+    ],
+    "formalism": {
+      "equation": "ΔG°_bind = RT ln(Kd/c°)；y_IC50 = log₁₀(IC50 / 1 μM)；r_assay = Corr(y_pred, y_obs)",
+      "notation": [
+        "Kd：解離常數；c°=1 mol/L：標準濃度；R：氣體常數；T：絕對溫度",
+        "y_IC50：官方連續輸出的標示尺度，數值越低代表較低的預測 IC50",
+        "r_assay：在同一測定或靶點內計算的 Pearson 相關，而非全部樣本直接混合"
+      ],
+      "assumptions": [
+        "Kd、Ki 與 IC50 的實驗意義不同；沒有反應機構與測定條件，不得直接互換或全部轉成自由能。",
+        "結合者機率與連續親和力輸出是不同任務；模型信心分數也不是實驗親和力。",
+        "結構資料時間切分與序列去重仍不足以保證新骨架泛化，須另檢查相似配體及相同測定洩漏。"
+      ],
+      "interpretation": "熱力學等式是研究比較基準，不是宣稱模型直接計算了配分函數。正式評估須先統一分數方向與單位，再比較排序和絕對誤差。"
+    },
+    "results": [
+      {
+        "claim": "預印本表11中，OpenFE 子集的平均相關為 Boltz-2 0.62、OpenFE 0.63、FEP+ 0.72；四靶點子集 Boltz-2 為0.66。",
+        "sourceIds": [
+          "MIT02-P1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "為作者基準報告，非本學院獨立重跑；不同子集、平均方式及誤差指標不可混用。"
+      },
+      {
+        "claim": "八個內部測定的平均相關降至0.39，作者亦指出錯誤口袋、大構象改變及必要輔因子會限制親和力判斷。",
+        "sourceIds": [
+          "MIT02-P1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "內部資料無法由本導讀獨立稽核；不能將公開基準成績當所有靶點的保證。"
+      },
+      {
+        "claim": "官方程式把 affinity_probability_binary 與 affinity_pred_value 分別用於結合者辨識和連續親和力排序。",
+        "sourceIds": [
+          "MIT02-C1"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "查驗的是當日 README；預設版本會更新，重現時必須固定 commit、權重及設定。"
+      }
+    ],
+    "methods": [
+      "以結構生成與親和力模組的資料流程追蹤訊號，分開檢查姿態品質、二元辨識和連續排序。",
+      "依靶點與測定分層評估，再按配體骨架和資料時間重切分；用無結構基準檢查是否僅靠化學相似性。",
+      "對重複取樣、口袋約束與輸入構象進行敏感度分析，同步記錄失敗樣本而不是只留下高信心結果。"
+    ],
+    "openQuestions": [
+      {
+        "question": "跨測定性能差異主要源自結構錯誤、蛋白家族泛化，還是分布外配體？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "MIT02-P1"
+        ]
+      },
+      {
+        "question": "在同一靶點內按骨架與時間嚴格留出後，加入結構資訊相對於配體指紋究竟貢獻多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "MIT02-P1",
+          "MIT02-C1"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "一個公開靶點的可稽核親和力排序與失敗歸因",
+      "inputs": "原論文公開基準的靶點、配體結構、原始測定欄位與拆分規則；官方 Boltz 程式及模型權重。下載前確認檔案確實可得並記錄授權，不能用論文圖上的數字冒充逐配體預測。",
+      "steps": [
+        "固定程式 commit、模型 checkpoint 雜湊、推論參數和資料快照，先跑一個非敏感公開案例驗證輸出欄位。",
+        "建立配體—蛋白—測定三層資料表，保留原始單位、刪失值、測定類型及來源；同測定重複值依預先規則彙整。",
+        "預先選一個公開靶點，不依結果換靶；建立隨機、骨架及時間切分，計算訓練與測試的近鄰相似度。 另核對可取得的預訓練來源與日期；事後評估切分不能消除預訓練洩漏，無完整訓練清單時標示重疊無法排除，不宣稱嚴格分布外泛化。",
+        "以相同輸入處理對每個配體重複至少三個種子，記錄姿態、兩類親和力輸出、執行時間、記憶體峰值及失敗原因。",
+        "與配體指紋回歸、常數預測及可取得的物理基準比較；所有可學習基準只在訓練折調參。",
+        "以測定條件／化學骨架分群做 bootstrap，報告相關、排序及校準的不確定度；單靶點不估計跨靶點變異，只有擴成多靶點設計後才使用靶點層級重抽樣。"
+      ],
+      "baseline": "同資料切分的配體指紋模型與常數預測；若使用 OpenFE，需固定力場、質子化、模擬收斂和同一實驗終點，不能直接對照不同樣本的論文均值。",
+      "diagnostics": [
+        "先用人工例子驗證 log10(μM) 與 pIC50 的方向及六個數量級單位差。",
+        "分群洩漏表、失敗率、種子間排序穩定性、各測定誤差與 bootstrap 區間。",
+        "以是否已知口袋、配體大小及骨架新穎程度分層檢查；不把 ipTM 當活性分數。"
+      ],
+      "deliverables": [
+        "可追溯樣本表及切分清單",
+        "逐配體預測、姿態及執行紀錄",
+        "基準比較、誤差區間與失敗歸因報告"
+      ],
+      "compute": "建議先用一張 CUDA GPU 做少量公開樣本容量測試，顯存需求隨複合體長度、MSA與取樣數改變；CPU可用但較慢。此處未測量耗時，也不把作者20秒或1000倍加速概括為所有硬體表現。",
+      "scope": "重現單靶點評估和泛化診斷，不重訓整個基礎模型，不把預測候選稱作已經實驗驗證的藥物。",
+      "expectedOutcome": "預計得到條件明確的排序表現與失敗機制；目前未跑模型，結果可能低於或不同於作者基準。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "MIT02-I1",
+        "purpose": "確認 MIT CSAIL／Jameel 與開源模型的研究脈絡。"
+      },
+      {
+        "sourceId": "MIT02-P1",
+        "purpose": "先讀資料整理和架構，再讀表11–12與限制章，辨認比較單位。"
+      },
+      {
+        "sourceId": "MIT02-C1",
+        "purpose": "查驗輸入、兩類輸出與版本控制需求，避免把發布宣傳當成完整重現套件。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "MIT02-P1",
+        "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+        "authors": [
+          "Saro Passaro",
+          "Gabriele Corso",
+          "Jeremy Wohlwend",
+          "Mateo Reveiz",
+          "Stephan Thaler",
+          "Vignesh Ram Somnath",
+          "Noah Getz",
+          "Tally Portnoi",
+          "Julien Roy",
+          "Hannes Stark",
+          "David Kwabi-Addo",
+          "Dominique Beaini",
+          "Tommi Jaakkola",
+          "Regina Barzilay"
+        ],
+        "year": 2025,
+        "date": "2025-06-18",
+        "type": "preprint",
+        "url": "https://jeremywohlwend.com/assets/boltz2.pdf",
+        "doi": "10.1101/2025.06.14.659707",
+        "status": "preprint",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀作者提供的55頁PDF之資料、架構、評估、限制章及表11–12；作者、日期與DOI由PubMed交叉確認。本次來源仍按預印本標示，未查得足以變更狀態的期刊紀錄。"
+      },
+      {
+        "id": "MIT02-C1",
+        "title": "Official repository for the Boltz biomolecular interaction models",
+        "authors": [
+          "Boltz team"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "code",
+        "url": "https://github.com/jwohlwend/boltz",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀官方README、推論用法與親和力輸出說明；未安裝或執行模型。README仍有Boltz-2訓練／評估更新待發布提示，不能聲稱已取得完整重訓管線。"
+      },
+      {
+        "id": "MIT02-I1",
+        "title": "Jameel Clinic Research Affiliate Gabriele Corso Named to MIT Technology Review’s 2026 Innovators Under 35",
+        "authors": [
+          "MIT Jameel Clinic"
+        ],
+        "year": 2026,
+        "date": "2026-09-08",
+        "type": "institution",
+        "url": "https://jclinic.mit.edu/gabriele-corso-2026-innovators-under-35/",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀機構報導並確認Boltz系列與MIT研究人員關係；不以採用率或獎項作為模型準確性證據。"
+      }
+    ],
+    "tags": [
+      "AI for science",
+      "Boltz-2",
+      "結合親和力",
+      "擴散模型",
+      "資料洩漏",
+      "2025"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "研究導讀，尚未重現"
+  },
+  {
+    "id": "F-MIT-03",
+    "title": "TAQ有機全固態正極：離子滲流、界面與能量密度的分母",
+    "titleEn": "TAQ Organic Solid-State Cathodes: Transport Percolation and Energy-Density Accounting",
+    "group": "化學",
+    "disciplineIds": [
+      "C05",
+      "C03",
+      "C04",
+      "P07"
+    ],
+    "institutionKey": "mit",
+    "institutionName": "麻省理工學院 MIT",
+    "institutionRelation": "2024 TAQ正極工作主要出自MIT化學系，與Bologna研究者合作；2026全固態續篇由MIT的Junyong Mo、Jiande Wang及已署名Princeton的Mircea Dincă合著，屬跨機構研究。",
+    "level": "博士／研究",
+    "summary": "TAQ把多電子氧化還原、層狀分子晶體與電荷傳輸結合。2026年的全固態續篇把研究焦點從單一活性材料容量移到複合電極的離子通道與質量利用率。本題要求同時分析材料化學、阻抗模型和能量分母：活性物質的高比能量，不等於整個正極或電池包的比能量。",
+    "researchQuestion": "當TAQ質量比例提高時，為何每克活性物質的容量下降，而每克複合電極的能量可能先上升後下降？現有阻抗和間歇滴定資料，能否把離子滲流限制與界面電荷轉移區分？",
+    "whyFrontier": "有機分子的可設計性只有在電極結構中形成連通的離子與電子通路，才可能轉成實際能量。博士層級的問題是把晶格變化、電極配方、載量、壓力和量測模型串成可檢驗因果鏈，而非只比較單一最高容量數字。",
+    "prerequisites": [
+      "電化學熱力學、電極電位與多電子氧化還原",
+      "固態離子傳輸、滲流與有效介質理論",
+      "電化學阻抗、分布時間常數與等效電路辨識",
+      "擴散方程、GITT近似與參數可辨識性",
+      "晶體繞射、分子堆積與結構—性質關係"
+    ],
+    "formalism": {
+      "equation": "q_comp = w_TAQ q_TAQ；E_m = (1/m) ∫ V(Q) dQ；Z_W(ω) = σ_W(1−i)/√ω",
+      "notation": [
+        "w_TAQ：複合正極中TAQ的質量分率；q_comp與q_TAQ須用同一充放電區間",
+        "E_m：以指定質量m正規化的能量，V與Q也須取自同一曲線",
+        "σ_W：Warburg係數；ω：角頻率；此式採e^(iωt)慣例"
+      ],
+      "assumptions": [
+        "q_comp關係假設其他組分無顯著可逆容量，需用空白對照檢查。",
+        "Warburg式只適用所選頻段的近似半無限線性擴散；固態複合電極不一定滿足。",
+        "從阻抗估得的是模型依賴的表觀傳輸量；電極面積、濃度、接觸與溫度誤差會傳入推定擴散係數。",
+        "比較整電池能量還需納入負極、電解質、集流體及封裝，不可沿用活性物質分母。"
+      ],
+      "interpretation": "本導讀用守恆與單位一致性先檢查性能宣稱，再進入模型擬合；能量高低必須連同材料比例、電流、溫度和壓力一起解讀。"
+    },
+    "results": [
+      {
+        "claim": "2024原始論文摘要報告優化液態系統正極306 mAh/g_cathode、765 Wh/kg_cathode及最低6分鐘充放電條件。",
+        "sourceIds": [
+          "MIT03-P1"
+        ],
+        "evidenceLevel": "abstract",
+        "limits": "不同指標不必在同一速率達成；正極層級數值不能當整電池數值。本次未完整讀取該篇期刊主文。"
+      },
+      {
+        "claim": "2026全文中，TAQ:LPSCl:碳黑=2:7:1，在25 mA/g、室溫約5 MPa下達310 mAh/g_TAQ；100圈後保持率96.4%。",
+        "sourceIds": [
+          "MIT03-P2"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "TAQ只占20%；這不是每克複合電極的容量，循環條件也不能直接外推車用壽命。"
+      },
+      {
+        "claim": "2026比較中，4:5:1配方在複合正極層級達91 mAh/g_cathode與231 Wh/kg_cathode；增加活性比例未保證更佳輸運。",
+        "sourceIds": [
+          "MIT03-P2"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "638 Wh/kg的另一數字屬活性材料層級，不能與231直接作優劣比較；實際面容量和整電池仍需另算。"
+      }
+    ],
+    "methods": [
+      "以配方系列控制活性材料與固態電解質比例，用恆電流曲線追蹤容量及極化，同時重算不同質量分母。",
+      "結合EIS與GITT檢查動力學；比較多個等效電路、擬合頻窗與殘差，避免將一條近直線視為唯一機制證明。",
+      "把循環前後及原位結構資訊與電化學狀態對齊，檢查晶格演變、接觸變化和傳輸量的共同變化。"
+    ],
+    "openQuestions": [
+      {
+        "question": "改變製程與複合方式，能否改善高TAQ載量下的容量損失？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "MIT03-P2"
+        ]
+      },
+      {
+        "question": "在固定面容量、厚度和外加壓力下，奈米碳添加與電解質比例哪一項真正改善離子通路，而非僅改變接觸面積？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "MIT03-P2"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重建配方—倍率—能量三維比較並稽核傳輸推論",
+      "inputs": "2026論文主文圖2–4及其補充資料連結；每條曲線的質量基準、配方、溫度、壓力、電流與循環編號。補充資料原始檔尚未讀取，取得前不得填造缺失參數。",
+      "steps": [
+        "先建立指標稽核表，把活性材料、複合電極、整電池三個分母分欄；將所有未報條件標為缺值。",
+        "取得數位曲線或清楚標為圖像數位化資料，保留圖號、座標校正、取點規則與像素誤差；同一曲線至少獨立取點兩次。",
+        "由V–Q曲線積分能量，按TAQ分率重算容量和能量；另做電解質、碳材、集流體質量的情境敏感度分析。",
+        "以相同擬合頻窗比較含有限長擴散與半無限擴散的候選阻抗模型，檢查實部和虛部殘差及參數相關性。",
+        "若取得完整GITT脈衝資料，先檢查休止是否接近平衡、電壓對√t是否線性及IR drop處理，再估算表觀擴散；不符合時只報過電位。",
+        "將容量、能量與極化對配方及倍率作圖，區分量測支持、模型推論和仍需控制實驗的因果敘述。"
+      ],
+      "baseline": "同一篇論文的2:7:1、3:6:1、4:5:1、5:4:1配方；只比較相同溫度、壓力及可對齊電流的資料，另列20%與40%活性比例的質量權衡。",
+      "diagnostics": [
+        "單位與分母守恆檢查：310×0.20=62 mAh/g_comp，僅為換算例，不是額外量測。",
+        "曲線數位化誤差、積分步長收斂、模型參數信賴區間及殘差頻率結構。",
+        "以更換頻窗、電極幾何和濃度假設檢查傳輸參數穩健性；未取得參數時不報精確D值。"
+      ],
+      "deliverables": [
+        "可追溯性能指標表",
+        "相同分母的配方／倍率比較圖",
+        "EIS與GITT假設稽核、不可辨識參數及後續實驗設計"
+      ],
+      "compute": "讀圖、積分與擬合可在一般筆電執行；若缺原始曲線只能完成文獻重分析。真正材料重製另需惰性氣氛與固態電化學研究設備，未納入本次執行。",
+      "scope": "計畫重現文獻數據處理與比較邏輯；未合成TAQ、組裝電池或驗證循環壽命。",
+      "expectedOutcome": "預計得到可比較的電極層級圖表，辨明高活性容量與高整體能量的差別；目前未數位化、擬合或完成任何性能重現。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "MIT03-I1",
+        "purpose": "確認2024研究的MIT來源與有機正極設計動機。"
+      },
+      {
+        "sourceId": "MIT03-P1",
+        "purpose": "讀2024摘要並記錄正極層級性能，不跨測試條件拼接數字。"
+      },
+      {
+        "sourceId": "MIT03-P2",
+        "purpose": "詳讀2026配方系列、EIS、GITT及能量分母，建立後續重分析表。"
+      }
+    ],
+    "sources": [
+      {
+        "id": "MIT03-P1",
+        "title": "A Layered Organic Cathode for High-Energy, Fast-Charging, and Long-Lasting Li-Ion Batteries",
+        "authors": [
+          "Tianyang Chen",
+          "Harish Banda",
+          "Jiande Wang",
+          "Julius J. Oppenheim",
+          "Alessandro Franceschi",
+          "Mircea Dincă"
+        ],
+        "year": 2024,
+        "date": "2024-01-18",
+        "type": "paper",
+        "url": "https://pubs.acs.org/doi/10.1021/acscentsci.3c01478",
+        "doi": "10.1021/acscentsci.3c01478",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "查驗ACS索引摘要、作者、出版日期及DOI；直接全文受403限制，未把摘要查驗稱為全文審查。"
+      },
+      {
+        "id": "MIT03-P2",
+        "title": "Single-Crystalline, Semiconductive Layered Organic Cathode Powers High-Energy All-Solid-State Batteries",
+        "authors": [
+          "Junyong Mo",
+          "Jiande Wang",
+          "Mircea Dincă"
+        ],
+        "year": 2026,
+        "date": "2026-05-06",
+        "type": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13220202/",
+        "doi": "10.1021/acscentsci.6c00267",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀PMC全文之作者隸屬、配方、容量、倍率、EIS及GITT結果段落；未下載補充PDF、原始曲線或獨立重算。"
+      },
+      {
+        "id": "MIT03-I1",
+        "title": "Cobalt-free batteries could power cars of the future",
+        "authors": [
+          "Anne Trafton"
+        ],
+        "year": 2024,
+        "date": "2024-01-18",
+        "type": "institution",
+        "url": "https://news.mit.edu/2024/cobalt-free-batteries-could-power-future-cars-0118",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-22",
+        "verificationScope": "已讀MIT News報導；僅用於機構關係、設計背景，未把產業展望當商業化或壽命證明。"
+      }
+    ],
+    "tags": [
+      "TAQ",
+      "有機電極",
+      "全固態電池",
+      "離子滲流",
+      "EIS",
+      "2026"
+    ],
+    "checkedOn": "2026-11-22",
+    "status": "研究導讀，尚未重現"
+  }
+]

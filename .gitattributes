@@ -1,0 +1,5 @@
+# Preserve exact bytes of hashed scientific inputs and execution sources.
+sources/** -text
+reproductions/** -text
+practices/** -text
+*.csv -text

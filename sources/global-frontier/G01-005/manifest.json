@@ -1,0 +1,24 @@
+{
+  "dossierId": "G01-005",
+  "checkedOn": "2026-11-23",
+  "files": [
+    {
+      "path": "sources/global-frontier/G01-005/analog_tjm.py",
+      "url": "https://raw.githubusercontent.com/munich-quantum-toolkit/yaqs/d08b984431880085e7c8ef9afa03c2b1748276af/src/mqt/yaqs/analog/analog_tjm.py",
+      "license": "MIT",
+      "sha256": "904f0ce0420ff6a9f648dc2c7ca5efcd9df2aa8da2d582680607ba5a24f6b749",
+      "description": "YAQS analog TJM 原始程式；現行 commit 不等同論文版本"
+    },
+    {
+      "path": "sources/global-frontier/G01-005/LICENSE",
+      "url": "https://raw.githubusercontent.com/munich-quantum-toolkit/yaqs/d08b984431880085e7c8ef9afa03c2b1748276af/LICENSE",
+      "license": "MIT",
+      "sha256": "f68c25dc3b875808c8b237817e1041bc3eabf595972c6f4eca6ea2a2425ba418",
+      "description": "原始專案授權與著作權告示"
+    }
+  ],
+  "notes": [
+    "僅下載來源檔並核對雜湊，尚未執行。",
+    "YAQS commit: d08b984431880085e7c8ef9afa03c2b1748276af；須另固定論文實驗版本。"
+  ]
+}

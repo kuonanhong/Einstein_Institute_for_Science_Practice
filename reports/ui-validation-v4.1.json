@@ -1,0 +1,10 @@
+{
+  "version":"4.1.0",
+  "checkedOn":"2026-11-23",
+  "method":"CUA browser navigation and responsive screenshots",
+  "dossierRoutes":{"first":"G01-001","last":"G01-010","checked":10,"derivationSteps":58,"sources":42,"allHaveArchiveSection":true,"undefinedTextFound":false},
+  "catalogFilters":{"global":10,"batch":25,"primary":40,"legacy":12,"all":87,"ipParis":1,"batchLink":25},
+  "mobile":{"width":390,"height":844,"routes":["#/global","#/frontier/G01-001","#/frontier/G01-004","#/frontier/G01-008"],"allScrollWidths":390},
+  "desktop":{"width":1280,"height":900,"route":"#/global","scrollWidth":1280},
+  "screenshots":["artifacts/global-v4.1-desktop.jpg","artifacts/global-v4.1-mobile.jpg"]
+}

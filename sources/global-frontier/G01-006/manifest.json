@@ -1,0 +1,17 @@
+{
+  "dossierId": "G01-006",
+  "checkedOn": "2026-11-23",
+  "files": [
+    {
+      "path": "sources/global-frontier/G01-006/SourceData_Figure4.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08270-7/MediaObjects/41586_2024_8270_MOESM4_ESM.xlsx",
+      "license": "CC-BY-4.0",
+      "sha256": "d2bbf075642d82866b366d9711f4ba625d2c11cc5d26d2689521478907759bf7",
+      "description": "Bourgund 等 2025，Source Data Fig. 4；期刊隨文作者資料、未見另列排除授權"
+    }
+  ],
+  "notes": [
+    "依主文 CC-BY-4.0 權利聲明及 Source Data 連結保存；完整逐張實驗影像與分析程式仍須向作者申請。",
+    "僅查閱 ZIP/XML 結構與欄位，未執行論文分析。"
+  ]
+}

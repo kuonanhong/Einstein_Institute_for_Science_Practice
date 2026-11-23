@@ -1,0 +1,17 @@
+{
+  "dossierId": "G01-002",
+  "checkedOn": "2026-11-23",
+  "files": [
+    {
+      "path": "sources/global-frontier/G01-002/DFT_optimized_structures.zip",
+      "url": "https://zenodo.org/api/records/13382234/files/DFT_optimized_structures.zip/content",
+      "license": "CC-BY-4.0",
+      "sha256": "40f258e64f13c484ea99ade501ab4f252a379b4cbd51ac1112f1202b3b3b637b",
+      "description": "作者公開資料；已與 Zenodo 原始 MD5 比對，ZIP 保持未修改。"
+    }
+  ],
+  "notes": [
+    "資料授權由同目錄 zenodo-metadata.json 的 metadata.license.id 確認。",
+    "未解壓執行 archive 內的 notebook、程式或 pyc；archive-inventory.json 為本次讀取 ZIP 目錄生成。"
+  ]
+}

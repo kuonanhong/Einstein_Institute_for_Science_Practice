@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.0.0",
+  "recordType": "template",
+  "isTemplate": true,
+  "templateNotice": "這是待填寫的單筆知識卡範本，不是已完成的研究、教材或實驗記錄。另存新檔後才建立正式 ID；沒有證據的欄位保持 null 或空陣列。",
+  "id": null,
+  "version": 1,
+  "title": "",
+  "titleEn": "",
+  "language": "zh-Hant",
+  "summary": "",
+  "researchQuestion": "",
+  "primaryDisciplineId": null,
+  "disciplineIds": [],
+  "institutionIds": [],
+  "sourceIds": [],
+  "keywords": [],
+  "concepts": [],
+  "prerequisites": [],
+  "learningObjectives": [],
+  "claims": [],
+  "assumptions": [],
+  "symbolsAndUnits": [],
+  "method": {
+    "kind": null,
+    "design": "",
+    "inputs": [],
+    "steps": [],
+    "controls": [],
+    "expectedObservations": [],
+    "failureConditions": [],
+    "riskAndSupervision": ""
+  },
+  "reproduction": {
+    "status": "not_started",
+    "performedOn": null,
+    "performedBy": null,
+    "dataKind": null,
+    "inputData": [],
+    "environment": null,
+    "procedureOrCodePath": null,
+    "outputArtifacts": [],
+    "acceptanceCriteria": [],
+    "observedResults": [],
+    "uncertaintyAnalysis": "",
+    "limitations": [],
+    "evidenceUrls": []
+  },
+  "teaching": {
+    "status": "not_started",
+    "level": null,
+    "estimatedMinutes": null,
+    "lessonSections": [],
+    "exercises": [],
+    "solutions": [],
+    "assessmentCriteria": []
+  },
+  "provenance": {
+    "sourceChecks": [],
+    "accessedOn": null,
+    "authoredBy": null,
+    "createdOn": null,
+    "updatedOn": null,
+    "contentLicense": null,
+    "thirdPartyPermissions": [],
+    "changeLog": []
+  },
+  "review": {
+    "status": "not_reviewed",
+    "reviewers": [],
+    "reviewedOn": null,
+    "findings": [],
+    "unresolvedIssues": []
+  },
+  "deduplication": {
+    "canonicalConceptId": null,
+    "canonicalQuestionKey": null,
+    "relatedCardIds": [],
+    "supersedesCardId": null,
+    "mergedIntoCardId": null
+  },
+  "progress": {
+    "maturity": "planned",
+    "batchId": null,
+    "owner": null,
+    "nextAction": "選定研究問題，加入可追溯來源並逐項閱讀。",
+    "blockers": []
+  },
+  "publication": {
+    "status": "unpublished",
+    "websiteUrl": null,
+    "publishedVersion": null,
+    "publishedOn": null,
+    "verifiedOn": null,
+    "line": {
+      "accountBasicId": "@530pgchc",
+      "draftText": "",
+      "status": "not_prepared",
+      "exportedOn": null,
+      "importedOn": null,
+      "sentOn": null,
+      "deliveryEvidence": null
+    }
+  },
+  "fieldGuide": {
+    "recordType": "正式記錄改為 knowledge_card，並將 isTemplate 改為 false。",
+    "id": "以穩定格式建立 ID，例如 k-physics-0001；名稱調整時保留 ID。",
+    "method.kind": "theoretical_derivation、observation、experiment、data_analysis、simulation、literature_synthesis 之中選一種。",
+    "claims": "每項使用 {id, statement, sourceIds, sourceLocator, evidenceType, limitations}；sourceLocator 可是章節、頁碼、圖號或資料表，不只列首頁。",
+    "concepts": "每項使用 {id, name, definition, relatedConceptIds}；先搜尋既有概念，再建立新 ID。",
+    "method.steps": "每項使用 {order, action, rationale, output, check}；推導寫出數學理由，實驗寫出變因與檢核。",
+    "reproduction.dataKind": "observed、public_dataset、synthetic、simulation 之中選一種；模擬不可標成實測。",
+    "reproduction.inputData": "每項使用 {title, urlOrPath, version, checksum, license, retrievedOn}。",
+    "reproduction.acceptanceCriteria": "執行前定義如何判斷重現成功；不可只用程式沒有報錯。",
+    "reproduction.status": "not_started、in_progress、passed、failed、not_applicable；not_applicable 必須在 limitations 說明理由。",
+    "provenance.sourceChecks": "每項使用 {sourceId, checkedOn, checkMethod, accessible, contentRead, notes}；accessible 與 contentRead 分開記錄。",
+    "review.status": "not_reviewed、in_review、changes_requested、approved；approved 必須有審閱人、日期及記錄。",
+    "progress.maturity": "planned、source_verified、synthesized、reproduced、reviewed；每階段需符合 docs/knowledge-system.md 驗收。發布另以 publication.status 管理。",
+    "publication.status": "unpublished、draft、published、withdrawn；published 必須有實際網址、版本及驗證時間。",
+    "publication.line.status": "not_prepared、draft、exported、imported、sent、delivery_verified；只有實際執行與證據才能提升狀態。",
+    "deduplication.canonicalQuestionKey": "以研究問題＋模型條件＋證據類型形成歸一鍵，避免同一材料因多學門或多機構重複計數。"
+  }
+}

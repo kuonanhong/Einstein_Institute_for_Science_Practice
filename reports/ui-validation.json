@@ -1,0 +1,350 @@
+{
+  "checkedAt": "2026-11-22T15:53:08.835Z",
+  "primaryRoutesChecked": 40,
+  "initialRouteChecks": [
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "Euler 奇異性：從特徵線失效到電腦輔助穩定性",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "隨機正則圖的譜邊緣：剛性、普適性與有限樣本",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 5,
+      "title": "幾何 Langlands：從 Hecke 作用到範疇等價與重數一",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "Wrapped Fukaya 範疇的局部拼接與鏈層級核對",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "Prismatic F-crystals：局部系統與Frobenius不變量",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "雙重穩健Bayesian ATE：識別、偏誤與可信區間",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "奇異SPDE的雙尺度極限：Wick重整化與均勻化",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 5,
+      "title": "時間換空間的新界：平方根空間模擬與樹求值",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 5,
+      "title": "哈密頓不穩定與熱擾亂：Lyapunov、OTOC及平均順序",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 5,
+      "title": "Schwinger模型的實時間演化：規範約束與密度算符",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "量測誘導糾纏：條件軌跡、跳躍與混合態",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "開放系統臨界性：有限尺寸、相關長度與邊界",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 6,
+      "title": "少粒子量子多體糾纏：Hubbard基準到Pfaffian證據",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 5,
+      "title": "黑洞資訊的熵鞍點：Page基準與視界外islands",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "零磁場分數量子霍爾：交互作用如何重建五層石墨烯的拓樸能帶",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "曲面切割方程：以組合幾何重建散射振幅的迴圈被積函數",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "近紅外聚合物光催化：帶隙、載子壽命與產氫效率的取捨",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "鈷光催化的 Marcus 反轉區：強驅動力為何能延長可反應壽命",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "錐形交叉的幾何相位：從兩態模型到離子量子模擬的證據",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "單分子 FRET 的快慢交換：時間解析度如何製造或隱藏構形態",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "TAQ有機全固態正極：離子滲流、界面與能量密度的分母",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "結構預測之後：Boltz-2 親和力標籤與構形選擇的熱力學邊界",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "PhanDA 古氣候同化：地質代理如何約束四億八千五百萬年的溫度",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "多斷層地震破裂：從土耳其雙震資料到滑移反演的解析度",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "低雲與行星反照率：如何檢驗2023異常暖化的能量收支",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "AMOC 熱通量反演：儲熱、時間尺度與歷史趨勢的證據界線",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "銀河系中心黑洞偏振成像：磁場結構的可識別性",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "K2-18b 分子訊號爭議：從光譜擬合到生物標誌的證據門檻",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "FUS 光控相分離：FRAP 動力學能辨識細胞內的可逆交換嗎？",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 6,
+      "title": "泛基因體圖：參考路徑的缺口如何製造變異偵測偏差？",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 5,
+      "title": "Zoonomia 演化約束：低替換率如何轉成可檢驗的功能假說？",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "山地氣候速度：溫度遞減率如何改變物種追蹤的推論？",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 6,
+      "title": "微生物合作何以造成多穩態：Allee 閾值與群落歷史依賴",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 4,
+      "title": "H01 人類連結體：多重突觸的結構訊號如何通過量測偏差檢驗？",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 6,
+      "title": "從神經算子到結構保留：解析熱半群的跨網格與梯度驗收",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 6,
+      "title": "Boltz-2：結構生成模型能否可靠預測分子結合強度？",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 6,
+      "title": "非互易活性混合物：追逐作用何時只振盪，何時形成圖樣？",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 6,
+      "title": "AMOC 臨界減速：如何區分穩定性下降與外部噪音改變？",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 6,
+      "title": "邏輯量子處理器：錯誤抑制、後選取產率與相關故障的資源代價",
+      "viewport": 481,
+      "width": 481
+    },
+    {
+      "benchmark": true,
+      "derivations": 6,
+      "title": "Rydberg 光鐘與自旋壓縮：量子噪音收益如何進入完整不確定度預算？",
+      "viewport": 481,
+      "width": 481
+    }
+  ],
+  "finalMobileViewport": {
+    "width": 390,
+    "height": 844
+  },
+  "finalResponsiveChecks": [
+    {
+      "derivationCount": 8,
+      "overflow": false,
+      "relatedStudies": 0,
+      "title": "幾何 Langlands：從 Hecke 作用到範疇等價與重數一"
+    },
+    {
+      "derivationCount": 4,
+      "overflow": false,
+      "relatedStudies": 0,
+      "title": "零磁場分數量子霍爾：交互作用如何重建五層石墨烯的拓樸能帶"
+    },
+    {
+      "derivationCount": 4,
+      "overflow": false,
+      "relatedStudies": 0,
+      "title": "錐形交叉的幾何相位：從兩態模型到離子量子模擬的證據"
+    },
+    {
+      "derivationCount": 5,
+      "overflow": false,
+      "relatedStudies": 0,
+      "title": "Zoonomia 演化約束：低替換率如何轉成可檢驗的功能假說？"
+    },
+    {
+      "derivationCount": 6,
+      "overflow": false,
+      "relatedStudies": 1,
+      "title": "AMOC 臨界減速：如何區分穩定性下降與外部噪音改變？"
+    },
+    {
+      "derivationCount": 0,
+      "overflow": false,
+      "relatedStudies": 0,
+      "title": "地球系統臨界點與可辨識預測"
+    },
+    {
+      "derivationCount": 0,
+      "overflow": false,
+      "relatedStudies": 0,
+      "title": "從每個主張，回到原始來源。"
+    },
+    {
+      "derivationCount": 0,
+      "overflow": false,
+      "relatedStudies": 0,
+      "title": "讓知識帶得走，也分享得出去。"
+    }
+  ],
+  "desktopViewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "desktopOverflow": false,
+  "institutionFilterCount": 28,
+  "sinicaDossierCount": 4,
+  "notebookSeedInstitution": "ni2026-027",
+  "browserErrors": [],
+  "notesSaved": false
+}

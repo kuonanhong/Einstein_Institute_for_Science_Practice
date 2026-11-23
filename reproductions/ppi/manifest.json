@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/prediction-powered-inference/74c2da5d4c0673263e7145549edffc874664335e/LICENSE",
+    "path": "reproductions/ppi/vendor/LICENSE",
+    "sha256": "d631c0d0db3a179767a4a13d50b586450766c1be90bb4f7d63dc21b248edc71b",
+    "bytes": 1080
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/prediction-powered-inference/74c2da5d4c0673263e7145549edffc874664335e/README.md",
+    "path": "reproductions/ppi/vendor/README.md",
+    "sha256": "f437398ec763a3c6c4d8fe3fd88c93199d3813e9db353cb2fc2054a9ad6ab878",
+    "bytes": 120
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/prediction-powered-inference/74c2da5d4c0673263e7145549edffc874664335e/environment.yml",
+    "path": "reproductions/ppi/vendor/environment.yml",
+    "sha256": "65ee72e642335fcd003de30574249475c8345872feeafdb3220a37aae3e69bf3",
+    "bytes": 527
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/prediction-powered-inference/74c2da5d4c0673263e7145549edffc874664335e/ppi.py",
+    "path": "reproductions/ppi/vendor/ppi.py",
+    "sha256": "f6ec5c8fb292d77e9070f5b3a1dc804279c390df5849860f40da05f4c6c0fedc",
+    "bytes": 9055
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/prediction-powered-inference/74c2da5d4c0673263e7145549edffc874664335e/forest/data.csv",
+    "path": "reproductions/ppi/data/forest/data.csv",
+    "sha256": "eec796b6fc17b001fae9bf1efcada3393a875303eaa1ad4ac713ccc641698913",
+    "bytes": 522736
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/prediction-powered-inference/74c2da5d4c0673263e7145549edffc874664335e/forest/deforestation.ipynb",
+    "path": "reproductions/ppi/vendor/forest/deforestation.ipynb",
+    "sha256": "f5c1b049abebc4424cd86230e4515562a5c15492760ba2a42cfb7635e3665808",
+    "bytes": 320811
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/prediction-powered-inference/74c2da5d4c0673263e7145549edffc874664335e/forest/intervals.pdf",
+    "path": "reproductions/ppi/vendor/forest/intervals.pdf",
+    "sha256": "9be752c9ed7e6806cc827a8f41d2406a287de263cdef3da94a51e4416f67e296",
+    "bytes": 9871
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aangelopoulos/prediction-powered-inference/74c2da5d4c0673263e7145549edffc874664335e/forest/lineplots.pdf",
+    "path": "reproductions/ppi/vendor/forest/lineplots.pdf",
+    "sha256": "01c3cc521eee261dbf2cad49bffb80dcb83e9d324c7bf79e048eac4dbfef136c",
+    "bytes": 7603
+  }
+]

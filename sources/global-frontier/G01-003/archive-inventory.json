@@ -1,0 +1,242 @@
+[
+  {
+    "path": "paper_data/",
+    "bytes": 0
+  },
+  {
+    "path": "paper_data/csvs/",
+    "bytes": 0
+  },
+  {
+    "path": "paper_data/figures.ipynb",
+    "bytes": 209602
+  },
+  {
+    "path": "paper_data/formatting.py",
+    "bytes": 3262
+  },
+  {
+    "path": "paper_data/supplement/",
+    "bytes": 0
+  },
+  {
+    "path": "paper_data/supplement_figures.ipynb",
+    "bytes": 194379
+  },
+  {
+    "path": "paper_data/__pycache__/",
+    "bytes": 0
+  },
+  {
+    "path": "paper_data/csvs/figure2/",
+    "bytes": 0
+  },
+  {
+    "path": "paper_data/csvs/figure3/",
+    "bytes": 0
+  },
+  {
+    "path": "paper_data/csvs/figure4/",
+    "bytes": 0
+  },
+  {
+    "path": "paper_data/supplement/calibration/",
+    "bytes": 0
+  },
+  {
+    "path": "paper_data/supplement/direct_nullifier/",
+    "bytes": 0
+  },
+  {
+    "path": "paper_data/supplement/rabi/",
+    "bytes": 0
+  },
+  {
+    "path": "paper_data/supplement/temperature/",
+    "bytes": 0
+  },
+  {
+    "path": "paper_data/__pycache__/formatting.cpython-39.pyc",
+    "bytes": 3796
+  },
+  {
+    "path": "paper_data/csvs/figure2/global_squeezing_errors.csv",
+    "bytes": 600
+  },
+  {
+    "path": "paper_data/csvs/figure2/global_squeezing_errors_local.csv",
+    "bytes": 600
+  },
+  {
+    "path": "paper_data/csvs/figure2/global_squeezing_variance.csv",
+    "bytes": 900
+  },
+  {
+    "path": "paper_data/csvs/figure2/global_squeezing_variance_local.csv",
+    "bytes": 900
+  },
+  {
+    "path": "paper_data/csvs/figure3/epr_errors.csv",
+    "bytes": 600
+  },
+  {
+    "path": "paper_data/csvs/figure3/epr_variance.csv",
+    "bytes": 900
+  },
+  {
+    "path": "paper_data/csvs/figure3/localized_errors.csv",
+    "bytes": 600
+  },
+  {
+    "path": "paper_data/csvs/figure3/localized_errors_local.csv",
+    "bytes": 600
+  },
+  {
+    "path": "paper_data/csvs/figure3/localized_variance.csv",
+    "bytes": 900
+  },
+  {
+    "path": "paper_data/csvs/figure3/localized_variance_local.csv",
+    "bytes": 900
+  },
+  {
+    "path": "paper_data/csvs/figure4/cluster_errors.csv",
+    "bytes": 1604
+  },
+  {
+    "path": "paper_data/csvs/figure4/cluster_variance.csv",
+    "bytes": 2013
+  },
+  {
+    "path": "paper_data/supplement/calibration/uddu_counts.csv",
+    "bytes": 525
+  },
+  {
+    "path": "paper_data/supplement/calibration/uddu_error.csv",
+    "bytes": 525
+  },
+  {
+    "path": "paper_data/supplement/calibration/uddu_variance.csv",
+    "bytes": 525
+  },
+  {
+    "path": "paper_data/supplement/calibration/udud_counts.csv",
+    "bytes": 525
+  },
+  {
+    "path": "paper_data/supplement/calibration/udud_error.csv",
+    "bytes": 525
+  },
+  {
+    "path": "paper_data/supplement/calibration/udud_variance.csv",
+    "bytes": 525
+  },
+  {
+    "path": "paper_data/supplement/calibration/uudd_counts.csv",
+    "bytes": 525
+  },
+  {
+    "path": "paper_data/supplement/calibration/uudd_error.csv",
+    "bytes": 525
+  },
+  {
+    "path": "paper_data/supplement/calibration/uudd_variance.csv",
+    "bytes": 525
+  },
+  {
+    "path": "paper_data/supplement/calibration/uuuu_counts.csv",
+    "bytes": 525
+  },
+  {
+    "path": "paper_data/supplement/calibration/uuuu_error.csv",
+    "bytes": 525
+  },
+  {
+    "path": "paper_data/supplement/calibration/uuuu_variance.csv",
+    "bytes": 525
+  },
+  {
+    "path": "paper_data/supplement/direct_nullifier/cluster_angles.csv",
+    "bytes": 255
+  },
+  {
+    "path": "paper_data/supplement/direct_nullifier/cluster_errors.csv",
+    "bytes": 1000
+  },
+  {
+    "path": "paper_data/supplement/direct_nullifier/cluster_variances.csv",
+    "bytes": 1000
+  },
+  {
+    "path": "paper_data/supplement/direct_nullifier/epr_error.csv",
+    "bytes": 600
+  },
+  {
+    "path": "paper_data/supplement/direct_nullifier/epr_variance.csv",
+    "bytes": 900
+  },
+  {
+    "path": "paper_data/supplement/rabi/imbalance.csv",
+    "bytes": 790
+  },
+  {
+    "path": "paper_data/supplement/rabi/imbalance_error.csv",
+    "bytes": 775
+  },
+  {
+    "path": "paper_data/supplement/rabi/rabi_times.csv",
+    "bytes": 775
+  },
+  {
+    "path": "paper_data/supplement/rabi/scan_comparison.csv",
+    "bytes": 550
+  },
+  {
+    "path": "paper_data/supplement/temperature/detunings_0.csv",
+    "bytes": 3530
+  },
+  {
+    "path": "paper_data/supplement/temperature/detunings_1.csv",
+    "bytes": 3605
+  },
+  {
+    "path": "paper_data/supplement/temperature/detunings_2.csv",
+    "bytes": 3553
+  },
+  {
+    "path": "paper_data/supplement/temperature/detunings_fine_0.csv",
+    "bytes": 25900
+  },
+  {
+    "path": "paper_data/supplement/temperature/detunings_fine_1.csv",
+    "bytes": 25900
+  },
+  {
+    "path": "paper_data/supplement/temperature/detunings_fine_2.csv",
+    "bytes": 25900
+  },
+  {
+    "path": "paper_data/supplement/temperature/pol_0.csv",
+    "bytes": 3450
+  },
+  {
+    "path": "paper_data/supplement/temperature/pol_1.csv",
+    "bytes": 3525
+  },
+  {
+    "path": "paper_data/supplement/temperature/pol_2.csv",
+    "bytes": 3475
+  },
+  {
+    "path": "paper_data/supplement/temperature/pol_fit_0.csv",
+    "bytes": 25000
+  },
+  {
+    "path": "paper_data/supplement/temperature/pol_fit_1.csv",
+    "bytes": 25000
+  },
+  {
+    "path": "paper_data/supplement/temperature/pol_fit_2.csv",
+    "bytes": 25000
+  }
+]

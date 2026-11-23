@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-11-23",
+  "records": [
+    {
+      "dossierId": "G01-001",
+      "checkedOn": "2026-11-23",
+      "files": [
+        {
+          "path": "sources/global-frontier/G01-001/LICENSE",
+          "url": "https://raw.githubusercontent.com/evo-design/evo/15bb34bf85cf84539b9cf60097a7cdc2646eec56/LICENSE",
+          "license": "Apache-2.0",
+          "sha256": "f860fed35fa34e7209179ac167afafa99b161d77752ce31781b02f0d6a712c58",
+          "description": "原作者 2024 commit 的未修改檔案；Git blob SHA 已核對。"
+        },
+        {
+          "path": "sources/global-frontier/G01-001/README.upstream.md",
+          "url": "https://raw.githubusercontent.com/evo-design/evo/15bb34bf85cf84539b9cf60097a7cdc2646eec56/README.md",
+          "license": "Apache-2.0",
+          "sha256": "6f02a8bd7d038cad55c4fd74ce19c72a0bf01b4ccf193430394f16be055fefa7",
+          "description": "原作者 2024 commit 的未修改檔案；Git blob SHA 已核對。"
+        },
+        {
+          "path": "sources/global-frontier/G01-001/scoring.py",
+          "url": "https://raw.githubusercontent.com/evo-design/evo/15bb34bf85cf84539b9cf60097a7cdc2646eec56/evo/scoring.py",
+          "license": "Apache-2.0",
+          "sha256": "e29b0c394c6ef65fe0c7e983f1eb1eb905dd2a96291f25ab5023c38412b44940",
+          "description": "原作者 2024 commit 的未修改檔案；Git blob SHA 已核對。"
+        }
+      ],
+      "notes": [
+        "Copyright 2024 Team Evo；完整 LICENSE 隨附。",
+        "只下載程式與文件，未下載權重／序列資料；function-check.json 是人工 logits 的獨立函式檢查，不是原研究結果。"
+      ]
+    },
+    {
+      "dossierId": "G01-002",
+      "checkedOn": "2026-11-23",
+      "files": [
+        {
+          "path": "sources/global-frontier/G01-002/DFT_optimized_structures.zip",
+          "url": "https://zenodo.org/api/records/13382234/files/DFT_optimized_structures.zip/content",
+          "license": "CC-BY-4.0",
+          "sha256": "40f258e64f13c484ea99ade501ab4f252a379b4cbd51ac1112f1202b3b3b637b",
+          "description": "作者公開資料；已與 Zenodo 原始 MD5 比對，ZIP 保持未修改。"
+        }
+      ],
+      "notes": [
+        "資料授權由同目錄 zenodo-metadata.json 的 metadata.license.id 確認。",
+        "未解壓執行 archive 內的 notebook、程式或 pyc；archive-inventory.json 為本次讀取 ZIP 目錄生成。"
+      ]
+    },
+    {
+      "dossierId": "G01-003",
+      "checkedOn": "2026-11-23",
+      "files": [
+        {
+          "path": "sources/global-frontier/G01-003/engineering_graph_states_data.zip",
+          "url": "https://zenodo.org/api/records/7693696/files/engineering_graph_states_data.zip/content",
+          "license": "CC-BY-4.0",
+          "sha256": "3cdd31e76b43133ba118962b9279b146ad404c06b06af01d842f02b306019ede",
+          "description": "作者公開資料；已與 Zenodo 原始 MD5 比對，ZIP 保持未修改。"
+        }
+      ],
+      "notes": [
+        "資料授權由同目錄 zenodo-metadata.json 的 metadata.license.id 確認。",
+        "未解壓執行 archive 內的 notebook、程式或 pyc；archive-inventory.json 為本次讀取 ZIP 目錄生成。"
+      ]
+    },
+    {
+      "dossierId": "G01-004",
+      "checkedOn": "2026-11-23",
+      "files": [
+        {
+          "path": "sources/global-frontier/G01-004/Figure2b_DataPackage.h5",
+          "url": "https://zenodo.org/records/17260117/files/Figure2b_DataPackage.h5?download=1",
+          "license": "CC-BY-4.0",
+          "sha256": "46b4bd243a7f4ee3b848013cf371a09f5c27090ddd6f899130b610834c0c96ce",
+          "description": "圖 2b transformer ratio 與電荷的作者處理資料"
+        },
+        {
+          "path": "sources/global-frontier/G01-004/Plot_Figure2b.m",
+          "url": "https://zenodo.org/records/17260117/files/Plot_Figure2b.m?download=1",
+          "license": "CC-BY-4.0",
+          "sha256": "89822f1e3697269b5f3f4dac30bbf82f8d058bb80026c7aeb58c6f62d098a3c3",
+          "description": "作者圖 2b MATLAB 繪圖程式"
+        },
+        {
+          "path": "sources/global-frontier/G01-004/Figure2b_README.txt",
+          "url": "https://zenodo.org/records/17260117/files/Figure2b_README.txt?download=1",
+          "license": "CC-BY-4.0",
+          "sha256": "cde8cc0c7d0d82abebf4af7d0e04d52e5b249aff7202952feccb82c4fcdea7f4",
+          "description": "作者資料欄位說明"
+        }
+      ],
+      "notes": [
+        "僅下載來源檔並核對雜湊，尚未執行。",
+        "Zenodo API metadata.license.id=cc-by-4.0；保留作者原始檔。"
+      ]
+    },
+    {
+      "dossierId": "G01-005",
+      "checkedOn": "2026-11-23",
+      "files": [
+        {
+          "path": "sources/global-frontier/G01-005/analog_tjm.py",
+          "url": "https://raw.githubusercontent.com/munich-quantum-toolkit/yaqs/d08b984431880085e7c8ef9afa03c2b1748276af/src/mqt/yaqs/analog/analog_tjm.py",
+          "license": "MIT",
+          "sha256": "904f0ce0420ff6a9f648dc2c7ca5efcd9df2aa8da2d582680607ba5a24f6b749",
+          "description": "YAQS analog TJM 原始程式；現行 commit 不等同論文版本"
+        },
+        {
+          "path": "sources/global-frontier/G01-005/LICENSE",
+          "url": "https://raw.githubusercontent.com/munich-quantum-toolkit/yaqs/d08b984431880085e7c8ef9afa03c2b1748276af/LICENSE",
+          "license": "MIT",
+          "sha256": "f68c25dc3b875808c8b237817e1041bc3eabf595972c6f4eca6ea2a2425ba418",
+          "description": "原始專案授權與著作權告示"
+        }
+      ],
+      "notes": [
+        "僅下載來源檔並核對雜湊，尚未執行。",
+        "YAQS commit: d08b984431880085e7c8ef9afa03c2b1748276af；須另固定論文實驗版本。"
+      ]
+    },
+    {
+      "dossierId": "G01-006",
+      "checkedOn": "2026-11-23",
+      "files": [
+        {
+          "path": "sources/global-frontier/G01-006/SourceData_Figure4.xlsx",
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08270-7/MediaObjects/41586_2024_8270_MOESM4_ESM.xlsx",
+          "license": "CC-BY-4.0",
+          "sha256": "d2bbf075642d82866b366d9711f4ba625d2c11cc5d26d2689521478907759bf7",
+          "description": "Bourgund 等 2025，Source Data Fig. 4；期刊隨文作者資料、未見另列排除授權"
+        }
+      ],
+      "notes": [
+        "依主文 CC-BY-4.0 權利聲明及 Source Data 連結保存；完整逐張實驗影像與分析程式仍須向作者申請。",
+        "僅查閱 ZIP/XML 結構與欄位，未執行論文分析。"
+      ]
+    },
+    {
+      "dossierId": "G01-007",
+      "checkedOn": "2026-11-23",
+      "files": [
+        {
+          "path": "sources/global-frontier/G01-007/8yny.cif.gz",
+          "url": "https://files.rcsb.org/download/8YNY.cif.gz",
+          "license": "CC0-1.0",
+          "sha256": "cbbfb2c2257759d0a07affc01522e258d94bec142968bcdadd1f685cc1e60e80",
+          "description": "作者原始結構座標；依 RCSB PDB archive 使用政策。"
+        }
+      ],
+      "notes": [
+        "僅保存明確開放的資料／程式；沒有歸檔期刊全文。"
+      ]
+    },
+    {
+      "dossierId": "G01-008",
+      "checkedOn": "2026-11-23",
+      "files": [],
+      "notes": [
+        "僅保存明確開放的資料／程式；沒有歸檔期刊全文。",
+        "metadata-only：主文為 CC-BY-NC-ND-4.0；未另確認 Source Data 獨立再散布授權，僅連結資料。"
+      ]
+    },
+    {
+      "dossierId": "G01-009",
+      "checkedOn": "2026-11-23",
+      "files": [
+        {
+          "path": "sources/global-frontier/G01-009/README.md",
+          "url": "https://zenodo.org/records/15536395/files/README.md?download=1",
+          "license": "CC-BY-4.0",
+          "sha256": "ce2fab98640ad1474501a7f288facd5671143af80c124e5bf58ad528b1311e3e",
+          "description": "Luoqi Li, Di Long, Yiming Wang, R. Iestyn Woolway 的資料欄位說明，v7，未修改。"
+        }
+      ],
+      "notes": [
+        "僅保存明確開放的資料／程式；沒有歸檔期刊全文。",
+        "只下載作者欄位說明；完整 28.4 GB 時序／分析表未下載。CC-BY-4.0 由 Zenodo 登錄 HTML licenses 區與結構化 metadata 核對。"
+      ]
+    },
+    {
+      "dossierId": "G01-010",
+      "checkedOn": "2026-11-23",
+      "files": [
+        {
+          "path": "sources/global-frontier/G01-010/model.py",
+          "url": "https://raw.githubusercontent.com/Yuhan-Fei/SMRTnet/3bb10428207cafcefa860defdd8e72cd5ea47988/model.py",
+          "license": "MIT",
+          "sha256": "fe3a07c107e40ae511bce4b6863416dd3a408572100a02997333b36ee2fac028",
+          "description": "SMRTnet 作者模型定義，固定 commit，未修改未執行。"
+        },
+        {
+          "path": "sources/global-frontier/G01-010/LICENSE",
+          "url": "https://raw.githubusercontent.com/Yuhan-Fei/SMRTnet/3bb10428207cafcefa860defdd8e72cd5ea47988/LICENSE",
+          "license": "MIT",
+          "sha256": "86a81ab83ebe9dc73f4b657a13c2d330880461b3943d06f288bf0dc8ff3e3cce",
+          "description": "原程式授權與作者署名，與 model.py 同 commit。"
+        }
+      ],
+      "notes": [
+        "僅保存明確開放的資料／程式；沒有歸檔期刊全文。"
+      ]
+    }
+  ]
+}

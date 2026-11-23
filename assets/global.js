@@ -1,0 +1,17 @@
+(function(){
+  'use strict';
+  const D=window.ACADEMY_DATA,C=window.AcademyCore,e=C.esc;
+  const rows=()=>D.researchDossiers.filter(d=>d.collectionId==='G01');
+  const material=d=>D.sourceArchives.find(a=>a.dossierId===d.id);
+  const localLink=(path,label)=>`<a class="research-link" href="${e(path)}" download>${e(label)}</a>`;
+  function archive(d){
+    const a=material(d);if(!a)return '';
+    return `<section class="source-archive"><p class="research-kicker">LOCAL SOURCE MATERIALS</p><h3>本機來源與公開材料</h3><p>導讀與來源索引已保存。以下只收錄可再散布的指定公開材料；下載材料不代表完成原論文重現。</p>${a.files.length?`<ul>${a.files.map(f=>`<li>${localLink(f.path,f.path.split('/').pop())}<p>${e(f.description)} · ${e(f.license)}</p><details><summary>來源與 SHA-256</summary><p><a class="research-link" href="${e(C.safeUrl(f.url))}" target="_blank" rel="noopener noreferrer">官方來源</a></p><code class="source-hash">${e(f.sha256)}</code></details></li>`).join('')}</ul>`:'<p>本題保存原創導讀與來源索引；未打包外部原始資料或全文。</p>'}${(a.notes||[]).map(n=>`<p class="research-small">${e(n)}</p>`).join('')}<div class="form-actions">${localLink('sources/global-frontier/'+d.id+'/manifest.json','本題材料清單 JSON')} ${localLink('exports/dossiers/'+d.id+'.md','完整研究導讀 Markdown')}</div></section>`;
+  }
+  function homePanel(){return `<section class="global-feature"><div><p class="research-kicker">GLOBAL FRONTIERS · G01</p><h2>從九所大學，追問新的研究成果。</h2><p>史丹佛、柏克萊、巴黎理工、TUM、LMU、東京、大阪、清華與北京大學。10 個新選題，連接原始論文、推導、未解問題與可取得材料。</p><div class="form-actions"><a class="button" href="#/global">閱讀全球前沿精選</a><a class="button secondary" href="exports/global-frontier.md" download>下載研究合輯</a></div></div><div class="global-feature-count"><strong>${rows().length}</strong><span>新研究專題 · 2024–2026 成果</span></div></section>`;}
+  function page(){
+    const ds=rows();
+    document.querySelector('#main').innerHTML=`<div class="research-lead"><p class="research-kicker">GLOBAL FRONTIERS · SOURCED RESEARCH / 4.1</p><h1>跨越機構，深入研究問題。</h1><p>從使用者指定的頂尖研究機構選取 2024–2026 年成果。逐篇核對作者隸屬、方法與開放材料；這是具體選題的研究導讀，並非全球最新成果的完整排名。</p></div><div class="research-stats"><div><strong>${ds.length}</strong><span>新增博士級研究導讀</span></div><div><strong>${new Set(ds.map(d=>d.institutionKey)).size}</strong><span>主要研究機構</span></div><div><strong>${ds.reduce((n,d)=>n+d.derivation.length,0)}</strong><span>具條件與來源的推導步驟</span></div><div><strong>${D.sourceArchives.reduce((n,a)=>n+a.files.length,0)}</strong><span>已保存的公開材料檔案</span></div></div><div class="form-actions"><a class="button" href="exports/global-frontier.md" download>下載本輪完整導讀</a><a class="button secondary" href="exports/global-source-materials.zip" download>下載公開來源資料包</a><a class="button secondary" href="sources/global-frontier/manifest.json" download>來源與雜湊索引</a><a class="button secondary" href="#/frontier/collection-G01">搜尋本輪研究</a></div><p class="research-small">巴黎理工依 Institut Polytechnique de Paris 與成員校關係逐篇註明，另列補充入口；既有 Nature Index 500 家與第 1–25 名批次保持獨立。10 題尚未執行原始結果重現，既有驗收另見「原始結果重現」。</p><div class="research-grid">${ds.map(d=>`<article class="research-card"><div class="research-card-meta"><span>${e(d.institutionName)}</span><span>${e(d.group)}</span></div><h2><a href="#/frontier/${e(d.id)}">${e(d.title)}</a></h2><p>${e(d.researchQuestion)}</p><div class="tags">${d.tags.slice(0,3).map(t=>`<span class="tag">${e(t)}</span>`).join('')}</div><div class="research-card-foot"><span>${d.derivation.length} 步推導 · ${d.sources.length} 份來源 · ${material(d)?.files.length||0} 個材料檔</span><a href="#/frontier/${e(d.id)}">論文、推導與材料</a></div></article>`).join('')}</div>`;
+  }
+  window.GlobalUI={homePanel,page,archive};
+})();

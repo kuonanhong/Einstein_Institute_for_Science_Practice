@@ -1,0 +1,350 @@
+[
+  {
+    "institutionId": "ni2026-014",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.sysu.edu.cn/",
+    "scope": "限定珠海物理與天文學院及其量子測控團隊；深圳共同隸屬只記錄於論文關係。",
+    "units": [
+      {
+        "name": "物理與天文學院",
+        "url": "https://spa.sysu.edu.cn/zh-hans/article/2598",
+        "researchFocus": "囚禁離子與非厄米量子態動力學。"
+      },
+      {
+        "name": "量子資訊與測控科研團隊（羅樂研究組）",
+        "url": "https://spa.sysu.edu.cn/zh-hans/node/2370",
+        "researchFocus": "學院內團隊；原子量子模擬、耗散操控與量子速度限制。"
+      }
+    ],
+    "dossierIds": [
+      "B01-014"
+    ],
+    "selectionRationale": "兩能級平台能清楚連結研究理論、量測和反例，適合建立開放量子系統導讀。",
+    "limitations": "本輪只完成所列研究單位及一篇代表作的限定盤點；單位可能為母系所及其研究群，不能相加視為獨立機構。未覆蓋全校、全部研究成果、專利或完整合作網路。",
+    "nextQuestions": [
+      "可取得哪些逐時間點層析原始資料與校準？",
+      "如何將條件態保護與實際操作成功率放入同一評估？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-015",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.scu.edu.cn/",
+    "scope": "生命科學學院代表論文深讀，加化學學院研究入口核對。",
+    "units": [
+      {
+        "name": "生命科學學院",
+        "url": "https://science.scu.edu.cn/zh/news/232737/",
+        "researchFocus": "植物免疫、訊號轉導與水楊酸生合成。"
+      },
+      {
+        "name": "化學學院",
+        "url": "https://chem.scu.edu.cn/kyjz/8.htm",
+        "researchFocus": "官方科研進展列有有機催化與反應方法研究；作本輪相鄰學科入口，未宣稱其參與本篇。"
+      }
+    ],
+    "dossierIds": [
+      "B01-015"
+    ],
+    "selectionRationale": "可把遺傳因果、酵素化學與公開轉錄體接成可審核的研究鏈。",
+    "limitations": "本輪只完成所列研究單位及一篇代表作的限定盤點；單位可能為母系所及其研究群，不能相加視為獨立機構。未覆蓋全校、全部研究成果、專利或完整合作網路。",
+    "nextQuestions": [
+      "三個反應步驟有無完整質譜原始檔和酵素初速資料？",
+      "跨物種同源基因的定位及表達條件能否對齊？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-016",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.u-tokyo.ac.jp/",
+    "scope": "限定工學系與資訊理工的量子資訊研究；研究當時理學系及 Photon Science Center 關係保留於論文導讀，不以現職改寫歷史隸屬。",
+    "units": [
+      {
+        "name": "Graduate School of Engineering",
+        "url": "https://www.t.u-tokyo.ac.jp/en/press/pr2025-11-26-002",
+        "researchFocus": "量子容錯理論及應用物理；官方發布單位。"
+      },
+      {
+        "name": "Graduate School of Information Science and Technology",
+        "url": "https://www.t.u-tokyo.ac.jp/hubfs/press-release/2025/1126/002/text.pdf",
+        "researchFocus": "官方 2025 新聞列山崎隼汰任此研究科副教授，並註明研究當時為理學系助教；研究方向為量子計算複雜度與容錯資源。"
+      }
+    ],
+    "dossierIds": [
+      "B01-016"
+    ],
+    "selectionRationale": "以嚴格資源定理補足網站量子計算議題，避免只介紹硬體新聞。",
+    "limitations": "本輪只完成所列研究單位及一篇代表作的限定盤點；單位可能為母系所及其研究群，不能相加視為獨立機構。未覆蓋全校、全部研究成果、專利或完整合作網路。",
+    "nextQuestions": [
+      "正式版與預印本的 decoder 假設有何改動？",
+      "哪組有限尺寸碼參數可產生實際可比較的資源表？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-017",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.jlu.edu.cn/",
+    "scope": "限定物理學院的高壓光譜研究及校內高壓平台入口。",
+    "units": [
+      {
+        "name": "物理學院",
+        "url": "https://news.jlu.edu.cn/info/1021/60210.htm",
+        "researchFocus": "高壓量子材料與超導能隙量測。"
+      },
+      {
+        "name": "綜合極端條件高壓科學中心",
+        "url": "https://lvpecf.jlu.edu.cn/zxgk/zxjj.htm",
+        "researchFocus": "高溫高壓、非平衡條件及原位多物理量協同量測。"
+      }
+    ],
+    "dossierIds": [
+      "B01-017"
+    ],
+    "selectionRationale": "和山東的體超導題形成互補：本篇主軸是能隙反演，不重複材料 Tc 報導。",
+    "limitations": "本輪只完成所列研究單位及一篇代表作的限定盤點；單位可能為母系所及其研究群，不能相加視為獨立機構。未覆蓋全校、全部研究成果、專利或完整合作網路。",
+    "nextQuestions": [
+      "原始接點譜是否包含未正規化電導與電流資料？",
+      "如何量化接點傳輸區間偏離理想 BTK 的系統誤差？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-018",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://en.nankai.edu.cn/",
+    "scope": "限定化學學院與新物質創造前沿中心的鈣鈦礦代表作。",
+    "units": [
+      {
+        "name": "College of Chemistry",
+        "url": "https://en.nankai.edu.cn/2025/0310/c23047a563822/page.htm",
+        "researchFocus": "半導體光電材料、量子點與溶液製程。"
+      },
+      {
+        "name": "Frontiers Science Center for New Organic Matter",
+        "url": "https://en.nankai.edu.cn/2025/0310/c23047a563822/page.htm",
+        "researchFocus": "本篇官方列明的研究平台；界面配體、材料結構及光電轉換。"
+      }
+    ],
+    "dossierIds": [
+      "B01-018"
+    ],
+    "selectionRationale": "可把高效率宣稱拆成結構、能量和量測校準，避免單一紀錄數字導向。",
+    "limitations": "本輪只完成所列研究單位及一篇代表作的限定盤點；單位可能為母系所及其研究群，不能相加視為獨立機構。未覆蓋全校、全部研究成果、專利或完整合作網路。",
+    "nextQuestions": [
+      "完整計算結構與實際環境自由能項是否公開？",
+      "壽命測試能否與效率、初始亮度、面積和驅動模式一同取得？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-019",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://web.mit.edu/",
+    "scope": "限定 CSAIL／Julia Lab 的生成式相圖研究，並核對數學系共同隸屬。",
+    "units": [
+      {
+        "name": "Computer Science and Artificial Intelligence Laboratory（CSAIL）",
+        "url": "https://news.mit.edu/2024/scientists-use-generative-ai-complex-questions-physics-0516",
+        "researchFocus": "科學計算、機率模型及機器學習。"
+      },
+      {
+        "name": "Julia Lab",
+        "url": "https://julia.mit.edu/",
+        "researchFocus": "CSAIL 相關研究群；科學計算語言及物理生成模型。"
+      }
+    ],
+    "dossierIds": [
+      "B01-019"
+    ],
+    "selectionRationale": "可直接銜接物理機率模型、開放原始程式與相界的解析對照。",
+    "limitations": "本輪只完成所列研究單位及一篇代表作的限定盤點；單位可能為母系所及其研究群，不能相加視為獨立機構。未覆蓋全校、全部研究成果、專利或完整合作網路。",
+    "nextQuestions": [
+      "作者原例是否可在現有 Julia 版本原樣執行？",
+      "完整生成模型成本加入後，效率比較是否仍一致？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-020",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.sdu.edu.cn/",
+    "scope": "限定晶體材料研究所／研究院網站與全國重點實驗室；同一母機構不重複計數。",
+    "units": [
+      {
+        "name": "晶體材料研究所（論文所用單位名稱）",
+        "url": "https://www.icm.sdu.edu.cn/yjsgk.htm",
+        "researchFocus": "晶體生長、結構與物性；保留論文發表時 Institute of Crystal Materials 名稱。"
+      },
+      {
+        "name": "晶體材料全國重點實驗室",
+        "url": "https://jty.sdu.edu.cn/yjygk/yjyjs.htm",
+        "researchFocus": "依托山東大學的研究平台，2024 重組；本篇單晶生長及超導研究主體。"
+      }
+    ],
+    "dossierIds": [
+      "B01-020"
+    ],
+    "selectionRationale": "與吉林能隙題分工，著重體超導、材料品質及判據的可追溯性。",
+    "limitations": "本輪只完成所列研究單位及一篇代表作的限定盤點；單位可能為母系所及其研究群，不能相加視為獨立機構。未覆蓋全校、全部研究成果、專利或完整合作網路。",
+    "nextQuestions": [
+      "資料 v1 與正式刊版後的新版本改了哪些數值？",
+      "所有高壓曲線能否與同一晶體的氧含量及結構一一對應？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-021",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.stanford.edu/",
+    "scope": "限定統計／數學的可信科學篩選研究。",
+    "units": [
+      {
+        "name": "Department of Statistics",
+        "url": "https://statistics.stanford.edu/",
+        "researchFocus": "統計推論、校準、多重檢定與資料科學。"
+      },
+      {
+        "name": "Department of Mathematics",
+        "url": "https://mathematics.stanford.edu/",
+        "researchFocus": "機率、分析及數學方法；Candès 在原文的共同隸屬。"
+      }
+    ],
+    "dossierIds": [
+      "B01-021"
+    ],
+    "selectionRationale": "直接補足 AI 研究中常被省略的選後錯誤控制，且有完整原文和原碼。",
+    "limitations": "本輪只完成所列研究單位及一篇代表作的限定盤點；單位可能為母系所及其研究群，不能相加視為獨立機構。未覆蓋全校、全部研究成果、專利或完整合作網路。",
+    "nextQuestions": [
+      "實測藥物案例是否能取得原始資料與相同切分？",
+      "跨輪次或分布漂移下，應改用哪種可證明的校準設計？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-022",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://ethz.ch/",
+    "scope": "限定 SAM 與 ETH AI Center 的 PDE 機器學習代表作。",
+    "units": [
+      {
+        "name": "Seminar for Applied Mathematics（SAM）",
+        "url": "https://math.ethz.ch/sam",
+        "researchFocus": "數值分析、PDE 與科學計算；本篇作者的主要隸屬。"
+      },
+      {
+        "name": "ETH AI Center",
+        "url": "https://ai.ethz.ch/",
+        "researchFocus": "跨領域 AI 研究中心；Raonić、Mishra 在原文的共同隸屬。"
+      }
+    ],
+    "dossierIds": [
+      "B01-022"
+    ],
+    "selectionRationale": "有明確原始算子、資料增廣數學和公開權重，可建立可證偽的 AI for science 導讀。",
+    "limitations": "本輪只完成所列研究單位及一篇代表作的限定盤點；單位可能為母系所及其研究群，不能相加視為獨立機構。未覆蓋全校、全部研究成果、專利或完整合作網路。",
+    "nextQuestions": [
+      "能否在相同資料預算下重建新 PDE 的完整誤差分布？",
+      "預訓練資料品質與守恆偏差如何影響跨方程轉移？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-023",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.whu.edu.cn/",
+    "scope": "限定化學感測團隊及土木力學合作，科研公共服務平台只記支持關係。",
+    "units": [
+      {
+        "name": "化學與分子科學學院",
+        "url": "https://news.whu.edu.cn/info/1015/485297.htm",
+        "researchFocus": "柔性電化學、催化感測與細胞分子讀出。"
+      },
+      {
+        "name": "土木建築工程學院",
+        "url": "https://news.whu.edu.cn/info/1015/485297.htm",
+        "researchFocus": "原文合著的力學／有限元素分析；此處僅盤點與生物感測合作的研究切片。"
+      }
+    ],
+    "dossierIds": [
+      "B01-023"
+    ],
+    "selectionRationale": "量測誤差與生物因果高度耦合，適合作為跨理學實驗證據訓練。",
+    "limitations": "本輪只完成所列研究單位及一篇代表作的限定盤點；單位可能為母系所及其研究群，不能相加視為獨立機構。未覆蓋全校、全部研究成果、專利或完整合作網路。",
+    "nextQuestions": [
+      "Source Data 的電流是否包含原始背景及完整時間窗？",
+      "有限元素模型能否取得幾何、網格、邊界與材料參數？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-024",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.sustech.edu.cn/",
+    "scope": "限定環境學院及其地球系統研究群；太乙超算僅記校內支援，不宣稱獨立研究成果盤點。",
+    "units": [
+      {
+        "name": "環境科學與工程學院",
+        "url": "https://osrp.sustech.edu.cn/news/1671.html",
+        "researchFocus": "曾振中團隊的陸氣耦合、遙測與地球系統模擬。"
+      },
+      {
+        "name": "曾振中研究團隊",
+        "url": "https://ese.sustech.edu.cn/wap/content/index/nid/63/id/3017.html?language=2",
+        "researchFocus": "學院內研究群；區域氣候模式、水汽來源追蹤及毀林回饋。"
+      }
+    ],
+    "dossierIds": [
+      "B01-024"
+    ],
+    "selectionRationale": "把季節反轉拆成守恆與反事實估計，適合建立氣候因果推論的可檢查方法。",
+    "limitations": "本輪只完成所列研究單位及一篇代表作的限定盤點；單位可能為母系所及其研究群，不能相加視為獨立機構。未覆蓋全校、全部研究成果、專利或完整合作網路。",
+    "nextQuestions": [
+      "作者耦合的 WRF 修改及完整 namelist 是否能取得？",
+      "模式重跑與既有輸出重分析各自可重現哪些圖？"
+    ],
+    "status": "scoped-profile-complete"
+  },
+  {
+    "institutionId": "ni2026-025",
+    "batchId": "B01",
+    "reviewedOn": "2026-11-23",
+    "officialUrl": "https://www.berkeley.edu/",
+    "scope": "限定 EECS／統計交界的 prediction-powered inference 代表作；不回填作者後續轉任機構。",
+    "units": [
+      {
+        "name": "Department of Electrical Engineering and Computer Sciences（EECS）",
+        "url": "https://eecs.berkeley.edu/",
+        "researchFocus": "機器學習、演算法與科學推論；原文所列單位。"
+      },
+      {
+        "name": "Department of Statistics",
+        "url": "https://statistics.berkeley.edu/",
+        "researchFocus": "機率統計與跨領域推論；校方新聞確認 Jordan 的共同任職，非宣稱所有作者皆屬統計系。"
+      }
+    ],
+    "dossierIds": [
+      "B01-025"
+    ],
+    "selectionRationale": "原文、作者程式與小型真實資料齊備，可把可信 AI 主張連到原表逐值比對。",
+    "limitations": "本輪只完成所列研究單位及一篇代表作的限定盤點；單位可能為母系所及其研究群，不能相加視為獨立機構。未覆蓋全校、全部研究成果、專利或完整合作網路。",
+    "nextQuestions": [
+      "歷史 Notebook 與現行版本的索引、權重與資料差異有哪些？",
+      "森林案例未完全吻合時，能否區分亂數變異與實作差異？"
+    ],
+    "status": "scoped-profile-complete"
+  }
+]

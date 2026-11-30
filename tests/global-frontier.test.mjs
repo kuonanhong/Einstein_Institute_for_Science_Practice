@@ -20,7 +20,7 @@ test('Global derivations and affiliations must retain their cited evidence',()=>
   assert.throws(()=>validateGlobalDossier(wrong,known,institutions),/inflate/);
 });
 test('Downloaded materials require valid local path, explicit provenance and matching hash',()=>{
-  const ids=new Set(ds.map(d=>d.id)),record=data.sourceArchives.find(r=>r.files.length);
+  const ids=new Set(ds.map(d=>d.id)),record=data.sourceArchives.find(r=>ids.has(r.dossierId)&&r.files.length);
   assert.ok(record);
   const wrong=structuredClone(record);wrong.files[0].sha256='0'.repeat(64);
   assert.throws(()=>validateSourceArchive(wrong,ids),/hash mismatch/);
@@ -32,4 +32,27 @@ test('Downloaded materials require valid local path, explicit provenance and mat
 test('New topic selections do not claim an unexecuted original reproduction',()=>{
   assert.ok(ds.every(d=>!d.primaryDisciplineId&&!d.batchId&&d.originalReproductionIds.length===0));
   for(const d of ds){const a=data.sourceArchives.find(a=>a.dossierId===d.id);assert.ok(a);assert.ok(fs.existsSync(new URL('../sources/global-frontier/'+d.id+'/manifest.json',import.meta.url)));}
+});
+
+test('Second global collection adds new papers at all nine universities and three institutes',()=>{
+  const next=data.researchDossiers.filter(d=>d.collectionId==='G02');
+  const expected=['ni2026-021','ni2026-025','ni2026-093','ip-paris','ni2026-083','ni2026-105','ni2026-278','ni2026-016','ni2026-094','ni2026-008','ni2026-006','ni2026-238'];
+  assert.deepEqual(next.map(d=>d.institutionKey),expected);
+  assert.deepEqual(next.map(d=>d.id),expected.map((_,i)=>'G02-'+String(i+1).padStart(3,'0')));
+  const paperKey=d=>{
+    const paper=d.sources.find(s=>['paper','preprint'].includes(s.type));
+    return (paper.doi||paper.url).toLowerCase().replace(/^https?:\/\/doi\.org\//,'');
+  };
+  const prior=new Set(data.researchDossiers.filter(d=>d.collectionId!=='G02').map(paperKey));
+  assert.equal(new Set(next.map(paperKey)).size,next.length);
+  for(const d of next){
+    assert.ok(!prior.has(paperKey(d)),d.id+' duplicates an existing lead paper');
+    assert.equal(new Set(d.sources.map(s=>s.url)).size,d.sources.length);
+    const archive=data.sourceArchives.find(a=>a.dossierId===d.id);
+    assert.ok(archive);
+    if(archive.exercise){
+      assert.equal(d.reproduction.executionKind,'published-summary-check');
+      assert.deepEqual(d.reproduction.tableCheck,archive.exercise);
+    }
+  }
 });

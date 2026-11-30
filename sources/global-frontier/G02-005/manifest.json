@@ -1,0 +1,24 @@
+{
+  "dossierId": "G02-005",
+  "checkedOn": "2026-11-30",
+  "files": [
+    {
+      "path": "sources/global-frontier/G02-005/KATRIN_data_KNM1-5.json",
+      "url": "https://zenodo.org/records/13644900/files/KATRIN_data_KNM1-5.json?download=1",
+      "license": "CC-BY-4.0",
+      "sha256": "d8c3001235d4d1b88b6b263085a3b37c11560300bc11677dc72ccfa95a819079",
+      "description": "Alexey Lokhov 與 Christoph Wiesinger，KATRIN 五期公開計數資料，Zenodo 13644900 v1。原始 JSON 未修改。"
+    }
+  ],
+  "notes": [
+    "資料授權 CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。來源為 Alexey Lokhov 與 Christoph Wiesinger 的 Zenodo v1（10.5281/zenodo.13644900）。原 MD5 7c9e30c35c394d87917cc56c7bf7ff53 已核對，資料未修改。",
+    "check_counts.py 為學院編寫的核對腳本，2026-11-30 執行並驗證事件數和原作表 1。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G02-005/check_counts.py",
+      "sha256": "5cc6127ac44868c4eb15e8249e691d9c582e124b1f543d6527b3751071936b3b"
+    },
+    "summary": "以 Python 3 重算 35,712,845 件事件與表 1 七組有效時間；質量上限須另作聯合擬合。"
+  }
+}

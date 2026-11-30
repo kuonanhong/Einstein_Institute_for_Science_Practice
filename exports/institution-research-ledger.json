@@ -228,11 +228,13 @@
     "dossierIds": [
       "D-E02",
       "B01-006",
+      "G02-011",
       "G01-010"
     ],
     "disciplineIds": [
       "E02",
       "X01",
+      "E06",
       "X02"
     ],
     "evidence": [
@@ -265,6 +267,22 @@
             "id": "B01-006-I",
             "url": "https://www.aais.pku.edu.cn/",
             "title": "北京大学前沿交叉学科研究院"
+          }
+        ]
+      },
+      {
+        "dossierId": "G02-011",
+        "relation": "北京大學地球與空間科學學院博士生李字青為第一作者，該院張波與香港大學錢煜奇共同通訊。布朗大學與北京離子探針中心參與；樣品來自嫦娥五號任務。",
+        "sources": [
+          {
+            "id": "G02-011-P",
+            "url": "https://www.nature.com/articles/s43247-026-03300-w",
+            "title": "Elevated ilmenite in lunar nearside cumulates revealed by extremely high-Ti glass beads augmented large-scale volcanism"
+          },
+          {
+            "id": "G02-011-I",
+            "url": "https://sess.pku.edu.cn/info/1291/30701.htm",
+            "title": "北大地空张波研究团队通过嫦娥五号极高钛玻璃珠揭示月球近侧含钛铁矿堆积体与大规模火山活动联系"
           }
         ]
       },
@@ -334,11 +352,13 @@
     "dossierIds": [
       "D-M05",
       "B01-008",
+      "G02-010",
       "G01-009"
     ],
     "disciplineIds": [
       "M05",
       "X02",
+      "P03",
       "X04"
     ],
     "evidence": [
@@ -366,6 +386,22 @@
             "id": "B01-008-I",
             "url": "https://www.au.tsinghua.edu.cn/info/1062/3677.htm",
             "title": "清华大学自动化系生命基础模型实验室合作发表人工智能细胞大模型"
+          }
+        ]
+      },
+      {
+        "dossierId": "G02-010",
+        "relation": "第一作者楊軼與共同通訊作者王曉鋒署名北京清華大學物理系。楊軼是 ESO 計畫 113.27R1 的主持人；VLT/FORS2 觀測及後續分析有 ESO、德州農工、柏克萊等單位參與。",
+        "sources": [
+          {
+            "id": "G02-010-P",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13142702/",
+            "title": "An axisymmetric shock breakout indicated by prompt polarized emission from the type II supernova 2024ggi"
+          },
+          {
+            "id": "G02-010-I",
+            "url": "https://www.eso.org/public/news/eso2520/",
+            "title": "Unique shape of star’s explosion revealed just a day after detection"
           }
         ]
       },
@@ -757,10 +793,12 @@
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
       "B01-016",
+      "G02-008",
       "G01-007"
     ],
     "disciplineIds": [
       "X05",
+      "E05",
       "C06"
     ],
     "evidence": [
@@ -777,6 +815,22 @@
             "id": "B01-016-I",
             "url": "https://www.t.u-tokyo.ac.jp/en/press/pr2025-11-26-002",
             "title": "Resolving the dilemma between hardware scale and computational speed in fault-tolerant quantum computers"
+          }
+        ]
+      },
+      {
+        "dossierId": "G02-008",
+        "relation": "第一作者 Ryo Terasawa 於論文署名東京大學物理系及同校 Kavli IPMU。資料源自 Subaru HSC 國際巡天，形狀校正、共變異數及宇宙學分析由跨機構團隊完成。",
+        "sources": [
+          {
+            "id": "G02-008-P",
+            "url": "https://arxiv.org/html/2403.20323",
+            "title": "Exploring the baryonic effect signature in the Hyper Suprime-Cam Year 3 cosmic shear two-point correlations on small scales: The S₈ tension remains present"
+          },
+          {
+            "id": "G02-008-I",
+            "url": "https://hsc-release.mtk.nao.ac.jp/doc/index.php/s19a-shape-catalog-pdr3/",
+            "title": "S19A Shape Catalog (PDR3)"
           }
         ]
       },
@@ -1077,12 +1131,14 @@
     "dossierIds": [
       "D-P03",
       "B01-021",
+      "G02-001",
       "G01-001",
       "G01-003"
     ],
     "disciplineIds": [
       "P03",
       "M06",
+      "P05",
       "X02"
     ],
     "evidence": [
@@ -1115,6 +1171,22 @@
             "id": "B01-021-I",
             "url": "https://profiles.stanford.edu/emmanuel-candes?tab=bio",
             "title": "Emmanuel Candes — Stanford Profiles"
+          }
+        ]
+      },
+      {
+        "dossierId": "G02-001",
+        "relation": "PRX 首頁隸屬 1、3、4 均屬史丹佛，Hogan Lab 的 2025 論文目錄另可核對。",
+        "sources": [
+          {
+            "id": "G02-001-P",
+            "url": "https://journals.aps.org/prx/abstract/10.1103/qk3v-46y8",
+            "title": "Collinear Three-Photon Excitation of a Strongly Forbidden Optical Clock Transition"
+          },
+          {
+            "id": "G02-001-I",
+            "url": "https://hoganlab.stanford.edu/publications",
+            "title": "Hogan Lab publications, 2025"
           }
         ]
       },
@@ -1288,12 +1360,14 @@
     "dossierIds": [
       "D-P06",
       "B01-025",
+      "G02-002",
       "G01-001",
       "G01-002"
     ],
     "disciplineIds": [
       "P06",
       "M06",
+      "P07",
       "X02",
       "C05"
     ],
@@ -1327,6 +1401,22 @@
             "id": "B01-025-A",
             "url": "https://arxiv.org/html/2301.09633v4",
             "title": "Prediction-Powered Inference"
+          }
+        ]
+      },
+      {
+        "dossierId": "G02-002",
+        "relation": "期刊作者稿首頁的隸屬 1、2 明列 UC Berkeley，共同通訊作者 Michael F. Crommie 與 Feng Wang 亦列柏克萊物理系。",
+        "sources": [
+          {
+            "id": "G02-002-P",
+            "url": "https://escholarship.org/content/qt1zk6j57x/qt1zk6j57x.pdf",
+            "title": "Imaging quantum melting in a disordered 2D Wigner solid"
+          },
+          {
+            "id": "G02-002-I",
+            "url": "https://kavli.berkeley.edu/publications/imaging-quantum-melting-disordered-2d-wigner-solid",
+            "title": "Imaging quantum melting in a disordered 2D Wigner solid（Kavli ENSI 論文目錄）"
           }
         ]
       },
@@ -2341,12 +2431,30 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G02-005",
       "G01-005"
     ],
     "disciplineIds": [
+      "P08",
       "X01"
     ],
     "evidence": [
+      {
+        "dossierId": "G02-005",
+        "relation": "KATRIN 的實驗設在 KIT。TUM 自然科學院記載其 KATRIN 小組與 ORIGINS Data Science Lab 共同處理分析計算，公開資料登錄聯絡人 Christoph Wiesinger 隸屬 TUM。",
+        "sources": [
+          {
+            "id": "G02-005-P",
+            "url": "https://doi.org/10.1126/science.adq9592",
+            "title": "Direct neutrino-mass measurement based on 259 days of KATRIN data"
+          },
+          {
+            "id": "G02-005-I",
+            "url": "https://www.nat.tum.de/nat/aktuelles/physik/article/astroteilchenphysik-neutrinos-sind-leichter-als-045-elektronenvolt-c2/",
+            "title": "Astroteilchenphysik: Neutrinos sind leichter als 0,45 Elektronenvolt/c2"
+          }
+        ]
+      },
       {
         "dossierId": "G01-005",
         "relation": "2025 年原文將 Aaron Sander、Richard M. Milbradt、Robert Wille、Christian B. Mendl 列為 Technical University of Munich；TUM Chair for Design Automation 官方頁另核對 Sander 身分。這是與 WIAS、柏林自由大學等合作，不將其他作者機構歸入 TUM。",
@@ -2518,13 +2626,57 @@
     "name": "Lawrence Berkeley National Laboratory (LBNL)",
     "country": "United States of America (USA)",
     "batch": "B04",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G02-002",
+      "G02-003"
+    ],
+    "disciplineIds": [
+      "P07",
+      "E05"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G02-002",
+        "relation": "作者稿首頁隸屬 3 為 Lawrence Berkeley National Laboratory Materials Sciences Division，該部亦發表團隊研究紀要。",
+        "sources": [
+          {
+            "id": "G02-002-P",
+            "url": "https://escholarship.org/content/qt1zk6j57x/qt1zk6j57x.pdf",
+            "title": "Imaging quantum melting in a disordered 2D Wigner solid"
+          },
+          {
+            "id": "G02-002-L",
+            "url": "https://materialssciences.lbl.gov/2025/06/09/imaging-quantum-melting-in-a-disordered-2d-wigner-solid/",
+            "title": "Imaging quantum melting in a disordered 2D Wigner solid（Materials Sciences Division 研究紀要）"
+          }
+        ]
+      },
+      {
+        "dossierId": "G02-003",
+        "relation": "確認 DESI 主要論文作者 J. Aguilar、A. Anand 的隸屬編號 2，對照出版稿的 LBNL 地址及 DESI 官方技術說明。",
+        "sources": [
+          {
+            "id": "G02-003-P",
+            "url": "https://journals.aps.org/prd/abstract/10.1103/tr6y-kpc6",
+            "title": "DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological constraints"
+          },
+          {
+            "id": "G02-003-I",
+            "url": "https://www.desi.lbl.gov/2025/03/19/desi-dr2-results-march-19-guide/",
+            "title": "DESI DR2 Results: March 19 Guide"
+          },
+          {
+            "id": "G02-003-F",
+            "url": "https://pure.port.ac.uk/ws/portalfiles/portal/112032813/DESI_DR2_Results_II.pdf",
+            "title": "DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological constraints（作者機構典藏期刊全文）"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-094",
@@ -2537,12 +2689,30 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G02-009",
       "G01-008"
     ],
     "disciplineIds": [
+      "P06",
       "C03"
     ],
     "evidence": [
+      {
+        "dossierId": "G02-009",
+        "relation": "論文列前三位作者 Kansuke Nunota、Takahiro Sumi、Naoki Koshimoto 均屬大阪大學理學研究科宇宙地球科學專攻。MOA-II 在紐西蘭 Mount John 天文台進行觀測，多國合作團隊共同產生測光資料。",
+        "sources": [
+          {
+            "id": "G02-009-P",
+            "url": "https://doi.org/10.3847/1538-4357/ada352",
+            "title": "The Microlensing Event Rate and Optical Depth from MOA-II 9 Yr Survey Toward the Galactic Bulge"
+          },
+          {
+            "id": "G02-009-I",
+            "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/101061/?lang=1",
+            "title": "The University of Osaka Institutional Knowledge Archive · Nunota et al."
+          }
+        ]
+      },
       {
         "dossierId": "G01-008",
         "relation": "原文第一單位為 Osaka University 的 Institute of Scientific and Industrial Research，筒井真楠與川合知二為通訊作者；東京大學與義大利團隊合著。名冊 Osaka 與現行 The University of Osaka 為同一母機構，不因英譯變更重複計數。",
@@ -2712,12 +2882,30 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G02-006",
       "G01-006"
     ],
     "disciplineIds": [
+      "E05",
       "P07"
     ],
     "evidence": [
+      {
+        "dossierId": "G02-006",
+        "relation": "2024 年主文將 S. Grandis、D. Gruen、S. Krippendorf 等列在 LMU 物理學院。德國 eROSITA 聯盟由馬普外星物理研究所領導，LMU 參與弱透鏡質量校準。本案以 2024 年主文核對 LMU 關係，另讀 2026 年後續分析。",
+        "sources": [
+          {
+            "id": "G02-006-P",
+            "url": "https://doi.org/10.1051/0004-6361/202348852",
+            "title": "The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere"
+          },
+          {
+            "id": "G02-006-I",
+            "url": "https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/cosmology-on-the-trail-of-great-mysteries-849274fe.html",
+            "title": "Cosmology: On the trail of great mysteries"
+          }
+        ]
+      },
       {
         "dossierId": "G01-006",
         "relation": "2025 年原文將 Henning Schlömer、Fabian Grusdt 列於 LMU Arnold Sommerfeld Center／物理學院，Immanuel Bloch 亦有 LMU 物理學院隸屬。實驗與 MPQ、MCQST 合作；通訊作者 Bourgund、Hilker 的原文隸屬為 MPQ／MCQST，不把兩者直接稱為 LMU 教員。LMU 官方新聞確認合作關係。",
@@ -4776,13 +4964,39 @@
     "name": "Argonne National Laboratory (ANL)",
     "country": "United States of America (USA)",
     "batch": "B10",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G02-012"
+    ],
+    "disciplineIds": [
+      "X06"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G02-012",
+        "relation": "實驗在費米國家加速器實驗室進行。論文署名列 Peter Winter、Yongyi Wu 等人隸屬阿貢國家實驗室，該所團隊參與繪製磁場圖、儀器校準與資料分析。數值歸於整個 Muon g−2 合作組。",
+        "sources": [
+          {
+            "id": "G02-012-P",
+            "url": "https://journals.aps.org/prl/abstract/10.1103/7clf-sm2v",
+            "title": "Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb"
+          },
+          {
+            "id": "G02-012-I",
+            "url": "https://www.anl.gov/argonne-scientific-publications/pub/198757",
+            "title": "Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb | Argonne National Laboratory"
+          },
+          {
+            "id": "G02-012-A",
+            "url": "https://www.anl.gov/article/muon-g2-experiment-receives-prestigious-breakthrough-prize-in-fundamental-physics",
+            "title": "Muon g-2 experiment receives prestigious Breakthrough Prize in Fundamental Physics"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-239",
@@ -5336,13 +5550,34 @@
     "name": "European Organization for Nuclear Research (CERN)",
     "country": "Switzerland",
     "batch": "B12",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G02-007"
+    ],
+    "disciplineIds": [
+      "P08"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G02-007",
+        "relation": "作者是 ATLAS Collaboration。實驗以 CERN 的 LHC 碰撞資料進行，合作包含 CERN 與全球多所大學及實驗室。CMS 的獨立量測另列為比較文獻。",
+        "sources": [
+          {
+            "id": "G02-007-P",
+            "url": "https://doi.org/10.1038/s41586-024-07824-z",
+            "title": "Observation of quantum entanglement with top quarks at the ATLAS detector"
+          },
+          {
+            "id": "G02-007-I",
+            "url": "https://home.cern/lhc-experiments-cern-observe-quantum-entanglement-highest-energy-yet/",
+            "title": "LHC experiments at CERN observe quantum entanglement at the highest energy yet"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-279",

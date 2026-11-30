@@ -1,0 +1,31 @@
+{
+  "dossierId": "G02-011",
+  "checkedOn": "2026-11-30",
+  "files": [
+    {
+      "path": "sources/global-frontier/G02-011/data-S1.xlsx",
+      "url": "https://ndownloader.figshare.com/files/61310728",
+      "license": "CC BY 4.0",
+      "sha256": "301671deb2245ae12870b95c4c741843c3e581a990072869d295cb21c59e3749",
+      "description": "Ziqing Li，Supporting Information v1 的 data S1.xlsx。Figshare DOI 10.6084/m9.figshare.31144267.v1。原檔未修改，僅更改本機檔名。授權 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "path": "sources/global-frontier/G02-011/data-S8.xlsx",
+      "url": "https://ndownloader.figshare.com/files/61310749",
+      "license": "CC BY 4.0",
+      "sha256": "213a2a5672cdb5997729c1d5df3c3a9531b8d21829a92ec6aa067203317ba199",
+      "description": "Ziqing Li，Supporting Information v1 的 data S8.xlsx。Figshare DOI 10.6084/m9.figshare.31144267.v1。原檔未修改，僅更改本機檔名。授權 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "notes": [
+    "依專題來源紀錄查閱作者論文、觀測計畫或資料集。",
+    "S1、S8 引用 Ziqing Li (2026)，CC BY 4.0。scripts 所示的七珠等權平均是編輯分析。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G02-011/check_tables.py",
+      "sha256": "62e66d2665f84bb55c4a62b331d7e46883556f9d8488dd0c9b522f911145c00c"
+    },
+    "summary": "以 S1 核算正文 Nb 範圍，並以 S8 檢驗七顆玻璃珠的條件性礦物比例。"
+  }
+}

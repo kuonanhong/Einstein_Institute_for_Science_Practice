@@ -111,7 +111,7 @@ export function validateOriginalReport(report,institutionIds){
 export function validateGlobalDossier(d,disciplineIds,institutionIds){
   validateDossier(d,disciplineIds);
   const sources=new Set(d.sources.map(s=>s.id));
-  assert(d.collectionId==='G01'&&/^G01-\d{3}$/.test(d.id)&&!d.batchId&&!d.primaryDisciplineId,'Global selection must not inflate ranked batch or primary discipline coverage');
+  assert(['G01','G02'].includes(d.collectionId)&&/^G\d{2}-\d{3}$/.test(d.id)&&d.id.startsWith(d.collectionId+'-')&&!d.batchId&&!d.primaryDisciplineId,'Global selection must not inflate ranked batch or primary discipline coverage');
   assert(disciplineIds.has(d.focusDisciplineId)&&d.disciplineIds.includes(d.focusDisciplineId)&&nonempty(d.group)&&strings(d.tags),'Invalid global focus metadata');
   assert(Array.isArray(d.institutionIds)&&d.institutionIds.every(id=>institutionIds.has(id)),'Unknown global ranked affiliation');
   assert(d.institutionKey==='ip-paris'||d.institutionIds.includes(d.institutionKey),'Missing global primary affiliation');
@@ -127,6 +127,12 @@ export function validateSourceArchive(record,dossierIds){
     assert(nonempty(f.path)&&f.path.startsWith('sources/global-frontier/'+record.dossierId+'/')&&!f.path.split('/').includes('..')&&!path.isAbsolute(f.path),'Unsafe source archive path');
     assert(/^https?:\/\//.test(f.url)&&nonempty(f.license)&&nonempty(f.description),'Archive provenance and license required');
     assert(createHash('sha256').update(fs.readFileSync(path.join(root,f.path))).digest('hex')===f.sha256,'Source archive hash mismatch: '+f.path);
+  }
+  if(record.exercise){
+    const {script,summary}=record.exercise;
+    const base='sources/global-frontier/'+record.dossierId+'/';
+    assert(nonempty(summary)&&script?.path.startsWith(base)&&/^[\w-]+\.py$/.test(script.path.slice(base.length)),'Invalid table-check script');
+    assert(createHash('sha256').update(fs.readFileSync(path.join(root,script.path))).digest('hex')===script.sha256,'Table-check script hash mismatch: '+script.path);
   }
   return record;
 }
@@ -151,10 +157,21 @@ export function loadResearch(disciplines,institutions){
   const institutionProfiles=['01-13','14-25'].flatMap(n=>read('batch01-institutions-'+n));
   assert(batchDossiers.length===25&&new Set(batchDossiers.map(d=>d.institutionKey)).size===25,'Need 25 distinct B01 institution dossiers');
   assert(institutionProfiles.length===25&&new Set(institutionProfiles.map(p=>p.institutionId)).size===25,'Need 25 distinct B01 profiles');
-  const globalDossiers=['americas','europe','asia'].flatMap(n=>read('global-frontier-'+n));
-  assert(globalDossiers.length===10&&new Set(globalDossiers.map(d=>d.id)).size===10,'Need ten distinct global frontier dossiers');
-  const sourceArchives=globalDossiers.map(d=>validateSourceArchive(JSON.parse(fs.readFileSync(path.join(root,'sources/global-frontier',d.id,'manifest.json'),'utf8')),new Set(globalDossiers.map(d=>d.id))));
+  const regions=['americas','europe','asia'];
+  const firstRound=regions.flatMap(n=>read('global-frontier-'+n));
+  const secondRound=[...regions,'laboratory'].flatMap(n=>read('global-round2-'+n));
+  assert(firstRound.length===10&&firstRound.every(d=>d.collectionId==='G01'),'Invalid global frontier first collection');
+  assert(secondRound.length===12&&secondRound.every(d=>d.collectionId==='G02'),'Invalid global frontier second collection');
+  const globalDossiers=[...secondRound,...firstRound];
+  const globalIds=new Set(globalDossiers.map(d=>d.id));
+  const sourceArchives=globalDossiers.map(d=>validateSourceArchive(JSON.parse(fs.readFileSync(path.join(root,'sources/global-frontier',d.id,'manifest.json'),'utf8')),globalIds));
   assert(sourceArchives.every((a,n)=>a.dossierId===globalDossiers[n].id),'Source archive must match its dossier directory');
+  for(const [i,archive] of sourceArchives.entries()){
+    if(archive.exercise){
+      globalDossiers[i].reproduction.tableCheck=archive.exercise;
+      globalDossiers[i].reproduction.executionKind='published-summary-check';
+    }
+  }
   const additionalInstitutions=read('additional-institutions');
   const researchDossiers=[...primary,...batchDossiers,...globalDossiers,...supplemental];
   assert(new Set(researchDossiers.map(d=>d.id)).size===researchDossiers.length,'Duplicate dossier IDs');

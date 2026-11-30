@@ -1,0 +1,15 @@
+{
+  "dossierId": "G02-012",
+  "checkedOn": "2026-11-30",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G02-012/check_muon.py",
+      "sha256": "2b87e8afce53426482c709a1c644f3041e905d408a4808d42dae5354894d4556"
+    },
+    "summary": "由作者表格獨立計算，四組頻率比得 χ² = 0.9660（3 個自由度），六期相對標準不確定度為 126.728 ppb。下載單一程式即可離線核對。"
+  },
+  "notes": [
+    "原創標準庫程式內保存計算所需的已刊數字、來源與表號。"
+  ]
+}

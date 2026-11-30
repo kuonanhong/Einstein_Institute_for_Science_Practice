@@ -1,0 +1,15 @@
+{
+  "dossierId": "G02-003",
+  "checkedOn": "2026-11-30",
+  "files": [],
+  "notes": [
+    "DESI 資料來源固定至 b7b8a36e9bccb063081f811f323cada21ab5fbdd。請由導讀 Y 與 C 連結下載 13 個觀測量及協方差；編輯程式以 SHA-256 核對兩個輸入。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G02-003/profile_bao.py",
+      "sha256": "751796b8c282eeb221b8558189e5dfda327733c0ab5fa81b371322ebd1dbe910"
+    },
+    "summary": "獨立低紅移平坦 ΛCDM 計算得到 Ωm=0.297462，Δχ²=1 的剖面區間為 [0.288985, 0.306220]。作者報告的 0.2975±0.0086 使用邊際後驗。"
+  }
+}

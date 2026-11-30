@@ -6998,6 +6998,1721 @@
     ]
   },
   {
+    "id": "G02-001-P",
+    "title": "Collinear Three-Photon Excitation of a Strongly Forbidden Optical Clock Transition",
+    "url": "https://journals.aps.org/prx/abstract/10.1103/qk3v-46y8",
+    "authors": [
+      "Samuel P. Carman",
+      "Jan Rudolph",
+      "Benjamin E. Garber",
+      "Jason M. Hogan 等"
+    ],
+    "year": 2025,
+    "date": "2025-08-22",
+    "type": "paper",
+    "doi": "10.1103/qk3v-46y8",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對期刊卷頁、作者隸屬 1–4 和實驗頻率上限。",
+    "dossierIds": [
+      "G02-001"
+    ],
+    "variants": [
+      {
+        "title": "Collinear Three-Photon Excitation of a Strongly Forbidden Optical Clock Transition",
+        "url": "https://journals.aps.org/prx/abstract/10.1103/qk3v-46y8",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "核對期刊卷頁、作者隸屬 1–4 和實驗頻率上限。",
+        "dossierIds": [
+          "G02-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-001-A",
+    "title": "Collinear Three-Photon Excitation of a Strongly Forbidden Optical Clock Transition（作者稿 v3）",
+    "url": "https://arxiv.org/html/2406.07902v3",
+    "authors": [
+      "Samuel P. Carman",
+      "Jan Rudolph",
+      "Benjamin E. Garber",
+      "Jason M. Hogan 等"
+    ],
+    "year": 2025,
+    "date": "2025-08-25",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2406.07902",
+    "status": "author-manuscript",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "與期刊同一研究。核對式 (2) 至 (6)、圖 3–5、附錄的能階消去與集合平均。",
+    "dossierIds": [
+      "G02-001"
+    ],
+    "variants": [
+      {
+        "title": "Collinear Three-Photon Excitation of a Strongly Forbidden Optical Clock Transition（作者稿 v3）",
+        "url": "https://arxiv.org/html/2406.07902v3",
+        "year": 2025,
+        "status": "author-manuscript",
+        "verificationScope": "與期刊同一研究。核對式 (2) 至 (6)、圖 3–5、附錄的能階消去與集合平均。",
+        "dossierIds": [
+          "G02-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-001-I",
+    "title": "Hogan Lab publications, 2025",
+    "url": "https://hoganlab.stanford.edu/publications",
+    "authors": [
+      "Stanford University Hogan Lab"
+    ],
+    "year": null,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對史丹佛團隊的同名研究、作者與 PRX 編目。",
+    "dossierIds": [
+      "G02-001"
+    ],
+    "variants": [
+      {
+        "title": "Hogan Lab publications, 2025",
+        "url": "https://hoganlab.stanford.edu/publications",
+        "year": null,
+        "status": "official",
+        "verificationScope": "核對史丹佛團隊的同名研究、作者與 PRX 編目。",
+        "dossierIds": [
+          "G02-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-001-T",
+    "title": "Collinear Three-Photon Excitation of a Strongly Forbidden Optical Clock Transition（DAMOP 2024 報告）",
+    "url": "https://meetings-archive.aps.org/damop/2024/r10/7",
+    "authors": [
+      "Samuel P. Carman",
+      "Jason M. Hogan 等"
+    ],
+    "year": 2024,
+    "date": "2024-06-06",
+    "type": "conference",
+    "doi": null,
+    "status": "author-conference-abstract",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "作者較早的實驗報告，記載磁場、相干操控與干涉儀的研究問題；數值比較採正式論文。",
+    "dossierIds": [
+      "G02-001"
+    ],
+    "variants": [
+      {
+        "title": "Collinear Three-Photon Excitation of a Strongly Forbidden Optical Clock Transition（DAMOP 2024 報告）",
+        "url": "https://meetings-archive.aps.org/damop/2024/r10/7",
+        "year": 2024,
+        "status": "author-conference-abstract",
+        "verificationScope": "作者較早的實驗報告，記載磁場、相干操控與干涉儀的研究問題；數值比較採正式論文。",
+        "dossierIds": [
+          "G02-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-001-H",
+    "title": "Multi-photon clock atom interferometry for long-baseline atomic sensors",
+    "url": "https://hoganlab.stanford.edu/publications/theses",
+    "authors": [
+      "Samuel P. Carman"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "thesis",
+    "doi": null,
+    "status": "doctoral-thesis-index",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "由實驗室博士論文目錄核對作者、年份與論文永久入口；僅作延伸閱讀。",
+    "dossierIds": [
+      "G02-001"
+    ],
+    "variants": [
+      {
+        "title": "Multi-photon clock atom interferometry for long-baseline atomic sensors",
+        "url": "https://hoganlab.stanford.edu/publications/theses",
+        "year": 2025,
+        "status": "doctoral-thesis-index",
+        "verificationScope": "由實驗室博士論文目錄核對作者、年份與論文永久入口；僅作延伸閱讀。",
+        "dossierIds": [
+          "G02-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-002-P",
+    "title": "Imaging quantum melting in a disordered 2D Wigner solid",
+    "url": "https://escholarship.org/content/qt1zk6j57x/qt1zk6j57x.pdf",
+    "authors": [
+      "Ziyu Xiang",
+      "Hongyuan Li",
+      "Jianghan Xiao",
+      "Michael F. Crommie",
+      "Feng Wang 等"
+    ],
+    "year": 2025,
+    "date": "2025-05-15",
+    "type": "paper",
+    "doi": "10.1126/science.ado7136",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "柏克萊典藏全文含補充材料。核對首頁隸屬、Fig. 1、3、4、Supplement 第 8–9 節及資料聲明。",
+    "dossierIds": [
+      "G02-002"
+    ],
+    "variants": [
+      {
+        "title": "Imaging quantum melting in a disordered 2D Wigner solid",
+        "url": "https://escholarship.org/content/qt1zk6j57x/qt1zk6j57x.pdf",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "柏克萊典藏全文含補充材料。核對首頁隸屬、Fig. 1、3、4、Supplement 第 8–9 節及資料聲明。",
+        "dossierIds": [
+          "G02-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-002-D",
+    "title": "Replication Data for: Imaging Quantum Melting in a Disordered 2D Wigner Solid",
+    "url": "https://doi.org/10.7910/DVN/CDWJEH",
+    "authors": [
+      "Ziyu Xiang"
+    ],
+    "year": 2025,
+    "date": "2025-03-13",
+    "type": "dataset",
+    "doi": "10.7910/DVN/CDWJEH",
+    "status": "author-dataset",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "直接以 Harvard Dataverse API 核對 v2.0 的發布日與 Main_data/fig4 清單。作者稿參考文獻引用 v1，此處明列查閱版本。",
+    "dossierIds": [
+      "G02-002"
+    ],
+    "variants": [
+      {
+        "title": "Replication Data for: Imaging Quantum Melting in a Disordered 2D Wigner Solid",
+        "url": "https://doi.org/10.7910/DVN/CDWJEH",
+        "year": 2025,
+        "status": "author-dataset",
+        "verificationScope": "直接以 Harvard Dataverse API 核對 v2.0 的發布日與 Main_data/fig4 清單。作者稿參考文獻引用 v1，此處明列查閱版本。",
+        "dossierIds": [
+          "G02-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-002-I",
+    "title": "Imaging quantum melting in a disordered 2D Wigner solid（Kavli ENSI 論文目錄）",
+    "url": "https://kavli.berkeley.edu/publications/imaging-quantum-melting-disordered-2d-wigner-solid",
+    "authors": [
+      "Kavli Energy NanoScience Institute"
+    ],
+    "year": 2025,
+    "date": "2025-05-15",
+    "type": "institution",
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對 UC Berkeley 研究單位的文章編目和期刊入口。",
+    "dossierIds": [
+      "G02-002"
+    ],
+    "variants": [
+      {
+        "title": "Imaging quantum melting in a disordered 2D Wigner solid（Kavli ENSI 論文目錄）",
+        "url": "https://kavli.berkeley.edu/publications/imaging-quantum-melting-disordered-2d-wigner-solid",
+        "year": 2025,
+        "status": "official",
+        "verificationScope": "核對 UC Berkeley 研究單位的文章編目和期刊入口。",
+        "dossierIds": [
+          "G02-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-002-L",
+    "title": "Imaging quantum melting in a disordered 2D Wigner solid（Materials Sciences Division 研究紀要）",
+    "url": "https://materialssciences.lbl.gov/2025/06/09/imaging-quantum-melting-in-a-disordered-2d-wigner-solid/",
+    "authors": [
+      "Lawrence Berkeley National Laboratory Materials Sciences Division"
+    ],
+    "year": 2025,
+    "date": "2025-06-09",
+    "type": "institution",
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對合作研究機構所述的帶邊電流、無序釘扎、液區連通與團隊署名。",
+    "dossierIds": [
+      "G02-002"
+    ],
+    "variants": [
+      {
+        "title": "Imaging quantum melting in a disordered 2D Wigner solid（Materials Sciences Division 研究紀要）",
+        "url": "https://materialssciences.lbl.gov/2025/06/09/imaging-quantum-melting-in-a-disordered-2d-wigner-solid/",
+        "year": 2025,
+        "status": "official",
+        "verificationScope": "核對合作研究機構所述的帶邊電流、無序釘扎、液區連通與團隊署名。",
+        "dossierIds": [
+          "G02-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-002-T",
+    "title": "Visualizing 2d Wigner solid and it quantum melting",
+    "url": "https://meetings-archive.aps.org/smt/2026/mar-p26/2/",
+    "authors": [
+      "Ziyu Xiang",
+      "Hongyuan Li",
+      "Jianghan Xiao",
+      "Michael Crommie",
+      "Feng Wang"
+    ],
+    "year": 2026,
+    "date": "2026-03-18",
+    "type": "conference",
+    "doi": null,
+    "status": "author-conference-abstract",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對第一作者於 2026 APS 報告的研究範圍、簡報者及出席團隊；隸屬以發表當時論文為準。",
+    "dossierIds": [
+      "G02-002"
+    ],
+    "variants": [
+      {
+        "title": "Visualizing 2d Wigner solid and it quantum melting",
+        "url": "https://meetings-archive.aps.org/smt/2026/mar-p26/2/",
+        "year": 2026,
+        "status": "author-conference-abstract",
+        "verificationScope": "核對第一作者於 2026 APS 報告的研究範圍、簡報者及出席團隊；隸屬以發表當時論文為準。",
+        "dossierIds": [
+          "G02-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-003-P",
+    "title": "DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological constraints",
+    "url": "https://journals.aps.org/prd/abstract/10.1103/tr6y-kpc6",
+    "authors": [
+      "M. Abdul Karim",
+      "J. Aguilar",
+      "S. Ahlen",
+      "DESI Collaboration"
+    ],
+    "year": 2025,
+    "date": "2025-10-06",
+    "type": "paper",
+    "doi": "10.1103/tr6y-kpc6",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對出版資訊及隸屬編號、BAO 定義、宇宙學推論、Fig. 11 和資料可得性。",
+    "dossierIds": [
+      "G02-003"
+    ],
+    "variants": [
+      {
+        "title": "DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological constraints",
+        "url": "https://journals.aps.org/prd/abstract/10.1103/tr6y-kpc6",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "核對出版資訊及隸屬編號、BAO 定義、宇宙學推論、Fig. 11 和資料可得性。",
+        "dossierIds": [
+          "G02-003"
+        ]
+      },
+      {
+        "title": "DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological constraints（作者機構典藏期刊全文）",
+        "url": "https://pure.port.ac.uk/ws/portalfiles/portal/112032813/DESI_DR2_Results_II.pdf",
+        "year": 2025,
+        "status": "institutional-copy",
+        "verificationScope": "和 P 同一論文。核讀原稿隸屬 2、Table IV 距離、平坦 ΛCDM 的 Ωm 以及 Fig. 11 隨超新星樣本改變的顯著性。",
+        "dossierIds": [
+          "G02-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-003-I",
+    "title": "DESI DR2 Results: March 19 Guide",
+    "url": "https://www.desi.lbl.gov/2025/03/19/desi-dr2-results-march-19-guide/",
+    "authors": [
+      "DESI Collaboration"
+    ],
+    "year": 2025,
+    "date": "2025-03-19",
+    "type": "institution",
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "合作團隊提供 DR2 BAO 的一手研究指南，分列低紅移、萊曼 α 與宇宙學綜合分析。",
+    "dossierIds": [
+      "G02-003"
+    ],
+    "variants": [
+      {
+        "title": "DESI DR2 Results: March 19 Guide",
+        "url": "https://www.desi.lbl.gov/2025/03/19/desi-dr2-results-march-19-guide/",
+        "year": 2025,
+        "status": "official",
+        "verificationScope": "合作團隊提供 DR2 BAO 的一手研究指南，分列低紅移、萊曼 α 與宇宙學綜合分析。",
+        "dossierIds": [
+          "G02-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-003-D",
+    "title": "DESI DR2 BAO cosmology results（後驗鏈與極值說明）",
+    "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/README.html",
+    "authors": [
+      "DESI Collaboration"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "dataset",
+    "doi": null,
+    "status": "official-data-documentation",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對模型標記 base、base_w_wa、後驗鏈與極值檔的用途，以及底層壓縮似然的連結。",
+    "dossierIds": [
+      "G02-003"
+    ],
+    "variants": [
+      {
+        "title": "DESI DR2 BAO cosmology results（後驗鏈與極值說明）",
+        "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/README.html",
+        "year": 2025,
+        "status": "official-data-documentation",
+        "verificationScope": "核對模型標記 base、base_w_wa、後驗鏈與極值檔的用途，以及底層壓縮似然的連結。",
+        "dossierIds": [
+          "G02-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-003-Y",
+    "title": "DESI DR2 BAO all-tracer Gaussian mean vector",
+    "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt",
+    "authors": [
+      "DESI Collaboration",
+      "CobayaSampler"
+    ],
+    "year": 2025,
+    "date": "2025-03-20",
+    "type": "dataset",
+    "doi": null,
+    "status": "pinned-author-input",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "固定 b7b8a36e 的 13 列距離向量，已下載、讀欄位並投入獨立核算。",
+    "dossierIds": [
+      "G02-003"
+    ],
+    "variants": [
+      {
+        "title": "DESI DR2 BAO all-tracer Gaussian mean vector",
+        "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt",
+        "year": 2025,
+        "status": "pinned-author-input",
+        "verificationScope": "固定 b7b8a36e 的 13 列距離向量，已下載、讀欄位並投入獨立核算。",
+        "dossierIds": [
+          "G02-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-003-C",
+    "title": "DESI DR2 BAO all-tracer Gaussian covariance matrix",
+    "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt",
+    "authors": [
+      "DESI Collaboration",
+      "CobayaSampler"
+    ],
+    "year": 2025,
+    "date": "2025-03-20",
+    "type": "dataset",
+    "doi": null,
+    "status": "pinned-author-input",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "與 Y 同版的 13×13 協方差。已下載並用 Cholesky 分解保留觀測間相關。",
+    "dossierIds": [
+      "G02-003"
+    ],
+    "variants": [
+      {
+        "title": "DESI DR2 BAO all-tracer Gaussian covariance matrix",
+        "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt",
+        "year": 2025,
+        "status": "pinned-author-input",
+        "verificationScope": "與 Y 同版的 13×13 協方差。已下載並用 Cholesky 分解保留觀測間相關。",
+        "dossierIds": [
+          "G02-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-004-P",
+    "title": "Phase-separated droplets swim to their dissolution",
+    "url": "https://doi.org/10.1038/s41467-024-47889-y",
+    "authors": [
+      "Etienne Jambon-Puillet",
+      "Andrea Testa",
+      "Charlotta Lorenz",
+      "Robert W. Style",
+      "Aleksander A. Rebane",
+      "Eric R. Dufresne"
+    ],
+    "year": 2024,
+    "date": "2024-05-09",
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1038/s41467-024-47889-y",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "依序查圖 2 的溶質、運動方向與張力曲線，式 (1) 的速度估計，以及圖 4 對實測行為和預測行為的區分。",
+    "dossierIds": [
+      "G02-004"
+    ],
+    "variants": [
+      {
+        "title": "Phase-separated droplets swim to their dissolution",
+        "url": "https://doi.org/10.1038/s41467-024-47889-y",
+        "year": 2024,
+        "status": "peer-reviewed",
+        "verificationScope": "依序查圖 2 的溶質、運動方向與張力曲線，式 (1) 的速度估計，以及圖 4 對實測行為和預測行為的區分。",
+        "dossierIds": [
+          "G02-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-004-D",
+    "title": "Dialytaxis_Codes&Data",
+    "url": "https://zenodo.org/records/10912624",
+    "authors": [
+      "Etienne Jambon-Puillet"
+    ],
+    "year": 2024,
+    "date": "2024-04-03",
+    "type": "data",
+    "status": "open-data",
+    "doi": "10.5281/zenodo.10912624",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "pre-publication 版本含 Codes.zip、代表性原始影像及 README。資料分析用 MATLAB，數值模擬用 COMSOL。",
+    "dossierIds": [
+      "G02-004"
+    ],
+    "variants": [
+      {
+        "title": "Dialytaxis_Codes&Data",
+        "url": "https://zenodo.org/records/10912624",
+        "year": 2024,
+        "status": "open-data",
+        "verificationScope": "pre-publication 版本含 Codes.zip、代表性原始影像及 README。資料分析用 MATLAB，數值模擬用 COMSOL。",
+        "dossierIds": [
+          "G02-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-004-I",
+    "title": "Observation d’un nouveau mécanisme permettant à des gouttes de protéines de nager",
+    "url": "https://www.polytechnique.edu/actualites/observation-dun-nouveau-mecanisme-permettant-des-gouttes-de-proteines-de-nager",
+    "authors": [
+      "École polytechnique"
+    ],
+    "year": 2024,
+    "date": "2024-07-04",
+    "type": "institution",
+    "status": "official",
+    "doi": null,
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "末段列 LadHyX 組織隸屬，導言說明 ETH Zürich 和 Cornell 的合作。",
+    "dossierIds": [
+      "G02-004"
+    ],
+    "variants": [
+      {
+        "title": "Observation d’un nouveau mécanisme permettant à des gouttes de protéines de nager",
+        "url": "https://www.polytechnique.edu/actualites/observation-dun-nouveau-mecanisme-permettant-des-gouttes-de-proteines-de-nager",
+        "year": 2024,
+        "status": "official",
+        "verificationScope": "末段列 LadHyX 組織隸屬，導言說明 ETH Zürich 和 Cornell 的合作。",
+        "dossierIds": [
+          "G02-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-004-R",
+    "title": "The motion of bubbles in a vertical temperature gradient",
+    "url": "https://doi.org/10.1017/S0022112059000684",
+    "authors": [
+      "N. O. Young",
+      "J. S. Goldstein",
+      "M. J. Block"
+    ],
+    "year": 1959,
+    "date": null,
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1017/S0022112059000684",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "J. Fluid Mech. 6, 350–356 的原始熱毛細實驗與推導。摘要說明以溫度梯度改變界面張力；現代實驗改由溶質梯度驅動，兩者的傳輸係數需分別決定。",
+    "dossierIds": [
+      "G02-004"
+    ],
+    "variants": [
+      {
+        "title": "The motion of bubbles in a vertical temperature gradient",
+        "url": "https://doi.org/10.1017/S0022112059000684",
+        "year": 1959,
+        "status": "peer-reviewed",
+        "verificationScope": "J. Fluid Mech. 6, 350–356 的原始熱毛細實驗與推導。摘要說明以溫度梯度改變界面張力；現代實驗改由溶質梯度驅動，兩者的傳輸係數需分別決定。",
+        "dossierIds": [
+          "G02-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-005-P",
+    "title": "Direct neutrino-mass measurement based on 259 days of KATRIN data",
+    "url": "https://doi.org/10.1126/science.adq9592",
+    "authors": [
+      "KATRIN Collaboration"
+    ],
+    "year": 2025,
+    "date": "2025-04-11",
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1126/science.adq9592",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "查 Science 388, 180–185 的五期聯合結果，並用作者完整稿表 1 的 Live time (hrs) 核對分組總數。",
+    "dossierIds": [
+      "G02-005"
+    ],
+    "variants": [
+      {
+        "title": "Direct neutrino-mass measurement based on 259 days of KATRIN data",
+        "url": "https://doi.org/10.1126/science.adq9592",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "查 Science 388, 180–185 的五期聯合結果，並用作者完整稿表 1 的 Live time (hrs) 核對分組總數。",
+        "dossierIds": [
+          "G02-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-005-D",
+    "title": "Direct neutrino-mass measurement based on 259 days of KATRIN data — KNM1–5 data and inputs",
+    "url": "https://zenodo.org/records/13644900",
+    "authors": [
+      "Alexey Lokhov",
+      "Christoph Wiesinger"
+    ],
+    "year": 2024,
+    "date": "2024-09-03",
+    "type": "data",
+    "status": "open-data",
+    "doi": "10.5281/zenodo.13644900",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "在 v1 的 KATRIN_data_KNM1-5.json 查 Campaigns、Event_counts 與以秒為單位的 Live_time；另一檔是模型輸入。",
+    "dossierIds": [
+      "G02-005"
+    ],
+    "variants": [
+      {
+        "title": "Direct neutrino-mass measurement based on 259 days of KATRIN data — KNM1–5 data and inputs",
+        "url": "https://zenodo.org/records/13644900",
+        "year": 2024,
+        "status": "open-data",
+        "verificationScope": "在 v1 的 KATRIN_data_KNM1-5.json 查 Campaigns、Event_counts 與以秒為單位的 Live_time；另一檔是模型輸入。",
+        "dossierIds": [
+          "G02-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-005-M",
+    "title": "Analysis methods for the first KATRIN neutrino-mass measurement",
+    "url": "https://doi.org/10.1103/PhysRevD.104.012005",
+    "authors": [
+      "KATRIN Collaboration"
+    ],
+    "year": 2021,
+    "date": null,
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1103/PhysRevD.104.012005",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "讀第 V 節響應函數、第 IX 節聯合擬合及第 X 節區間建構；這篇給第一期的方法來源。",
+    "dossierIds": [
+      "G02-005"
+    ],
+    "variants": [
+      {
+        "title": "Analysis methods for the first KATRIN neutrino-mass measurement",
+        "url": "https://doi.org/10.1103/PhysRevD.104.012005",
+        "year": 2021,
+        "status": "peer-reviewed",
+        "verificationScope": "讀第 V 節響應函數、第 IX 節聯合擬合及第 X 節區間建構；這篇給第一期的方法來源。",
+        "dossierIds": [
+          "G02-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-005-I",
+    "title": "Astroteilchenphysik: Neutrinos sind leichter als 0,45 Elektronenvolt/c2",
+    "url": "https://www.nat.tum.de/nat/aktuelles/physik/article/astroteilchenphysik-neutrinos-sind-leichter-als-045-elektronenvolt-c2/",
+    "authors": [
+      "TUM School of Natural Sciences"
+    ],
+    "year": 2025,
+    "date": "2025-04-11",
+    "type": "institution",
+    "status": "official",
+    "doi": null,
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "查 TUM、ORIGINS Data Science Lab 的分析協作，以及實驗位於 KIT 的說明。",
+    "dossierIds": [
+      "G02-005"
+    ],
+    "variants": [
+      {
+        "title": "Astroteilchenphysik: Neutrinos sind leichter als 0,45 Elektronenvolt/c2",
+        "url": "https://www.nat.tum.de/nat/aktuelles/physik/article/astroteilchenphysik-neutrinos-sind-leichter-als-045-elektronenvolt-c2/",
+        "year": 2025,
+        "status": "official",
+        "verificationScope": "查 TUM、ORIGINS Data Science Lab 的分析協作，以及實驗位於 KIT 的說明。",
+        "dossierIds": [
+          "G02-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-005-A",
+    "title": "Direct neutrino-mass measurement based on 259 days of KATRIN data — author manuscript and supplementary material",
+    "url": "https://publikationen.bibliothek.kit.edu/1000177736/156351017",
+    "authors": [
+      "KATRIN Collaboration"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "preprint",
+    "status": "author-manuscript",
+    "doi": null,
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "表 1 給七組曝光與有效時間，補充材料圖 18 在同一最佳擬合上比較 Lokhov–Tkachov 與 Feldman–Cousins 信賴帶。",
+    "dossierIds": [
+      "G02-005"
+    ],
+    "variants": [
+      {
+        "title": "Direct neutrino-mass measurement based on 259 days of KATRIN data — author manuscript and supplementary material",
+        "url": "https://publikationen.bibliothek.kit.edu/1000177736/156351017",
+        "year": 2025,
+        "status": "author-manuscript",
+        "verificationScope": "表 1 給七組曝光與有效時間，補充材料圖 18 在同一最佳擬合上比較 Lokhov–Tkachov 與 Feldman–Cousins 信賴帶。",
+        "dossierIds": [
+          "G02-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-006-P",
+    "title": "The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere",
+    "url": "https://doi.org/10.1051/0004-6361/202348852",
+    "authors": [
+      "V. Ghirardini",
+      "E. Bulbul",
+      "E. Artis",
+      "S. Grandis",
+      "D. Gruen",
+      "S. Krippendorf"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1051/0004-6361/202348852",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "第 3、4 節及附錄 A 給選樣與污染概似，第 7 節給不同模型限制。作者欄節錄，機構對照編號 5、6。",
+    "dossierIds": [
+      "G02-006"
+    ],
+    "variants": [
+      {
+        "title": "The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere",
+        "url": "https://doi.org/10.1051/0004-6361/202348852",
+        "year": 2024,
+        "status": "peer-reviewed",
+        "verificationScope": "第 3、4 節及附錄 A 給選樣與污染概似，第 7 節給不同模型限制。作者欄節錄，機構對照編號 5、6。",
+        "dossierIds": [
+          "G02-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-006-M",
+    "title": "The SRG/eROSITA All-Sky Survey: X-ray selection function models for the eRASS1 galaxy cluster cosmology",
+    "url": "https://doi.org/10.1051/0004-6361/202449447",
+    "authors": [
+      "N. Clerc",
+      "J. Comparat",
+      "R. Seppi"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1051/0004-6361/202449447",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "查選擇函數如何依賴曝光、紅移和 X 射線性質，並區分 eRASS1 與 eFEDS 的調查條件。",
+    "dossierIds": [
+      "G02-006"
+    ],
+    "variants": [
+      {
+        "title": "The SRG/eROSITA All-Sky Survey: X-ray selection function models for the eRASS1 galaxy cluster cosmology",
+        "url": "https://doi.org/10.1051/0004-6361/202449447",
+        "year": 2024,
+        "status": "peer-reviewed",
+        "verificationScope": "查選擇函數如何依賴曝光、紅移和 X 射線性質，並區分 eRASS1 與 eFEDS 的調查條件。",
+        "dossierIds": [
+          "G02-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-006-I",
+    "title": "Cosmology: On the trail of great mysteries",
+    "url": "https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/cosmology-on-the-trail-of-great-mysteries-849274fe.html",
+    "authors": [
+      "LMU Munich"
+    ],
+    "year": 2024,
+    "date": "2024-02-15",
+    "type": "institution",
+    "status": "official",
+    "doi": null,
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對聯盟分工、LMU 與 DES–eROSITA 質量校準合作。",
+    "dossierIds": [
+      "G02-006"
+    ],
+    "variants": [
+      {
+        "title": "Cosmology: On the trail of great mysteries",
+        "url": "https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/cosmology-on-the-trail-of-great-mysteries-849274fe.html",
+        "year": 2024,
+        "status": "official",
+        "verificationScope": "核對聯盟分工、LMU 與 DES–eROSITA 質量校準合作。",
+        "dossierIds": [
+          "G02-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-006-D",
+    "title": "Data Model: erass1cl_cosmology_v1.1",
+    "url": "https://erosita.mpe.mpg.de/dr1/AllSkySurveyData_dr1/Catalogues_dr1/BulbulE_DR1/erass1cl_cosmology_v1.1.html",
+    "authors": [
+      "eROSITA-DE Consortium"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "data",
+    "status": "open-data",
+    "doi": null,
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "HDU1 列 DETUID、Z_LAMBDA、Z_LAMBDA_E、CR500 及上下界；這是 5,259 筆宇宙學子表。",
+    "dossierIds": [
+      "G02-006"
+    ],
+    "variants": [
+      {
+        "title": "Data Model: erass1cl_cosmology_v1.1",
+        "url": "https://erosita.mpe.mpg.de/dr1/AllSkySurveyData_dr1/Catalogues_dr1/BulbulE_DR1/erass1cl_cosmology_v1.1.html",
+        "year": 2024,
+        "status": "open-data",
+        "verificationScope": "HDU1 列 DETUID、Z_LAMBDA、Z_LAMBDA_E、CR500 及上下界；這是 5,259 筆宇宙學子表。",
+        "dossierIds": [
+          "G02-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-006-E",
+    "title": "The SRG/eROSITA All-Sky Survey: Early dark energy and Hubble constant from the cluster mass function",
+    "url": "https://doi.org/10.1051/0004-6361/202659894",
+    "authors": [
+      "J. Strunk",
+      "E. Artis",
+      "E. Bulbul",
+      "S. Grandis"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1051/0004-6361/202659894",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "對照星系團單獨與外部資料聯合的結果。作者稿 arXiv:2609.07834 摘要列 0.1<z<0.45 的切樣及最強聯合訊號。",
+    "dossierIds": [
+      "G02-006"
+    ],
+    "variants": [
+      {
+        "title": "The SRG/eROSITA All-Sky Survey: Early dark energy and Hubble constant from the cluster mass function",
+        "url": "https://doi.org/10.1051/0004-6361/202659894",
+        "year": 2026,
+        "status": "peer-reviewed",
+        "verificationScope": "對照星系團單獨與外部資料聯合的結果。作者稿 arXiv:2609.07834 摘要列 0.1<z<0.45 的切樣及最強聯合訊號。",
+        "dossierIds": [
+          "G02-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-007-P",
+    "title": "Observation of quantum entanglement with top quarks at the ATLAS detector",
+    "url": "https://doi.org/10.1038/s41586-024-07824-z",
+    "authors": [
+      "ATLAS Collaboration"
+    ],
+    "year": 2024,
+    "date": "2024-09-18",
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1038/s41586-024-07824-z",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "查圖 1 的偵測器角分布、圖 2 的粒子層級校準、表 1 的系統誤差，以及方法中的重加權與粒子簇射比較。",
+    "dossierIds": [
+      "G02-007"
+    ],
+    "variants": [
+      {
+        "title": "Observation of quantum entanglement with top quarks at the ATLAS detector",
+        "url": "https://doi.org/10.1038/s41586-024-07824-z",
+        "year": 2024,
+        "status": "peer-reviewed",
+        "verificationScope": "查圖 1 的偵測器角分布、圖 2 的粒子層級校準、表 1 的系統誤差，以及方法中的重加權與粒子簇射比較。",
+        "dossierIds": [
+          "G02-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-007-T",
+    "title": "Entanglement and quantum tomography with top quarks at the LHC",
+    "url": "https://doi.org/10.1140/epjp/s13360-021-01902-1",
+    "authors": [
+      "Yoav Afik",
+      "Juan Ramón Muñoz de Nova"
+    ],
+    "year": 2021,
+    "date": "2021-09-03",
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1140/epjp/s13360-021-01902-1",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "讀密度矩陣與角分布兩段，核對關聯張量的跡和 D<−1/3 的充分判據。",
+    "dossierIds": [
+      "G02-007"
+    ],
+    "variants": [
+      {
+        "title": "Entanglement and quantum tomography with top quarks at the LHC",
+        "url": "https://doi.org/10.1140/epjp/s13360-021-01902-1",
+        "year": 2021,
+        "status": "peer-reviewed",
+        "verificationScope": "讀密度矩陣與角分布兩段，核對關聯張量的跡和 D<−1/3 的充分判據。",
+        "dossierIds": [
+          "G02-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-007-I",
+    "title": "LHC experiments at CERN observe quantum entanglement at the highest energy yet",
+    "url": "https://home.cern/lhc-experiments-cern-observe-quantum-entanglement-highest-energy-yet/",
+    "authors": [
+      "CERN"
+    ],
+    "year": 2024,
+    "date": "2024-09-18",
+    "type": "institution",
+    "status": "official",
+    "doi": null,
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "此為 CERN 的 2024 年共同公告，分別指向 ATLAS 與 CMS 的觀測和實驗所在地。",
+    "dossierIds": [
+      "G02-007"
+    ],
+    "variants": [
+      {
+        "title": "LHC experiments at CERN observe quantum entanglement at the highest energy yet",
+        "url": "https://home.cern/lhc-experiments-cern-observe-quantum-entanglement-highest-energy-yet/",
+        "year": 2024,
+        "status": "official",
+        "verificationScope": "此為 CERN 的 2024 年共同公告，分別指向 ATLAS 與 CMS 的觀測和實驗所在地。",
+        "dossierIds": [
+          "G02-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-007-C",
+    "title": "Observation of quantum entanglement in top quark pair production in proton–proton collisions at √s = 13 TeV",
+    "url": "https://doi.org/10.1088/1361-6633/ad7e4d",
+    "authors": [
+      "CMS Collaboration"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1088/1361-6633/ad7e4d",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "作為獨立實驗比較，先核對各自的訊號區與模板方法，再討論兩個實驗的數值。",
+    "dossierIds": [
+      "G02-007"
+    ],
+    "variants": [
+      {
+        "title": "Observation of quantum entanglement in top quark pair production in proton–proton collisions at √s = 13 TeV",
+        "url": "https://doi.org/10.1088/1361-6633/ad7e4d",
+        "year": 2024,
+        "status": "peer-reviewed",
+        "verificationScope": "作為獨立實驗比較，先核對各自的訊號區與模板方法，再討論兩個實驗的數值。",
+        "dossierIds": [
+          "G02-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-008-P",
+    "title": "Exploring the baryonic effect signature in the Hyper Suprime-Cam Year 3 cosmic shear two-point correlations on small scales: The S₈ tension remains present",
+    "url": "https://arxiv.org/html/2403.20323",
+    "type": "paper",
+    "year": 2025,
+    "date": null,
+    "authors": [
+      "Ryo Terasawa 等"
+    ],
+    "doi": "10.1103/PhysRevD.111.063509",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "期刊 DOI 對應 2025 年正式版，此處連至可讀公式的作者全文。核對署名、§III–VI、圖 6–8 與 11。",
+    "dossierIds": [
+      "G02-008"
+    ],
+    "variants": [
+      {
+        "title": "Exploring the baryonic effect signature in the Hyper Suprime-Cam Year 3 cosmic shear two-point correlations on small scales: The S₈ tension remains present",
+        "url": "https://arxiv.org/html/2403.20323",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "期刊 DOI 對應 2025 年正式版，此處連至可讀公式的作者全文。核對署名、§III–VI、圖 6–8 與 11。",
+        "dossierIds": [
+          "G02-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-008-I",
+    "title": "S19A Shape Catalog (PDR3)",
+    "url": "https://hsc-release.mtk.nao.ac.jp/doc/index.php/s19a-shape-catalog-pdr3/",
+    "type": "institution",
+    "year": null,
+    "date": null,
+    "authors": [
+      "Hyper Suprime-Cam Subaru Strategic Program"
+    ],
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "巡天資料發布頁 Baryonic feedback 段落列作者資料庫與 CosmoSIS likelihood，並區分其與早先 Y3 資料產品。",
+    "dossierIds": [
+      "G02-008"
+    ],
+    "variants": [
+      {
+        "title": "S19A Shape Catalog (PDR3)",
+        "url": "https://hsc-release.mtk.nao.ac.jp/doc/index.php/s19a-shape-catalog-pdr3/",
+        "year": null,
+        "status": "official",
+        "verificationScope": "巡天資料發布頁 Baryonic feedback 段落列作者資料庫與 CosmoSIS likelihood，並區分其與早先 Y3 資料產品。",
+        "dossierIds": [
+          "G02-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-008-D",
+    "title": "HSC-Y3-cosmic-shear-small-scales",
+    "url": "https://github.com/RyoTerasawa/HSC-Y3-cosmic-shear-small-scales",
+    "type": "data",
+    "year": null,
+    "date": null,
+    "authors": [
+      "Ryo Terasawa"
+    ],
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "HSC 指定之作者資料庫，供小角尺度向量與 likelihood 設定使用；此頁記錄連結，未執行管線。",
+    "dossierIds": [
+      "G02-008"
+    ],
+    "variants": [
+      {
+        "title": "HSC-Y3-cosmic-shear-small-scales",
+        "url": "https://github.com/RyoTerasawa/HSC-Y3-cosmic-shear-small-scales",
+        "year": null,
+        "status": "official",
+        "verificationScope": "HSC 指定之作者資料庫，供小角尺度向量與 likelihood 設定使用；此頁記錄連結，未執行管線。",
+        "dossierIds": [
+          "G02-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-008-L",
+    "title": "Hyper Suprime-Cam Year 3 results: Cosmology from cosmic shear two-point correlation functions",
+    "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.108.123518",
+    "type": "paper",
+    "year": 2023,
+    "date": null,
+    "authors": [
+      "Xiangchong Li 等"
+    ],
+    "doi": "10.1103/PhysRevD.108.123518",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "比較同一調查較保守的角距範圍、紅移先驗與實空間 S₈。",
+    "dossierIds": [
+      "G02-008"
+    ],
+    "variants": [
+      {
+        "title": "Hyper Suprime-Cam Year 3 results: Cosmology from cosmic shear two-point correlation functions",
+        "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.108.123518",
+        "year": 2023,
+        "status": "peer-reviewed",
+        "verificationScope": "比較同一調查較保守的角距範圍、紅移先驗與實空間 S₈。",
+        "dossierIds": [
+          "G02-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-008-F",
+    "title": "Hyper Suprime-Cam Year 3 results: Cosmology from cosmic shear power spectra",
+    "url": "https://doi.org/10.1103/PhysRevD.108.123519",
+    "type": "paper",
+    "year": 2023,
+    "date": null,
+    "authors": [
+      "Roohi Dalal 等"
+    ],
+    "doi": "10.1103/PhysRevD.108.123519",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "HSC 指定並讀的傅立葉空間原作，核對其功率譜設定及 S₈，比較同一樣本的不同統計量。",
+    "dossierIds": [
+      "G02-008"
+    ],
+    "variants": [
+      {
+        "title": "Hyper Suprime-Cam Year 3 results: Cosmology from cosmic shear power spectra",
+        "url": "https://doi.org/10.1103/PhysRevD.108.123519",
+        "year": 2023,
+        "status": "peer-reviewed",
+        "verificationScope": "HSC 指定並讀的傅立葉空間原作，核對其功率譜設定及 S₈，比較同一樣本的不同統計量。",
+        "dossierIds": [
+          "G02-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-009-P",
+    "title": "The Microlensing Event Rate and Optical Depth from MOA-II 9 Yr Survey Toward the Galactic Bulge",
+    "url": "https://doi.org/10.3847/1538-4357/ada352",
+    "type": "paper",
+    "year": 2025,
+    "date": null,
+    "authors": [
+      "Kansuke Nunota 等"
+    ],
+    "doi": "10.3847/1538-4357/ada352",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對大阪大學典藏之期刊全文、式 (8)–(9)、表 1–2、圖 2 與 CR2 選樣，並以作者稿 HTML 讀取數表。",
+    "dossierIds": [
+      "G02-009"
+    ],
+    "variants": [
+      {
+        "title": "The Microlensing Event Rate and Optical Depth from MOA-II 9 Yr Survey Toward the Galactic Bulge",
+        "url": "https://doi.org/10.3847/1538-4357/ada352",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "核對大阪大學典藏之期刊全文、式 (8)–(9)、表 1–2、圖 2 與 CR2 選樣，並以作者稿 HTML 讀取數表。",
+        "dossierIds": [
+          "G02-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-009-I",
+    "title": "The University of Osaka Institutional Knowledge Archive · Nunota et al.",
+    "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/101061/?lang=1",
+    "type": "institution",
+    "year": 2025,
+    "date": null,
+    "authors": [
+      "The University of Osaka"
+    ],
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "官方典藏含 ApJ 979, 123 與期刊 PDF，首頁列作者及大阪理學研究科單位。",
+    "dossierIds": [
+      "G02-009"
+    ],
+    "variants": [
+      {
+        "title": "The University of Osaka Institutional Knowledge Archive · Nunota et al.",
+        "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/101061/?lang=1",
+        "year": 2025,
+        "status": "official",
+        "verificationScope": "官方典藏含 ApJ 979, 123 與期刊 PDF，首頁列作者及大阪理學研究科單位。",
+        "dossierIds": [
+          "G02-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-009-C",
+    "title": "Terrestrial- and Neptune-mass Free-floating Planet Candidates from the MOA-II 9 yr Galactic Bulge Survey",
+    "url": "https://arxiv.org/abs/2303.08279",
+    "type": "preprint",
+    "year": 2023,
+    "date": null,
+    "authors": [
+      "Naoki Koshimoto 等"
+    ],
+    "doi": null,
+    "status": "author-manuscript",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "同一調查之事件樣本、有限源特徵與偵測效率研究；短事件研究與本文的光深樣本採不同選樣。",
+    "dossierIds": [
+      "G02-009"
+    ],
+    "variants": [
+      {
+        "title": "Terrestrial- and Neptune-mass Free-floating Planet Candidates from the MOA-II 9 yr Galactic Bulge Survey",
+        "url": "https://arxiv.org/abs/2303.08279",
+        "year": 2023,
+        "status": "author-manuscript",
+        "verificationScope": "同一調查之事件樣本、有限源特徵與偵測效率研究；短事件研究與本文的光深樣本採不同選樣。",
+        "dossierIds": [
+          "G02-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-009-H",
+    "title": "Possible Solution of the Long-standing Discrepancy in the Microlensing Optical Depth toward the Galactic Bulge by Correcting the Stellar Number Count",
+    "url": "https://arxiv.org/abs/1603.05797",
+    "type": "preprint",
+    "year": 2016,
+    "date": null,
+    "authors": [
+      "Takahiro Sumi",
+      "Matthew T. Penny"
+    ],
+    "doi": null,
+    "status": "author-manuscript",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對紅團簇星數隨銀緯的不完整性、N★ 分母及舊巡天光深的修正方向。",
+    "dossierIds": [
+      "G02-009"
+    ],
+    "variants": [
+      {
+        "title": "Possible Solution of the Long-standing Discrepancy in the Microlensing Optical Depth toward the Galactic Bulge by Correcting the Stellar Number Count",
+        "url": "https://arxiv.org/abs/1603.05797",
+        "year": 2016,
+        "status": "author-manuscript",
+        "verificationScope": "核對紅團簇星數隨銀緯的不完整性、N★ 分母及舊巡天光深的修正方向。",
+        "dossierIds": [
+          "G02-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-009-A",
+    "title": "The Microlensing Event Rate and Optical Depth from MOA-II 9 year Survey toward the Galactic Bulge · author tables",
+    "url": "https://arxiv.org/html/2410.23553v1",
+    "type": "preprint",
+    "year": 2024,
+    "date": "2024-10-31",
+    "authors": [
+      "Kansuke Nunota 等"
+    ],
+    "doi": null,
+    "status": "author-manuscript",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "作者稿的可讀表 1、式 (8)–(9) 與雙透鏡校正因子，方便逐欄重算；與出版社紀錄對應同一篇研究。",
+    "dossierIds": [
+      "G02-009"
+    ],
+    "variants": [
+      {
+        "title": "The Microlensing Event Rate and Optical Depth from MOA-II 9 year Survey toward the Galactic Bulge · author tables",
+        "url": "https://arxiv.org/html/2410.23553v1",
+        "year": 2024,
+        "status": "author-manuscript",
+        "verificationScope": "作者稿的可讀表 1、式 (8)–(9) 與雙透鏡校正因子，方便逐欄重算；與出版社紀錄對應同一篇研究。",
+        "dossierIds": [
+          "G02-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-010-P",
+    "title": "An axisymmetric shock breakout indicated by prompt polarized emission from the type II supernova 2024ggi",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13142702/",
+    "type": "paper",
+    "year": 2025,
+    "date": null,
+    "authors": [
+      "Yi Yang 等"
+    ],
+    "doi": "10.1126/sciadv.adx2925",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "對照正式版、ESO 公開作者稿及圖說，核對表 1、圖 1–4、星際偏振處理、計畫 113.27R1 與作者署名。",
+    "dossierIds": [
+      "G02-010"
+    ],
+    "variants": [
+      {
+        "title": "An axisymmetric shock breakout indicated by prompt polarized emission from the type II supernova 2024ggi",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13142702/",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "對照正式版、ESO 公開作者稿及圖說，核對表 1、圖 1–4、星際偏振處理、計畫 113.27R1 與作者署名。",
+        "dossierIds": [
+          "G02-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-010-I",
+    "title": "Unique shape of star’s explosion revealed just a day after detection",
+    "url": "https://www.eso.org/public/news/eso2520/",
+    "type": "institution",
+    "year": 2025,
+    "date": null,
+    "authors": [
+      "European Southern Observatory"
+    ],
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "觀測設施的第一手說明，列第一作者的北京清華職務、FORS2 裝置與公開作者全文。",
+    "dossierIds": [
+      "G02-010"
+    ],
+    "variants": [
+      {
+        "title": "Unique shape of star’s explosion revealed just a day after detection",
+        "url": "https://www.eso.org/public/news/eso2520/",
+        "year": 2025,
+        "status": "official",
+        "verificationScope": "觀測設施的第一手說明，列第一作者的北京清華職務、FORS2 裝置與公開作者全文。",
+        "dossierIds": [
+          "G02-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-010-D",
+    "title": "ESO Science Archive Facility · programme 113.27R1",
+    "url": "https://archive.eso.org/cms.html",
+    "type": "data",
+    "year": null,
+    "date": null,
+    "authors": [
+      "European Southern Observatory"
+    ],
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "資料聲明指定此公開入口，使用計畫 113.27R1 與目標、日期篩選。此輪只核對資料定位，未下載曝光。",
+    "dossierIds": [
+      "G02-010"
+    ],
+    "variants": [
+      {
+        "title": "ESO Science Archive Facility · programme 113.27R1",
+        "url": "https://archive.eso.org/cms.html",
+        "year": null,
+        "status": "official",
+        "verificationScope": "資料聲明指定此公開入口，使用計畫 113.27R1 與目標、日期篩選。此輪只核對資料定位，未下載曝光。",
+        "dossierIds": [
+          "G02-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-010-S",
+    "title": "Extended Shock Breakout and Early Circumstellar Interaction in SN 2024ggi",
+    "url": "https://arxiv.org/abs/2405.18490",
+    "type": "paper",
+    "year": 2024,
+    "date": null,
+    "authors": [
+      "Manisha Shrestha 等"
+    ],
+    "doi": "10.3847/2041-8213/ad6907",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "同一超新星的另一組原始測光與光譜，窄發射線的快速演變限制星周物質的尺度，未測量本文的偏振主軸。",
+    "dossierIds": [
+      "G02-010"
+    ],
+    "variants": [
+      {
+        "title": "Extended Shock Breakout and Early Circumstellar Interaction in SN 2024ggi",
+        "url": "https://arxiv.org/abs/2405.18490",
+        "year": 2024,
+        "status": "peer-reviewed",
+        "verificationScope": "同一超新星的另一組原始測光與光譜，窄發射線的快速演變限制星周物質的尺度，未測量本文的偏振主軸。",
+        "dossierIds": [
+          "G02-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-011-P",
+    "title": "Elevated ilmenite in lunar nearside cumulates revealed by extremely high-Ti glass beads augmented large-scale volcanism",
+    "url": "https://www.nature.com/articles/s43247-026-03300-w",
+    "type": "paper",
+    "year": 2026,
+    "date": "2026-02-14",
+    "authors": [
+      "Ziqing Li",
+      "Bo Zhang",
+      "Yuqi Qian",
+      "James W. Head",
+      "Tao Long",
+      "Xiaochao Che"
+    ],
+    "doi": "10.1038/s43247-026-03300-w",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "透過期刊及共同作者存放的同篇全文核對樣品數、結果、圖 1–4、相平衡方法及資料聲明。",
+    "dossierIds": [
+      "G02-011"
+    ],
+    "variants": [
+      {
+        "title": "Elevated ilmenite in lunar nearside cumulates revealed by extremely high-Ti glass beads augmented large-scale volcanism",
+        "url": "https://www.nature.com/articles/s43247-026-03300-w",
+        "year": 2026,
+        "status": "peer-reviewed",
+        "verificationScope": "透過期刊及共同作者存放的同篇全文核對樣品數、結果、圖 1–4、相平衡方法及資料聲明。",
+        "dossierIds": [
+          "G02-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-011-I",
+    "title": "北大地空张波研究团队通过嫦娥五号极高钛玻璃珠揭示月球近侧含钛铁矿堆积体与大规模火山活动联系",
+    "url": "https://sess.pku.edu.cn/info/1291/30701.htm",
+    "type": "institution",
+    "year": 2026,
+    "date": "2026-02-26",
+    "authors": [
+      "北京大學地球與空間科學學院"
+    ],
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "院方說明列北京大學第一作者、北京大學及香港大學共同通訊身分，並解釋圖 4 礦物組合的解讀。",
+    "dossierIds": [
+      "G02-011"
+    ],
+    "variants": [
+      {
+        "title": "北大地空张波研究团队通过嫦娥五号极高钛玻璃珠揭示月球近侧含钛铁矿堆积体与大规模火山活动联系",
+        "url": "https://sess.pku.edu.cn/info/1291/30701.htm",
+        "year": 2026,
+        "status": "official",
+        "verificationScope": "院方說明列北京大學第一作者、北京大學及香港大學共同通訊身分，並解釋圖 4 礦物組合的解讀。",
+        "dossierIds": [
+          "G02-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-011-D",
+    "title": "Supporting Information · Chang’e-5 high-Ti glass bead datasets S1–S9 (v1)",
+    "url": "https://doi.org/10.6084/m9.figshare.31144267.v1",
+    "type": "data",
+    "year": 2026,
+    "date": "2026-01-24",
+    "authors": [
+      "Ziqing Li"
+    ],
+    "doi": "10.6084/m9.figshare.31144267.v1",
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "直接讀 Figshare API 核對作者、日期、授權及九檔清單。下載 S1、S8，以作者 MD5 及本機 SHA-256 固定版本並核算上述欄位。",
+    "dossierIds": [
+      "G02-011"
+    ],
+    "variants": [
+      {
+        "title": "Supporting Information · Chang’e-5 high-Ti glass bead datasets S1–S9 (v1)",
+        "url": "https://doi.org/10.6084/m9.figshare.31144267.v1",
+        "year": 2026,
+        "status": "official",
+        "verificationScope": "直接讀 Figshare API 核對作者、日期、授權及九檔清單。下載 S1、S8，以作者 MD5 及本機 SHA-256 固定版本並核算上述欄位。",
+        "dossierIds": [
+          "G02-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-011-M",
+    "title": "Petrolog · Software for modelling magma crystallisation",
+    "url": "https://petrologsoftware.com/",
+    "type": "software",
+    "year": null,
+    "date": null,
+    "authors": [
+      "Petrolog 開發團隊"
+    ],
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "開發者網站列功能與各版入口；僅用於理解論文方法，未安裝當前軟體替代作者環境。",
+    "dossierIds": [
+      "G02-011"
+    ],
+    "variants": [
+      {
+        "title": "Petrolog · Software for modelling magma crystallisation",
+        "url": "https://petrologsoftware.com/",
+        "year": null,
+        "status": "official",
+        "verificationScope": "開發者網站列功能與各版入口；僅用於理解論文方法，未安裝當前軟體替代作者環境。",
+        "dossierIds": [
+          "G02-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-012-P",
+    "title": "Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb",
+    "url": "https://journals.aps.org/prl/abstract/10.1103/7clf-sm2v",
+    "authors": [
+      "Muon g−2 Collaboration"
+    ],
+    "year": 2025,
+    "date": "2025-09-02",
+    "type": "paper",
+    "doi": "10.1103/7clf-sm2v",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對 Phys. Rev. Lett. 135, 101802 的署名機構、正式出版日及三個不同組合的摘要結果。",
+    "dossierIds": [
+      "G02-012"
+    ],
+    "variants": [
+      {
+        "title": "Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/7clf-sm2v",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "核對 Phys. Rev. Lett. 135, 101802 的署名機構、正式出版日及三個不同組合的摘要結果。",
+        "dossierIds": [
+          "G02-012"
+        ]
+      },
+      {
+        "title": "Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb（合作組全文與補充說明）",
+        "url": "https://muon-g-2.fnal.gov/result2025.pdf",
+        "year": 2025,
+        "status": "author-manuscript",
+        "verificationScope": "讀式 (1)–(3)、圖 1–3、表 I–II 與外部常數註腳。本筆與期刊短文是同一工作，提供可直接查表的作者版本。",
+        "dossierIds": [
+          "G02-012"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-012-M",
+    "title": "Final Report on the Measurement of the Positive Muon Anomalous Magnetic Moment at Fermilab to 127 ppb",
+    "url": "https://arxiv.org/html/2606.17323v1",
+    "authors": [
+      "Muon g−2 Collaboration"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "preprint",
+    "doi": "10.1103/l9mn-bblh",
+    "status": "arXiv v1",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "數值核對固定使用 v1 的表 27–29、式 (61)–(62)，另閱圖 5 的殘差。長篇報告分析與短文重疊的實驗樣本。",
+    "dossierIds": [
+      "G02-012"
+    ],
+    "variants": [
+      {
+        "title": "Final Report on the Measurement of the Positive Muon Anomalous Magnetic Moment at Fermilab to 127 ppb",
+        "url": "https://arxiv.org/html/2606.17323v1",
+        "year": 2026,
+        "status": "arXiv v1",
+        "verificationScope": "數值核對固定使用 v1 的表 27–29、式 (61)–(62)，另閱圖 5 的殘差。長篇報告分析與短文重疊的實驗樣本。",
+        "dossierIds": [
+          "G02-012"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-012-I",
+    "title": "Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb | Argonne National Laboratory",
+    "url": "https://www.anl.gov/argonne-scientific-publications/pub/198757",
+    "authors": [
+      "Argonne National Laboratory"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對實驗室登錄的 Argonne 作者、HEP 部門與原文 DOI。",
+    "dossierIds": [
+      "G02-012"
+    ],
+    "variants": [
+      {
+        "title": "Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb | Argonne National Laboratory",
+        "url": "https://www.anl.gov/argonne-scientific-publications/pub/198757",
+        "year": 2025,
+        "status": "official",
+        "verificationScope": "核對實驗室登錄的 Argonne 作者、HEP 部門與原文 DOI。",
+        "dossierIds": [
+          "G02-012"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02-012-A",
+    "title": "Muon g-2 experiment receives prestigious Breakthrough Prize in Fundamental Physics",
+    "url": "https://www.anl.gov/article/muon-g2-experiment-receives-prestigious-breakthrough-prize-in-fundamental-physics",
+    "authors": [
+      "Argonne National Laboratory"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-11-30",
+    "verificationScope": "核對團隊在磁場掃描台車、校準與分析的工作，以及 Peter Winter 的合作組身分。",
+    "dossierIds": [
+      "G02-012"
+    ],
+    "variants": [
+      {
+        "title": "Muon g-2 experiment receives prestigious Breakthrough Prize in Fundamental Physics",
+        "url": "https://www.anl.gov/article/muon-g2-experiment-receives-prestigious-breakthrough-prize-in-fundamental-physics",
+        "year": 2026,
+        "status": "official",
+        "verificationScope": "核對團隊在磁場掃描台車、校準與分析的工作，以及 Peter Winter 的合作組身分。",
+        "dossierIds": [
+          "G02-012"
+        ]
+      }
+    ]
+  },
+  {
     "id": "G01-001-P",
     "title": "Sequence modeling and design from molecular to genome scale with Evo",
     "url": "https://rivaslab.org/teaching/MCB128_AIMB/downloads/Nguyen24.pdf",

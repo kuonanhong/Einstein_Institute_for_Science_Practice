@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "G02-008",
+    "collectionId": "G02",
+    "focusDisciplineId": "E05",
+    "title": "小角尺度的宇宙剪切，能把物質功率譜受星系回饋抑制的幅度限制到多少？",
+    "titleEn": "Reading baryonic suppression through the small-scale HSC shear kernel",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P06",
+      "M06",
+      "X01"
+    ],
+    "institutionKey": "ni2026-016",
+    "institutionName": "The University of Tokyo (UTokyo)",
+    "institutionRelation": "第一作者 Ryo Terasawa 於論文署名東京大學物理系及同校 Kavli IPMU。資料源自 Subaru HSC 國際巡天，形狀校正、共變異數及宇宙學分析由跨機構團隊完成。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-016"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-016",
+        "relation": "第一作者 Ryo Terasawa 於論文署名東京大學物理系及同校 Kavli IPMU。資料源自 Subaru HSC 國際巡天，形狀校正、共變異數及宇宙學分析由跨機構團隊完成。",
+        "sourceIds": [
+          "G02-008-P",
+          "G02-008-I"
+        ]
+      }
+    ],
+    "summary": "星系對的角距從 7.1 角分縮到 0.28 角分，會讓不同尺度的物質分布進入剪切統計量。Terasawa 等人用四個紅移層比較尺度切割，問晚期物質結團偏低，究竟能由多少星系的重子回饋解釋。",
+    "researchQuestion": "在同一片天空改變最小角距時，S₈ 的變化是否超過共同樣本本來就會有的波動？哪個三維波數範圍能由這個變化辨識？",
+    "whyFrontier": "星系噴流及氣體外移改變暈內物質輪廓；調低結構成長振幅也會減弱透鏡訊號。兩者的尺度依賴不同，但二維天空投影與有限的統計精度會抹平差異。",
+    "prerequisites": [
+      "自旋二場的切向／交叉剪切與貝塞爾函數",
+      "Limber 近似與分層引力透鏡效率",
+      "含共變異數的似然及干擾參數邊際化"
+    ],
+    "formalism": {
+      "equation": "ξ₊,₋(θ)=∫ℓ dℓ Cᴱ(ℓ) J₀,₄(ℓθ)/(2π)",
+      "notation": [
+        "θ 用弧度；ξ₊ 對應 J₀，ξ₋ 對應 J₄。Cᴱ 為由質量透鏡產生的 E 模角功率譜。",
+        "S₈=σ₈√(Ωₘ/0.3)；B(k,z) 為含重子回饋與僅含重力模型的物質功率比。"
+      ],
+      "assumptions": [
+        "平坦背景、平天近似；此式單列 E 模。實際擬合還須建模形狀校正、紅移及星系內稟排列。"
+      ],
+      "interpretation": "縮小 θ 會改變一整段波數的權重，因此功率比須經前向投影後才能與量測比較。"
+    },
+    "results": [
+      {
+        "claim": "最小尺度分析中，僅含重力的模型擬合優度約 p=0.02。圖 6–8 比較四種角距切割，S₈ 的移動未達作者模擬所認定的顯著程度。",
+        "sourceIds": [
+          "G02-008-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "偏小的 p 值值得檢查殘差；它既不是模型為真的機率，也不提供未建模物理的唯一解。"
+      },
+      {
+        "claim": "圖 11 的六參數 HMCode20 分析容許 k≈1 h Mpc⁻¹ 的功率抑制達約 5%。論文同時指出，要用回饋將 HSC 與 Planck 推論完全拉近，示例模型要在該波數抑制約 25%。",
+        "sourceIds": [
+          "G02-008-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "5% 是給定回饋形狀、先驗與資料下的推論幅度；不可當成任意紅移、任意回饋模型的通用上界。"
+      }
+    ],
+    "methods": [
+      "對四層來源星系的形狀量測估計剪切二點函數，對 ξ₊、ξ₋ 分別施加角距遮罩。",
+      "對不同尺度切割使用同一組前向模型，將暗物質模擬及含重子回饋模型投影至可觀測向量。",
+      "以帶雜訊的共同模擬樣本估計不同切割間的 S₈ 位移分布，再比較實際觀測。"
+    ],
+    "derivation": [
+      {
+        "title": "把形狀轉到星系對的相對座標",
+        "equation": "ξ±ⁱʲ(θ)=⟨γₜⁱγₜʲ ± γ×ⁱγ×ʲ⟩θ",
+        "reason": "連接一對星系的直線決定切向基底。將乘積依角距分組後，隨機形狀在平均時消退，兩條相近視線共享的前景密度會保留。",
+        "assumptions": "實務上須用權重、剪切響應和加性校正；相鄰角距的星系對可以共享星系。",
+        "sourceIds": [
+          "G02-008-P",
+          "G02-008-L"
+        ]
+      },
+      {
+        "title": "把三維物質功率沿視線積分",
+        "equation": "Cᴳᴳᵢⱼ(ℓ)≈∫dχ Wᵢ(χ)Wⱼ(χ)Pₘ((ℓ+½)/χ,z)/χ²",
+        "reason": "每一層的來源分布決定效率 Wᵢ。即使 ℓ 已知，不同前景距離 χ 仍將它映到不同三維波數。",
+        "assumptions": "這是平坦宇宙、Born 與 Limber 近似下的透鏡項，χ 和 P 的長度單位需一致。",
+        "sourceIds": [
+          "G02-008-P",
+          "G02-008-L"
+        ]
+      },
+      {
+        "title": "從 E 模取得兩個實空間核",
+        "equation": "δξ±=∫ℓ dℓ J₀,₄(ℓθ)δCᴳᴳᵢⱼ(ℓ)/(2π)",
+        "reason": "將 δPₘ=P重力(B−1) 代入前一步後積分。J₀ 和 J₄ 的振盪及零點解釋了同一回饋模型對 ξ₊ 和 ξ₋ 的影響何以不同。",
+        "assumptions": "兩個積分都需覆蓋足夠寬的 ℓ；截斷高頻時要以更細網格檢查收斂。",
+        "sourceIds": [
+          "G02-008-P"
+        ]
+      },
+      {
+        "title": "同時切資料和共變異數",
+        "equation": "dₛ=Mₛd，Cₛ=MₛCMₛᵀ，χ²ₛ=(dₛ−mₛ)ᵀ Cₛ⁻¹(dₛ−mₛ)",
+        "reason": "Mₛ 保留指定層對、分量及角距。只縮短向量、只改理論或抽錯共變異數的列序，都會得到具有錯誤尺度權重的擬合。",
+        "assumptions": "mₛ 使用相同遮罩；比較後驗時沿用各切割的先驗、資料校正及共變異數處理。",
+        "sourceIds": [
+          "G02-008-P",
+          "G02-008-D"
+        ]
+      },
+      {
+        "title": "區分共同天空的位移與回饋訊號",
+        "equation": "Var(ΔS₈)=Var(S小)+Var(S大)−2Cov(S小,S大)",
+        "reason": "把同一套模擬各做大、小尺度擬合，再量測差值。兩個擬合共享大部分資料，獨立抽兩個後驗會遺失最後的共變項。",
+        "assumptions": "此恆等式針對重複資料集的估計值。圖 8 的共同雜訊實驗提供判讀基準；S₈ 是一維縮約，不能取代完整殘差。",
+        "sourceIds": [
+          "G02-008-P"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "將紅移分布的偏移與 B(k,z) 的演化同時放寬後，哪些層對仍有能力區分兩者？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G02-008-P",
+          "G02-008-L"
+        ]
+      },
+      {
+        "question": "若改以星系團氣體觀測約束回饋，同一回饋模型能否同時預測 ξ₋ 的小尺度殘差與圖 11 的功率比？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G02-008-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從作者資料向量核對四種尺度切割",
+      "inputs": "共同巡天的 S19A 頁、Terasawa 的小尺度資料庫、該庫指定的 CosmoSIS likelihood，以及論文表 1 的尺度範圍。",
+      "steps": [
+        "記錄作者資料庫版本，依 README 對應小尺度資料與 likelihood。核對層對、角距及 ξ 正負分量的排列。",
+        "依表 1 分別建立四組遮罩；同一索引裁切理論、資料及共變異數，逐一核對維度和正定性。",
+        "先固定宇宙學及校正參數，只改 B(k,z)，比較模型向量與白化殘差。再開放干擾參數，以相同先驗重新取樣。",
+        "用同一組模擬串聯四個切割，檢查最小切割的 S₈ 位移落在配對模擬分布何處。"
+      ],
+      "baseline": "先用 Li 等人原始尺度，再與本文圖 6–8、11 比較。",
+      "diagnostics": [
+        "確認角度由角分轉為弧度，且小尺度 ξ₋ 使用正確的 J₄。",
+        "將共變矩陣分解後檢查殘差；分別記錄資料長度與有效自由度。"
+      ],
+      "deliverables": [
+        "四種切割的後驗與配對位移圖。",
+        "分層、分角距的白化殘差及回饋參數敏感度表。"
+      ],
+      "compute": "向量檢查可在筆電完成；宇宙學後驗與模擬需額外套件和計算時間。",
+      "scope": "公開來源及分析設計已核對，這次未執行宇宙學取樣。",
+      "expectedOutcome": "可分開評估尺度切割引入的變異與回饋模型的偏移，並與作者的模擬包絡逐一比較。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "G02-008-L",
+        "purpose": "先看較大角距的實空間基準及其 S₈ 參數。"
+      },
+      {
+        "sourceId": "G02-008-F",
+        "purpose": "用同一天空的傅立葉分析辨認共同資料與不同觀測核。"
+      },
+      {
+        "sourceId": "G02-008-P",
+        "purpose": "讀 §III–VI 與圖 6–8、11。"
+      },
+      {
+        "sourceId": "G02-008-I",
+        "purpose": "找 S19A 小尺度資料發布與應搭配的管線。"
+      },
+      {
+        "sourceId": "G02-008-D",
+        "purpose": "核對實際的資料向量與 likelihood 設定。"
+      }
+    ],
+    "tags": [
+      "弱引力透鏡",
+      "重子回饋",
+      "HSC",
+      "S₈",
+      "共變異數"
+    ],
+    "sources": [
+      {
+        "id": "G02-008-P",
+        "title": "Exploring the baryonic effect signature in the Hyper Suprime-Cam Year 3 cosmic shear two-point correlations on small scales: The S₈ tension remains present",
+        "url": "https://arxiv.org/html/2403.20323",
+        "type": "paper",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "Ryo Terasawa 等"
+        ],
+        "doi": "10.1103/PhysRevD.111.063509",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "期刊 DOI 對應 2025 年正式版，此處連至可讀公式的作者全文。核對署名、§III–VI、圖 6–8 與 11。"
+      },
+      {
+        "id": "G02-008-I",
+        "title": "S19A Shape Catalog (PDR3)",
+        "url": "https://hsc-release.mtk.nao.ac.jp/doc/index.php/s19a-shape-catalog-pdr3/",
+        "type": "institution",
+        "year": null,
+        "date": null,
+        "authors": [
+          "Hyper Suprime-Cam Subaru Strategic Program"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "巡天資料發布頁 Baryonic feedback 段落列作者資料庫與 CosmoSIS likelihood，並區分其與早先 Y3 資料產品。"
+      },
+      {
+        "id": "G02-008-D",
+        "title": "HSC-Y3-cosmic-shear-small-scales",
+        "url": "https://github.com/RyoTerasawa/HSC-Y3-cosmic-shear-small-scales",
+        "type": "data",
+        "year": null,
+        "date": null,
+        "authors": [
+          "Ryo Terasawa"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "HSC 指定之作者資料庫，供小角尺度向量與 likelihood 設定使用；此頁記錄連結，未執行管線。"
+      },
+      {
+        "id": "G02-008-L",
+        "title": "Hyper Suprime-Cam Year 3 results: Cosmology from cosmic shear two-point correlation functions",
+        "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.108.123518",
+        "type": "paper",
+        "year": 2023,
+        "date": null,
+        "authors": [
+          "Xiangchong Li 等"
+        ],
+        "doi": "10.1103/PhysRevD.108.123518",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "比較同一調查較保守的角距範圍、紅移先驗與實空間 S₈。"
+      },
+      {
+        "id": "G02-008-F",
+        "title": "Hyper Suprime-Cam Year 3 results: Cosmology from cosmic shear power spectra",
+        "url": "https://doi.org/10.1103/PhysRevD.108.123519",
+        "type": "paper",
+        "year": 2023,
+        "date": null,
+        "authors": [
+          "Roohi Dalal 等"
+        ],
+        "doi": "10.1103/PhysRevD.108.123519",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "HSC 指定並讀的傅立葉空間原作，核對其功率譜設定及 S₈，比較同一樣本的不同統計量。"
+      }
+    ],
+    "checkedOn": "2026-11-30",
+    "status": "研究導讀，尚未重現",
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/G02-008/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  },
+  {
+    "id": "G02-009",
+    "collectionId": "G02",
+    "focusDisciplineId": "P06",
+    "title": "銀河核球前有多少質量？用 MOA-II 九年的透鏡事件區分發生率與光深",
+    "titleEn": "Microlensing toward the Galactic bulge: reconstructing optical depth and rate from MOA-II",
+    "group": "物理",
+    "disciplineIds": [
+      "P06",
+      "E05",
+      "M06",
+      "X06"
+    ],
+    "institutionKey": "ni2026-094",
+    "institutionName": "The University of Osaka (UOsaka)",
+    "institutionRelation": "論文列前三位作者 Kansuke Nunota、Takahiro Sumi、Naoki Koshimoto 均屬大阪大學理學研究科宇宙地球科學專攻。MOA-II 在紐西蘭 Mount John 天文台進行觀測，多國合作團隊共同產生測光資料。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-094"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-094",
+        "relation": "論文列前三位作者 Kansuke Nunota、Takahiro Sumi、Naoki Koshimoto 均屬大阪大學理學研究科宇宙地球科學專攻。MOA-II 在紐西蘭 Mount John 天文台進行觀測，多國合作團隊共同產生測光資料。",
+        "sourceIds": [
+          "G02-009-P",
+          "G02-009-I"
+        ]
+      }
+    ],
+    "summary": "遠星被前景天體放大，從一段光變就能量出特徵時間，卻不能單獨定出透鏡質量。研究者統計 2006–2014 年的事件，分別量測每顆星每年的透鏡次數，以及任一時刻受透鏡放大的機率。",
+    "researchQuestion": "為何事件次數上升與光深上升對星系結構有不同意義？若銀心附近的恆星嚴重混疊，如何分辨是真有更多透鏡或只是被監測恆星數估得太少？",
+    "whyFrontier": "銀河核球的密度和相對速度都影響觀測，但在事件持續時間中具有不同權重。把光深、發生率及平均時間一起做閉合檢查，可以追查模型和星數校正的偏差。",
+    "prerequisites": [
+      "點質量透鏡、愛因斯坦角半徑與直線相對運動",
+      "逆機率加權、Poisson 點過程",
+      "星等限制、紅團簇巨星與擁擠場測光"
+    ],
+    "formalism": {
+      "equation": "Γ̂=Σᵢ1/εᵢ ÷ (N★T)，τ̂=(π/2)Σᵢ(tᴱ,ᵢ/εᵢ) ÷ (N★T)",
+      "notation": [
+        "T 是有效調查基準長度，N★ 是所選星等範圍內的監測星數；εᵢ 是事件被選中的機率。",
+        "tᴱ 是愛因斯坦半徑穿越時間，τ 為瞬時無量綱占比，Γ 單位為每星每年。"
+      ],
+      "assumptions": [
+        "以上為 u₀<1、單透鏡事件校正前的估計。tᴱ 與 T 的時間單位須相同；正式表另含雙透鏡修正。"
+      ],
+      "interpretation": "兩個估計共用星時曝光，τ 多一個持續時間因子，因此長事件對它的影響較大。"
+    },
+    "results": [
+      {
+        "claim": "選樣含 3,525 件事件，源星 Iₛ<21.4。圖 2a 以 |l|<5° 估得 |b|=3° 處 τ₀=(1.75±0.04)×10⁻⁶，銀緯指數係數 0.34±0.02 每度。",
+        "sourceIds": [
+          "G02-009-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "巡天涵蓋的 22 個視場並非全部納入表 1，有兩個視場及部分子場因紅團簇無法辨識而剔除；結果受納入的源星分布影響。"
+      },
+      {
+        "claim": "在圖 2b 所採 |l|<3° 範圍，作者的參數擬合給出 Γ₀=(16.08±0.28)×10⁻⁶ 每星每年、緯度係數 0.44±0.02 每度。",
+        "sourceIds": [
+          "G02-009-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "比較圖 2a 與 2b 時要保留銀經切割差別。表 2 的分箱與子場 Poisson 擬合也不是同一個估計量。"
+      }
+    ],
+    "methods": [
+      "從光變求 tᴱ 並採用既定 CR2 選樣，再排除 tᴱ≤1 日的候選短事件。",
+      "以影像注入與回收估計效率，透過紅團簇校正光度函數及源星數。",
+      "對光深以事件數 Poisson 重抽樣建立分箱分布，對發生率依期望事件數擬合銀緯梯度。"
+    ],
+    "derivation": [
+      {
+        "title": "從質量與運動到觀測時間",
+        "equation": "θᴱ²=(4GM/c²)Dₗₛ/(DₗDₛ)，tᴱ=θᴱ/μrel",
+        "reason": "前景質量決定角截面；透鏡相對源星的角速度 μrel 決定穿越它所需的時間。相同 tᴱ 可以對應不同質量、距離及速度。",
+        "assumptions": "幾何光學、點質量及銀河內距離 Dₗₛ=Dₛ−Dₗ；此處先忽略視差及有限源尺度。",
+        "sourceIds": [
+          "G02-009-P"
+        ]
+      },
+      {
+        "title": "由弦長導出 π/2",
+        "equation": "Δt(u₀)=2tᴱ√(1−u₀²)，∫₀¹ Δt du₀=(π/2)tᴱ",
+        "reason": "對一批通過愛因斯坦圓的直線軌跡，撞擊參數 u₀ 對事件均勻。圓內的平均停留時間等於平均弦長除以橫向速度。",
+        "assumptions": "均勻分布適用於事件軌跡，隨機時刻的面積抽樣則有不同權重；先校正儀器對 u₀ 的選擇。",
+        "sourceIds": [
+          "G02-009-P"
+        ]
+      },
+      {
+        "title": "用逆效率恢復遭漏掉的事件數",
+        "equation": "E[1det/εᵢ | tᴱ,ᵢ]=1，Γ̂=(N★T)⁻¹Σdet εᵢ⁻¹",
+        "reason": "短事件可能落在兩次曝光間，極長事件也可能跨越觀測窗。以同一選樣下的注入回收機率除回去，每筆才代表相應數量的母體事件。",
+        "assumptions": "各視場的效率要按其星等與觀測節奏計算。ε 接近零時不宜外推至未採樣的族群。",
+        "sourceIds": [
+          "G02-009-P",
+          "G02-009-C"
+        ]
+      },
+      {
+        "title": "追查分母造成的空間梯度",
+        "equation": "若 N★,估=fN★,真，則 Γ̂估/Γ̂真=τ̂估/τ̂真=1/f",
+        "reason": "若擁擠視場漏算源星，兩個量會一同升高。比較紅團簇巨星的星數和光度函數可判定此誤差是否隨銀緯改變。",
+        "assumptions": "此比例假設事件集合與 ε 不變，實際重估星等與混光時應同時重算效率。",
+        "sourceIds": [
+          "G02-009-P",
+          "G02-009-H"
+        ]
+      },
+      {
+        "title": "把表中的光深與發生率還原為加權平均時間",
+        "equation": "⟨tᴱ⟩ε=(2/π)(τ表/Γ表)(1.06/1.09)",
+        "reason": "作者以 1.09 補償雙透鏡對光深的影響、以 1.06 補償發生率。先消去兩種修正，兩個加權估計相除便消去 N★T。",
+        "assumptions": "須使用相同視場與星等的兩欄。gb9 的 τ=2.19×10⁻⁶、Γ=21.63×10⁻⁶ yr⁻¹；以 365.25 日換算得 22.89 日，與表 1 的 22.86 日差約 0.03 日，兩欄只保留兩位小數。",
+        "sourceIds": [
+          "G02-009-P"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若用深度更高、星數更完整的獨立影像校正各子場，緯度梯度的變化會集中在哪些擁擠視場？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G02-009-P",
+          "G02-009-H"
+        ]
+      },
+      {
+        "question": "對同一資料同時擾動短事件效率與速度分布，Γ 與 τ 的聯合後驗能否區分速度變動和質量密度變動？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G02-009-P",
+          "G02-009-C"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "用表 1 的兩欄回推出 gb1 與 gb9 的事件時間",
+      "inputs": "正式論文表 1、§3.2 雙透鏡修正、式 (8)–(9) 及源星計數的對照研究。",
+      "steps": [
+        "取 gb1 的 τ、Γ 為 1.68、12.86；gb9 為 2.19、21.63。兩行的比例中，共同的 10⁻⁶ 會抵消。",
+        "在試算表逐列輸入 =(2/PI())*(光深/發生率)*(1.06/1.09)*365.25，單位為日。 離線亦可在專案根目錄執行 python3 sources/global-frontier/G02-009/check_field_times.py。",
+        "實際算得 gb1 約 29.54 日、gb9 約 22.89 日。與表 1 的 29.47、22.86 日比對，再依原欄位顯示精度傳播捨入範圍。",
+        "若擴充到圖 2，先依各面板銀經重新切資料，逐項區分分箱光深估計與依子場事件數的似然。"
+      ],
+      "baseline": "表 1 的 ⟨tᴱ⟩ 欄與圖 2 的銀經選擇。",
+      "diagnostics": [
+        "略去 1.06/1.09 時會出現可預期的比例偏差。",
+        "不要將每平方度每年的 Γdeg² 誤當作每星每年的 Γ。"
+      ],
+      "deliverables": [
+        "附單位、數值差與捨入敏感度的視場對照表。",
+        "圖 2 兩種推論所需額外輸入清單。"
+      ],
+      "compute": "兩行代數檢核可用一般計算機完成。若重建選樣須另取得影像、注入模擬及各子場曝光。",
+      "scope": "已用出版表的四捨五入數字核算兩個視場；原始光變重建與 3,525 個事件的估計未執行。",
+      "expectedOutcome": "由表中獨立欄位重建同量綱的平均穿越時間，可抓出星時單位與雙透鏡修正的差錯。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "G02-009-I",
+        "purpose": "從大阪大學典藏選出版社版本。"
+      },
+      {
+        "sourceId": "G02-009-C",
+        "purpose": "了解 MOA-II 九年選樣與注入回收。"
+      },
+      {
+        "sourceId": "G02-009-H",
+        "purpose": "檢查早期光深估計如何受漏算恆星影響。"
+      },
+      {
+        "sourceId": "G02-009-P",
+        "purpose": "按式 (8)–(9)、表 1、圖 2 的順序讀演算。"
+      }
+    ],
+    "tags": [
+      "微引力透鏡",
+      "光深",
+      "銀河核球",
+      "逆機率加權",
+      "選擇效應"
+    ],
+    "sources": [
+      {
+        "id": "G02-009-P",
+        "title": "The Microlensing Event Rate and Optical Depth from MOA-II 9 Yr Survey Toward the Galactic Bulge",
+        "url": "https://doi.org/10.3847/1538-4357/ada352",
+        "type": "paper",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "Kansuke Nunota 等"
+        ],
+        "doi": "10.3847/1538-4357/ada352",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "核對大阪大學典藏之期刊全文、式 (8)–(9)、表 1–2、圖 2 與 CR2 選樣，並以作者稿 HTML 讀取數表。"
+      },
+      {
+        "id": "G02-009-I",
+        "title": "The University of Osaka Institutional Knowledge Archive · Nunota et al.",
+        "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/101061/?lang=1",
+        "type": "institution",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "The University of Osaka"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "官方典藏含 ApJ 979, 123 與期刊 PDF，首頁列作者及大阪理學研究科單位。"
+      },
+      {
+        "id": "G02-009-C",
+        "title": "Terrestrial- and Neptune-mass Free-floating Planet Candidates from the MOA-II 9 yr Galactic Bulge Survey",
+        "url": "https://arxiv.org/abs/2303.08279",
+        "type": "preprint",
+        "year": 2023,
+        "date": null,
+        "authors": [
+          "Naoki Koshimoto 等"
+        ],
+        "doi": null,
+        "status": "author-manuscript",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "同一調查之事件樣本、有限源特徵與偵測效率研究；短事件研究與本文的光深樣本採不同選樣。"
+      },
+      {
+        "id": "G02-009-H",
+        "title": "Possible Solution of the Long-standing Discrepancy in the Microlensing Optical Depth toward the Galactic Bulge by Correcting the Stellar Number Count",
+        "url": "https://arxiv.org/abs/1603.05797",
+        "type": "preprint",
+        "year": 2016,
+        "date": null,
+        "authors": [
+          "Takahiro Sumi",
+          "Matthew T. Penny"
+        ],
+        "doi": null,
+        "status": "author-manuscript",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "核對紅團簇星數隨銀緯的不完整性、N★ 分母及舊巡天光深的修正方向。"
+      },
+      {
+        "id": "G02-009-A",
+        "title": "The Microlensing Event Rate and Optical Depth from MOA-II 9 year Survey toward the Galactic Bulge · author tables",
+        "url": "https://arxiv.org/html/2410.23553v1",
+        "type": "preprint",
+        "year": 2024,
+        "date": "2024-10-31",
+        "authors": [
+          "Kansuke Nunota 等"
+        ],
+        "doi": null,
+        "status": "author-manuscript",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "作者稿的可讀表 1、式 (8)–(9) 與雙透鏡校正因子，方便逐欄重算；與出版社紀錄對應同一篇研究。"
+      }
+    ],
+    "checkedOn": "2026-11-30",
+    "status": "來源表格數值已核對",
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/G02-009/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  },
+  {
+    "id": "G02-010",
+    "collectionId": "G02",
+    "focusDisciplineId": "P03",
+    "title": "一顆無法成像的超新星，如何從偏振光譜辨認爆發主軸？",
+    "titleEn": "Inferring the projected shock-breakout axis of SN 2024ggi from spectropolarimetry",
+    "group": "物理",
+    "disciplineIds": [
+      "P03",
+      "E05",
+      "M02",
+      "X06"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionName": "Tsinghua University",
+    "institutionRelation": "第一作者楊軼與共同通訊作者王曉鋒署名北京清華大學物理系。楊軼是 ESO 計畫 113.27R1 的主持人；VLT/FORS2 觀測及後續分析有 ESO、德州農工、柏克萊等單位參與。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "第一作者楊軼與共同通訊作者王曉鋒署名北京清華大學物理系。楊軼是 ESO 計畫 113.27R1 的主持人；VLT/FORS2 觀測及後續分析有 ESO、德州農工、柏克萊等單位參與。",
+        "sourceIds": [
+          "G02-010-P",
+          "G02-010-I"
+        ]
+      }
+    ],
+    "summary": "SN 2024ggi 在望遠鏡中只是一個點，但電子散射會在不同方向產生不同的線偏振。作者將八個時段的光譜拆成不同波長，追蹤 Stokes 平面上的主軸如何從初期爆震波突破，經過星周物質的交互作用，轉到富氫包層。",
+    "researchQuestion": "在投影、星際塵埃及不同發光區混合的條件下，什麼證據能把第一天的主軸連到爆震波突破？其中哪部分只依賴量測，哪部分須依賴輻射傳輸模型？",
+    "whyFrontier": "第一批偏振光譜在發現後 1.1 天取得，仍能看到閃光游離的窄線。連續譜和譜線利用不同散射區域，可以檢驗相似的幾何主軸是否出現在多個物理層。",
+    "prerequisites": [
+      "Stokes 參數與線偏振的雙角對稱",
+      "電子散射大氣與譜線去偏振",
+      "二維誤差橢圓、正交距離擬合與主成分"
+    ],
+    "formalism": {
+      "equation": "q=Q/I=p cos(2ψ)，u=U/I=p sin(2ψ)，ψ=½ atan2(u,q)",
+      "notation": [
+        "p 是線偏振分率，ψ 是天空位置角，定義模 180°；原文圖軸以百分比顯示。",
+        "單一波段的偏振向量有方向；以多波段散點擬合的直線另有斜率方位相差 180° 的符號簡併。"
+      ],
+      "assumptions": [
+        "儀器座標已校準至天空座標，並採相同位置角約定。",
+        "低偏振下直接取長度會有正偏；主軸擬合宜直接處理 q、u。"
+      ],
+      "interpretation": "Stokes 平面上的轉角要除以二才是偏振位置角的變化；長短軸、傾角及物理發動機仍需其他訊息。"
+    },
+    "results": [
+      {
+        "claim": "圖 1 及表 1 從發現後 1.1 至 80.8 日取樣。第一批距模型推估的突破時刻約 1.22 日。主軸在 Stokes 平面的雙角為 132.7°，上下誤差為 +4.3°、−3.7°。",
+        "sourceIds": [
+          "G02-010-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "發現時刻是觀測記錄，突破時刻有模型誤差；132.7° 是 2PA，直接把它當天空位置角會多一倍。"
+      },
+      {
+        "claim": "圖 3 對各發射線線心取 ±10 Å，第一天較高游離態譜線與連續譜的軸大致一致，Hα 是顯著例外。作者結合後續富氫包層的偏振，推論有延續的投影對稱軸。",
+        "sourceIds": [
+          "G02-010-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "此結論依賴不同波段所探測的區域與星際偏振校正；同一投影可由多組三維結構、傾角或發光成分產生。"
+      }
+    ],
+    "methods": [
+      "用 FORS2 多個半波片角度的普通、非普通光束比建立波長分辨的 Stokes 參數。",
+      "以作者星際偏振方案及標準星校正儀器偏差，標記飽和及譜線污染波段。",
+      "在 q–u 平面追蹤連續譜與線心的關係，分時段與橢球散射模型比較。"
+    ],
+    "derivation": [
+      {
+        "title": "由半波片旋轉取得兩個正交分量",
+        "equation": "Fα=(fₒ−fₑ)/(fₒ+fₑ)≈q cos4α+u sin4α",
+        "reason": "理想雙光束下，對向半波片角的正規化流量差會變號；四個角度可分離 q 及 u，並在成對作差時減弱共同增益偏差。",
+        "assumptions": "此式是理想化教學推導。實際分析還須校正色差、平場、甚低儀器偏振與天空位置角零點。",
+        "sourceIds": [
+          "G02-010-P",
+          "G02-010-D"
+        ]
+      },
+      {
+        "title": "先在向量空間扣除前景",
+        "equation": "s內(λ)≈s觀(λ)−s星際(λ)，s=(q,u)ᵀ",
+        "reason": "固定前景塵埃對各時段有共同貢獻，但可隨波長變化。先處理向量才可保留後續比較所需的方向與誤差相關性。",
+        "assumptions": "弱偏振的一階近似；不能以兩個偏振度大小直接相減。用補充材料的替代星際偏振模型檢驗軸與截距。",
+        "sourceIds": [
+          "G02-010-P"
+        ]
+      },
+      {
+        "title": "估計波段點雲的主軸及其不確定度",
+        "equation": "sᵢ=a+bᵢv+ηᵢ，v=(cosφ,sinφ)，χ²=Σ min_bᵢ (sᵢ−a−bᵢv)ᵀΣᵢ⁻¹(sᵢ−a−bᵢv)",
+        "reason": "讓波長改變強度 bᵢ，而各點共享方向 v。垂直於 v 的剩餘散布有助診斷多個幾何成分的混合。",
+        "assumptions": "這是編輯設計的正交擬合；直線截距只需一個法向自由度。若 q、u 精度不同，未加權主成分不能替代誤差模型。",
+        "sourceIds": [
+          "G02-010-P"
+        ]
+      },
+      {
+        "title": "解開角度的兩種週期",
+        "equation": "φ=2ψ；以作者的方向約定，ψ=132.7°/2=66.35°",
+        "reason": "偏振角和電場方向的正負無關，因此歸一化 Stokes 表示使用雙角。雙角誤差折半得到約 +2.15°、−1.85°。",
+        "assumptions": "純直線的 v 和 −v 同樣描述散點，單憑斜率仍有額外 90° 的天空軸簡併；解讀需同時看偏振向量方向和物理幾何。",
+        "sourceIds": [
+          "G02-010-P"
+        ]
+      },
+      {
+        "title": "用兩個散射成分說明表觀轉向",
+        "equation": "s=(I₁s₁+I₂s₂)/(I₁+I₂)",
+        "reason": "兩個區域即使各有固定位置角，光譜或時間上 I₁/I₂ 的改變就能使合成向量轉向。對照圖 2 不同時段、圖 3 線心與連續譜，檢驗單一軸假設的適用範圍。",
+        "assumptions": "輻射成分在觀測波段非相干相加；若發生顯著多次散射，須用輻射傳輸重新解釋組分。",
+        "sourceIds": [
+          "G02-010-P",
+          "G02-010-S"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若把前景的波長依賴、儀器零點及譜線混合都納入階層模型，第一天的軸與高游離線軸之差還能限制到幾度？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G02-010-P"
+        ]
+      },
+      {
+        "question": "不同傾角的軸對稱爆發及不同強度的星周遮蔽，是否能同時符合第一天線心與後期富氫時段的偏振轉折？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G02-010-P",
+          "G02-010-S"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "用 VLT/FORS2 的波長分箱重估第一天主軸",
+      "inputs": "使用 ESO Science Archive 的計畫 113.27R1、表 1 的日期、目標和標準星，以及作者補充材料的星際偏振處理。",
+      "steps": [
+        "在 ESO 以計畫 ID、SN 2024ggi 和 FORS2 選取第一時段的各半波片角度曝光及相應校正檔，建立檔案清單。",
+        "依方法章重建共同波長格的 q、u，校正星際偏振，畫出有誤差的波長點與飽和遮罩。",
+        "先按圖 1 的 3800–7800 Å 及排除條件擬合主軸，再在圖 3 的中心 ±10 Å 對高游離譜線與 Hα 分組。",
+        "重抽樣整個曝光或相鄰波段區塊，改用另一前景處理，分開比較 2PA、換算後的天空角與法向殘差。"
+      ],
+      "baseline": "圖 1 的 2PA=132.7°（+4.3°、−3.7°）與圖 3 的線心分布。",
+      "diagnostics": [
+        "檢查半波片角與天空角的零點／方向，所有圖明列 2PA 或 PA。",
+        "保留波段飽和旗標；確認相鄰分箱與前景扣除帶來的誤差關聯。"
+      ],
+      "deliverables": [
+        "第一天光譜偏振的主軸、誤差與兩種前景模型的比較。",
+        "高游離線及 Hα 的法向殘差表。"
+      ],
+      "compute": "FITS 整理與直線擬合可用一般工作站；從原始曝光開始需要 FORS2 校正流程。",
+      "scope": "已核對計畫編號、圖說、時間零點與角度換算；尚未重新約化原始曝光。",
+      "expectedOutcome": "完成後可檢驗哪些結論依賴位置角約定、前景或波段選擇。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "G02-010-I",
+        "purpose": "確認北京清華與實際觀測設施。"
+      },
+      {
+        "sourceId": "G02-010-S",
+        "purpose": "先讀不同團隊的早期光譜如何限制星周尺度。"
+      },
+      {
+        "sourceId": "G02-010-P",
+        "purpose": "讀表 1、圖 1–4 與星際偏振處理。"
+      },
+      {
+        "sourceId": "G02-010-D",
+        "purpose": "依論文指定的 ESO 計畫號取得觀測。"
+      }
+    ],
+    "tags": [
+      "超新星",
+      "光譜偏振",
+      "Stokes 參數",
+      "星周物質",
+      "ESO"
+    ],
+    "sources": [
+      {
+        "id": "G02-010-P",
+        "title": "An axisymmetric shock breakout indicated by prompt polarized emission from the type II supernova 2024ggi",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13142702/",
+        "type": "paper",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "Yi Yang 等"
+        ],
+        "doi": "10.1126/sciadv.adx2925",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "對照正式版、ESO 公開作者稿及圖說，核對表 1、圖 1–4、星際偏振處理、計畫 113.27R1 與作者署名。"
+      },
+      {
+        "id": "G02-010-I",
+        "title": "Unique shape of star’s explosion revealed just a day after detection",
+        "url": "https://www.eso.org/public/news/eso2520/",
+        "type": "institution",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "European Southern Observatory"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "觀測設施的第一手說明，列第一作者的北京清華職務、FORS2 裝置與公開作者全文。"
+      },
+      {
+        "id": "G02-010-D",
+        "title": "ESO Science Archive Facility · programme 113.27R1",
+        "url": "https://archive.eso.org/cms.html",
+        "type": "data",
+        "year": null,
+        "date": null,
+        "authors": [
+          "European Southern Observatory"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "資料聲明指定此公開入口，使用計畫 113.27R1 與目標、日期篩選。此輪只核對資料定位，未下載曝光。"
+      },
+      {
+        "id": "G02-010-S",
+        "title": "Extended Shock Breakout and Early Circumstellar Interaction in SN 2024ggi",
+        "url": "https://arxiv.org/abs/2405.18490",
+        "type": "paper",
+        "year": 2024,
+        "date": null,
+        "authors": [
+          "Manisha Shrestha 等"
+        ],
+        "doi": "10.3847/2041-8213/ad6907",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "同一超新星的另一組原始測光與光譜，窄發射線的快速演變限制星周物質的尺度，未測量本文的偏振主軸。"
+      }
+    ],
+    "checkedOn": "2026-11-30",
+    "status": "研究導讀，尚未重現",
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/G02-010/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  },
+  {
+    "id": "G02-011",
+    "collectionId": "G02",
+    "focusDisciplineId": "E06",
+    "title": "嫦娥五號玻璃珠如何留下月幔礦物的線索？從鈮含量到鈦鐵礦反演",
+    "titleEn": "From Chang’e-5 impact glass chemistry to an inverse estimate of lunar ilmenite-bearing cumulates",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E06",
+      "E01",
+      "C01",
+      "X01"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionName": "Peking University (PKU)",
+    "institutionRelation": "北京大學地球與空間科學學院博士生李字青為第一作者，該院張波與香港大學錢煜奇共同通訊。布朗大學與北京離子探針中心參與；樣品來自嫦娥五號任務。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "北京大學地球與空間科學學院博士生李字青為第一作者，該院張波與香港大學錢煜奇共同通訊。布朗大學與北京離子探針中心參與；樣品來自嫦娥五號任務。",
+        "sourceIds": [
+          "G02-011-P",
+          "G02-011-I"
+        ]
+      }
+    ],
+    "summary": "在風暴洋取回的細小撞擊玻璃中，鈦與鐵含量極高。研究先辨別撞擊留下的局部結構與前驅岩的整體化學組成，再以結晶、斜長石浮離及相平衡計算，推估近側月幔曾有富鈦鐵礦的堆積體。",
+    "researchQuestion": "一次著陸區的少量玻璃珠能限制哪些礦物比例？若改變結晶時鈣長石浮離的效率，富鈦的結論會改變多少？",
+    "whyFrontier": "同一化學組成可以來自撞擊混合、淺層結晶分異或深部堆晶。這項研究利用顯微結構、多元素共變與熱力學條件縮小可能性，再將組成變化連到開始熔融的溫度。",
+    "prerequisites": [
+      "電子微探針主元素與雷射剝蝕 ICP-MS 微量元素",
+      "礦物模式含量、質量與體積分率換算",
+      "月球岩漿洋分異、分離結晶與 Gibbs 自由能極小化"
+    ],
+    "formalism": {
+      "equation": "bᵢ=Σⱼ wⱼaᵢⱼ，vⱼ=(wⱼ/ρⱼ)/Σₖ(wₖ/ρₖ)",
+      "notation": [
+        "bᵢ 是岩石中氧化物 i 的質量分率，aᵢⱼ 是礦物 j 中該氧化物的質量分率。wⱼ、vⱼ 分別為礦物的質量與體積分率，ρⱼ 為密度。",
+        "An 表示鈣長石，Ilm 為鈦鐵礦；觀測的 TiO₂ wt% 與反演的 Ilm vol% 是兩個量綱不同的量。"
+      ],
+      "assumptions": [
+        "端元與氧化還原狀態要能代表母岩；撞擊玻璃與其源岩組成關係取決於揮發損失與混合程度。"
+      ],
+      "interpretation": "先對化學質量守恆，再對候選礦物施加相平衡與浮離條件，可以避免把氧化物濃度直接解釋為某一礦物的模態。"
+    },
+    "results": [
+      {
+        "claim": "作者從 CE5C0600 新取四顆玻璃珠，再與文獻三顆高鈦珠並讀。四珠中只有三顆可做微量元素分析；S1 的三個 Nb 數值經核算，取一位小數的範圍為 40.8–103.8 ppm，與正文一致。",
+        "sourceIds": [
+          "G02-011-P",
+          "G02-011-D"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "G108 太小且無微量元素數字；不能用零取代缺值。主元素測點不是獨立的月幔樣本。"
+      },
+      {
+        "claim": "在約 70–80% 的鈣長石浮離效率下，圖 4B 將原始晶體組合的鈦鐵礦概括為約 15–20 vol%。圖 4C 的 3 kbar 相平衡模型顯示，富鈦端元相較平均堆積體的固相線低約 80°C。",
+        "sourceIds": [
+          "G02-011-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "模型提供的是固定組成及壓力下的條件性結果。個別珠的模型值可跨出 15–20%；需要更多區域樣品判斷空間代表性。"
+      }
+    ],
+    "methods": [
+      "用電子影像與元素圖辨別氣泡、包裹體、局部異質性，再按珠彙整分析點。",
+      "對照成分趨勢及稀土／高場強元素，使用 PETROLOG 檢驗地表熔岩分異能否產生相同前驅岩。",
+      "使用 GeoPS 的相平衡計算與不同殘留鈣長石比例，回推原始礦物組合，對照模型的固相線。"
+    ],
+    "derivation": [
+      {
+        "title": "先確定測量的獨立單位",
+        "equation": "x̄g=(1/ng)Σⱼ xgⱼ，x̄珠=(1/G)Σg x̄g",
+        "reason": "同一顆珠的多點主元素量測可估計局部不均勻。先算珠內、再算珠間，才不會讓測點最多的珠主導樣品推論。微量元素另依實際有量測的三珠處理。",
+        "assumptions": "等珠加權是編輯示範。樣品經挑選、來源僅一個著陸區，增加點位數不能解決區域代表性問題。",
+        "sourceIds": [
+          "G02-011-P",
+          "G02-011-D"
+        ]
+      },
+      {
+        "title": "以元素守恆限制候選礦物",
+        "equation": "b=Aw，wⱼ≥0，Σwⱼ=1，vⱼ∝wⱼ/ρⱼ",
+        "reason": "每個候選礦物都同時攜帶多種元素。在相同端元上，Ti、Fe、Al 與其他成分必須一起閉合；多個解的存在正是要引入礦物組合與相平衡限制的原因。",
+        "assumptions": "這是質量守恆的反演框架。作者的相平衡程式額外包含非理想固溶體與熱力學資料；本式不能單獨重現相圖。",
+        "sourceIds": [
+          "G02-011-P"
+        ]
+      },
+      {
+        "title": "將已浮離的鈣長石加回",
+        "equation": "r=VAn,留/VAn,初，ΔVAn=VAn,留(1/r−1)",
+        "reason": "若給定的是保留於堆積體的鈣長石，恢復初始體積要除以 r。以 70–80% 浮離效率為例，r 為 0.30–0.20。",
+        "assumptions": "完整反演也計入作者對石英等其他相的浮離假設。所有相必須使用一致的體積基準，不能按 wt% 直接相除。",
+        "sourceIds": [
+          "G02-011-P",
+          "G02-011-D"
+        ]
+      },
+      {
+        "title": "用作者的輸出表檢查浮離假設",
+        "equation": "vIlm,初=VIlm/(V留+ΔVAn+ΔV其他)",
+        "reason": "在固定其餘相的示意式中，r 愈小，要補回的鈣長石愈多，鈦鐵礦占總體積的比例就愈低。逐珠檢查 S8 的七組 Ilm 欄，比僅摘圖上的整數區間更能顯出粒間差異。",
+        "assumptions": "S8 是作者的模型輸出。七珠等權是本導讀的描述統計，沒有重新最佳化端元、模型或浮離效率。",
+        "sourceIds": [
+          "G02-011-P",
+          "G02-011-D"
+        ]
+      },
+      {
+        "title": "從初熔溫度到火山活動假說",
+        "equation": "Gmin(P,T,b)=min Σₖ nₖμₖ；Tsol=inf{T: n液>0}",
+        "reason": "在固定壓力、整體成分及元素守恆下搜尋最低自由能組合。將兩種堆積體置於相同 P 的溫度路徑，先產生液相的一端在此模型中固相線較低。",
+        "assumptions": "圖 4C 比較的是 3 kbar 下的兩個端元。要估計實際熔岩總量，另需熱史、源區體積、熔體抽取與岩脈輸運。",
+        "sourceIds": [
+          "G02-011-P"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "換一個撞擊挖掘深度或距離不同的採樣區，能否得到與風暴洋樣品一致的鈦鐵礦分布？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G02-011-P",
+          "G02-011-I"
+        ]
+      },
+      {
+        "question": "把浮離比例及端元組成同時當成未知量，哪些稀土或高場強元素比值最能減少模式含量的不確定性？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G02-011-P",
+          "G02-011-D"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "以作者的 S1、S8 離線驗算三顆珠的 Nb 範圍及七顆珠的礦物敏感度",
+      "inputs": "Ziqing Li 於 Figshare v1 發布的 data S1.xlsx 與 data S8.xlsx（CC BY 4.0）。專題資料夾收錄原檔與 Python 標準庫腳本。",
+      "steps": [
+        "在專案根目錄執行 python3 sources/global-frontier/G02-011/check_tables.py。腳本先檢查兩個檔案是否符合作者公布的 MD5。",
+        "S1 的 Trace elements 頁取 Nb 欄 L2、L4、L5，對應 G107、G114、G230。G108 未量測，勿納入。計算三值的最小與最大，再取一位小數。",
+        "S8 的 sheet1 取第 22、27、32 列（r=0.20、0.25、0.30），七珠的 Ilm 欄是 C、J、Q、X、AE、AL、AS。每列等權算平均並保留最小、最大值。",
+        "結果與正文的 Nb 範圍、圖 4B 的富鈦條件比較。分列 S1 實測微量元素與 S8 模型敏感度，保留珠粒間的分布。"
+      ],
+      "baseline": "正文 Results 的 Nb 40.8–103.8 ppm，以及圖 4B、Supplementary Data 8 的不同殘留鈣長石比例。",
+      "diagnostics": [
+        "S1 另有 1σ 誤差列；不能把它加入樣本。",
+        "校對 wt%、ppm 與 vol%；七珠平均不可當成每顆珠必須滿足的範圍。"
+      ],
+      "deliverables": [
+        "三顆珠逐一的 Nb ppm 及正文範圍核對。",
+        "三個浮離條件下的七珠平均、最小及最大 Ilm vol%。"
+      ],
+      "compute": "Python 3 標準庫即可，無須連網或安裝試算表套件。",
+      "scope": "已執行表格層級數值核對。顯微影像測量、PETROLOG／GeoPS 的原始相平衡計算尚未重做。",
+      "expectedOutcome": "Nb 為 G107 47.61945、G114 103.82436、G230 40.83474 ppm。S8 七珠平均依序為 14.51、16.24、17.66 vol%，其中 r=0.25 的粒間範圍為 11.54–22.27 vol%。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "G02-011-I",
+        "purpose": "確認李字青、張波與合作機構分工。"
+      },
+      {
+        "sourceId": "G02-011-P",
+        "purpose": "從圖 1 的結構、圖 2 的化學證據，讀到圖 4 的條件性模型。"
+      },
+      {
+        "sourceId": "G02-011-D",
+        "purpose": "開啟 S1 與 S8，核對每列是量測、誤差或模型結果。"
+      },
+      {
+        "sourceId": "G02-011-M",
+        "purpose": "了解分離結晶軟體的版本與模型範圍。"
+      }
+    ],
+    "tags": [
+      "嫦娥五號",
+      "月球岩漿洋",
+      "鈦鐵礦",
+      "相平衡",
+      "鈣長石浮離"
+    ],
+    "sources": [
+      {
+        "id": "G02-011-P",
+        "title": "Elevated ilmenite in lunar nearside cumulates revealed by extremely high-Ti glass beads augmented large-scale volcanism",
+        "url": "https://www.nature.com/articles/s43247-026-03300-w",
+        "type": "paper",
+        "year": 2026,
+        "date": "2026-02-14",
+        "authors": [
+          "Ziqing Li",
+          "Bo Zhang",
+          "Yuqi Qian",
+          "James W. Head",
+          "Tao Long",
+          "Xiaochao Che"
+        ],
+        "doi": "10.1038/s43247-026-03300-w",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "透過期刊及共同作者存放的同篇全文核對樣品數、結果、圖 1–4、相平衡方法及資料聲明。"
+      },
+      {
+        "id": "G02-011-I",
+        "title": "北大地空张波研究团队通过嫦娥五号极高钛玻璃珠揭示月球近侧含钛铁矿堆积体与大规模火山活动联系",
+        "url": "https://sess.pku.edu.cn/info/1291/30701.htm",
+        "type": "institution",
+        "year": 2026,
+        "date": "2026-02-26",
+        "authors": [
+          "北京大學地球與空間科學學院"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "院方說明列北京大學第一作者、北京大學及香港大學共同通訊身分，並解釋圖 4 礦物組合的解讀。"
+      },
+      {
+        "id": "G02-011-D",
+        "title": "Supporting Information · Chang’e-5 high-Ti glass bead datasets S1–S9 (v1)",
+        "url": "https://doi.org/10.6084/m9.figshare.31144267.v1",
+        "type": "data",
+        "year": 2026,
+        "date": "2026-01-24",
+        "authors": [
+          "Ziqing Li"
+        ],
+        "doi": "10.6084/m9.figshare.31144267.v1",
+        "status": "official",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "直接讀 Figshare API 核對作者、日期、授權及九檔清單。下載 S1、S8，以作者 MD5 及本機 SHA-256 固定版本並核算上述欄位。"
+      },
+      {
+        "id": "G02-011-M",
+        "title": "Petrolog · Software for modelling magma crystallisation",
+        "url": "https://petrologsoftware.com/",
+        "type": "software",
+        "year": null,
+        "date": null,
+        "authors": [
+          "Petrolog 開發團隊"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-11-30",
+        "verificationScope": "開發者網站列功能與各版入口；僅用於理解論文方法，未安裝當前軟體替代作者環境。"
+      }
+    ],
+    "checkedOn": "2026-11-30",
+    "status": "來源表格數值已核對",
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/G02-011/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  }
+]

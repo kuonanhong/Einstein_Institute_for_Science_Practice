@@ -1,0 +1,15 @@
+{
+  "dossierId": "G02-009",
+  "checkedOn": "2026-11-30",
+  "files": [],
+  "notes": [
+    "依專題來源紀錄查閱作者論文、觀測計畫或資料集。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G02-009/check_field_times.py",
+      "sha256": "d6c892edc45fb3833d7c5e6fd52364b8007cc63bae59a9df397f31a66b1d4f1c"
+    },
+    "summary": "從已發表的光深及事件率核算兩個視場的加權平均時間，並檢查捨入界。"
+  }
+}

@@ -1,14 +1,16 @@
 # 愛因斯坦理科實踐學院 · 全球前沿研究與 GitHub 發布版
 
-Einstein Science Academy — Frontiers of Science · **4.1.0 / 2026-11-23**
+Einstein Science Academy — Frontiers of Science · **4.2.0 / 2026-11-30**
 
 以原始論文、核心推導、未解問題及可執行實作建立理學知識體系。網站、研究資料、實作紀錄與匯出文件由同一批來源建置。
 
-## 本版新增
+## 全球前沿第二輯
 
-- **全球前沿精選 G01：10 份新導讀**，涵蓋 Stanford、UC Berkeley、IP Paris／École polytechnique、TUM、LMU、東京、大阪、清華及北京大學。新增選題尚未執行原始結果重現。
-- 每篇附至少五步核心推導、未解問題、證據限制、重現方案及原始來源。公開材料先保存在本機 `sources/global-frontier/`，逐檔記錄來源、授權及 SHA-256，再同步到 GitHub。
-- 「全球前沿精選」入口、10 份導讀篩選、公開材料下載、87 份全站研究導讀合輯；巴黎補充入口不改寫 Nature Index 排名。
+第二輯新增 12 篇博士級導讀，含 65 步推導、57 筆逐篇來源紀錄與 24 個未解或延伸問題。九所指定大學各選一篇，另收勞倫斯柏克萊國家實驗室、CERN 與阿貢國家實驗室參與的合作研究。每篇列出作者隸屬、分步推導、適用假設、結果限制與可檢驗的開放問題。[線上閱讀第二輯](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/global/G02)
+
+- [下載第二輯全文](exports/global-G02.md) 或查閱 [逐篇來源 CSV](exports/global-G02-sources.csv)。每列保留 DOI 或原始網址、查閱範圍、核對日期，以及引用該來源的推導或結果編號。同一論文的不同查閱版本可以分列。
+- 有實際數值核對的篇目附 Python 程式、重跑方式與比較結果。KATRIN 案例核對作者資料的事件總數與七組有效觀測時間，緲子磁矩案例核對頻率比與常數換算。
+- 兩輯合計 22 篇全球前沿導讀。加上 40 篇學門專題、25 篇排名機構導讀及 12 篇延伸導讀，全站共 99 篇。
 
 ## 已完成的第 1–25 名研究
 
@@ -31,7 +33,7 @@ Einstein Science Academy — Frontiers of Science · **4.1.0 / 2026-11-23**
 
 ## 開啟網站與實作
 
-完整解壓縮 4.1.0 套件後，開啟 `index.html`。網站不依賴 CDN、外部字型或額外安裝套件；原始文獻連結需網路。也可使用本機伺服器：
+下載專案或解壓縮發布套件後，開啟 `index.html`。網站不依賴 CDN、外部字型或額外安裝套件；原始文獻連結需網路。也可使用本機伺服器：
 
 ```sh
 npm run dev
@@ -71,6 +73,7 @@ npm run build
 | data/batch01-institutions-*.json | 第 1–25 名官方研究群、範圍與下一輪問題 |
 | data/batch01-dossiers-*.json | 25 份機構代表論文與推導 |
 | data/global-frontier-*.json | 全球前沿精選 G01 的 10 份新專題 |
+| data/global-round2-*.json | 全球前沿第二輯的 12 份研究導讀 |
 | sources/global-frontier/ | 來源清單、有授權的公開材料及本地雜湊 |
 | exports/global-frontier.md | 本輪全球前沿研究合輯 |
 | exports/global-source-materials.zip | 可獨立下載的來源與研究資料包 |
@@ -79,7 +82,7 @@ npm run build
 | data/frontier-*.json | 原有 12 份延伸導讀 |
 | practices/modules/ | 40 個領域專屬縮小模型 |
 | reports/practice-results.json | 實際執行紀錄、參數、數值與驗收 |
-| exports/frontier-dossiers.md | 10 份全球精選、25 份機構專題、40 份學門專題及 12 份延伸導讀合輯 |
+| exports/frontier-dossiers.md | 22 份全球精選、25 份機構專題、40 份學門專題及 12 份延伸導讀合輯 |
 | exports/dossiers/ | 逐篇 Markdown，含推導與實作數值 |
 | exports/discipline-research-coverage.csv | 40 學門逐門覆蓋與實作狀態 |
 | exports/institution-research-ledger.json | 500 機構進度、作者隸屬及來源證據 |

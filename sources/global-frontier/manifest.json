@@ -1,7 +1,163 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-11-23",
+  "checkedOn": "2026-11-30",
   "records": [
+    {
+      "dossierId": "G02-001",
+      "checkedOn": "2026-11-30",
+      "files": [],
+      "notes": [
+        "史丹佛 PRX 作者稿的公式與圖可由導讀的來源連結閱覽；本題收錄來源紀錄及解析練習。"
+      ]
+    },
+    {
+      "dossierId": "G02-002",
+      "checkedOn": "2026-11-30",
+      "files": [],
+      "notes": [
+        "已直接核對 Harvard Dataverse v2.0 的 Main_data/fig4 目錄，包含 fig4A.txt 至 fig4D.txt 及 fig4E.m；來源連結供讀者取得圖像矩陣。"
+      ]
+    },
+    {
+      "dossierId": "G02-003",
+      "checkedOn": "2026-11-30",
+      "files": [],
+      "notes": [
+        "DESI 資料來源固定至 b7b8a36e9bccb063081f811f323cada21ab5fbdd。請由導讀 Y 與 C 連結下載 13 個觀測量及協方差；編輯程式以 SHA-256 核對兩個輸入。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G02-003/profile_bao.py",
+          "sha256": "751796b8c282eeb221b8558189e5dfda327733c0ab5fa81b371322ebd1dbe910"
+        },
+        "summary": "獨立低紅移平坦 ΛCDM 計算得到 Ωm=0.297462，Δχ²=1 的剖面區間為 [0.288985, 0.306220]。作者報告的 0.2975±0.0086 使用邊際後驗。"
+      }
+    },
+    {
+      "dossierId": "G02-004",
+      "checkedOn": "2026-11-30",
+      "files": [],
+      "notes": [
+        "原論文與資料連結詳見導讀的來源紀錄。本清單以引用為主。"
+      ]
+    },
+    {
+      "dossierId": "G02-005",
+      "checkedOn": "2026-11-30",
+      "files": [
+        {
+          "path": "sources/global-frontier/G02-005/KATRIN_data_KNM1-5.json",
+          "url": "https://zenodo.org/records/13644900/files/KATRIN_data_KNM1-5.json?download=1",
+          "license": "CC-BY-4.0",
+          "sha256": "d8c3001235d4d1b88b6b263085a3b37c11560300bc11677dc72ccfa95a819079",
+          "description": "Alexey Lokhov 與 Christoph Wiesinger，KATRIN 五期公開計數資料，Zenodo 13644900 v1。原始 JSON 未修改。"
+        }
+      ],
+      "notes": [
+        "資料授權 CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。來源為 Alexey Lokhov 與 Christoph Wiesinger 的 Zenodo v1（10.5281/zenodo.13644900）。原 MD5 7c9e30c35c394d87917cc56c7bf7ff53 已核對，資料未修改。",
+        "check_counts.py 為學院編寫的核對腳本，2026-11-30 執行並驗證事件數和原作表 1。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G02-005/check_counts.py",
+          "sha256": "5cc6127ac44868c4eb15e8249e691d9c582e124b1f543d6527b3751071936b3b"
+        },
+        "summary": "以 Python 3 重算 35,712,845 件事件與表 1 七組有效時間；質量上限須另作聯合擬合。"
+      }
+    },
+    {
+      "dossierId": "G02-006",
+      "checkedOn": "2026-11-30",
+      "files": [],
+      "notes": [
+        "原論文與資料連結詳見導讀的來源紀錄。本清單以引用為主。"
+      ]
+    },
+    {
+      "dossierId": "G02-007",
+      "checkedOn": "2026-11-30",
+      "files": [],
+      "notes": [
+        "原論文與資料連結詳見導讀的來源紀錄。本清單以引用為主。"
+      ]
+    },
+    {
+      "dossierId": "G02-008",
+      "checkedOn": "2026-11-30",
+      "files": [],
+      "notes": [
+        "依專題來源紀錄查閱作者論文、觀測計畫或資料集。"
+      ]
+    },
+    {
+      "dossierId": "G02-009",
+      "checkedOn": "2026-11-30",
+      "files": [],
+      "notes": [
+        "依專題來源紀錄查閱作者論文、觀測計畫或資料集。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G02-009/check_field_times.py",
+          "sha256": "d6c892edc45fb3833d7c5e6fd52364b8007cc63bae59a9df397f31a66b1d4f1c"
+        },
+        "summary": "從已發表的光深及事件率核算兩個視場的加權平均時間，並檢查捨入界。"
+      }
+    },
+    {
+      "dossierId": "G02-010",
+      "checkedOn": "2026-11-30",
+      "files": [],
+      "notes": [
+        "依專題來源紀錄查閱作者論文、觀測計畫或資料集。"
+      ]
+    },
+    {
+      "dossierId": "G02-011",
+      "checkedOn": "2026-11-30",
+      "files": [
+        {
+          "path": "sources/global-frontier/G02-011/data-S1.xlsx",
+          "url": "https://ndownloader.figshare.com/files/61310728",
+          "license": "CC BY 4.0",
+          "sha256": "301671deb2245ae12870b95c4c741843c3e581a990072869d295cb21c59e3749",
+          "description": "Ziqing Li，Supporting Information v1 的 data S1.xlsx。Figshare DOI 10.6084/m9.figshare.31144267.v1。原檔未修改，僅更改本機檔名。授權 https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "path": "sources/global-frontier/G02-011/data-S8.xlsx",
+          "url": "https://ndownloader.figshare.com/files/61310749",
+          "license": "CC BY 4.0",
+          "sha256": "213a2a5672cdb5997729c1d5df3c3a9531b8d21829a92ec6aa067203317ba199",
+          "description": "Ziqing Li，Supporting Information v1 的 data S8.xlsx。Figshare DOI 10.6084/m9.figshare.31144267.v1。原檔未修改，僅更改本機檔名。授權 https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "依專題來源紀錄查閱作者論文、觀測計畫或資料集。",
+        "S1、S8 引用 Ziqing Li (2026)，CC BY 4.0。scripts 所示的七珠等權平均是編輯分析。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G02-011/check_tables.py",
+          "sha256": "62e66d2665f84bb55c4a62b331d7e46883556f9d8488dd0c9b522f911145c00c"
+        },
+        "summary": "以 S1 核算正文 Nb 範圍，並以 S8 檢驗七顆玻璃珠的條件性礦物比例。"
+      }
+    },
+    {
+      "dossierId": "G02-012",
+      "checkedOn": "2026-11-30",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G02-012/check_muon.py",
+          "sha256": "2b87e8afce53426482c709a1c644f3041e905d408a4808d42dae5354894d4556"
+        },
+        "summary": "由作者表格獨立計算，四組頻率比得 χ² = 0.9660（3 個自由度），六期相對標準不確定度為 126.728 ppb。下載單一程式即可離線核對。"
+      },
+      "notes": [
+        "原創標準庫程式內保存計算所需的已刊數字、來源與表號。"
+      ]
+    },
     {
       "dossierId": "G01-001",
       "checkedOn": "2026-11-23",

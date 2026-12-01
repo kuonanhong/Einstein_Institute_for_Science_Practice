@@ -1,0 +1,30 @@
+{
+  "dossierId": "G06-003",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G06-003/huber2023-gc18.txt",
+      "sha256": "b116ca04b42a1a7fea58ac0b971e114f427b323b97b7c1874a74806a7f7f2854",
+      "url": "https://www.ncei.noaa.gov/pub/data/paleo/icecore/europe/huber2023/huber2023-gc18.txt",
+      "license": "CC0 1.0（NOAA 資料目錄所列）",
+      "description": "Huber 等，NOAA/WDS，資料集 DOI 10.25921/03em-gx11。原格式含來源及重用說明。"
+    },
+    {
+      "path": "sources/global-frontier/G06-003/huber2023-gc20.txt",
+      "sha256": "11caebec498fbd1b4a7e33a90d17ce1b28110b6a5434df724492a50a4ef195f8",
+      "url": "https://www.ncei.noaa.gov/pub/data/paleo/icecore/europe/huber2023/huber2023-gc20.txt",
+      "license": "CC0 1.0（NOAA 資料目錄所列）",
+      "description": "Huber 等，NOAA/WDS，資料集 DOI 10.25921/03em-gx11。原格式含來源及重用說明。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G06-003/check_firn.py",
+      "sha256": "437e54e574a115c5900e0e76c8ca7da05ae2ce57b7d4075843fe934a54529649"
+    },
+    "summary": "381 筆作者剖面資料中，兩芯共同年代層的硫酸根庫存比為 0.39945，並重現擴展圖 3 的四個樣本數。"
+  },
+  "notes": [
+    "作者數據所列重用條款參照 https://catalog.data.gov/dataset/noaa-wds-paleoclimatology-grand-combin-and-colle-gnifetti-ice-cores-european-alps-2003-202 。查閱於 2026-12-01。"
+  ]
+}

@@ -3,6 +3,180 @@
   "checkedOn": "2026-12-01",
   "records": [
     {
+      "dossierId": "G06-001",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G06-001/check_lens.py",
+          "sha256": "40ad9d5489c1c76392ac116b6eab0e525ea5e41d29fd085d0728e070268b015e"
+        },
+        "summary": "依刊載的紅移與角半徑算得 2.13904 kpc 及 1.527989×10¹¹ 個太陽質量，與原文取位值一致。"
+      },
+      "notes": [
+        "程式由本站撰寫。採用作者已刊數值，未打包天文影像或作者全文。"
+      ]
+    },
+    {
+      "dossierId": "G06-002",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G06-002/fig4_ROIfit.C",
+          "sha256": "ad715166bda64c8c74887cbc0db50af73e089646f2a2dd1c7590066eb7979df6",
+          "url": "https://zenodo.org/api/records/15742646/files/CUORE_data_release_2TY.zip/content",
+          "license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+          "description": "CUORE 資料作者 Surukuchi、Bucci、Alfonso、Campani。能譜圖 4 的公開 ROOT 巨集，未修改。"
+        },
+        {
+          "path": "sources/global-frontier/G06-002/figS4_postDistr2.C",
+          "sha256": "049d19607dacece6923047cbb578a78a0c1de6e629ec37076802fcf49daf5c8c",
+          "url": "https://zenodo.org/api/records/15742646/files/CUORE_data_release_2TY.zip/content",
+          "license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+          "description": "同一作者資料版本。圖 S4 的公開後驗 ROOT 巨集，未修改。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G06-002/check_posterior.py",
+          "sha256": "e9d9305ecdf5f70ac11423b663144c25d69e2e979476ca935e123ec12e639904"
+        },
+        "summary": "由已發布 44 個能量箱重算 3,504 件，再從 5,000 格後驗求得 90% 率分位 1.994887×10⁻²⁶／年與半衰期下限 3.474618×10²⁵ 年。"
+      },
+      "notes": [
+        "兩份作者巨集自 Zenodo 15742646 的 CUORE_data_release/ 目錄摘出，位元組未改動。整份 ZIP 的作者端 MD5 為 449a95dc73e983688aadc4f6b66a7cea，已於取得時比對。",
+        "署名 Pranava Teja Surukuchi、Carlo Bucci、Krystal Alfonso、Alice Campani 及 CUORE Collaboration。數值核對的 Python 程式由本站撰寫。"
+      ]
+    },
+    {
+      "dossierId": "G06-003",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G06-003/huber2023-gc18.txt",
+          "sha256": "b116ca04b42a1a7fea58ac0b971e114f427b323b97b7c1874a74806a7f7f2854",
+          "url": "https://www.ncei.noaa.gov/pub/data/paleo/icecore/europe/huber2023/huber2023-gc18.txt",
+          "license": "CC0 1.0（NOAA 資料目錄所列）",
+          "description": "Huber 等，NOAA/WDS，資料集 DOI 10.25921/03em-gx11。原格式含來源及重用說明。"
+        },
+        {
+          "path": "sources/global-frontier/G06-003/huber2023-gc20.txt",
+          "sha256": "11caebec498fbd1b4a7e33a90d17ce1b28110b6a5434df724492a50a4ef195f8",
+          "url": "https://www.ncei.noaa.gov/pub/data/paleo/icecore/europe/huber2023/huber2023-gc20.txt",
+          "license": "CC0 1.0（NOAA 資料目錄所列）",
+          "description": "Huber 等，NOAA/WDS，資料集 DOI 10.25921/03em-gx11。原格式含來源及重用說明。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G06-003/check_firn.py",
+          "sha256": "437e54e574a115c5900e0e76c8ca7da05ae2ce57b7d4075843fe934a54529649"
+        },
+        "summary": "381 筆作者剖面資料中，兩芯共同年代層的硫酸根庫存比為 0.39945，並重現擴展圖 3 的四個樣本數。"
+      },
+      "notes": [
+        "作者數據所列重用條款參照 https://catalog.data.gov/dataset/noaa-wds-paleoclimatology-grand-combin-and-colle-gnifetti-ice-cores-european-alps-2003-202 。查閱於 2026-12-01。"
+      ]
+    },
+    {
+      "dossierId": "G06-004",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G06-004/GMSL_TPJAOS_5.1.txt",
+          "sha256": "d78943ff0c5316d0fb61e7cf503033d2a11be3c0e007f40efdc5bf618610f3b9",
+          "url": "https://svs.gsfc.nasa.gov/webapps/sealevelgraphs/Updated/data/GMSL_TPJAOS_5.1.txt",
+          "license": "NASA/PO.DAAC 公開資料，可不受限制重用（保留原檔要求之引用）",
+          "description": "GSFC（2021），整合測高產品 v5.1，DOI 10.5067/GMSLM-TJ151。NASA SVS 2024 年副本，原檔未改。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G06-004/check_sealevel.py",
+          "sha256": "02597056fa8ed0360cb64f7e77637d03bf1d2f53b14ac758f5fb92f5c5ecfe03"
+        },
+        "summary": "1,141 個衛星週期重算起訖速率 2.07520 與 4.45140 mm/年，加速度 0.07665 mm/年²。外推 158.84 mm，保留與原表的 −10.16 mm 差額。"
+      },
+      "notes": [
+        "資料政策 https://podaac.jpl.nasa.gov/CitingPODAAC 。查閱於 2026-12-01。程式的重算範圍限於逐週期測高產品。"
+      ]
+    },
+    {
+      "dossierId": "G06-005",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G06-005/Sodium_He_60sccm_Ar_161sccm_356C_425nm_L12p5cm_HP_massscan_16.dat",
+          "sha256": "efb6ccf6d83d0a12fb45c8c421eff2d43317c1d77dcff891f800c75e99f23456",
+          "url": "https://zenodo.org/records/17502163/files/Na-Cluster-Interference.zip?download=1",
+          "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+          "description": "Pedalino 等，同日原始質譜 16 的質荷比及計數。"
+        },
+        {
+          "path": "sources/global-frontier/G06-005/Sodium_int_powerscan_54_s1.dat",
+          "sha256": "5ada4700d1657d98a6a9537f6d9e04cb0da6bd37ed044b9380eae0110cb7fd96",
+          "url": "https://zenodo.org/records/17502163/files/Na-Cluster-Interference.zip?download=1",
+          "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+          "description": "Pedalino 等，2025-04-22 的第三光柵位移（nm）及對應粒子計數。"
+        },
+        {
+          "path": "sources/global-frontier/G06-005/Sodium_int_powerscan_55_s1.dat",
+          "sha256": "b13ea4e1cb407fc13e1a13bbcfa4a5c0a33fd7d8ba725b48d5be8776bcc429f4",
+          "url": "https://zenodo.org/records/17502163/files/Na-Cluster-Interference.zip?download=1",
+          "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+          "description": "Pedalino 等，2025-04-22 的第三光柵位移（nm）及對應粒子計數。"
+        },
+        {
+          "path": "sources/global-frontier/G06-005/Sodium_int_powerscan_56_s1.dat",
+          "sha256": "cbdd971112ae8a15e7ce12b0ca835b7d022d760648ee7ce62a3e1803671ac685",
+          "url": "https://zenodo.org/records/17502163/files/Na-Cluster-Interference.zip?download=1",
+          "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+          "description": "Pedalino 等，2025-04-22 的第三光柵位移（nm）及對應粒子計數。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G06-005/check_fringes.py",
+          "sha256": "8ceda3fb774f113e77da6c775b5bb97e89fa54d473130c4c03f124ff1211cacb"
+        },
+        "summary": "已從三次各 41 筆原始計數重算 V=0.073199、0.097535、0.078017。後兩筆取圖 2a 精度得到 0.10±0.01 與 0.08±0.01。需 NumPy 及同目錄四個 .dat 檔。"
+      },
+      "notes": [
+        "Pedalino、Ramírez Galindo、Ferstl、Hornberger、Arndt、Gerlich，Zenodo v1，DOI 10.5281/zenodo.17502163，CC BY 4.0。四檔從其 ZIP 原樣節錄，只移除上層資料夾。",
+        "原始壓縮包 MD5 7917961b27676f4e9df3af6d3b01c374。原始路徑位於 Na-Cluster/Data_April2025/22042025 的 Interference Scans 與 Mass spec；同日試算表載有功率、掃描編號。"
+      ]
+    },
+    {
+      "dossierId": "G06-006",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G06-006/check_helion.py",
+          "sha256": "f480263a8e0541511723611e7ae5041e729f90a6c70562113001567889f0d2ec"
+        },
+        "summary": "由三線重算有約束的蘭姆位移 1258.598598 meV、氦三核半徑 1.9700720±0.0009357 fm。執行 python3 check_helion.py，需 NumPy。"
+      },
+      "notes": [
+        "程式自行實作。個別量測數字與理論輸入取自 Science 388, 854–858 的式 (5)–(17)，未轉載期刊全文或整張圖。"
+      ]
+    },
+    {
+      "dossierId": "G06-007",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G06-007/check_compound_bh.py",
+          "sha256": "794370c09ce3f37adde9348b12092b52a178d007b2ccc9c582459c6b4c973094"
+        },
+        "summary": "Python 有理數枚舉重得 7α/6。名目 5% 時為 7/120；另在全域虛無構造重得 81/1600。"
+      },
+      "notes": [
+        "程式為本學院獨立撰寫，重建作者公開附錄的有限分布。來源索引連回期刊、作者稿與實證程式。"
+      ]
+    },
+    {
       "dossierId": "G05-001",
       "checkedOn": "2026-12-01",
       "files": [

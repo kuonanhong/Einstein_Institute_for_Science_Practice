@@ -1,0 +1,15 @@
+{
+  "dossierId": "G06-007",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G06-007/check_compound_bh.py",
+      "sha256": "794370c09ce3f37adde9348b12092b52a178d007b2ccc9c582459c6b4c973094"
+    },
+    "summary": "Python 有理數枚舉重得 7α/6。名目 5% 時為 7/120；另在全域虛無構造重得 81/1600。"
+  },
+  "notes": [
+    "程式為本學院獨立撰寫，重建作者公開附錄的有限分布。來源索引連回期刊、作者稿與實證程式。"
+  ]
+}

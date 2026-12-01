@@ -4,6 +4,68 @@
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；MIT／Apache 程式授權全文隨相應目錄保存。其他權利聲明以原來源為準。
 
+## G06-001 NGC 6505 的愛因斯坦環能秤出多少暗物質？
+
+C. M. O’Riordan, L. J. Oldham, Euclid Collaboration. [Euclid: A complete Einstein ring in NGC 6505](https://doi.org/10.1051/0004-6361/202453014). 2025.
+
+C. M. O’Riordan, L. J. Oldham, Euclid Collaboration. [Euclid: A complete Einstein ring in NGC 6505](https://arxiv.org/html/2502.06505v1). 2025.
+
+Planck Collaboration. [Planck 2015 results. XIII. Cosmological parameters](https://arxiv.org/abs/1502.01589). 2016.
+
+[材料清單與 SHA-256](G06-001/manifest.json)
+
+## G06-002 量到 3,504 個事件，為何 CUORE 仍只給出無微中子雙貝塔衰變的半衰期下限？
+
+D. Q. Adams, CUORE Collaboration. [Constraints on lepton number violation with the 2 tonne · year CUORE dataset](https://doi.org/10.1126/science.adp6474). 2025.
+
+CUORE Collaboration. [Constraints on Lepton Number Violation with the 2 tonne·yr CUORE Dataset](https://arxiv.org/html/2404.04453v2). 2025.
+
+CUORE Collaboration. [End-to-end data analysis methods for the CUORE experiment](https://doi.org/10.1140/epjc/s10052-026-16350-3). 2026.
+
+[材料清單與 SHA-256](G06-002/manifest.json)
+
+## G06-003 冰芯還留著冬夏溫度，為何硫酸根已經失真？
+
+C. J. Huber, A. Eichler, E. Mattea, S. Brütsch, T. M. Jenk, J. Gabrieli, C. Barbante, M. Schwikowski. [High-altitude glacier archives lost due to climate change-related melting](https://doi.org/10.1038/s41561-023-01366-1). 2024.
+
+A. Eichler, M. Schwikowski, H. W. Gäggeler. [Meltwater-induced relocation of chemical species in Alpine firn](https://doi.org/10.3402/tellusb.v53i2.16575). 2001.
+
+[材料清單與 SHA-256](G06-003/manifest.json)
+
+## G06-004 全球海平面上升速率怎麼從同一條高度曲線中翻倍？
+
+B. D. Hamlington, A. Bellas-Manley, J. K. Willis, S. Fournier, N. Vinogradova, R. S. Nerem, C. G. Piecuch, P. R. Thompson, R. Kopp. [The rate of global sea level rise doubled during the past three decades](https://doi.org/10.1038/s43247-024-01761-5). 2024.
+
+B. D. Beckley, P. S. Callahan, D. W. Hancock, G. T. Mitchum, R. D. Ray. [On the “Cal-Mode” Correction to TOPEX Satellite Altimetry and Its Effect on the Global Mean Sea Level Time Series](https://doi.org/10.1002/2017JC013090). 2017.
+
+[材料清單與 SHA-256](G06-004/manifest.json)
+
+## G06-005 有條紋就表示量子干涉嗎？在 17 萬道爾頓鈉團簇上檢驗兩種預測
+
+Sebastian Pedalino, Bruno E. Ramírez-Galindo, Richard Ferstl, Klaus Hornberger, Markus Arndt, Stefan Gerlich. [Probing quantum mechanics with nanoparticle matter-wave interferometry](https://www.nature.com/articles/s41586-025-09917-9). 2026.
+
+Sebastian Pedalino 等. [de Broglie and moiré metrology: From atoms to massive metal clusters](https://ucrisportal.univie.ac.at/en/publications/de-broglie-and-moir%C3%A9-metrology-from-atoms-to-massive-metal-cluste/). 2026.
+
+[材料清單與 SHA-256](G06-005/manifest.json)
+
+## G06-006 從三條光譜線量出氦三原子核的大小，精度最後由誰決定？
+
+Karsten Schuhmann 等, CREMA Collaboration. [The helion charge radius from laser spectroscopy of muonic helium-3 ions](https://doi.org/10.1126/science.adj2610). 2025.
+
+Karsten Schuhmann 等, CREMA Collaboration. [The helion charge radius from laser spectroscopy of muonic helium-3 ions — journal text](https://pure.mpg.de/rest/items/item_3652495_1/component/file_3652612/content). 2025.
+
+CREMA Collaboration, Karsten Schuhmann 等. [The helion charge radius from laser spectroscopy of muonic helium-3 ions — author manuscript](https://arxiv.org/abs/2305.11679). 2023.
+
+[材料清單與 SHA-256](G06-006/manifest.json)
+
+## G06-007 四十個獨立檢定，為什麼名目 5% 會變成 5.83%？
+
+Rina Foygel Barber, Richard J. Samworth. [False discovery rate control with compound p-values](https://doi.org/10.1093/jrsssb/qkag116). 2026.
+
+Rina Foygel Barber, Richard J. Samworth. [False discovery rate control with compound p-values](https://arxiv.org/html/2507.21465v2). 2026.
+
+[材料清單與 SHA-256](G06-007/manifest.json)
+
 ## G05-001 M87* 的亮區轉了三十度，怎樣仍能辨認同一尺度的環？
 
 The Event Horizon Telescope Collaboration. [The persistent shadow of the supermassive black hole of M 87. I. Observations, calibration, imaging, and analysis](https://doi.org/10.1051/0004-6361/202347932). 2024.

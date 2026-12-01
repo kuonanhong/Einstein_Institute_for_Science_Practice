@@ -1,0 +1,45 @@
+{
+  "dossierId": "G06-005",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G06-005/Sodium_He_60sccm_Ar_161sccm_356C_425nm_L12p5cm_HP_massscan_16.dat",
+      "sha256": "efb6ccf6d83d0a12fb45c8c421eff2d43317c1d77dcff891f800c75e99f23456",
+      "url": "https://zenodo.org/records/17502163/files/Na-Cluster-Interference.zip?download=1",
+      "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "description": "Pedalino 等，同日原始質譜 16 的質荷比及計數。"
+    },
+    {
+      "path": "sources/global-frontier/G06-005/Sodium_int_powerscan_54_s1.dat",
+      "sha256": "5ada4700d1657d98a6a9537f6d9e04cb0da6bd37ed044b9380eae0110cb7fd96",
+      "url": "https://zenodo.org/records/17502163/files/Na-Cluster-Interference.zip?download=1",
+      "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "description": "Pedalino 等，2025-04-22 的第三光柵位移（nm）及對應粒子計數。"
+    },
+    {
+      "path": "sources/global-frontier/G06-005/Sodium_int_powerscan_55_s1.dat",
+      "sha256": "b13ea4e1cb407fc13e1a13bbcfa4a5c0a33fd7d8ba725b48d5be8776bcc429f4",
+      "url": "https://zenodo.org/records/17502163/files/Na-Cluster-Interference.zip?download=1",
+      "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "description": "Pedalino 等，2025-04-22 的第三光柵位移（nm）及對應粒子計數。"
+    },
+    {
+      "path": "sources/global-frontier/G06-005/Sodium_int_powerscan_56_s1.dat",
+      "sha256": "cbdd971112ae8a15e7ce12b0ca835b7d022d760648ee7ce62a3e1803671ac685",
+      "url": "https://zenodo.org/records/17502163/files/Na-Cluster-Interference.zip?download=1",
+      "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "description": "Pedalino 等，2025-04-22 的第三光柵位移（nm）及對應粒子計數。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G06-005/check_fringes.py",
+      "sha256": "8ceda3fb774f113e77da6c775b5bb97e89fa54d473130c4c03f124ff1211cacb"
+    },
+    "summary": "已從三次各 41 筆原始計數重算 V=0.073199、0.097535、0.078017。後兩筆取圖 2a 精度得到 0.10±0.01 與 0.08±0.01。需 NumPy 及同目錄四個 .dat 檔。"
+  },
+  "notes": [
+    "Pedalino、Ramírez Galindo、Ferstl、Hornberger、Arndt、Gerlich，Zenodo v1，DOI 10.5281/zenodo.17502163，CC BY 4.0。四檔從其 ZIP 原樣節錄，只移除上層資料夾。",
+    "原始壓縮包 MD5 7917961b27676f4e9df3af6d3b01c374。原始路徑位於 Na-Cluster/Data_April2025/22042025 的 Interference Scans 與 Mass spec；同日試算表載有功率、掃描編號。"
+  ]
+}

@@ -1724,11 +1724,13 @@
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
       "D-P01",
-      "D-E06"
+      "D-E06",
+      "G06-007"
     ],
     "disciplineIds": [
       "P01",
-      "E06"
+      "E06",
+      "M06"
     ],
     "evidence": [
       {
@@ -1755,6 +1757,22 @@
             "id": "E06-I",
             "url": "https://www.cam.ac.uk/stories/strongest-hints-of-biological-activity",
             "title": "Strongest hints yet of biological activity outside the solar system"
+          }
+        ]
+      },
+      {
+        "dossierId": "G06-007",
+        "relation": "Samworth 署名劍橋大學，系所著作目錄收錄本篇。",
+        "sources": [
+          {
+            "id": "G06-007-P",
+            "url": "https://doi.org/10.1093/jrsssb/qkag116",
+            "title": "False discovery rate control with compound p-values"
+          },
+          {
+            "id": "G06-007-J",
+            "url": "https://www.statslab.cam.ac.uk/person/rjs57",
+            "title": "Professor Richard Samworth — Statistical Laboratory"
           }
         ]
       }
@@ -1983,13 +2001,34 @@
     "name": "The University of Chicago (UChicago)",
     "country": "United States of America (USA)",
     "batch": "B02",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G06-007"
+    ],
+    "disciplineIds": [
+      "M06"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G06-007",
+        "relation": "Barber 署名芝加哥大學統計系。",
+        "sources": [
+          {
+            "id": "G06-007-P",
+            "url": "https://doi.org/10.1093/jrsssb/qkag116",
+            "title": "False discovery rate control with compound p-values"
+          },
+          {
+            "id": "G06-007-I",
+            "url": "https://stat.uchicago.edu/people/profile/rina-foygel-barber/",
+            "title": "Rina Foygel Barber — Department of Statistics"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-043",
@@ -2252,13 +2291,34 @@
     "name": "National Institute for Nuclear Physics (INFN)",
     "country": "Italy",
     "batch": "B03",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G06-002"
+    ],
+    "disciplineIds": [
+      "P08"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G06-002",
+        "relation": "CUORE 設於 INFN 大薩索國家實驗室。合著者 Carlo Bucci 任職該實驗室，並列為這次公開資料的作者之一。物理結果由跨國 CUORE 合作團隊發表。",
+        "sources": [
+          {
+            "id": "G06-002-P",
+            "url": "https://doi.org/10.1126/science.adp6474",
+            "title": "Constraints on lepton number violation with the 2 tonne · year CUORE dataset"
+          },
+          {
+            "id": "G06-002-I",
+            "url": "https://www.infn.it/en/new-results-on-the-majorana-neutrino-thanks-to-a-noise-cancelling-algorithm/",
+            "title": "New results on the Majorana neutrino thanks to a “noise-cancelling” algorithm"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-057",
@@ -2824,10 +2884,12 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
-      "D-X06"
+      "D-X06",
+      "G06-004"
     ],
     "disciplineIds": [
-      "X06"
+      "X06",
+      "E04"
     ],
     "evidence": [
       {
@@ -2843,6 +2905,22 @@
             "id": "X06-I2",
             "url": "https://www.nist.gov/news-events/news/2023/09/new-spin-squeezing-techniques-let-atoms-work-together-better-quantum",
             "title": "New Spin-Squeezing Techniques Let Atoms Work Together for Better Quantum Measurements"
+          }
+        ]
+      },
+      {
+        "dossierId": "G06-004",
+        "relation": "A. Bellas-Manley 隸屬科羅拉多大學波德分校的 Colorado Center for Astrodynamics Research，負責外推與不確定度分析。第一作者 B. D. Hamlington 隸屬 JPL／Caltech，提出研究構想並進行初始分析。",
+        "sources": [
+          {
+            "id": "G06-004-P",
+            "url": "https://doi.org/10.1038/s43247-024-01761-5",
+            "title": "The rate of global sea level rise doubled during the past three decades"
+          },
+          {
+            "id": "G06-004-F",
+            "url": "https://ashleybellas.github.io/publications/Hamlington_etal_2024.pdf",
+            "title": "The rate of global sea level rise doubled during the past three decades — author-hosted published version"
           }
         ]
       }
@@ -4398,13 +4476,34 @@
     "name": "University of Vienna",
     "country": "Austria",
     "batch": "B07",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G06-005"
+    ],
+    "disciplineIds": [
+      "P05"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G06-005",
+        "relation": "第一作者 Sebastian Pedalino 與實驗團隊隸屬維也納大學物理學院。共同作者 Klaus Hornberger 隸屬杜伊斯堡－埃森大學，參與理論分析。",
+        "sources": [
+          {
+            "id": "G06-005-P",
+            "url": "https://www.nature.com/articles/s41586-025-09917-9",
+            "title": "Probing quantum mechanics with nanoparticle matter-wave interferometry"
+          },
+          {
+            "id": "G06-005-I",
+            "url": "https://www.univie.ac.at/en/news/detail/metal-clumps-in-quantum-state-vienna-research-team-breaks-records",
+            "title": "Metal clumps in quantum state: Vienna research team breaks records"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-169",
@@ -5987,13 +6086,34 @@
     "name": "University of Bern (UniBE)",
     "country": "Switzerland",
     "batch": "B11",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G06-003"
+    ],
+    "disciplineIds": [
+      "E03"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G06-003",
+        "relation": "第一作者 C. J. Huber 與通訊作者 M. Schwikowski 同列伯恩大學與 PSI。Huber 主筆、做實驗與分析，Schwikowski 設計研究並參與野外、分析與寫作。",
+        "sources": [
+          {
+            "id": "G06-003-P",
+            "url": "https://doi.org/10.1038/s41561-023-01366-1",
+            "title": "High-altitude glacier archives lost due to climate change-related melting"
+          },
+          {
+            "id": "G06-003-F",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861377/",
+            "title": "High-altitude glacier archives lost due to climate change-related melting — published full text"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-267",
@@ -7270,13 +7390,52 @@
     "name": "Paul Scherrer Institute (PSI)",
     "country": "Switzerland",
     "batch": "B14",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G06-003",
+      "G06-006"
+    ],
+    "disciplineIds": [
+      "E03",
+      "P08"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G06-003",
+        "relation": "PSI 環境化學實驗室分析所有樣本。GC18 於威尼斯切割，GC20 在 PSI 冷室切割，雙方研究者共同鑽取冰芯。",
+        "sources": [
+          {
+            "id": "G06-003-F",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861377/",
+            "title": "High-altitude glacier archives lost due to climate change-related melting — published full text"
+          },
+          {
+            "id": "G06-003-I",
+            "url": "https://www.psi.ch/en/news/media-releases/glacier-melting-destroys-important-climate-data-archive",
+            "title": "Glacier melting destroys important climate data archive"
+          }
+        ]
+      },
+      {
+        "dossierId": "G06-006",
+        "relation": "CREMA 團隊在 PSI 的 CHRISP 設施完成測量。Aldo Antognini 同列 ETH Zürich 與 PSI，作者名單亦列出 PSI 中子及緲子科學中心成員。",
+        "sources": [
+          {
+            "id": "G06-006-P",
+            "url": "https://doi.org/10.1126/science.adj2610",
+            "title": "The helion charge radius from laser spectroscopy of muonic helium-3 ions"
+          },
+          {
+            "id": "G06-006-I",
+            "url": "https://www.psi.ch/en/news/media-releases/new-standards-in-nuclear-physics",
+            "title": "New standards in nuclear physics"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-348",
@@ -8307,13 +8466,34 @@
     "name": "National Institute for Astrophysics (INAF)",
     "country": "Italy",
     "batch": "B17",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G06-001"
+    ],
+    "disciplineIds": [
+      "E05"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G06-001",
+        "relation": "本論文由馬普天文物理研究所 C. M. O’Riordan 領銜。聯名作者 M. Castellano 隸屬 INAF 羅馬天文臺，G. Castignani 隸屬 INAF 波隆那天文物理與太空科學觀測站。發現者 B. Altieri 任職歐洲太空總署。",
+        "sources": [
+          {
+            "id": "G06-001-P",
+            "url": "https://doi.org/10.1051/0004-6361/202453014",
+            "title": "Euclid: A complete Einstein ring in NGC 6505"
+          },
+          {
+            "id": "G06-001-I",
+            "url": "https://www.media.inaf.it/2025/02/10/anello-einstein-euclid/",
+            "title": "Un anello perfetto per Euclid"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-416",

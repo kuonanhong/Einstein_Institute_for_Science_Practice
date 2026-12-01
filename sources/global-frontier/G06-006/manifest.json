@@ -1,0 +1,15 @@
+{
+  "dossierId": "G06-006",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G06-006/check_helion.py",
+      "sha256": "f480263a8e0541511723611e7ae5041e729f90a6c70562113001567889f0d2ec"
+    },
+    "summary": "由三線重算有約束的蘭姆位移 1258.598598 meV、氦三核半徑 1.9700720±0.0009357 fm。執行 python3 check_helion.py，需 NumPy。"
+  },
+  "notes": [
+    "程式自行實作。個別量測數字與理論輸入取自 Science 388, 854–858 的式 (5)–(17)，未轉載期刊全文或整張圖。"
+  ]
+}

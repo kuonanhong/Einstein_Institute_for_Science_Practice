@@ -1,12 +1,16 @@
 # 愛因斯坦理科實踐學院 · 全球前沿研究與 GitHub 發布版
 
-Einstein Science Academy — Frontiers of Science · **4.5.0 / 2026-12-01**
+Einstein Science Academy — Frontiers of Science · **4.6.0 / 2026-12-01**
 
 以原始論文、核心推導、未解問題及可執行實作建立理學知識體系。網站、研究資料、實作紀錄與匯出文件由同一批來源建置。
 
+## 小郭知識卡與全球前沿第六輯
+
+本輯新增七篇研究、七張知識卡，整理 41 步推導、33 筆逐篇來源與 14 個研究問題。可以從「看到亮環，能知道多少暗物質？」或「為什麼名目 5% 的檢定會得到 5.83% 的錯誤發現率？」讀起，逐步追到研究論文與實際核算的程式。全球前沿六輯合計 65 篇，全站共 142 篇研究檔案，學院研究卡累計 19 張。[閱讀第六輯](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/global/G06) · [小郭研究知識卡](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards) · [逐篇來源 CSV](exports/global-G06-sources.csv) · [下載全部研究卡](exports/xiaoguo-knowledge-cards.zip)
+
 ## 小郭知識卡與全球前沿第五輯
 
-新增九家機構的九篇研究，共 51 步推導、41 筆逐篇來源紀錄、18 個研究問題，以及十二張逐題知識卡。其中三張另從華威大學、馬普核物理研究所與 Gaia 的既有導讀整理。卡片有短答、推理、適用條件、自測、數值核對及原始來源，可在學院閱讀，亦可用小郭知識庫的 Markdown 格式下載。五輯合計 58 篇全球前沿導讀，全站 135 篇研究檔案。[閱讀小郭知識卡](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards) · [閱讀第五輯](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/global/G05) · [下載十二張卡](exports/xiaoguo-knowledge-cards.zip) · [逐篇來源 CSV](exports/global-G05-sources.csv)
+新增九家機構的九篇研究，共 51 步推導、41 筆逐篇來源紀錄、18 個研究問題，以及十二張逐題知識卡。其中三張另從華威大學、馬普核物理研究所與 Gaia 的既有導讀整理。卡片有短答、推理、適用條件、自測、數值核對及原始來源，可在學院閱讀，亦可用小郭知識庫的 Markdown 格式下載。五輯合計 58 篇全球前沿導讀，全站 135 篇研究檔案。[閱讀小郭知識卡](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards) · [閱讀第五輯](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/global/G05) · [下載歷輯研究卡](exports/xiaoguo-knowledge-cards.zip) · [逐篇來源 CSV](exports/global-G05-sources.csv)
 
 ## 全球前沿第四輯
 
@@ -95,7 +99,7 @@ npm run build
 | data/frontier-*.json | 原有 12 份延伸導讀 |
 | practices/modules/ | 40 個領域專屬縮小模型 |
 | reports/practice-results.json | 實際執行紀錄、參數、數值與驗收 |
-| exports/frontier-dossiers.md | 58 份全球精選、25 份機構專題、40 份學門專題及 12 份延伸導讀合輯 |
+| exports/frontier-dossiers.md | 65 份全球精選、25 份機構專題、40 份學門專題及 12 份延伸導讀合輯 |
 | exports/dossiers/ | 逐篇 Markdown，含推導與實作數值 |
 | exports/discipline-research-coverage.csv | 40 學門逐門覆蓋與實作狀態 |
 | exports/institution-research-ledger.json | 500 機構進度、作者隸屬及來源證據 |

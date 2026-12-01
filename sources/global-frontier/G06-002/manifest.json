@@ -1,0 +1,31 @@
+{
+  "dossierId": "G06-002",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G06-002/fig4_ROIfit.C",
+      "sha256": "ad715166bda64c8c74887cbc0db50af73e089646f2a2dd1c7590066eb7979df6",
+      "url": "https://zenodo.org/api/records/15742646/files/CUORE_data_release_2TY.zip/content",
+      "license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+      "description": "CUORE 資料作者 Surukuchi、Bucci、Alfonso、Campani。能譜圖 4 的公開 ROOT 巨集，未修改。"
+    },
+    {
+      "path": "sources/global-frontier/G06-002/figS4_postDistr2.C",
+      "sha256": "049d19607dacece6923047cbb578a78a0c1de6e629ec37076802fcf49daf5c8c",
+      "url": "https://zenodo.org/api/records/15742646/files/CUORE_data_release_2TY.zip/content",
+      "license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+      "description": "同一作者資料版本。圖 S4 的公開後驗 ROOT 巨集，未修改。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G06-002/check_posterior.py",
+      "sha256": "e9d9305ecdf5f70ac11423b663144c25d69e2e979476ca935e123ec12e639904"
+    },
+    "summary": "由已發布 44 個能量箱重算 3,504 件，再從 5,000 格後驗求得 90% 率分位 1.994887×10⁻²⁶／年與半衰期下限 3.474618×10²⁵ 年。"
+  },
+  "notes": [
+    "兩份作者巨集自 Zenodo 15742646 的 CUORE_data_release/ 目錄摘出，位元組未改動。整份 ZIP 的作者端 MD5 為 449a95dc73e983688aadc4f6b66a7cea，已於取得時比對。",
+    "署名 Pranava Teja Surukuchi、Carlo Bucci、Krystal Alfonso、Alice Campani 及 CUORE Collaboration。數值核對的 Python 程式由本站撰寫。"
+  ]
+}

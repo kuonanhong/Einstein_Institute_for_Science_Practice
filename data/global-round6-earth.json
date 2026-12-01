@@ -1,0 +1,680 @@
+[
+  {
+    "id": "G06-003",
+    "collectionId": "G06",
+    "title": "冰芯還留著冬夏溫度，為何硫酸根已經失真？",
+    "titleEn": "High-altitude glacier archives lost due to climate change-related melting",
+    "focusDisciplineId": "E03",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E03",
+      "E01",
+      "C04"
+    ],
+    "institutionKey": "ni2026-266",
+    "institutionName": "伯恩大學與保羅謝勒研究所（PSI）等合作機構",
+    "institutionIds": [
+      "ni2026-266",
+      "ni2026-347"
+    ],
+    "institutionRelation": "第一作者 C. J. Huber 與通訊作者 M. Schwikowski 同列伯恩大學與 PSI。Huber 主筆、做實驗與分析，Schwikowski 設計研究並參與野外、分析與寫作。PSI 環境化學實驗室分析所有樣本。GC18 於威尼斯切割，GC20 在 PSI 冷室切割，雙方研究者共同鑽取冰芯。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-266",
+        "relation": "第一作者 C. J. Huber 與通訊作者 M. Schwikowski 同列伯恩大學與 PSI。Huber 主筆、做實驗與分析，Schwikowski 設計研究並參與野外、分析與寫作。",
+        "sourceIds": [
+          "G06-003-P",
+          "G06-003-F"
+        ]
+      },
+      {
+        "id": "ni2026-347",
+        "relation": "PSI 環境化學實驗室分析所有樣本。GC18 於威尼斯切割，GC20 在 PSI 冷室切割，雙方研究者共同鑽取冰芯。",
+        "sourceIds": [
+          "G06-003-F",
+          "G06-003-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "summary": "研究者在瑞士 Corbassière 冰川相鄰位置分別於 2018、2020 年鑽取粒雪芯。選出兩支芯共同保存的年代，水的氧同位素仍呈可辨季節變化，深部可溶離子的峰值和累積量卻已改變。跨物種比較提供了辨認融水淋洗的途徑。",
+    "researchQuestion": "如何區分區域大氣沉降本來就少、融水在原層內重新分配溶質，以及溶質已經離開所比較的雪層？",
+    "whyFrontier": "取芯年代晚兩年，就可能改變同一年代雪層所保存的化學證據。重新解讀高海拔環境史，需要知道每個代用指標能保存多久、受擾後又能回答哪些問題。",
+    "prerequisites": [
+      "氧同位素比值與年層定年",
+      "雪水當量與面積庫存",
+      "離子層析及粒雪孔隙中的融水傳輸"
+    ],
+    "formalism": {
+      "equation": "Iₛ(t₁,t₂)=Fₛ(t₁)−Fₛ(t₂)，Rₛ=Iₛ,GC20/Iₛ,GC18（t₁<t₂）",
+      "notation": [
+        "Fₛ 是由上往深處累加的物種 s 單位面積質量，單位 mg/cm²；Iₛ 是兩年代界面之間的庫存。",
+        "Rₛ 是相鄰冰芯之比。δ¹⁸O 記作千分偏差，屬水分子組成訊號。"
+      ],
+      "assumptions": [
+        "兩芯的相同年份可靠對齊；比較的是共同區間，初始沉降的空間差異仍可能影響 Rₛ。"
+      ],
+      "interpretation": "同一物種的累積值相減，可消除起始常數；三種物種的庫存比次序提供選擇性淋洗的檢查。"
+    },
+    "status": "已從作者的兩份逐層資料核對共同年代的三個離子庫存及指定年度樣本數。",
+    "methods": [
+      "以 δ¹⁸O 和銨根季節訊號計數年層",
+      "比較同年代的面積庫存及物種次序",
+      "以水同位素、再凍結冰層與另一冰川的對照判讀融水機制"
+    ],
+    "tags": [
+      "粒雪",
+      "冰芯",
+      "硫酸根",
+      "融水淋洗",
+      "氧同位素"
+    ],
+    "derivation": [
+      {
+        "title": "先讓兩支芯對準同一年代",
+        "equation": "z₁₈(t) ≠ z₂₀(t)，δ¹⁸O=1000×[(¹⁸O/¹⁶O)樣品/(¹⁸O/¹⁶O)標準−1]",
+        "reason": "兩次鑽探相差兩年，後一次的相同年層埋得更深。水同位素和銨根的季節性提供年層錨點。2011.00 年在 GC18 深 13.97 m，在 GC20 深 14.8154 m。",
+        "assumptions": [
+          "沿用作者給定的年齡模型與樣本底界。兩個深度都表示自當次表面算起的距離。"
+        ],
+        "sourceIds": [
+          "G06-003-P",
+          "G06-003-F",
+          "G06-003-D"
+        ]
+      },
+      {
+        "title": "把濃度換成柱面質量",
+        "equation": "ΔIₛ=10⁻⁶ Cₛ ρ Δz   [mg/cm²]",
+        "reason": "一平方公分、厚 Δz 公分的粒雪含 ρΔz 克水當量。若熔融樣用 µg/L 報濃度，乘水量並換單位可求溶質庫存。濃度峰會受層厚與壓密影響，面積庫存可另作檢驗。",
+        "assumptions": [
+          "熔水密度取 1 g/cm³。公開曲線中的濃度已做 3 或 4 點平滑，實作直接取作者所供累積庫存欄。"
+        ],
+        "sourceIds": [
+          "G06-003-F",
+          "G06-003-D"
+        ]
+      },
+      {
+        "title": "消除淺層累積的起始偏移",
+        "equation": "Iₛ=Fₛ(2011.00)−Fₛ(2018.00)",
+        "reason": "GC18 硫酸根兩界面讀值為 0.2967 與 0.0779，差 0.2188 mg/cm²。GC20 相同算法為 0.1621−0.0747=0.0874 mg/cm²。固定年代可避免把額外兩年降雪算入。",
+        "assumptions": [
+          "只選兩芯有精確整年資料列的界面，保留存檔小數精度。"
+        ],
+        "sourceIds": [
+          "G06-003-F",
+          "G06-003-D"
+        ]
+      },
+      {
+        "title": "以不同離子作自然對照",
+        "equation": "R_SO₄=0.39945，R_NO₃=0.56636，R_NH₄=0.83019",
+        "reason": "在固定區間，硫酸根的跨芯庫存比最低。先前阿爾卑斯粒雪的實驗與觀測亦顯示物種移動性不同，與晶界的硫酸根容易被滲水帶走相容。",
+        "assumptions": [
+          "不同物種的比值都採自己的 GC18 庫存作分母；兩個鑽孔未重複取同一柱冰。"
+        ],
+        "sourceIds": [
+          "G06-003-P",
+          "G06-003-D",
+          "G06-003-M"
+        ]
+      },
+      {
+        "title": "庫存減少約束控制體的淨交換",
+        "equation": "ΔIₛ = 輸入ₛ − 輸出ₛ （固定年代層；忽略化學生成／消耗時）",
+        "reason": "若只在所選兩界面內搬移，總量應保存。缺額兼容向更深處移動或側向逕流。融水再凍結層與仍保存的水同位素季節變化，給出與化學訊號不同的交叉檢查。",
+        "assumptions": [
+          "控制體守恆是解讀模型。兩芯的初始空間差、年層誤差和滲水路徑須另行估計。"
+        ],
+        "sourceIds": [
+          "G06-003-P",
+          "G06-003-F",
+          "G06-003-I"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "在科爾巴西耶冰川，2016 年以前的 GC20 深層離子峰較平滑，硫酸根耗減最強。作者以年層、密度、同位素與再凍結冰層等證據解釋為融水淋洗。",
+        "limits": "兩支相鄰芯可比較保存程度。溶質移到更深層與側向流失的份額，仍缺獨立通量量測。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G06-003-P",
+          "G06-003-F",
+          "G06-003-M"
+        ]
+      },
+      {
+        "claim": "重算圖 2 所用公開資料，在 2011.00 至 2018.00 年間，硫酸根、硝酸根、銨根的 GC20／GC18 庫存比分別為 0.39945、0.56636、0.83019。另核對擴展圖 3 所列 2014 與 2015 年兩芯的四個樣本數。",
+        "limits": "這三個比值是本站對作者資料選定共同年代後的計算。0.39945 的分母是另一支較早取得的冰芯，不能直接估成同一冰柱流走的物質比例。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G06-003-F",
+          "G06-003-D"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若在同一冰川增加有足夠間距的重複鑽孔，硫酸根庫存比的空間變異會多大？如何與取芯間隔造成的差異分離？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-003-P",
+          "G06-003-F",
+          "G06-003-D"
+        ]
+      },
+      {
+        "question": "若在近不透水冰層的側緣量測逕流，並把鑽探延伸到更深處，能否分解深層再沉積和側流的質量份額？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-003-P",
+          "G06-003-F",
+          "G06-003-M"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G06-003-P",
+        "title": "High-altitude glacier archives lost due to climate change-related melting",
+        "url": "https://doi.org/10.1038/s41561-023-01366-1",
+        "authors": [
+          "C. J. Huber",
+          "A. Eichler",
+          "E. Mattea",
+          "S. Brütsch",
+          "T. M. Jenk",
+          "J. Gabrieli",
+          "C. Barbante",
+          "M. Schwikowski"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1038/s41561-023-01366-1",
+        "status": "Nature Geoscience 研究短報",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對所採冰芯、共同年代及主要結論。"
+      },
+      {
+        "id": "G06-003-F",
+        "title": "High-altitude glacier archives lost due to climate change-related melting — published full text",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861377/",
+        "authors": [
+          "C. J. Huber",
+          "A. Eichler",
+          "E. Mattea",
+          "S. Brütsch",
+          "T. M. Jenk",
+          "J. Gabrieli",
+          "C. Barbante",
+          "M. Schwikowski"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "作者期刊全文及擴展圖表，CC BY 4.0",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "逐段核對作者隸屬、方法、圖 2、擴展圖 3、取芯位置與融水機制的判讀邊界。"
+      },
+      {
+        "id": "G06-003-D",
+        "title": "Grand Combin and Colle Gnifetti Ice Cores, European Alps, 2003–2021 Major Ion Concentration, d18O, and Temperature Data",
+        "url": "https://doi.org/10.25921/03em-gx11",
+        "authors": [
+          "C. J. Huber",
+          "A. Eichler",
+          "E. Mattea",
+          "S. Brütsch",
+          "T. M. Jenk",
+          "J. Gabrieli",
+          "C. Barbante",
+          "M. Schwikowski"
+        ],
+        "year": 2023,
+        "date": null,
+        "type": "data",
+        "doi": "10.25921/03em-gx11",
+        "status": "NOAA/WDS Paleoclimatology 資料集",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "下載 GC18 與 GC20 兩份作者資料，核對欄位、深度單位、平滑方式、累積起始值與 381 筆紀錄。"
+      },
+      {
+        "id": "G06-003-I",
+        "title": "Glacier melting destroys important climate data archive",
+        "url": "https://www.psi.ch/en/news/media-releases/glacier-melting-destroys-important-climate-data-archive",
+        "authors": [
+          "Paul Scherrer Institut"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "PSI 研究團隊說明",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對國際合作、融水與可溶離子訊號的解釋。"
+      },
+      {
+        "id": "G06-003-M",
+        "title": "Meltwater-induced relocation of chemical species in Alpine firn",
+        "url": "https://doi.org/10.3402/tellusb.v53i2.16575",
+        "authors": [
+          "A. Eichler",
+          "M. Schwikowski",
+          "H. W. Gäggeler"
+        ],
+        "year": 2001,
+        "date": null,
+        "type": "paper",
+        "doi": "10.3402/tellusb.v53i2.16575",
+        "status": "Tellus B 原始觀測研究",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對研究區段的選擇性淋洗次序及銨根與硫酸根的差異。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G06-003-P",
+        "purpose": "找出作者想用冰芯重建的大氣訊號。"
+      },
+      {
+        "sourceId": "G06-003-F",
+        "purpose": "對照圖 2 的濃度曲線與累積量，再查擴展圖 3 的年度樣本數。"
+      },
+      {
+        "sourceId": "G06-003-D",
+        "purpose": "比對同一年的兩個深度與累積欄，親自將兩界面相減。"
+      },
+      {
+        "sourceId": "G06-003-M",
+        "purpose": "用獨立資料檢查離子遷移次序。"
+      }
+    ],
+    "reproduction": {
+      "title": "用兩支粒雪芯的公開剖面，重算固定年代的離子庫存比",
+      "inputs": "同目錄放置 check_firn.py、huber2023-gc18.txt 與 huber2023-gc20.txt。",
+      "steps": [
+        "執行 python3 check_firn.py。讀取官方檔案中註解後的資料列。",
+        "檢查年代排序及 2011.00、2018.00 兩個界面是否唯一。",
+        "各離子以較古老界面累積值減去較年輕界面值，再求 GC20／GC18。",
+        "按 2014、2015 年分組，與擴展圖 3 的樣本數交叉比對。"
+      ],
+      "baseline": "擴展圖 3 中 GC18 兩年為 20、18 筆，GC20 為 27、15 筆。圖 2h 顯示硫酸根庫存缺額。",
+      "compute": "已執行 Python 3 標準庫程式，無網路依賴。",
+      "scope": "重取圖 2 資料中的區間庫存及四個指定年度樣本數。研究使用的定年、空間誤差和離子顯著性檢定各有額外輸入。",
+      "diagnostics": [
+        "兩芯年齡排序、精確整年列的唯一性。",
+        "三個庫存比回歸檢查、四個出版樣本數驗收。"
+      ],
+      "deliverables": [
+        "兩份原格式公開冰芯剖面。",
+        "可離線重跑的跨芯庫存比較程式。"
+      ],
+      "expectedOutcome": "硫酸根、硝酸根與銨根之比分別為 0.39945、0.56636 與 0.83019。"
+    },
+    "knowledgeCard": {
+      "question": "同一段年代的冰芯，氧同位素仍有冬夏週期，為什麼不能照常拿硫酸根重建空氣污染？",
+      "answer": "融水會沿粒雪孔隙帶走可溶離子。水分子的氧同位素仍能保留季節訊號時，硫酸根的庫存就可能已經改變。",
+      "reasoning": [
+        "先按沉積年代對齊 2018、2020 年取出的相鄰冰芯。選相同深度，會把不同年代的雪放在一起比較。",
+        "取共同的 2011.00–2018.00 年代界面。2018 年芯在此區間的硫酸根庫存為 0.2188 mg/cm²，2020 年芯為 0.0874 mg/cm²，比值約 0.399。比較的是每單位面積保存的總質量。",
+        "同層段銨根庫存比約 0.830。這種物種排序與各離子在晶粒及晶界中的分布、接觸融水後的移動性相容。應對每一種環境指標分別檢驗保存程度。"
+      ],
+      "boundary": "兩支芯取自相鄰地點。這組對照支持融水淋洗，但精確區分原有空間差、離子下移與側向逕流，仍需要重複鑽孔或直接測量。",
+      "recallQuestion": "如果一層中的硫酸根峰移到同一比較區間的下一層，沒有溶質進出兩端，濃度峰與區間庫存會各自怎樣改變？",
+      "recallAnswer": "峰位和各層濃度可改變；把全部層的濃度按水當量加權後求和，區間庫存應保存。若連庫存也有差異，就要檢查邊界通量、起始空間差或定年誤差。",
+      "sourceIds": [
+        "G06-003-P",
+        "G06-003-F",
+        "G06-003-D",
+        "G06-003-M"
+      ]
+    }
+  },
+  {
+    "id": "G06-004",
+    "collectionId": "G06",
+    "title": "全球海平面上升速率怎麼從同一條高度曲線中翻倍？",
+    "titleEn": "The rate of global sea level rise doubled during the past three decades",
+    "focusDisciplineId": "E04",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E04",
+      "E03",
+      "X01"
+    ],
+    "institutionKey": "ni2026-087",
+    "institutionName": "科羅拉多大學波德分校 CCAR 與 JPL 等合作機構",
+    "institutionIds": [
+      "ni2026-087"
+    ],
+    "institutionRelation": "A. Bellas-Manley 隸屬科羅拉多大學波德分校的 Colorado Center for Astrodynamics Research，負責外推與不確定度分析。第一作者 B. D. Hamlington 隸屬 JPL／Caltech，提出研究構想並進行初始分析。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-087",
+        "relation": "A. Bellas-Manley 隸屬科羅拉多大學波德分校的 Colorado Center for Astrodynamics Research，負責外推與不確定度分析。第一作者 B. D. Hamlington 隸屬 JPL／Caltech，提出研究構想並進行初始分析。",
+        "sourceIds": [
+          "G06-004-P",
+          "G06-004-F"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "summary": "全球海平面紀錄報的是高度，關心海岸適應的問題往往問速率。研究者把 1993–2023 年衛星資料擬合成二次曲線，比較曲線兩端的導數。加速度很小，但累積 31 年後，估得的端點速率相差約一倍。",
+    "researchQuestion": "固定上升加速度的模型如何將高度、速率與時間區間連結？更換資料處理或外推基準年，會改變哪些結果？",
+    "whyFrontier": "幾十年的精密測高使研究者可以區分長期上升速率與其變化率。氣候波動、儀器交接和時間相關誤差仍會影響區間估計；把導數與未來軌跡連在一起有助於檢查這些限制。",
+    "prerequisites": [
+      "雷達測高及地球參考框架",
+      "中心化最小平方與多項式導數",
+      "序列相關與參數誤差傳播"
+    ],
+    "formalism": {
+      "equation": "h(t)=c+bτ+½aτ²，v(t)=b+aτ，τ=t−2008.5",
+      "notation": [
+        "h 是全球平均海面高度異常值（mm），b 是中點速率（mm/年），a 是加速度（mm/年²）。",
+        "以 2008.5 為原點，1993 年初、2023 年底的 τ 分別約為 −15.5、+15.5 年。"
+      ],
+      "assumptions": [
+        "二次式描述觀測期間的低頻趨勢；發布產品以共同參考框架校準不同衛星任務並移除季節訊號。"
+      ],
+      "interpretation": "在固定加速度近似下，兩個時刻的速率差只與其時間間隔有關，改變高度零點也不改變導數。"
+    },
+    "status": "已用 GSFC v5.1 逐週期高度重算四個原文捨入值，另保存與原文外推值的差異。",
+    "methods": [
+      "篩選衛星週期與去季節化海面高度欄",
+      "中心化二次最小平方擬合",
+      "起訖速率、校正欄位與外推端點敏感度"
+    ],
+    "tags": [
+      "全球海平面",
+      "衛星測高",
+      "加速度",
+      "GIA",
+      "時間序列"
+    ],
+    "derivation": [
+      {
+        "title": "先決定量測的高度與資料版本",
+        "equation": "hᵢ=GMSL_GIA,去季節(tᵢ)，1993≤tᵢ<2024",
+        "reason": "採指定檔的第 3 欄週期中央年份與第 12 欄全球平均海面異常。第 12 欄含冰後均衡調整（GIA）、60 日高斯型平滑，年和半年訊號已移除。每個有效週期給一筆擬合輸入。",
+        "assumptions": [
+          "NASA 檔反映資料處理版本，2022 年後有 Sentinel-6 暫定數值。此為全球資料產品，不含各地相對海岸陸地沉降。"
+        ],
+        "sourceIds": [
+          "G06-004-P",
+          "G06-004-F",
+          "G06-004-D",
+          "G06-004-T"
+        ]
+      },
+      {
+        "title": "用中點作時間原點",
+        "equation": "Xᵢ=(1,τᵢ,τᵢ²)，β̂=(XᵀX)⁻¹Xᵀh=(c,b,q)",
+        "reason": "將歷年減 2008.5 可避免以公元年份的平方解一個尺度很差的數值問題。程式進一步把 τ 和 τ² 各自去均值，用兩元正規方程解出 b 與 q。",
+        "assumptions": [
+          "週期均給相同回歸權重。做點估計時不把 1,141 筆相鄰週期當成推算信賴區間的獨立樣本。"
+        ],
+        "sourceIds": [
+          "G06-004-F",
+          "G06-004-D",
+          "G06-004-T"
+        ]
+      },
+      {
+        "title": "二次項與加速度相差一個 2",
+        "equation": "a=2q，v(t)=b+aτ",
+        "reason": "對高度求導得到速率，再求一次導數才得到加速度。重算 b=3.26330 mm/年，a=0.07665 mm/年²，在論文顯示精度分別為 3.3 和 0.08。",
+        "assumptions": [
+          "只在採用二次近似的時段把 a 視為常數。"
+        ],
+        "sourceIds": [
+          "G06-004-P",
+          "G06-004-F",
+          "G06-004-T"
+        ]
+      },
+      {
+        "title": "用同條曲線比較同一尺度的速率",
+        "equation": "v(1993)=b−15.5a，v(2024)=b+15.5a",
+        "reason": "兩端重算得 2.07520、4.45140 mm/年，比值 2.1450。另取無 GIA 的第 13 欄，中點速率改變約 0.24343 mm/年，加速度改變量不到 0.000002 mm/年²。線性時間校正對一次、二次導數影響不同。",
+        "assumptions": [
+          "第二端以 2024.00 代表 2023 年底，估計的是平滑軌跡的導數。GIA 欄位比較限於此產品。"
+        ],
+        "sourceIds": [
+          "G06-004-P",
+          "G06-004-D",
+          "G06-004-T"
+        ]
+      },
+      {
+        "title": "把未來區間的高度差寫成積分",
+        "equation": "Δh=b(τ₂−τ₁)+½a(τ₂²−τ₁²)",
+        "reason": "保留本次未捨入係數，2020.0–2050.0 高度差為 158.84 mm。原文表 1 最後一列為 169±52 mm。本次中心值低 10.16 mm；若只代入兩個已捨入係數便會得到另一個數字。",
+        "assumptions": [
+          "以同一基準年計算兩端，前提為估得的加速度繼續維持。資料版本或估計流程之差要另行分解。"
+        ],
+        "sourceIds": [
+          "G06-004-F",
+          "G06-004-D",
+          "G06-004-T"
+        ]
+      },
+      {
+        "title": "分析置信帶要保留不同的誤差來源",
+        "equation": "Var[v(t)]=Var(b)+τ²Var(a)+2τCov(a,b)",
+        "reason": "距離中點愈遠，加速度的不確定度對速率的權重愈高。原文考慮序列相關、測高誤差與 GIA 對速率的影響，以一萬次抽樣構造外推區間。",
+        "assumptions": [
+          "上述式子是一般二參數誤差傳播。本站的離線重算核對中央值，沒有重作作者的完整模擬分布。"
+        ],
+        "sourceIds": [
+          "G06-004-P",
+          "G06-004-F",
+          "G06-004-B"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者估得 1993 年初及 2023 年底的全球海平面上升速率分別為 2.1±1.0 與 4.5±1.0 mm/年，為軌跡端點導數，區間為 90%。",
+        "limits": "海岸相對海面同時受地面垂直運動與區域海洋動力影響，全球兩端導數不能直接指定單一城市的上升速率。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G06-004-P",
+          "G06-004-F"
+        ]
+      },
+      {
+        "claim": "本站以 GSFC v5.1 同期 1,141 筆週期值擬合，得中點速率 3.26330 mm/年、加速度 0.07665 mm/年²、兩端速率 2.07520 與 4.45140 mm/年，在展示精度下重現四個原文中央值。",
+        "limits": "完整資料處理差異仍存在：2020–2050 固定加速度外推為 158.84 mm，與原表末列的 169 mm 相差 −10.16 mm。此差異的來源尚未確定。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G06-004-P",
+          "G06-004-F",
+          "G06-004-D",
+          "G06-004-T"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若在同一個任務交接處引入小的高度階躍，二次項對階躍的位置和大小多敏感？可用交接重疊期及驗潮記錄估計。",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-004-F",
+          "G06-004-T",
+          "G06-004-B"
+        ]
+      },
+      {
+        "question": "用原文分析當時的精確版本、去季節方法與推估樣本，能否重現表 1 末列的 169 mm？哪些設定可解釋本次留下的 10.16 mm 差異？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-004-F",
+          "G06-004-D",
+          "G06-004-T"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G06-004-P",
+        "title": "The rate of global sea level rise doubled during the past three decades",
+        "url": "https://doi.org/10.1038/s43247-024-01761-5",
+        "authors": [
+          "B. D. Hamlington",
+          "A. Bellas-Manley",
+          "J. K. Willis",
+          "S. Fournier",
+          "N. Vinogradova",
+          "R. S. Nerem",
+          "C. G. Piecuch",
+          "P. R. Thompson",
+          "R. Kopp"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1038/s43247-024-01761-5",
+        "status": "Communications Earth & Environment 期刊論文",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對 1993–2023 資料範圍、全球速率與未來軌跡的條件。"
+      },
+      {
+        "id": "G06-004-F",
+        "title": "The rate of global sea level rise doubled during the past three decades — author-hosted published version",
+        "url": "https://ashleybellas.github.io/publications/Hamlington_etal_2024.pdf",
+        "authors": [
+          "B. D. Hamlington",
+          "A. Bellas-Manley",
+          "J. K. Willis",
+          "S. Fournier",
+          "N. Vinogradova",
+          "R. S. Nerem",
+          "C. G. Piecuch",
+          "P. R. Thompson",
+          "R. Kopp"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "共同作者託管的出版全文",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對 CCAR 隸屬、貢獻說明、圖 1、圖 2、表 1、時間中點、90% 區間及模擬方法。"
+      },
+      {
+        "id": "G06-004-D",
+        "title": "Global Mean Sea Level Trend from Integrated Multi-Mission Ocean Altimeters, Version 5.1",
+        "url": "https://doi.org/10.5067/GMSLM-TJ151",
+        "authors": [
+          "NASA Goddard Space Flight Center",
+          "PO.DAAC"
+        ],
+        "year": 2021,
+        "date": null,
+        "type": "data",
+        "doi": "10.5067/GMSLM-TJ151",
+        "status": "NASA 測高整合資料產品 v5.1",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "憑論文所列 DOI 與實際下載原檔內的出處、版本及適用期間確認產品身分。"
+      },
+      {
+        "id": "G06-004-T",
+        "title": "GMSL_TPJAOS_5.1.txt, archived NASA GSFC cycle means through August 2024",
+        "url": "https://svs.gsfc.nasa.gov/webapps/sealevelgraphs/Updated/data/GMSL_TPJAOS_5.1.txt",
+        "authors": [
+          "NASA Goddard Space Flight Center"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "data",
+        "doi": null,
+        "status": "NASA SVS 存檔中含欄位定義的 ASCII 資料",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "逐列讀取第 3、12、13 欄。用 2024 年初以前的有效列重算導數、截尾結果及兩種 GIA 處理。"
+      },
+      {
+        "id": "G06-004-B",
+        "title": "On the “Cal-Mode” Correction to TOPEX Satellite Altimetry and Its Effect on the Global Mean Sea Level Time Series",
+        "url": "https://doi.org/10.1002/2017JC013090",
+        "authors": [
+          "B. D. Beckley",
+          "P. S. Callahan",
+          "D. W. Hancock",
+          "G. T. Mitchum",
+          "R. D. Ray"
+        ],
+        "year": 2017,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1002/2017JC013090",
+        "status": "Journal of Geophysical Research: Oceans 原始校準研究",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對儀器校正、驗潮站交叉比較與早期 TOPEX 漂移對長期海面序列的影響。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G06-004-P",
+        "purpose": "先辨認高度與上升速率在摘要中各自的單位。"
+      },
+      {
+        "sourceId": "G06-004-F",
+        "purpose": "查圖 1 與表 1 使用的擬合時段、信賴水準與外推區間。"
+      },
+      {
+        "sourceId": "G06-004-T",
+        "purpose": "以檔頭核對平滑、去季節與 GIA 欄位，再對照逐週期時間。"
+      },
+      {
+        "sourceId": "G06-004-B",
+        "purpose": "追蹤不同衛星的測距偏差如何進入同一條長序列。"
+      }
+    ],
+    "reproduction": {
+      "title": "從同版 NASA 全球週期測高值重估速率、加速度與外推差額",
+      "inputs": "將 check_sealevel.py 與指定的 GMSL_TPJAOS_5.1.txt 放在同一資料夾。",
+      "steps": [
+        "執行 python3 check_sealevel.py，先篩選 1993.0 至 2024.0 以前的週期及缺值。",
+        "設定 τ=t−2008.5，對第 12 欄作帶截距的二次最小平方。",
+        "對照兩端一階導數、中點速率和二階導數。另用第 13 欄重跑，比較 GIA 校正效果。",
+        "將結束年從 2017 逐年延伸至 2023，輸出各次模型的 2020–2050 高度差，與表 1 比對。"
+      ],
+      "baseline": "表 1 最後一列的速率 3.3、加速度 0.08，圖文的兩端速率 2.1 與 4.5；同列 2020–2050 年高度差 169 mm。",
+      "compute": "Python 3 標準庫，已實跑，無第三方依賴。",
+      "scope": "從公開整合產品重算中央估計。未重做衛星測距校準、任務交接或 Monte Carlo 區間。",
+      "diagnostics": [
+        "檢查 1,141 個有效週期與固定版本雜湊。",
+        "比較有無 GIA 的二次項、截尾結果及未捨入外推差額。"
+      ],
+      "deliverables": [
+        "原格式 GSFC ASCII 時序與版本來源。",
+        "可從原數列重算的二次回歸與敏感度程式。"
+      ],
+      "expectedOutcome": "中央加速度 0.07665 mm/年²，兩端速率比 2.1450；保留表 1 最末外推值差 −10.16 mm。"
+    },
+    "knowledgeCard": {
+      "question": "全球海平面平均每年上升約 3.3 毫米，為什麼同一研究又說上升速率已經翻倍？",
+      "answer": "3.3 毫米／年是整段紀錄中點附近的速率。高度曲線向上彎時，末端的切線比起點更陡，所以起點約 2.1、終點約 4.5 毫米／年可以同時成立。",
+      "reasoning": [
+        "把年分從 2008.5 起算，將高度寫成 h=c+bτ+½aτ²。一次求導得速率 b+aτ，再求導才是加速度 a。若忘記二次項前的 ½，會把加速度算錯一倍。",
+        "用 NASA 於 2024 年存檔的 1,141 個同期有效衛星週期重算，b=3.26330 mm/年，a=0.07665 mm/年²。前後各離中點 15.5 年，起訖導數為 2.07520 與 4.45140 mm/年。",
+        "若將同一加速度延伸到 2050 年，必須積分整段速率。本站在 2020–2050 年得到 158.84 mm，原文表 1 為 169 mm；兩者差 10.16 mm，這項外推仍待釐清。"
+      ],
+      "boundary": "翻倍指全球平均高度趨勢的端點速率。短期海洋變動、資料修訂、未來加速度變化和當地地層升降都會影響其他時間尺度或沿海地點的估計。",
+      "recallQuestion": "若某段海面曲線額外加上一個 0.24τ 毫米的線性校正，同一模型的中點速率與加速度分別會怎樣變？",
+      "recallAnswer": "中點速率增加 0.24 mm/年，加速度維持原值，因為線性校正的一階導數為常數、二階導數為零。",
+      "sourceIds": [
+        "G06-004-P",
+        "G06-004-F",
+        "G06-004-D",
+        "G06-004-T"
+      ]
+    }
+  }
+]

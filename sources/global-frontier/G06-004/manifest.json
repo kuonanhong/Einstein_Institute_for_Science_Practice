@@ -1,0 +1,23 @@
+{
+  "dossierId": "G06-004",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G06-004/GMSL_TPJAOS_5.1.txt",
+      "sha256": "d78943ff0c5316d0fb61e7cf503033d2a11be3c0e007f40efdc5bf618610f3b9",
+      "url": "https://svs.gsfc.nasa.gov/webapps/sealevelgraphs/Updated/data/GMSL_TPJAOS_5.1.txt",
+      "license": "NASA/PO.DAAC 公開資料，可不受限制重用（保留原檔要求之引用）",
+      "description": "GSFC（2021），整合測高產品 v5.1，DOI 10.5067/GMSLM-TJ151。NASA SVS 2024 年副本，原檔未改。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G06-004/check_sealevel.py",
+      "sha256": "02597056fa8ed0360cb64f7e77637d03bf1d2f53b14ac758f5fb92f5c5ecfe03"
+    },
+    "summary": "1,141 個衛星週期重算起訖速率 2.07520 與 4.45140 mm/年，加速度 0.07665 mm/年²。外推 158.84 mm，保留與原表的 −10.16 mm 差額。"
+  },
+  "notes": [
+    "資料政策 https://podaac.jpl.nasa.gov/CitingPODAAC 。查閱於 2026-12-01。程式的重算範圍限於逐週期測高產品。"
+  ]
+}

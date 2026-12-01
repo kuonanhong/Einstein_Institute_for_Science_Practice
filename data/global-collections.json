@@ -1,5 +1,18 @@
 [
   {
+    "id": "G06",
+    "label": "第六輯",
+    "count": 7,
+    "filePrefix": "global-round6-",
+    "regions": [
+      "cosmos",
+      "earth",
+      "matter",
+      "statistics"
+    ],
+    "description": "從星系的重力透鏡環、阿爾卑斯山冰芯與衛星海面高度，一路讀到大型團簇的量子干涉，以及多重檢定的反例。七張小郭知識卡都附有能自行重跑的數值核對。"
+  },
+  {
     "id": "G05",
     "label": "第五輯",
     "count": 9,

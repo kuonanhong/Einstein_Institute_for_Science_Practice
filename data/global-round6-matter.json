@@ -1,0 +1,605 @@
+[
+  {
+    "id": "G06-005",
+    "collectionId": "G06",
+    "title": "有條紋就表示量子干涉嗎？在 17 萬道爾頓鈉團簇上檢驗兩種預測",
+    "titleEn": "Quantum and classical fringe contrast in near-field sodium-cluster interferometry",
+    "focusDisciplineId": "P05",
+    "group": "物理",
+    "disciplineIds": [
+      "P05",
+      "P03",
+      "X06"
+    ],
+    "institutionKey": "ni2026-168",
+    "institutionName": "維也納大學量子奈米物理團隊／杜伊斯堡－埃森大學",
+    "institutionIds": [
+      "ni2026-168"
+    ],
+    "institutionRelation": "第一作者 Sebastian Pedalino 與實驗團隊隸屬維也納大學物理學院。共同作者 Klaus Hornberger 隸屬杜伊斯堡－埃森大學，參與理論分析。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-168",
+        "relation": "第一作者 Sebastian Pedalino 與實驗團隊隸屬維也納大學物理學院。共同作者 Klaus Hornberger 隸屬杜伊斯堡－埃森大學，參與理論分析。",
+        "sourceIds": [
+          "G06-005-P",
+          "G06-005-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "summary": "三個週期光柵能讓量子波互相干涉，也能讓依古典軌跡前進的粒子排成亮暗條紋。維也納團隊改變中間光柵的功率，逐次量出條紋對比。不同功率下對比如何變化，才給出區分模型的依據。",
+    "researchQuestion": "如何從第三光柵的位置與離子計數估計條紋對比，並檢查所得功率曲線能否由古典軌跡解釋？",
+    "whyFrontier": "平均質量約 172 kDa 的金屬團簇延伸了可直接檢驗質心相干運動的質量範圍。更重的粒子即使條紋更清楚，同一裝置的量子與古典預測也可能重新接近。",
+    "prerequisites": [
+      "德布羅意波長與近軸自由傳播",
+      "週期函數的傅立葉分解",
+      "最小平方法及參數共變異數"
+    ],
+    "formalism": {
+      "equation": "L_T=d²/λ_dB=mv d²/h；V=√(c²+s²)/a",
+      "notation": [
+        "d 是駐波光柵週期，v、m 分別是團簇的縱向速度與質量。",
+        "a、c、s 是擬合計數時的常數項、餘弦與正弦係數。V 是無量綱對比。"
+      ],
+      "assumptions": [
+        "兩光柵間距相等、光柵週期匹配。擬合固定在第一空間諧波，以 133 nm 為週期。"
+      ],
+      "interpretation": "L/L_T 決定相鄰繞射級在傳播中能累積多少相對相位。V 是探測出的計數調制深度，需再和不同動力學模型的功率依賴比較。"
+    },
+    "status": "已由同功率三次原始掃描獨立重算條紋可見度與一階擬合誤差",
+    "derivation": [
+      {
+        "title": "由光場得到空間尺",
+        "equation": "d=λ_L/2=266 nm/2=133 nm",
+        "reason": "入射與反射光形成駐波，光強重複一次的距離是半個光波長。平移第三光柵便等於以已知週期讀取出射團簇密度。",
+        "assumptions": [
+          "近法向反射，光柵方向已對準。"
+        ],
+        "sourceIds": [
+          "G06-005-P",
+          "G06-005-D"
+        ]
+      },
+      {
+        "title": "建立與質量及速度相關的傳播尺度",
+        "equation": "λ_dB=h/(mv)，φₙ=−πn²L/L_T，L_T=mv d²/h",
+        "reason": "第 n 階從週期光柵取得橫向動量 nh/d，飛行 L/v 後產生動能相位。質量或速度增加時，在相同裝置長度內累積的相位都會改變。",
+        "assumptions": [
+          "忽略縱向速度受橫向動量改變的高階修正，每個速度及質量類別分別傳播。"
+        ],
+        "sourceIds": [
+          "G06-005-P"
+        ]
+      },
+      {
+        "title": "辨認兩種條紋的共同成因",
+        "equation": "S(x+d)=S(x)",
+        "reason": "第一與第三光柵可用週期性透射函數描述。在古典模型，中間光柵的偶極力也能像一排微透鏡聚焦粒子。這兩種途徑都容許出現相同週期。",
+        "assumptions": [
+          "古典比較也納入吸收與光學偶極力，並使用同一組質量和速度分布。"
+        ],
+        "sourceIds": [
+          "G06-005-P",
+          "G06-005-J"
+        ]
+      },
+      {
+        "title": "將相位未知的第一諧波改寫成線性模型",
+        "equation": "S(x)=a+c cos(2πx/d)+s sin(2πx/d)，β̂=(XᵀX)⁻¹Xᵀy",
+        "reason": "固定 d 後只剩三個線性係數。直接使用未分箱的光柵位移，避免以未落在峰谷的觀測點估算極值。",
+        "assumptions": [
+          "設計矩陣滿秩，採作者公開擬合程式的等權重最小平方假設。"
+        ],
+        "sourceIds": [
+          "G06-005-P",
+          "G06-005-D"
+        ]
+      },
+      {
+        "title": "由振幅和平均值得到可見度",
+        "equation": "A=√(c²+s²)，V=(Smax−Smin)/(Smax+Smin)=A/a",
+        "reason": "每次掃描都有自己的平均值與相位。把 54–56 號掃描各自擬合，得到 0.07320、0.09754、0.07802，再依梯度與係數共變異數傳遞誤差。",
+        "assumptions": [
+          "a>0，第一諧波主導，局部線性化足以估算本三組資料的擬合不確定度。"
+        ],
+        "sourceIds": [
+          "G06-005-P",
+          "G06-005-D"
+        ]
+      },
+      {
+        "title": "對照功率曲線與傳輸率",
+        "equation": "V觀測(P₂)≈ηV模型(P₂)，η=0.78",
+        "reason": "相同全域因子乘在量子、古典兩條預測曲線上。作者另以透射計數檢查光游離模型及光柵功率，取代讓兩條曲線各自任意縮放的做法。",
+        "assumptions": [
+          "功率區間、速度散布、質量窗與光學性質須共同約束；單點可見度沒有排他性。"
+        ],
+        "sourceIds": [
+          "G06-005-P",
+          "G06-005-I"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "從 15.252 mW 組的 123 筆位置與計數獨立擬合，55、56 號得到 0.097535±0.006983、0.078017±0.007359，取到圖 2a 的報告精度分別為 0.10±0.01、0.08±0.01。54 號為 0.073199±0.008138。",
+        "limits": "同功率的三筆均列出。圖說未給掃描檔號，此處比較同條件數值，未以相近讀值斷定曲線顏色與檔號的對應。",
+        "sourceIds": [
+          "G06-005-P",
+          "G06-005-D"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "論文的中心質量約 172 kDa。在 400 kDa 至 1 MDa 區間，作者觀察到可達 0.66±0.09 的可見度，但在該組條件下兩種模型預測接近。",
+        "limits": "以公開程式中的矩形質量窗，直接對原生質譜點按計數加權可得 168.93974 kDa。此值與文中的有效中心使用不同的質量選擇描述。",
+        "sourceIds": [
+          "G06-005-P",
+          "G06-005-D"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "Talbot–Lau 近場干涉及可調光柵",
+      "固定週期的一階諧波擬合",
+      "以共變異數傳遞可見度不確定度"
+    ],
+    "openQuestions": [
+      {
+        "question": "若把每次掃描的相位當作隨時間漂移的參數，在哪些功率區間仍能分辨兩個模型？能用交錯重測的掃描找出相位漂移與真實對比降低的差別嗎？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-005-P",
+          "G06-005-D"
+        ]
+      },
+      {
+        "question": "如何選取速度、質量與光柵功率，使一百萬道爾頓附近的兩種預測差距，大於質量和速度分布造成的預測帶寬？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-005-P",
+          "G06-005-J"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "用同一功率下的三份原始計數求條紋可見度",
+      "inputs": "Zenodo v1 的 2025-04-22 掃描 54、55、56 與質譜 16，各 .dat 檔保持原有位元組。原始試算表將三次掃描的 P₂ 都列為 15.252 mW。",
+      "steps": [
+        "將材料清單中的四個 .dat 檔和 check_fringes.py 放在同一資料夾。",
+        "以 Python 3 和 NumPy 執行 python3 check_fringes.py，分別讀入 41 個位移及計數。",
+        "以固定 133 nm 的正弦與餘弦做等權擬合，使用 38 個殘差自由度估算每次的係數共變異數。",
+        "比較三個 V 與圖 2a 的取整報告值，再用雙電荷質譜原生分箱核算矩形質量窗的計數加權平均。"
+      ],
+      "baseline": "Nature 圖 2a 的 0.10±0.01、0.08±0.01，配合 Zenodo 公開的 power-scan 方法。",
+      "scope": "本次重算三條掃描的中央值、對稱近似誤差與質量窗平均。全功率掃描的模型判別、傳輸率及宏觀度 μ=15.5 均沿用作者報告。",
+      "compute": "Python 3、NumPy，已離線執行。",
+      "diagnostics": [
+        "兩個諧波係數要同時保留以容許未知相位。",
+        "檢查每組有 41 筆計數。質譜先依雙電荷換算質量，再選擇原生質量分箱。"
+      ],
+      "deliverables": [
+        "三次可見度、一標準差與質譜窗平均",
+        "保留原始計數與核算程式"
+      ],
+      "expectedOutcome": "V 約為 0.07320、0.09754、0.07802，按原生分箱所得質量平均為 168.93974 kDa。"
+    },
+    "sources": [
+      {
+        "id": "G06-005-P",
+        "title": "Probing quantum mechanics with nanoparticle matter-wave interferometry",
+        "url": "https://www.nature.com/articles/s41586-025-09917-9",
+        "authors": [
+          "Sebastian Pedalino",
+          "Bruno E. Ramírez-Galindo",
+          "Richard Ferstl",
+          "Klaus Hornberger",
+          "Markus Arndt",
+          "Stefan Gerlich"
+        ],
+        "year": 2026,
+        "date": "2026-01-21",
+        "type": "paper",
+        "doi": "10.1038/s41586-025-09917-9",
+        "status": "Nature 649, 866–870，已出版",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對圖 2–3、式 (1)–(4)、實驗條件與掃描擬合方法。"
+      },
+      {
+        "id": "G06-005-D",
+        "title": "Probing quantum mechanics with nanoparticle matter-wave interferometry – Dataset and code",
+        "url": "https://zenodo.org/records/17502163",
+        "authors": [
+          "Sebastian Pedalino 等"
+        ],
+        "year": 2025,
+        "date": "2025-11-01",
+        "type": "dataset",
+        "doi": "10.5281/zenodo.17502163",
+        "status": "作者公開資料與程式 v1，CC BY 4.0",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "已下載核實整包 MD5、功率表三列與作者擬合程式，重算選定掃描與質譜。"
+      },
+      {
+        "id": "G06-005-I",
+        "title": "Metal clumps in quantum state: Vienna research team breaks records",
+        "url": "https://www.univie.ac.at/en/news/detail/metal-clumps-in-quantum-state-vienna-research-team-breaks-records",
+        "authors": [
+          "University of Vienna"
+        ],
+        "year": 2026,
+        "date": "2026-01-22",
+        "type": "institution",
+        "doi": null,
+        "status": "維也納大學原始機構說明",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對作者機構與合作分工，定量值採期刊正文。"
+      },
+      {
+        "id": "G06-005-J",
+        "title": "de Broglie and moiré metrology: From atoms to massive metal clusters",
+        "url": "https://ucrisportal.univie.ac.at/en/publications/de-broglie-and-moir%C3%A9-metrology-from-atoms-to-massive-metal-cluste/",
+        "authors": [
+          "Sebastian Pedalino 等"
+        ],
+        "year": 2026,
+        "date": "2026-03-01",
+        "type": "paper",
+        "doi": "10.1116/5.0301389",
+        "status": "AVS Quantum Science 8, 013201",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "同組後續研究的作者摘要與出版紀錄；核對古典莫爾對比恢復及半週期相位翻轉。"
+      }
+    ],
+    "tags": [
+      "物質波",
+      "Talbot–Lau 干涉",
+      "鈉團簇",
+      "莫爾條紋",
+      "可見度"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G06-005-P",
+        "purpose": "先畫出圖 2b 的三條觀測與預測趨勢。"
+      },
+      {
+        "sourceId": "G06-005-D",
+        "purpose": "用相同光柵功率下的三個掃描重算第一諧波。"
+      },
+      {
+        "sourceId": "G06-005-J",
+        "purpose": "以可觀察的相位翻轉比較莫爾條紋如何形成。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "為什麼鈉團簇的條紋更清楚，反而可能更難判斷它是否發生量子干涉？",
+      "answer": "古典光柵會把軌跡聚成條紋，量子物質波也會形成同週期條紋。要分辨兩者，需要找出同一組實驗條件下預測不同的量，例如對比如何隨中間光柵功率改變。",
+      "reasoning": [
+        "光柵週期 d 已知時，將每個位置的計數寫成平均值加上一個正弦與一個餘弦。兩係數合成的振幅除以平均值，就是條紋可見度。",
+        "維也納團隊同一功率的三次公開掃描，得到約 7.3%、9.8%、7.8% 的對比。這證明空間計數受到週期調制，還要比較整條功率曲線才能解讀成因。",
+        "在固定幾何與速度下，團簇越重，德布羅意波長越短，傳播所累積的繞射相位便改變。團隊在更大質量仍見到強條紋，此時量子與古典的對比預測已經接近。"
+      ],
+      "boundary": "圖 2 的模型比較同時約束質量分布、速度、極化率與游離截面。單一掃描不足以重建作者整體的量子判別或宏觀度。",
+      "recallQuestion": "光柵週期、質量均不變，若粒子速度減半，德布羅意波長、Talbot 長度與 L/L_T 各如何變化？",
+      "recallAnswer": "λ_dB=h/(mv) 加倍，L_T=d²/λ_dB 減半。裝置間距 L 固定，L/L_T 加倍。這改變量子預測的位置，古典預測也須依新的速度重算。",
+      "sourceIds": [
+        "G06-005-P",
+        "G06-005-D",
+        "G06-005-J"
+      ]
+    }
+  },
+  {
+    "id": "G06-006",
+    "collectionId": "G06",
+    "title": "從三條光譜線量出氦三原子核的大小，精度最後由誰決定？",
+    "titleEn": "From three muonic-helium transitions to the helion charge radius",
+    "focusDisciplineId": "P08",
+    "group": "物理",
+    "disciplineIds": [
+      "P08",
+      "P05",
+      "X06"
+    ],
+    "institutionKey": "ni2026-347",
+    "institutionName": "瑞士保羅謝勒研究所（PSI）／CREMA 合作組",
+    "institutionIds": [
+      "ni2026-347"
+    ],
+    "institutionRelation": "CREMA 團隊在 PSI 的 CHRISP 設施完成測量。Aldo Antognini 同列 ETH Zürich 與 PSI，作者名單亦列出 PSI 中子及緲子科學中心成員。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-347",
+        "relation": "CREMA 團隊在 PSI 的 CHRISP 設施完成測量。Aldo Antognini 同列 ETH Zürich 與 PSI，作者名單亦列出 PSI 中子及緲子科學中心成員。",
+        "sourceIds": [
+          "G06-006-P",
+          "G06-006-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "summary": "質量較大的負緲子形成緊密的類氫離子，使 2S 態對核電荷延展特別敏感。CREMA 先由三條線抽出能階重心，再比較其中的蘭姆位移與含原子核結構的量子電動力學計算，得到氦三核方均根電荷半徑。",
+    "researchQuestion": "三個雷射線心如何分離蘭姆位移、精細與超精細分裂？改善線心計數後，為何核半徑的不確定度下降得慢？",
+    "whyFrontier": "羈束態精密光譜可以反向檢驗少體原子核計算。定量辨認限制來自哪一項誤差，決定下一步應優先改善量測還是核結構理論。",
+    "prerequisites": [
+      "類氫原子的約化質量與波函數",
+      "精細及超精細耦合的能階重心",
+      "帶實驗不確定度的線性反問題"
+    ],
+    "formalism": {
+      "equation": "E_LS=A−B r_h²+N，r_h=√[(A+N−E_LS)/B]",
+      "notation": [
+        "E_LS 是 2P₁/₂ 與 2S₁/₂ 重心的能量差，以下以 meV 表示。",
+        "r_h 是氦三核方均根電荷半徑（fm）。A 是與核結構無關的 QED 項，B 是有限核大小係數，N 含額外核結構貢獻。"
+      ],
+      "assumptions": [
+        "採論文定義的能階重心與補正項，保持能量和半徑單位一致。"
+      ],
+      "interpretation": "雷射量的是躍遷頻率。從躍遷抽出 E_LS 後，仍需要理論給出 A、B、N，才能反推核電荷分布的二階矩。"
+    },
+    "status": "已由三個公布的線能量重算自由與約束解、核半徑及其誤差預算",
+    "derivation": [
+      {
+        "title": "找出核大小敏感的態",
+        "equation": "aμ∝1/(Zmᵣ)，|ψₙS(0)|²∝(Zmᵣ)³/n³",
+        "reason": "負緲子質量遠大於電子，把類氫波函數壓向原子核。有限電荷分布對 S 態提供與 r_h² 及原點機率密度相關的能量修正，P 態的首階接觸項消失。",
+        "assumptions": [
+          "非相對論接觸展開用於辨認尺度，數值擬合採作者含高階修正的係數。"
+        ],
+        "sourceIds": [
+          "G06-006-P",
+          "G06-006-F"
+        ]
+      },
+      {
+        "title": "從光子頻率轉為三條能量差",
+        "equation": "ΔEᵢ=hνᵢ；(E₁,E₂,E₃)=(1435.951,1293.759,1285.425) meV",
+        "reason": "掃描雷射激發 2S→2P，以延遲的 2P→1S X 光辨認共振。論文報告的三個線心各有約 20 GHz 統計誤差，先轉為可直接比較的能量差。",
+        "assumptions": [
+          "三條線的編號與末態按論文圖 1；2P 自然寬度與線心統計精度須分開。"
+        ],
+        "sourceIds": [
+          "G06-006-P",
+          "G06-006-F",
+          "G06-006-I"
+        ]
+      },
+      {
+        "title": "分開三個能階未知數",
+        "equation": "yᵢ=Eᵢ−bᵢ，y₁=L−H/4+F，y₂=L+3H/4+F，y₃=L−H/4",
+        "reason": "L、H、F 依序為蘭姆位移、2S 超精細分裂、2P 精細分裂。b 為 2P 子能階補正，逐條為 −9.23945、15.05305、−14.80851 meV。",
+        "assumptions": [
+          "b 含 F=1 子能階混合及重心慣例；不宜挪用不同慣例的偏移量。"
+        ],
+        "sourceIds": [
+          "G06-006-P",
+          "G06-006-F"
+        ]
+      },
+      {
+        "title": "三條線給出一個獨立交叉檢查",
+        "equation": "H=y₂−y₁，F=y₁−y₃，L=y₃+H/4",
+        "reason": "由公布的能量直接解得 L≈1258.6124、H≈−166.4845、F≈144.9569 meV。F 與理論 144.979±0.005 meV 相容，使團隊得以在第二種分析中加入精細分裂約束。",
+        "assumptions": [
+          "只有消去未知數時共用的條件相同才可相減。這個三參數解仍包含已列的子能階補正。"
+        ],
+        "sourceIds": [
+          "G06-006-P",
+          "G06-006-F"
+        ]
+      },
+      {
+        "title": "加入精細分裂資訊後改用加權估計",
+        "equation": "θ̂=(MᵀWM)⁻¹MᵀW(y−f Fth)，θ=(L,H)",
+        "reason": "M 是前兩個未知數的設計欄，f=(1,1,0)。以公布線誤差設定 W，重算 L=1258.598598 meV，線心誤差 0.048037 meV。Fth 的不確定度同時傳到兩條線，得到額外 0.003125 meV。",
+        "assumptions": [
+          "假設三個線心的統計誤差互相獨立，用線性響應傳遞同一項理論精細分裂誤差。"
+        ],
+        "sourceIds": [
+          "G06-006-P",
+          "G06-006-F"
+        ]
+      },
+      {
+        "title": "反推半徑與主導誤差",
+        "equation": "∂r_h/∂E_LS=−1/(2Br_h)，∂r_h/∂N=+1/(2Br_h)",
+        "reason": "代入 A=1644.348、N=15.499 meV、B=103.383 meV/fm²，半徑為 1.9700720 fm。N 的不確定度 0.378 meV 比線心合併誤差大，足以主導半徑誤差。",
+        "assumptions": [
+          "小誤差一階展開，主要誤差源以論文所列不確定度合併。N 的多光子交換項需要核結構輸入。"
+        ],
+        "sourceIds": [
+          "G06-006-P",
+          "G06-006-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "由三條已公布的躍遷能量與精細分裂理論約束，重算 E_LS=1258.598598 meV、r_h=1.9700720 fm。半徑的實驗與理論不確定度各為 0.0001179、0.0009283 fm，合成 0.0009357 fm，對應作者報告的 1.97007(94) fm。",
+        "limits": "用了已經擬合及取整的三條線能量、線誤差與理論補正。此核對沒有重做 X 光事件的選擇或線形擬合。",
+        "sourceIds": [
+          "G06-006-P",
+          "G06-006-F"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "不加精細分裂先驗時，三線的 L、H 與 F 各為 1258.612385、−166.484500、144.956940 meV。最後一項與刊載的 144.958 meV 差 0.00106 meV，遠小於實驗所列的 0.114 meV 不確定度。",
+        "limits": "核算採已取整的輸入，保留第三位小數的小差異。只有第一項是 2P₁/₂ 與 2S₁/₂ 重心之差。",
+        "sourceIds": [
+          "G06-006-P",
+          "G06-006-F"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "緲子原子脈衝雷射光譜與延遲 X 光標記",
+      "依自旋多重態建立線性反問題",
+      "加權最小平方估計與共同系統誤差傳遞"
+    ],
+    "openQuestions": [
+      {
+        "question": "若新的三光子交換計算縮小了 N 的不確定度，縮小到哪個量級後，三個線心的統計誤差會與理論貢獻相當？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-006-P",
+          "G06-006-F"
+        ]
+      },
+      {
+        "question": "若普通氦離子光譜日後獨立限制 r_h，可否把 E_LS 反過來當作 N 的實驗估計？比較時，哪些共同的 QED 輸入會造成相關性？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-006-P",
+          "G06-006-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從三個公布的能量差解出氦三核半徑",
+      "inputs": "Science 正文式 (5)–(10)、(16)–(17) 的躍遷能量與核結構項，精細分裂理論約束 144.979(5) meV。數值與單位列於 check_helion.py。",
+      "steps": [
+        "執行 python3 check_helion.py，每個躍遷先扣除 2P 子能階固定偏移。",
+        "解三個線性方程得到自由的 L、H、F，核對文中式 (11)–(13)。",
+        "用理論 Fth 扣去第一與第二條線的精細分裂，按線誤差加權解兩個參數。",
+        "將 L 換成 r_h，分別傳遞線心、精細分裂與核結構的不確定度。"
+      ],
+      "baseline": "期刊所列蘭姆位移 1258.598(48)(3) meV、電荷半徑 1.97007(94) fm。",
+      "scope": "重算從公布線能量到半徑的反演與一階誤差預算。未重跑 OpenScience 的事件解析與雷射光譜軟體。",
+      "compute": "Python 3、NumPy，已離線執行。",
+      "diagnostics": [
+        "檢查精細分裂的共同不確定度是否以同一來源傳遞。",
+        "另列出不加 Fth 的三參數解及由取整輸入帶來的差值。"
+      ],
+      "deliverables": [
+        "三參數與兩參數擬合結果",
+        "半徑與實驗／理論標準不確定度"
+      ],
+      "expectedOutcome": "有約束時的半徑約 1.9700720 fm，總標準不確定度 0.0009357 fm。"
+    },
+    "sources": [
+      {
+        "id": "G06-006-P",
+        "title": "The helion charge radius from laser spectroscopy of muonic helium-3 ions",
+        "url": "https://doi.org/10.1126/science.adj2610",
+        "authors": [
+          "Karsten Schuhmann 等",
+          "CREMA Collaboration"
+        ],
+        "year": 2025,
+        "date": "2025-05-22",
+        "type": "paper",
+        "doi": "10.1126/science.adj2610",
+        "status": "Science 388, 854–858，已出版",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "對讀期刊典藏全文的三條量測、式 (8)–(18) 的能階與核結構補正，以及理論誤差。"
+      },
+      {
+        "id": "G06-006-F",
+        "title": "The helion charge radius from laser spectroscopy of muonic helium-3 ions — journal text",
+        "url": "https://pure.mpg.de/rest/items/item_3652495_1/component/file_3652612/content",
+        "authors": [
+          "Karsten Schuhmann 等",
+          "CREMA Collaboration"
+        ],
+        "year": 2025,
+        "date": "2025-05-22",
+        "type": "paper",
+        "doi": "10.1126/science.adj2610",
+        "status": "馬普學會典藏之期刊全文",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "原文第 854–856 頁核對 PSI 作者隸屬、三線各自的能量誤差、F=1 混合與 15.499(378) meV 的核結構項。"
+      },
+      {
+        "id": "G06-006-I",
+        "title": "New standards in nuclear physics",
+        "url": "https://www.psi.ch/en/news/media-releases/new-standards-in-nuclear-physics",
+        "authors": [
+          "Paul Scherrer Institute"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "PSI 研究成果說明",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對 CHRISP 測量場址、緲子氦三的共振偵測及與普通氦的比較範圍。"
+      },
+      {
+        "id": "G06-006-D",
+        "title": "The helion charge radius from laser spectroscopy of muonic helium-3 ions — OpenScience data and analysis software",
+        "url": "https://doi.org/10.25358/openscience-11269",
+        "authors": [
+          "Karsten Schuhmann 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "dataset",
+        "doi": "10.25358/openscience-11269",
+        "status": "作者列於期刊參考文獻 56 的 OpenScience 資料與分析軟體",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "以期刊第 858 頁資料可用性聲明與文獻 56 查核 DOI。此次以刊載線心核算，未下載資料庫內事件檔。"
+      },
+      {
+        "id": "G06-006-A",
+        "title": "The helion charge radius from laser spectroscopy of muonic helium-3 ions — author manuscript",
+        "url": "https://arxiv.org/abs/2305.11679",
+        "authors": [
+          "CREMA Collaboration",
+          "Karsten Schuhmann 等"
+        ],
+        "year": 2023,
+        "date": "2023-05-19",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2305.11679",
+        "status": "作者預印本，首版於 2023 年發布",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "對讀作者稿第 III–V 節的線心、矩陣元素與加入 F 理論值的動機；本文數值基準採期刊版。"
+      }
+    ],
+    "tags": [
+      "緲子氦三",
+      "核電荷半徑",
+      "蘭姆位移",
+      "精密光譜",
+      "超精細分裂"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G06-006-I",
+        "purpose": "先分辨雷射光子與用來標記事件的 X 光。"
+      },
+      {
+        "sourceId": "G06-006-F",
+        "purpose": "從式 (8)–(10) 手算自由解，再看理論精細分裂加入後的改變。"
+      },
+      {
+        "sourceId": "G06-006-D",
+        "purpose": "擴充到更上游的線形分析前，查閱作者所列資料與軟體入口。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "想把氦三核半徑再量準一倍，只把雷射光譜計數增加四倍，夠嗎？",
+      "answer": "在這組量測中，即使線心的統計誤差減半，半徑的總不確定度仍近乎原值。主要限制來自將蘭姆位移換算成半徑所需的核結構補正。",
+      "reasoning": [
+        "雷射分別激發三個帶不同精細、超精細位移的躍遷。先扣除已知子能階偏移，再將三線組合，才能抽出 2P₁/₂ 與 2S₁/₂ 的重心差。",
+        "用 2P 精細分裂理論值作約束，可從三個已公布的線能量獨立重算出蘭姆位移 1258.5986 meV，三線的統計誤差貢獻約 0.0480 meV。",
+        "有限的核電荷半徑使 E_LS 隨 r_h² 改變。反演後的半徑約為 1.97007 fm，實驗與理論標準不確定度約 0.00012 與 0.00093 fm；核結構補正的不確定度占大部分。"
+      ],
+      "boundary": "這裡比較的是特定論文與理論輸入下的方均根電荷半徑。模型的有限大小項描述電荷分布的二階矩，不足以重建整個核電荷密度剖面。",
+      "recallQuestion": "假設計數增加四倍，統計標準差依 1/√N 縮小，理論誤差維持 0.00093 fm。兩項獨立時，新總誤差約為多少？",
+      "recallAnswer": "約 √[(0.00012/2)²+0.00093²]=0.000932 fm。原來約為 0.000938 fm，改善約百分之零點六。要大幅提高精度，得同步降低核結構輸入誤差。",
+      "sourceIds": [
+        "G06-006-P",
+        "G06-006-F",
+        "G06-006-I"
+      ]
+    }
+  }
+]

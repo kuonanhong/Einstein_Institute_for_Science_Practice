@@ -1,0 +1,619 @@
+[
+  {
+    "id": "G06-001",
+    "collectionId": "G06",
+    "title": "NGC 6505 的愛因斯坦環能秤出多少暗物質？",
+    "titleEn": "Aperture mass and stellar–dark matter degeneracy in Euclid’s NGC 6505 lens",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P06",
+      "X01"
+    ],
+    "institutionKey": "ni2026-415",
+    "institutionIds": [
+      "ni2026-415"
+    ],
+    "institutionName": "義大利國家天文物理研究所（INAF）與 Euclid 合作團隊",
+    "institutionRelation": "本論文由馬普天文物理研究所 C. M. O’Riordan 領銜。聯名作者 M. Castellano 隸屬 INAF 羅馬天文臺，G. Castignani 隸屬 INAF 波隆那天文物理與太空科學觀測站。發現者 B. Altieri 任職歐洲太空總署。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-415",
+        "relation": "本論文由馬普天文物理研究所 C. M. O’Riordan 領銜。聯名作者 M. Castellano 隸屬 INAF 羅馬天文臺，G. Castignani 隸屬 INAF 波隆那天文物理與太空科學觀測站。發現者 B. Altieri 任職歐洲太空總署。",
+        "sourceIds": [
+          "G06-001-P",
+          "G06-001-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-01",
+    "level": "博士／研究",
+    "summary": "Euclid 在一個近鄰橢圓星系中央發現背景星系的四個亮像與完整光環。改動透鏡模型的外剪切、星團與多極項後，半徑在五組擬合間僅相差千分之幾。要把圈內質量再分給恆星與暗物質，作者加入光譜測得的恆星速度彌散及星族測光。",
+    "researchQuestion": "從環的角大小與前後景紅移，可以約束哪一個質量？如何辨認暗物質占比引入的額外模型假設？",
+    "whyFrontier": "同一角半徑同時約束總投影質量與引力場模型，中心星族的質光比、暗暈密度與軌道各向異性卻能互相補償。高訊雜比的影像可用來比較多種形狀模型的穩定程度。",
+    "prerequisites": [
+      "薄透鏡方程與投影質量",
+      "平坦宇宙中的角直徑距離",
+      "星族質光比與恆星動力學"
+    ],
+    "methods": [
+      "廣義相對論的薄透鏡近似",
+      "角直徑距離數值積分",
+      "透鏡與口徑速度彌散的聯合約束"
+    ],
+    "tags": [
+      "Euclid",
+      "NGC 6505",
+      "愛因斯坦環",
+      "暗物質",
+      "恆星初始質量函數"
+    ],
+    "status": "已由作者刊載的角半徑、紅移與五組模型值重算投影質量及半徑穩定度",
+    "formalism": {
+      "equation": "M₂ᴰ(<R_E)=πR_E²Σcrit=(c²/4G) θ_E² D_d D_s/D_ds",
+      "notation": [
+        "θ_E 以弧度計，R_E=D_d θ_E。D_d、D_s、D_ds 分別是觀測者至透鏡、觀測者至源、透鏡至源的角直徑距離。",
+        "M₂ᴰ 是投影圓柱口徑內的總質量，Σcrit 是將背景光聚焦成環所需的臨界面密度。"
+      ],
+      "assumptions": [
+        "單一透鏡平面、對準近似與圓對稱口徑。圓化角半徑用於獨立估算，實際影像模型允許橢圓與角向結構。"
+      ],
+      "interpretation": "幾何給出總引力質量。把它拆成恆星與暗物質時，需要速度或星族光譜等額外觀測。"
+    },
+    "sources": [
+      {
+        "id": "G06-001-P",
+        "type": "paper",
+        "title": "Euclid: A complete Einstein ring in NGC 6505",
+        "url": "https://doi.org/10.1051/0004-6361/202453014",
+        "authors": [
+          "C. M. O’Riordan",
+          "L. J. Oldham",
+          "Euclid Collaboration"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": "10.1051/0004-6361/202453014",
+        "status": "Astronomy & Astrophysics 694, A145",
+        "verificationScope": "核對出版紀錄與摘要的環半徑、光譜結果與中央暗物質分率。",
+        "verifiedOn": "2026-12-01"
+      },
+      {
+        "id": "G06-001-F",
+        "type": "preprint",
+        "title": "Euclid: A complete Einstein ring in NGC 6505",
+        "url": "https://arxiv.org/html/2502.06505v1",
+        "authors": [
+          "C. M. O’Riordan",
+          "L. J. Oldham",
+          "Euclid Collaboration"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": "10.48550/arXiv.2502.06505",
+        "status": "作者全文 v1，2025-02-10",
+        "verificationScope": "查閱作者隸屬、表 2 五種透鏡模型、3.3–3.5 節與 4.2 節的距離和本動速度討論。",
+        "verifiedOn": "2026-12-01"
+      },
+      {
+        "id": "G06-001-I",
+        "type": "institution",
+        "title": "Un anello perfetto per Euclid",
+        "url": "https://www.media.inaf.it/2025/02/10/anello-einstein-euclid/",
+        "authors": [
+          "Media INAF"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": null,
+        "status": "INAF 機構報導",
+        "verificationScope": "核對 Euclid 團隊、發現者及合著者 Giulia Despali 對中央暗物質分率的說明。",
+        "verifiedOn": "2026-12-01"
+      },
+      {
+        "id": "G06-001-C",
+        "type": "paper",
+        "title": "Planck 2015 results. XIII. Cosmological parameters",
+        "url": "https://arxiv.org/abs/1502.01589",
+        "authors": [
+          "Planck Collaboration"
+        ],
+        "year": 2016,
+        "date": null,
+        "doi": "10.1051/0004-6361/201525830",
+        "status": "Astronomy & Astrophysics 594, A13",
+        "verificationScope": "核對本研究採用的 H₀ 與物質密度 Ωₘ 的數值來源。",
+        "verifiedOn": "2026-12-01"
+      }
+    ],
+    "derivation": [
+      {
+        "title": "分清楚透鏡與背景源",
+        "equation": "θ_E=2.500″；z_d≈0.042，z_s=0.4058",
+        "reason": "Euclid 可見光影像提供成像位置。Keck 的積分視場光譜用背景星系的吸收線決定源紅移，使同一視線上的兩個星系可區分。",
+        "assumptions": [
+          "由跨波段資料辨識同一組多重像，前景光須先扣除。"
+        ],
+        "sourceIds": [
+          "G06-001-P",
+          "G06-001-F"
+        ]
+      },
+      {
+        "title": "用幾何距離因子折算光線偏折",
+        "equation": "χ(z)=(c/H₀)∫₀ᶻ[Ωₘ(1+u)³+1−Ωₘ]⁻¹ᐟ²du；D_ds=(χ_s−χ_d)/(1+z_s)",
+        "reason": "平坦宇宙的共動距離可相減，角直徑距離的分母則取光源端伸展因子。D_ds 直接用 D_s−D_d 取代會改變質量。",
+        "assumptions": [
+          "採論文 H₀=67.8 km s⁻¹ Mpc⁻¹、Ωₘ=0.308，忽略此低紅移範圍的輻射成分。"
+        ],
+        "sourceIds": [
+          "G06-001-F",
+          "G06-001-C"
+        ]
+      },
+      {
+        "title": "消去未知的偏折角",
+        "equation": "β=θ−(D_ds/D_s)4GM₂ᴰ(<D_dθ)/(c²D_dθ)；β=0",
+        "reason": "將近同軸的源放在 β=0，角半徑平方便正比於投影圈內總質量。這一步仍容許恆星及暗物質共同產生偏折。",
+        "assumptions": [
+          "單一平面與圓對稱薄透鏡。角位置用弧度，對橢圓實例採圓化估算。"
+        ],
+        "sourceIds": [
+          "G06-001-P",
+          "G06-001-F"
+        ]
+      },
+      {
+        "title": "把環角度換成可檢驗的質量",
+        "equation": "R_E=D_dθ_E；M_E=(c²/4G)θ_E²D_dD_s/D_ds",
+        "reason": "將角秒轉弧度，代入兩個紅移，以辛普森積分重算得到 2.13904 kpc 與 1.527989×10¹¹ 個太陽質量，對上原文取位的 2.1 與 1.53×10¹¹。",
+        "assumptions": [
+          "以摘要近似 z_d=0.042 計算，質量是投影值。"
+        ],
+        "sourceIds": [
+          "G06-001-P",
+          "G06-001-F",
+          "G06-001-C"
+        ]
+      },
+      {
+        "title": "診斷模型形狀與量測尺度的穩定性",
+        "equation": "(max θ_E−min θ_E)/2.500″=(2.503−2.496)/2.500=0.0028",
+        "reason": "五個模型加入不同的外剪切、四階多極項或球狀星團。半徑範圍只占 0.28%，同一表內冪律斜率卻由 1.97 變至 2.33，顯示對模型細節的敏感度不同。",
+        "assumptions": [
+          "只比較文內這五個模型的最佳值。跨度不能當成完整系統誤差或統計信賴區間。"
+        ],
+        "sourceIds": [
+          "G06-001-F"
+        ]
+      },
+      {
+        "title": "引入恆星動力學來分配總質量",
+        "equation": "f_DM=1−M★/M_E；α_IMF=M★,model/M★,Chabrier",
+        "reason": "作者將 DESI 口徑內的速度彌散 303±15 km/s 與透鏡約束結合，在暗暈與軌道模型下估出 M★ 約 1.36×10¹¹ 個太陽質量。除以上一步的總量，暗物質分率約 11%。",
+        "assumptions": [
+          "需要恆星質光比、軌道各向異性與暗暈剖面的假設。取位後的中央值比例只作核對。"
+        ],
+        "sourceIds": [
+          "G06-001-P",
+          "G06-001-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "Euclid 合作團隊報告環半徑約 2.5 角秒，對應約 2.1 kpc。透鏡與恆星運動的聯合模型給出圈內暗物質分率 11.1%，下、上誤差分別為 3.5 與 5.4 個百分點。",
+        "limits": "分率屬星系中心的投影口徑。整個暗暈質量及其他星系的分率需要另行測定。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G06-001-P",
+          "G06-001-F"
+        ]
+      },
+      {
+        "claim": "離線積分重算圈內總量為 1.527989×10¹¹ 個太陽質量。若改用文中討論的本動修正中心值 z_d=0.041，同一角半徑下得到 1.488896×10¹¹。",
+        "limits": "兩者是不同紅移假設的敏感度算例。作者的角向質量模型與完整後驗需要影像及光譜再擬合。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G06-001-F",
+          "G06-001-C"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "以空間解析的速度彌散剖面取代單孔徑的 303 km/s 後，軌道各向異性與恆星質光比的共變異會縮小多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-001-P",
+          "G06-001-F"
+        ]
+      },
+      {
+        "question": "若加入沿視線的額外面密度，哪些外部資料最能打破質量片退化，讓圈內暗物質分率的誤差可分項估計？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-001-P",
+          "G06-001-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "逐步積分幾何距離並檢查五種透鏡模型",
+      "inputs": "腳本內存作者刊載的紅移、五項環半徑與模型恆星質量。",
+      "steps": [
+        "將 2.500 角秒換算成弧度。",
+        "數值積分得到透鏡與光源的共動距離，換算三種角直徑距離。",
+        "執行 python3 check_lens.py，對照幾何總量與原文。",
+        "讀出五模型跨度與本動紅移改變所產生的差額。"
+      ],
+      "baseline": "原文表 2 與第 3.5 節的圈內質量。",
+      "compute": "已用 Python 3 標準函式庫離線執行。",
+      "scope": "由刊載數值重算透鏡幾何與分率。影像反演、速度光譜與 Jeans 後驗均在此核算範圍之外。",
+      "diagnostics": [
+        "角單位及距離定義。",
+        "比較 z_d=0.042 與 0.041，保留兩結果。"
+      ],
+      "deliverables": [
+        "自寫積分程式。",
+        "物理半徑、圓化質量與五模型跨度。"
+      ],
+      "expectedOutcome": "2.13904 kpc，1.527989×10¹¹ 個太陽質量，模型角半徑全距 0.280%。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "G06-001-P",
+        "purpose": "先辨認角半徑、總質量與成分分率的觀測差異。"
+      },
+      {
+        "sourceId": "G06-001-F",
+        "purpose": "閱讀表 2 與第 3.5、4.2 節。"
+      },
+      {
+        "sourceId": "G06-001-C",
+        "purpose": "核對用於距離計算的宇宙學參數。"
+      },
+      {
+        "sourceId": "G06-001-I",
+        "purpose": "瞭解任務發現過程與合作機構。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "愛因斯坦環能秤出星系中心的總質量，為什麼還需要恆星光譜才能估算暗物質？",
+      "answer": "光線對圈內所有投影質量產生的引力都有反應。在 NGC 6505，環與兩個紅移給出約 1.53×10¹¹ 個太陽質量；要估其中約 11% 的暗物質，還得約束恆星成分。",
+      "reasoning": [
+        "負責偏折的是前景星系。把 2.500 角秒與兩個星系的角直徑距離合用，可求出圓化半徑 2.139 kpc 及圈內總質量。",
+        "同一總質量可由較重的恆星成分和較輕的暗暈共同構成，也可反過來。作者將中心速度彌散 303±15 km/s、星族測光與暗暈模型加入，限制恆星質量。",
+        "代入聯合模型給出的恆星質量約 1.36×10¹¹ 個太陽質量，餘額約占 11%。因此引用分率時，要把投影口徑和恆星運動模型一併交代。"
+      ],
+      "boundary": "這個分率只適用於約 2.1 kpc 的中央投影口徑。星族質光比、暗暈剖面、軌道各向異性與前景星系的本動都會影響成分推斷。",
+      "recallQuestion": "假設距離全都固定，環半徑往上修正 2%，圈內總質量會增加多少？能否同時決定暗物質分率？",
+      "recallAnswer": "質量正比於角半徑平方，增加 1.02²−1=4.04%。要得到新口徑的暗物質分率，還須估算新口徑內的恆星質量。",
+      "sourceIds": [
+        "G06-001-P",
+        "G06-001-F",
+        "G06-001-C"
+      ]
+    }
+  },
+  {
+    "id": "G06-002",
+    "collectionId": "G06",
+    "title": "量到 3,504 個事件，為何 CUORE 仍只給出無微中子雙貝塔衰變的半衰期下限？",
+    "titleEn": "Reintegrating the CUORE decay-rate posterior and the signal–background distinction",
+    "focusDisciplineId": "P08",
+    "group": "物理",
+    "disciplineIds": [
+      "P08",
+      "X01",
+      "X06"
+    ],
+    "institutionKey": "ni2026-056",
+    "institutionIds": [
+      "ni2026-056"
+    ],
+    "institutionName": "義大利國家核物理研究所（INFN）／CUORE 合作團隊",
+    "institutionRelation": "CUORE 設於 INFN 大薩索國家實驗室。合著者 Carlo Bucci 任職該實驗室，並列為這次公開資料的作者之一。物理結果由跨國 CUORE 合作團隊發表。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-056",
+        "relation": "CUORE 設於 INFN 大薩索國家實驗室。合著者 Carlo Bucci 任職該實驗室，並列為這次公開資料的作者之一。物理結果由跨國 CUORE 合作團隊發表。",
+        "sourceIds": [
+          "G06-002-P",
+          "G06-002-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-01",
+    "level": "博士／研究",
+    "summary": "兩噸年碲氧化物資料在選定能區出現 3,504 個事件。作者用連續本底、鈷背景峰與假設的碲訊號峰共同解釋能譜，將剩餘的訊號率資訊轉成單側半衰期界限。公開圖表資料讓讀者可獨立求出後驗的第 90 百分位。",
+    "researchQuestion": "如何從全能量區的事件數，走到對特定衰變通道的界限？反轉衰變率時，為何上限成為半衰期下限？",
+    "whyFrontier": "極弱訊號搜索同時面對非負的物理邊界、相鄰背景峰與量熱器間的效率差異。資料支持的界限要在指定分析模型與可信度下解讀。",
+    "prerequisites": [
+      "指數衰變與半衰期",
+      "延伸卜瓦松概似與混合能譜",
+      "後驗分布、分位數與干擾參數"
+    ],
+    "methods": [
+      "低溫熱量測定與能譜校正",
+      "按資料期與晶體作未分箱能譜擬合",
+      "數值積分公開的邊際後驗"
+    ],
+    "tags": [
+      "CUORE",
+      "碲-130",
+      "無微中子雙貝塔衰變",
+      "半衰期",
+      "貝氏可信界限"
+    ],
+    "status": "從作者公開圖 4 與圖 S4 資料重現區間事件數與 90% 半衰期下限",
+    "formalism": {
+      "equation": "∫₀^Γ₉₀ p(Γ|D)dΓ=0.90，T₁/₂,lower=ln(2)/Γ₉₀",
+      "notation": [
+        "Γ 為每個碲-130 核每年的假設衰變率，D 為能譜觀測。",
+        "Γ₉₀ 為非負率後驗的 90% 分位數；T₁/₂ 表示物理半衰期。"
+      ],
+      "assumptions": [
+        "後驗沿用合作組對本底、響應、校正與效率所設定的模型及先驗。公開的直方圖內採線性累積插值。"
+      ],
+      "interpretation": "後驗的九成機率落在上界以下。半衰期與率成反比，對應同一塊機率的界限方向倒轉。"
+    },
+    "sources": [
+      {
+        "id": "G06-002-P",
+        "type": "paper",
+        "title": "Constraints on lepton number violation with the 2 tonne · year CUORE dataset",
+        "url": "https://doi.org/10.1126/science.adp6474",
+        "authors": [
+          "D. Q. Adams",
+          "CUORE Collaboration"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": "10.1126/science.adp6474",
+        "status": "Science 390, 1029–1032",
+        "verificationScope": "核對期刊版本與作者最終稿的 90% 半衰期界限。",
+        "verifiedOn": "2026-12-01"
+      },
+      {
+        "id": "G06-002-F",
+        "type": "preprint",
+        "title": "Constraints on Lepton Number Violation with the 2 tonne·yr CUORE Dataset",
+        "url": "https://arxiv.org/html/2404.04453v2",
+        "authors": [
+          "CUORE Collaboration"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": "10.48550/arXiv.2404.04453",
+        "status": "作者最終稿 v2，2025-10-17，含補充資料",
+        "verificationScope": "查閱圖 4、圖 S4、式 S6–S7、事件篩選與背景模型；取最終版本的 3.5×10²⁵ 年。",
+        "verifiedOn": "2026-12-01"
+      },
+      {
+        "id": "G06-002-D",
+        "type": "data",
+        "title": "Constraints on Lepton Number Violation with the 2 tonne·yr CUORE data set",
+        "url": "https://doi.org/10.5281/zenodo.15742646",
+        "authors": [
+          "Pranava Teja Surukuchi",
+          "Carlo Bucci",
+          "Krystal Alfonso",
+          "Alice Campani"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": "10.5281/zenodo.15742646",
+        "status": "Zenodo 固定版本，CC BY 4.0",
+        "verificationScope": "下載原始 ZIP 核對 MD5，由 fig4_ROIfit.C 及 figS4_postDistr2.C 的 TH1D 箱值重算兩項結果。",
+        "verifiedOn": "2026-12-01"
+      },
+      {
+        "id": "G06-002-I",
+        "type": "institution",
+        "title": "New results on the Majorana neutrino thanks to a “noise-cancelling” algorithm",
+        "url": "https://www.infn.it/en/new-results-on-the-majorana-neutrino-thanks-to-a-noise-cancelling-algorithm/",
+        "authors": [
+          "Istituto Nazionale di Fisica Nucleare"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": null,
+        "status": "INFN 機構報導，2025-10-16",
+        "verificationScope": "核對實驗地點、Carlo Bucci 的任職機構及降噪與合作組分工。",
+        "verifiedOn": "2026-12-01"
+      },
+      {
+        "id": "G06-002-M",
+        "type": "paper",
+        "title": "End-to-end data analysis methods for the CUORE experiment",
+        "url": "https://doi.org/10.1140/epjc/s10052-026-16350-3",
+        "authors": [
+          "CUORE Collaboration"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.1140/epjc/s10052-026-16350-3",
+        "status": "European Physical Journal C，方法論文",
+        "verificationScope": "核對量熱脈衝處理、能量校正與資料集處理流程。此處的圖表核算直接使用 2025 年研究的公開資料。",
+        "verifiedOn": "2026-12-01"
+      }
+    ],
+    "derivation": [
+      {
+        "title": "定義被搜索的峰",
+        "equation": "¹³⁰Te → ¹³⁰Xe + 2e⁻，E₁+E₂≈Qββ=2527.5 keV",
+        "reason": "若此通道存在且能量全留在單顆晶體，兩電子的能量總和集中在 Q 值附近。漏出的能量與量能解析度會改變實驗看到的形狀。",
+        "assumptions": [
+          "電子動能總和近似忽略子核反衝；響應函數仍須由校正資料取得。"
+        ],
+        "sourceIds": [
+          "G06-002-P",
+          "G06-002-F",
+          "G06-002-M"
+        ]
+      },
+      {
+        "title": "把同位素曝露量換成訊號計數",
+        "equation": "s=Γ ε N_A 𝓔₁₃₀/M₁₃₀",
+        "reason": "𝓔₁₃₀ 是碲-130 質量乘量測時間，除以摩爾質量再乘亞佛加厥常數即為可供衰變的核數年，效率 ε 把物理衰變換成可接受事件。2039.0 kg·yr 的 TeO₂ 對應 567.0 kg·yr 的碲-130。",
+        "assumptions": [
+          "各晶體與資料期實際分開處理，各自有曝露和效率。摩爾質量須與曝露的質量單位相容。"
+        ],
+        "sourceIds": [
+          "G06-002-F",
+          "G06-002-M"
+        ]
+      },
+      {
+        "title": "以三種強度寫出事件能譜",
+        "equation": "λ(E)=s f₀ν(E)+c f_Co(E)+b/ΔE",
+        "reason": "在 2465–2575 keV 的擬合能區內，連續本底與 2505.7 keV 的鈷-60 和峰皆可產生事件。三個係數分別代表各成分在選定範圍內的期望數。",
+        "assumptions": [
+          "峰的響應經量能校準，各 f 對所用範圍作相容的歸一化。"
+        ],
+        "sourceIds": [
+          "G06-002-F",
+          "G06-002-D"
+        ]
+      },
+      {
+        "title": "同時利用總數與事件位置",
+        "equation": "ℒ ∝ exp[−(s+c+b)] ∏ᵢ λ(Eᵢ)",
+        "reason": "若只相加 44 個圖表箱，可得 3,504 個事件，卻犧牲能量位置與所屬晶體資訊。作者的未分箱延伸概似還能判斷事件在 Q 值處或本底處較合理。",
+        "assumptions": [
+          "條件於模型參數，各事件服從卜瓦松點過程。完整模型依資料期及量熱器組合，再處理干擾參數。"
+        ],
+        "sourceIds": [
+          "G06-002-F",
+          "G06-002-D"
+        ]
+      },
+      {
+        "title": "由公開後驗推回率的上界",
+        "equation": "F(Γ₉₀)=Σⱼ<k pⱼ + t pₖ = 0.90 Σⱼpⱼ",
+        "reason": "讀取圖 S4 的 5,000 個等寬箱，未指定的 ROOT 箱取零。累加到第 90 百分位所在箱，再假設箱內均勻線性插值得 Γ₉₀=1.994887×10⁻²⁶ yr⁻¹。",
+        "assumptions": [
+          "此積分使用合作組已邊際化的後驗。箱內精細形狀不能從公開箱值恢復。"
+        ],
+        "sourceIds": [
+          "G06-002-F",
+          "G06-002-D"
+        ]
+      },
+      {
+        "title": "將率的上界反轉成時間下界",
+        "equation": "N(t)/N(0)=exp(−Γt)；T₁/₂=ln(2)/Γ",
+        "reason": "半衰期是數量降為一半的時間，因而分子帶 ln(2)。用未先行取整的第 90 百分位換算，得到 3.474618×10²⁵ 年，取兩位有效數字即 3.5×10²⁵ 年。",
+        "assumptions": [
+          "此為貝氏 90% 單側可信界限。轉換沿用同一率後驗，沒有另設半衰期的均勻先驗。"
+        ],
+        "sourceIds": [
+          "G06-002-P",
+          "G06-002-F",
+          "G06-002-D"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "合作組在約 2 噸年 TeO₂ 曝露下給出碲-130 無微中子雙貝塔衰變半衰期 T₁/₂>3.5×10²⁵ 年的 90% 貝氏可信下限。",
+        "limits": "資料沒有給出該通道的顯著證據。這是一個特定核種與通道的限制，轉為微中子質量還要指定機制與核矩陣元素。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G06-002-P",
+          "G06-002-F"
+        ]
+      },
+      {
+        "claim": "從作者圖 4 的 44 箱重得 3,504 件；圖 S4 的後驗箱和為 0.999999988，積分給 Γ₉₀=1.994887×10⁻²⁶ yr⁻¹ 與 T 下限 3.474618×10²⁵ 年。",
+        "limits": "已重現公開圖表可檢驗的計數與分位數。脈衝重建、晶體個別校正及未分箱模型取樣需要更早階段的輸入。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G06-002-F",
+          "G06-002-D"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若放寬 Q 值附近連續本底的平坦假設，哪種控制能區或獨立資料能限制斜率和訊號峰的退化？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-002-F",
+          "G06-002-M"
+        ]
+      },
+      {
+        "question": "若再降低每顆晶體的能量解析寬度，靈敏度改善將有多少來自縮小本底窗，又有多少來自鑑別鈷峰尾端？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-002-F",
+          "G06-002-D"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "由 CUORE 發布的 ROOT 箱值擷取 90% 分位數",
+      "inputs": "將 fig4_ROIfit.C、figS4_postDistr2.C 與 check_posterior.py 放在同一目錄。兩份巨集是作者固定版本原檔。",
+      "steps": [
+        "核對兩個巨集的 SHA-256。",
+        "執行 python3 check_posterior.py，讀取圖 4 第一個 TH1D 的箱寬及箱計數。",
+        "重建圖 S4 首個 TH1D，對空箱補零，檢查累加質量是否接近 1。",
+        "在累積達 90% 的箱內線性插值，再轉成以年為單位的半衰期。"
+      ],
+      "baseline": "原論文圖 4 的 3504 個 ROI 事件及圖 S4 的單側限制。",
+      "compute": "已用 Python 3 標準函式庫離線執行，無需安裝 ROOT。",
+      "scope": "重現已發布圖表的兩個結果。使用的是作者後驗及分箱能譜，沒有另作逐事件擬合。",
+      "diagnostics": [
+        "確認使用首個直方圖，避免把繪圖用副本重複相加。",
+        "後驗歸一化、橫軸 10⁻²⁶ yr⁻¹、及半衰期換算的 ln(2)。"
+      ],
+      "deliverables": [
+        "作者原始圖表巨集兩份與授權出處。",
+        "Python 積分碼、90% 所在箱界與核算數值。"
+      ],
+      "expectedOutcome": "3504 個事件，Γ₉₀≈1.994887×10⁻²⁶ yr⁻¹，半衰期下限≈3.474618×10²⁵ 年。"
+    },
+    "readingPath": [
+      {
+        "sourceId": "G06-002-P",
+        "purpose": "辨認已刊發表的單側界限。"
+      },
+      {
+        "sourceId": "G06-002-F",
+        "purpose": "比對式 S6、S7、圖 4 與 S4。"
+      },
+      {
+        "sourceId": "G06-002-D",
+        "purpose": "開啟兩個有箱值的公開巨集。"
+      },
+      {
+        "sourceId": "G06-002-M",
+        "purpose": "追溯產生能譜前的校正與篩選。"
+      },
+      {
+        "sourceId": "G06-002-I",
+        "purpose": "核對實驗室與研究團隊的關係。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "CUORE 在指定能區量到 3,504 個事件，為什麼仍只能說衰變半衰期超過 3.5×10²⁵ 年？",
+      "answer": "3,504 是整個擬合能區內的總數。要把事件歸因於無微中子雙貝塔衰變，還要看到 2527.5 keV 附近有超過本底模型的峰。資料容許的訊號率給出半衰期下限。",
+      "reasoning": [
+        "一般輻射本底和鈷-60 的雙光子和峰也落在該能區。能量位置不同，同一事件對假設訊號峰的支持程度就不同。",
+        "作者把各晶體、各時段的響應及效率帶入統計模型。在公開的衰變率後驗中，把從零起算的機率加到 90%，得到約 1.995×10⁻²⁶／年。",
+        "半衰期是 ln(2) 除以衰變率。這個上限反轉為約 3.475×10²⁵ 年的下限。它是依本次資料、先驗與模型取得的單側可信界限。"
+      ],
+      "boundary": "圖表核算使用作者的後驗。用 3,504 除以曝露量會混入本底，也無法取代逐事件分析。由半衰期推算微中子質量，還要指定衰變機制及核矩陣元素。",
+      "recallQuestion": "若在相同可信度下，下一次得到的衰變率上界恰好減半，半衰期下界怎麼變？",
+      "recallAnswer": "下界加倍。用本次未取整下界作起點會從約 3.47×10²⁵ 年變成 6.95×10²⁵ 年；這個算例只指定率的變化，未假設單靠加倍觀測時間即可做到。",
+      "sourceIds": [
+        "G06-002-P",
+        "G06-002-F",
+        "G06-002-D"
+      ]
+    }
+  }
+]

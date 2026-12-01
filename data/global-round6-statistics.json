@@ -1,0 +1,315 @@
+[
+  {
+    "id": "G06-007",
+    "collectionId": "G06",
+    "title": "四十個獨立檢定，為什麼名目 5% 會變成 5.83%？",
+    "titleEn": "Average calibration and false discovery inflation under independent compound p-values",
+    "focusDisciplineId": "M06",
+    "group": "數學",
+    "disciplineIds": [
+      "M06",
+      "M08"
+    ],
+    "institutionKey": "ni2026-042",
+    "institutionIds": [
+      "ni2026-042",
+      "ni2026-027"
+    ],
+    "institutionName": "芝加哥大學與劍橋大學統計實驗室",
+    "institutionRelation": "芝加哥大學統計系 Rina Foygel Barber 與劍橋大學統計實驗室 Richard J. Samworth 共同提出並證明有限樣本界，並以 Upworthy 標題實驗說明檢定力的差異。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-042",
+        "relation": "Barber 署名芝加哥大學統計系。",
+        "sourceIds": [
+          "G06-007-P",
+          "G06-007-I"
+        ]
+      },
+      {
+        "id": "ni2026-027",
+        "relation": "Samworth 署名劍橋大學，系所著作目錄收錄本篇。",
+        "sourceIds": [
+          "G06-007-P",
+          "G06-007-J"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-01",
+    "level": "博士／研究",
+    "status": "已用有理數完整枚舉附錄 B.1、B.2 的分布並核對兩個原文結果。",
+    "summary": "在許多變數同時受測時，可以借用其他檢定的樣本來提高檢定力。若校準只在群組平均下成立，某個真虛無可能總是取得偏小的 p 值。這篇論文把偏差可能造成的錯誤發現率膨脹寫成有限樣本的不等式。",
+    "researchQuestion": "當各檢定彼此獨立，但 p 值僅具複合有效性，Benjamini–Hochberg 程序選出的項目能否維持名目錯誤發現率？",
+    "whyFrontier": "置換次數少時，跨實驗合併參考分布能提高解析度。實務上需要知道以此得到的檢定力改善，要承擔多少有限樣本誤差。",
+    "prerequisites": [
+      "離散分布與累積分布函數",
+      "順序統計量與階梯式多重檢定",
+      "錯誤發現比例與其期望"
+    ],
+    "formalism": {
+      "equation": "FDR = E[V/(R∨1)]，Σᵢ∈H₀ Pr(pᵢ≤t)≤mt",
+      "notation": [
+        "m 是檢定總數，α 是名目水準，H₀ 是真虛無索引。",
+        "R 是拒絕數，V 是其中誤拒數，R∨1 表示 max(R,1)。"
+      ],
+      "assumptions": [
+        "本文核算的是獨立的離散複合 p 值。概率取在事先指定的分布下。"
+      ],
+      "interpretation": "控制每個固定門檻下的平均小值個數，和控制資料選出的隨機門檻下的錯誤比例，是兩個不同的條件。"
+    },
+    "derivation": [
+      {
+        "title": "把控制條件寫在正確的層次",
+        "equation": "Σᵢ∈H₀ Pr(pᵢ≤t) ≤ mt，0≤t≤1",
+        "reason": "逐一有效的 p 值各自滿足 Pr(pᵢ≤t)≤t。複合條件只限定真虛無群組的小 p 值期望總數，容許個別檢定經常報出很小的值。",
+        "assumptions": [
+          "H₀ 為真虛無的索引，m 包括全部檢定。"
+        ],
+        "sourceIds": [
+          "G06-007-P",
+          "G06-007-F"
+        ]
+      },
+      {
+        "title": "確認 BH 門檻隨排序改變",
+        "equation": "R=max({r: p₍ᵣ₎≤αr/m}∪{0})",
+        "reason": "先將數值由小排到大，再找最大的合格名次。第 R 個通過時，較早的名次即使未各自跨過自己的線，也屬於這次發現。",
+        "assumptions": [
+          "含等號，R=0 時不拒絕任何項目。"
+        ],
+        "sourceIds": [
+          "G06-007-P",
+          "G06-007-F"
+        ]
+      },
+      {
+        "title": "用四十個檢定還原反例的分布",
+        "equation": "α=1/20，m=40，k=(2α)⁻¹=10",
+        "reason": "有 12 個真虛無。第一個在 3/80 與 1 間等機率抽樣，第二個固定為 1/40，另外十個為 1。其餘 28 個假虛無中，十九個為 1/40、九個為 3/80。只有第一個值會變動，獨立性自動成立。",
+        "assumptions": [
+          "採作者命題二的 k 為整數且 m≥3k 的情形。"
+        ],
+        "sourceIds": [
+          "G06-007-F"
+        ]
+      },
+      {
+        "title": "逐一檢查分布跳點",
+        "equation": "Σ Fᵢ(1/40)=1，Σ Fᵢ(3/80)=3/2，Σ Fᵢ(1)=12",
+        "reason": "真虛無的期望個數在前兩個跳點恰等於 40t，其間保持不變，因此滿足複合條件。第二項必取 1/40，明確違反逐項有效的要求。",
+        "assumptions": [
+          "累積分布右連續，跳點之外的上界 40t 持續增大。"
+        ],
+        "sourceIds": [
+          "G06-007-F"
+        ]
+      },
+      {
+        "title": "按機率加權兩種錯誤比例",
+        "equation": "FDR=(1/2)(2/30)+(1/2)(1/20)=7/120",
+        "reason": "若第一項取小值，排序在第 30 項碰到門檻，共有兩個錯誤。若第一項取 1，最大的合格名次為 20，只有一個錯誤。必須先算每次的錯誤比例，再按分布平均。",
+        "assumptions": [
+          "FDP=V/max(R,1)，V 是拒絕的真虛無數。"
+        ],
+        "sourceIds": [
+          "G06-007-P",
+          "G06-007-F"
+        ]
+      },
+      {
+        "title": "將反例與普遍上界放在一起",
+        "equation": "(7/120)/(1/20)=7/6；FDR≤1.93α（獨立情形）",
+        "reason": "具體反例給出最壞情形常數的下限；論文另由定理一給出對所有獨立複合 p 值均成立的上限。在 α=0.05 時兩端對應 5.8333% 與 9.65%。",
+        "assumptions": [
+          "下限指存在一個分布可達，不是所有重複實驗的保底錯誤率。"
+        ],
+        "sourceIds": [
+          "G06-007-P",
+          "G06-007-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "在命題二的獨立構造中，名目 α=0.05 時，精確錯誤發現率為 7/120，即 5.8333%，為名目的 7/6 倍。",
+        "limits": "數值是特定分布的期望。個別研究的真實錯誤比例還取決於其資料生成過程。",
+        "sourceIds": [
+          "G06-007-P",
+          "G06-007-F"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "作者也對全部虛無成立的情形構造 FDR=α+α²/4。α=0.05 時，我們枚舉六種結果得到 81/1600，即 5.0625%。",
+        "limits": "全域虛無下，只要有一個發現，當次 FDP 就是 1。這與前一個混合真、假虛無例子的計數不同。",
+        "sourceIds": [
+          "G06-007-P",
+          "G06-007-F"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "以分布跳點驗證複合超均勻條件。",
+      "獨立實作 BH，對離散支撐逐一排序並記錄 (R,V)。",
+      "利用有理數加權，消除模擬抽樣誤差及浮點門檻的等號問題。"
+    ],
+    "openQuestions": [
+      {
+        "question": "哪些比獨立更弱的相依條件，仍能讓有限樣本的 FDR 上限保持為不隨檢定數增長的常數倍 α？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "G06-007-P"
+        ]
+      },
+      {
+        "question": "固定 m=40 且讓每個 p 值最多取三個值，能否找到比 7/6 更大的膨脹率？如何證明搜尋出的分布符合每一個門檻的複合條件？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G06-007-P",
+          "G06-007-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "完整枚舉兩個解析反例",
+      "inputs": "作者稿附錄 B.1、B.2 所定義的機率質量和支撐點。",
+      "steps": [
+        "在同一個模型中標明真虛無索引及各點機率。",
+        "逐一驗證支撐點的累積期望數不超過 mt。",
+        "執行 python3 check_compound_bh.py，在每個狀態排序求 R 與 V。",
+        "對照 (30,2)、(20,1) 及全域虛無的解析結果。"
+      ],
+      "baseline": "命題二及命題五的有限支撐分布。",
+      "compute": "Python 標準函式庫 fractions 及 itertools。",
+      "scope": "重算兩個原文構造。作者的 Upworthy 實證另附原始筆記本，本程式驗收範圍限於數學反例。",
+      "diagnostics": [
+        "按錯誤比例而非合併後的錯誤總數計算期望。",
+        "BH 在門檻相等時納入該名次，並檢查兩種狀態的拒絕數。"
+      ],
+      "deliverables": [
+        "可離線執行的精確分數枚舉程式",
+        "三個名目水準與一個全域虛無交叉核對"
+      ],
+      "expectedOutcome": "混合例的比值均為 7/6，全域虛無例得到 81/1600。"
+    },
+    "sources": [
+      {
+        "id": "G06-007-P",
+        "type": "paper",
+        "title": "False discovery rate control with compound p-values",
+        "url": "https://doi.org/10.1093/jrsssb/qkag116",
+        "authors": [
+          "Rina Foygel Barber",
+          "Richard J. Samworth"
+        ],
+        "year": 2026,
+        "date": "2026-07-31",
+        "doi": "10.1093/jrsssb/qkag116",
+        "status": "Journal of the Royal Statistical Society Series B，已刊",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "查讀定理一、命題二、全域虛無情形、第 4 節表一與第 5.2 節。"
+      },
+      {
+        "id": "G06-007-F",
+        "type": "preprint",
+        "title": "False discovery rate control with compound p-values",
+        "url": "https://arxiv.org/html/2507.21465v2",
+        "authors": [
+          "Rina Foygel Barber",
+          "Richard J. Samworth"
+        ],
+        "year": 2026,
+        "date": "2026-08-05",
+        "doi": "10.48550/arXiv.2507.21465",
+        "status": "arXiv v2 作者稿，含附錄",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對附錄 B.1、B.2 的離散分布、獨立性、兩種門檻以及錯誤發現率。"
+      },
+      {
+        "id": "G06-007-C",
+        "type": "code",
+        "title": "FDR_compound — Upworthy_data_BH.ipynb",
+        "url": "https://github.com/rinafb/FDR_compound/blob/9608bcfbfdf20e61d53def8f989bdf1fb2e81fdf/Upworthy_data_BH.ipynb",
+        "authors": [
+          "Rina Foygel Barber",
+          "Richard J. Samworth"
+        ],
+        "year": 2026,
+        "date": "2026-01-18",
+        "doi": null,
+        "status": "作者公開實驗筆記本",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "查閱按文章與標題去重、篩選含數字與無數字標題、置換及 BH 統計量等程式。此次實作另寫程式重算數學反例。"
+      },
+      {
+        "id": "G06-007-I",
+        "type": "institution",
+        "title": "Rina Foygel Barber — Department of Statistics",
+        "url": "https://stat.uchicago.edu/people/profile/rina-foygel-barber/",
+        "authors": [
+          "University of Chicago Department of Statistics"
+        ],
+        "year": 2024,
+        "date": null,
+        "doi": null,
+        "status": "芝加哥大學統計系教師頁",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對作者任職與高維統計、多重檢定研究方向。"
+      },
+      {
+        "id": "G06-007-J",
+        "type": "institution",
+        "title": "Professor Richard Samworth — Statistical Laboratory",
+        "url": "https://www.statslab.cam.ac.uk/person/rjs57",
+        "authors": [
+          "University of Cambridge Statistical Laboratory"
+        ],
+        "year": null,
+        "date": null,
+        "doi": null,
+        "status": "劍橋大學統計實驗室教師頁",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對合作者隸屬及該論文列於其著作。"
+      }
+    ],
+    "tags": [
+      "錯誤發現率",
+      "複合 p 值",
+      "BH 程序",
+      "多重檢定",
+      "FDR"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G06-007-P",
+        "purpose": "先讀式 (2)、定理一與命題二，分辨存在性與普遍上界。"
+      },
+      {
+        "sourceId": "G06-007-F",
+        "purpose": "跟著附錄 B 的支撐點與計數重算。"
+      },
+      {
+        "sourceId": "G06-007-C",
+        "purpose": "對照實證如何定義置換分布，以及跨文章合併的步驟。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "四十個獨立檢定都放進 5% 的 BH 程序，為什麼錯誤發現率會達 5.83%？",
+      "answer": "這批複合 p 值只保證真虛無的小值個數在整組平均受控，容許某一個真虛無每次都得到很小的 p 值。即使其他檢定與它獨立，BH 的隨機門檻仍會將它納入。",
+      "reasoning": [
+        "先問 p 值如何校準。如果 40 個檢定只保證每個門檻 t 下的真虛無小值期望總數不超過 40t，那麼在 t=1/40 時，一個固定報出 1/40 的真虛無就可用掉全部額度。",
+        "作者設計兩個等機率結果。當另外一個真虛無也取得小值，BH 拒絕 30 項、錯 2 項。它取大值時，BH 只拒絕 20 項、錯 1 項。",
+        "錯誤發現率是每次錯誤比例的期望。平均 2/30 與 1/20 得到 7/120，約 5.83%。相同的獨立性配合逐項有效的 p 值時，傳統 BH 保證仍然成立。"
+      ],
+      "boundary": "5.83% 來自可明確枚舉的獨立反例。在任一特定資料集上，單憑名目水準與發現數無法知道有多少項為假發現。",
+      "recallQuestion": "把兩次的錯誤個數相加，再除以兩次發現數的總和，會得到什麼？為何與論文不同？",
+      "recallAnswer": "3/50=6%。它按每次發現數加權；論文的 FDR 按兩個狀態各 1/2 的發生機率加權，所以是 7/120。",
+      "sourceIds": [
+        "G06-007-P",
+        "G06-007-F",
+        "G06-007-C"
+      ]
+    }
+  }
+]

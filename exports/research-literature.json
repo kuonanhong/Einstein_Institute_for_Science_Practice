@@ -6998,6 +6998,1038 @@
     ]
   },
   {
+    "id": "G06-001-P",
+    "type": "paper",
+    "title": "Euclid: A complete Einstein ring in NGC 6505",
+    "url": "https://doi.org/10.1051/0004-6361/202453014",
+    "authors": [
+      "C. M. O’Riordan",
+      "L. J. Oldham",
+      "Euclid Collaboration"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": "10.1051/0004-6361/202453014",
+    "status": "Astronomy & Astrophysics 694, A145",
+    "verificationScope": "核對出版紀錄與摘要的環半徑、光譜結果與中央暗物質分率。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G06-001"
+    ],
+    "variants": [
+      {
+        "title": "Euclid: A complete Einstein ring in NGC 6505",
+        "url": "https://doi.org/10.1051/0004-6361/202453014",
+        "year": 2025,
+        "status": "Astronomy & Astrophysics 694, A145",
+        "verificationScope": "核對出版紀錄與摘要的環半徑、光譜結果與中央暗物質分率。",
+        "dossierIds": [
+          "G06-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-001-F",
+    "type": "preprint",
+    "title": "Euclid: A complete Einstein ring in NGC 6505",
+    "url": "https://arxiv.org/html/2502.06505v1",
+    "authors": [
+      "C. M. O’Riordan",
+      "L. J. Oldham",
+      "Euclid Collaboration"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": "10.48550/arXiv.2502.06505",
+    "status": "作者全文 v1，2025-02-10",
+    "verificationScope": "查閱作者隸屬、表 2 五種透鏡模型、3.3–3.5 節與 4.2 節的距離和本動速度討論。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G06-001"
+    ],
+    "variants": [
+      {
+        "title": "Euclid: A complete Einstein ring in NGC 6505",
+        "url": "https://arxiv.org/html/2502.06505v1",
+        "year": 2025,
+        "status": "作者全文 v1，2025-02-10",
+        "verificationScope": "查閱作者隸屬、表 2 五種透鏡模型、3.3–3.5 節與 4.2 節的距離和本動速度討論。",
+        "dossierIds": [
+          "G06-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-001-I",
+    "type": "institution",
+    "title": "Un anello perfetto per Euclid",
+    "url": "https://www.media.inaf.it/2025/02/10/anello-einstein-euclid/",
+    "authors": [
+      "Media INAF"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": null,
+    "status": "INAF 機構報導",
+    "verificationScope": "核對 Euclid 團隊、發現者及合著者 Giulia Despali 對中央暗物質分率的說明。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G06-001"
+    ],
+    "variants": [
+      {
+        "title": "Un anello perfetto per Euclid",
+        "url": "https://www.media.inaf.it/2025/02/10/anello-einstein-euclid/",
+        "year": 2025,
+        "status": "INAF 機構報導",
+        "verificationScope": "核對 Euclid 團隊、發現者及合著者 Giulia Despali 對中央暗物質分率的說明。",
+        "dossierIds": [
+          "G06-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-001-C",
+    "type": "paper",
+    "title": "Planck 2015 results. XIII. Cosmological parameters",
+    "url": "https://arxiv.org/abs/1502.01589",
+    "authors": [
+      "Planck Collaboration"
+    ],
+    "year": 2016,
+    "date": null,
+    "doi": "10.1051/0004-6361/201525830",
+    "status": "Astronomy & Astrophysics 594, A13",
+    "verificationScope": "核對本研究採用的 H₀ 與物質密度 Ωₘ 的數值來源。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G06-001"
+    ],
+    "variants": [
+      {
+        "title": "Planck 2015 results. XIII. Cosmological parameters",
+        "url": "https://arxiv.org/abs/1502.01589",
+        "year": 2016,
+        "status": "Astronomy & Astrophysics 594, A13",
+        "verificationScope": "核對本研究採用的 H₀ 與物質密度 Ωₘ 的數值來源。",
+        "dossierIds": [
+          "G06-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-002-P",
+    "type": "paper",
+    "title": "Constraints on lepton number violation with the 2 tonne · year CUORE dataset",
+    "url": "https://doi.org/10.1126/science.adp6474",
+    "authors": [
+      "D. Q. Adams",
+      "CUORE Collaboration"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": "10.1126/science.adp6474",
+    "status": "Science 390, 1029–1032",
+    "verificationScope": "核對期刊版本與作者最終稿的 90% 半衰期界限。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G06-002"
+    ],
+    "variants": [
+      {
+        "title": "Constraints on lepton number violation with the 2 tonne · year CUORE dataset",
+        "url": "https://doi.org/10.1126/science.adp6474",
+        "year": 2025,
+        "status": "Science 390, 1029–1032",
+        "verificationScope": "核對期刊版本與作者最終稿的 90% 半衰期界限。",
+        "dossierIds": [
+          "G06-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-002-F",
+    "type": "preprint",
+    "title": "Constraints on Lepton Number Violation with the 2 tonne·yr CUORE Dataset",
+    "url": "https://arxiv.org/html/2404.04453v2",
+    "authors": [
+      "CUORE Collaboration"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": "10.48550/arXiv.2404.04453",
+    "status": "作者最終稿 v2，2025-10-17，含補充資料",
+    "verificationScope": "查閱圖 4、圖 S4、式 S6–S7、事件篩選與背景模型；取最終版本的 3.5×10²⁵ 年。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G06-002"
+    ],
+    "variants": [
+      {
+        "title": "Constraints on Lepton Number Violation with the 2 tonne·yr CUORE Dataset",
+        "url": "https://arxiv.org/html/2404.04453v2",
+        "year": 2025,
+        "status": "作者最終稿 v2，2025-10-17，含補充資料",
+        "verificationScope": "查閱圖 4、圖 S4、式 S6–S7、事件篩選與背景模型；取最終版本的 3.5×10²⁵ 年。",
+        "dossierIds": [
+          "G06-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-002-D",
+    "type": "data",
+    "title": "Constraints on Lepton Number Violation with the 2 tonne·yr CUORE data set",
+    "url": "https://doi.org/10.5281/zenodo.15742646",
+    "authors": [
+      "Pranava Teja Surukuchi",
+      "Carlo Bucci",
+      "Krystal Alfonso",
+      "Alice Campani"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": "10.5281/zenodo.15742646",
+    "status": "Zenodo 固定版本，CC BY 4.0",
+    "verificationScope": "下載原始 ZIP 核對 MD5，由 fig4_ROIfit.C 及 figS4_postDistr2.C 的 TH1D 箱值重算兩項結果。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G06-002"
+    ],
+    "variants": [
+      {
+        "title": "Constraints on Lepton Number Violation with the 2 tonne·yr CUORE data set",
+        "url": "https://doi.org/10.5281/zenodo.15742646",
+        "year": 2025,
+        "status": "Zenodo 固定版本，CC BY 4.0",
+        "verificationScope": "下載原始 ZIP 核對 MD5，由 fig4_ROIfit.C 及 figS4_postDistr2.C 的 TH1D 箱值重算兩項結果。",
+        "dossierIds": [
+          "G06-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-002-I",
+    "type": "institution",
+    "title": "New results on the Majorana neutrino thanks to a “noise-cancelling” algorithm",
+    "url": "https://www.infn.it/en/new-results-on-the-majorana-neutrino-thanks-to-a-noise-cancelling-algorithm/",
+    "authors": [
+      "Istituto Nazionale di Fisica Nucleare"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": null,
+    "status": "INFN 機構報導，2025-10-16",
+    "verificationScope": "核對實驗地點、Carlo Bucci 的任職機構及降噪與合作組分工。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G06-002"
+    ],
+    "variants": [
+      {
+        "title": "New results on the Majorana neutrino thanks to a “noise-cancelling” algorithm",
+        "url": "https://www.infn.it/en/new-results-on-the-majorana-neutrino-thanks-to-a-noise-cancelling-algorithm/",
+        "year": 2025,
+        "status": "INFN 機構報導，2025-10-16",
+        "verificationScope": "核對實驗地點、Carlo Bucci 的任職機構及降噪與合作組分工。",
+        "dossierIds": [
+          "G06-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-002-M",
+    "type": "paper",
+    "title": "End-to-end data analysis methods for the CUORE experiment",
+    "url": "https://doi.org/10.1140/epjc/s10052-026-16350-3",
+    "authors": [
+      "CUORE Collaboration"
+    ],
+    "year": 2026,
+    "date": null,
+    "doi": "10.1140/epjc/s10052-026-16350-3",
+    "status": "European Physical Journal C，方法論文",
+    "verificationScope": "核對量熱脈衝處理、能量校正與資料集處理流程。此處的圖表核算直接使用 2025 年研究的公開資料。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G06-002"
+    ],
+    "variants": [
+      {
+        "title": "End-to-end data analysis methods for the CUORE experiment",
+        "url": "https://doi.org/10.1140/epjc/s10052-026-16350-3",
+        "year": 2026,
+        "status": "European Physical Journal C，方法論文",
+        "verificationScope": "核對量熱脈衝處理、能量校正與資料集處理流程。此處的圖表核算直接使用 2025 年研究的公開資料。",
+        "dossierIds": [
+          "G06-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-003-P",
+    "title": "High-altitude glacier archives lost due to climate change-related melting",
+    "url": "https://doi.org/10.1038/s41561-023-01366-1",
+    "authors": [
+      "C. J. Huber",
+      "A. Eichler",
+      "E. Mattea",
+      "S. Brütsch",
+      "T. M. Jenk",
+      "J. Gabrieli",
+      "C. Barbante",
+      "M. Schwikowski"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1038/s41561-023-01366-1",
+    "status": "Nature Geoscience 研究短報",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對所採冰芯、共同年代及主要結論。",
+    "dossierIds": [
+      "G06-003"
+    ],
+    "variants": [
+      {
+        "title": "High-altitude glacier archives lost due to climate change-related melting",
+        "url": "https://doi.org/10.1038/s41561-023-01366-1",
+        "year": 2024,
+        "status": "Nature Geoscience 研究短報",
+        "verificationScope": "核對所採冰芯、共同年代及主要結論。",
+        "dossierIds": [
+          "G06-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-003-F",
+    "title": "High-altitude glacier archives lost due to climate change-related melting — published full text",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861377/",
+    "authors": [
+      "C. J. Huber",
+      "A. Eichler",
+      "E. Mattea",
+      "S. Brütsch",
+      "T. M. Jenk",
+      "J. Gabrieli",
+      "C. Barbante",
+      "M. Schwikowski"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "作者期刊全文及擴展圖表，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "逐段核對作者隸屬、方法、圖 2、擴展圖 3、取芯位置與融水機制的判讀邊界。",
+    "dossierIds": [
+      "G06-003"
+    ],
+    "variants": [
+      {
+        "title": "High-altitude glacier archives lost due to climate change-related melting — published full text",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861377/",
+        "year": 2024,
+        "status": "作者期刊全文及擴展圖表，CC BY 4.0",
+        "verificationScope": "逐段核對作者隸屬、方法、圖 2、擴展圖 3、取芯位置與融水機制的判讀邊界。",
+        "dossierIds": [
+          "G06-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-003-D",
+    "title": "Grand Combin and Colle Gnifetti Ice Cores, European Alps, 2003–2021 Major Ion Concentration, d18O, and Temperature Data",
+    "url": "https://doi.org/10.25921/03em-gx11",
+    "authors": [
+      "C. J. Huber",
+      "A. Eichler",
+      "E. Mattea",
+      "S. Brütsch",
+      "T. M. Jenk",
+      "J. Gabrieli",
+      "C. Barbante",
+      "M. Schwikowski"
+    ],
+    "year": 2023,
+    "date": null,
+    "type": "data",
+    "doi": "10.25921/03em-gx11",
+    "status": "NOAA/WDS Paleoclimatology 資料集",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "下載 GC18 與 GC20 兩份作者資料，核對欄位、深度單位、平滑方式、累積起始值與 381 筆紀錄。",
+    "dossierIds": [
+      "G06-003"
+    ],
+    "variants": [
+      {
+        "title": "Grand Combin and Colle Gnifetti Ice Cores, European Alps, 2003–2021 Major Ion Concentration, d18O, and Temperature Data",
+        "url": "https://doi.org/10.25921/03em-gx11",
+        "year": 2023,
+        "status": "NOAA/WDS Paleoclimatology 資料集",
+        "verificationScope": "下載 GC18 與 GC20 兩份作者資料，核對欄位、深度單位、平滑方式、累積起始值與 381 筆紀錄。",
+        "dossierIds": [
+          "G06-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-003-I",
+    "title": "Glacier melting destroys important climate data archive",
+    "url": "https://www.psi.ch/en/news/media-releases/glacier-melting-destroys-important-climate-data-archive",
+    "authors": [
+      "Paul Scherrer Institut"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "PSI 研究團隊說明",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對國際合作、融水與可溶離子訊號的解釋。",
+    "dossierIds": [
+      "G06-003"
+    ],
+    "variants": [
+      {
+        "title": "Glacier melting destroys important climate data archive",
+        "url": "https://www.psi.ch/en/news/media-releases/glacier-melting-destroys-important-climate-data-archive",
+        "year": 2024,
+        "status": "PSI 研究團隊說明",
+        "verificationScope": "核對國際合作、融水與可溶離子訊號的解釋。",
+        "dossierIds": [
+          "G06-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-003-M",
+    "title": "Meltwater-induced relocation of chemical species in Alpine firn",
+    "url": "https://doi.org/10.3402/tellusb.v53i2.16575",
+    "authors": [
+      "A. Eichler",
+      "M. Schwikowski",
+      "H. W. Gäggeler"
+    ],
+    "year": 2001,
+    "date": null,
+    "type": "paper",
+    "doi": "10.3402/tellusb.v53i2.16575",
+    "status": "Tellus B 原始觀測研究",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對研究區段的選擇性淋洗次序及銨根與硫酸根的差異。",
+    "dossierIds": [
+      "G06-003"
+    ],
+    "variants": [
+      {
+        "title": "Meltwater-induced relocation of chemical species in Alpine firn",
+        "url": "https://doi.org/10.3402/tellusb.v53i2.16575",
+        "year": 2001,
+        "status": "Tellus B 原始觀測研究",
+        "verificationScope": "核對研究區段的選擇性淋洗次序及銨根與硫酸根的差異。",
+        "dossierIds": [
+          "G06-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-004-P",
+    "title": "The rate of global sea level rise doubled during the past three decades",
+    "url": "https://doi.org/10.1038/s43247-024-01761-5",
+    "authors": [
+      "B. D. Hamlington",
+      "A. Bellas-Manley",
+      "J. K. Willis",
+      "S. Fournier",
+      "N. Vinogradova",
+      "R. S. Nerem",
+      "C. G. Piecuch",
+      "P. R. Thompson",
+      "R. Kopp"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1038/s43247-024-01761-5",
+    "status": "Communications Earth & Environment 期刊論文",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對 1993–2023 資料範圍、全球速率與未來軌跡的條件。",
+    "dossierIds": [
+      "G06-004"
+    ],
+    "variants": [
+      {
+        "title": "The rate of global sea level rise doubled during the past three decades",
+        "url": "https://doi.org/10.1038/s43247-024-01761-5",
+        "year": 2024,
+        "status": "Communications Earth & Environment 期刊論文",
+        "verificationScope": "核對 1993–2023 資料範圍、全球速率與未來軌跡的條件。",
+        "dossierIds": [
+          "G06-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-004-F",
+    "title": "The rate of global sea level rise doubled during the past three decades — author-hosted published version",
+    "url": "https://ashleybellas.github.io/publications/Hamlington_etal_2024.pdf",
+    "authors": [
+      "B. D. Hamlington",
+      "A. Bellas-Manley",
+      "J. K. Willis",
+      "S. Fournier",
+      "N. Vinogradova",
+      "R. S. Nerem",
+      "C. G. Piecuch",
+      "P. R. Thompson",
+      "R. Kopp"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "共同作者託管的出版全文",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對 CCAR 隸屬、貢獻說明、圖 1、圖 2、表 1、時間中點、90% 區間及模擬方法。",
+    "dossierIds": [
+      "G06-004"
+    ],
+    "variants": [
+      {
+        "title": "The rate of global sea level rise doubled during the past three decades — author-hosted published version",
+        "url": "https://ashleybellas.github.io/publications/Hamlington_etal_2024.pdf",
+        "year": 2024,
+        "status": "共同作者託管的出版全文",
+        "verificationScope": "核對 CCAR 隸屬、貢獻說明、圖 1、圖 2、表 1、時間中點、90% 區間及模擬方法。",
+        "dossierIds": [
+          "G06-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-004-D",
+    "title": "Global Mean Sea Level Trend from Integrated Multi-Mission Ocean Altimeters, Version 5.1",
+    "url": "https://doi.org/10.5067/GMSLM-TJ151",
+    "authors": [
+      "NASA Goddard Space Flight Center",
+      "PO.DAAC"
+    ],
+    "year": 2021,
+    "date": null,
+    "type": "data",
+    "doi": "10.5067/GMSLM-TJ151",
+    "status": "NASA 測高整合資料產品 v5.1",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "憑論文所列 DOI 與實際下載原檔內的出處、版本及適用期間確認產品身分。",
+    "dossierIds": [
+      "G06-004"
+    ],
+    "variants": [
+      {
+        "title": "Global Mean Sea Level Trend from Integrated Multi-Mission Ocean Altimeters, Version 5.1",
+        "url": "https://doi.org/10.5067/GMSLM-TJ151",
+        "year": 2021,
+        "status": "NASA 測高整合資料產品 v5.1",
+        "verificationScope": "憑論文所列 DOI 與實際下載原檔內的出處、版本及適用期間確認產品身分。",
+        "dossierIds": [
+          "G06-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-004-T",
+    "title": "GMSL_TPJAOS_5.1.txt, archived NASA GSFC cycle means through August 2024",
+    "url": "https://svs.gsfc.nasa.gov/webapps/sealevelgraphs/Updated/data/GMSL_TPJAOS_5.1.txt",
+    "authors": [
+      "NASA Goddard Space Flight Center"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "data",
+    "doi": null,
+    "status": "NASA SVS 存檔中含欄位定義的 ASCII 資料",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "逐列讀取第 3、12、13 欄。用 2024 年初以前的有效列重算導數、截尾結果及兩種 GIA 處理。",
+    "dossierIds": [
+      "G06-004"
+    ],
+    "variants": [
+      {
+        "title": "GMSL_TPJAOS_5.1.txt, archived NASA GSFC cycle means through August 2024",
+        "url": "https://svs.gsfc.nasa.gov/webapps/sealevelgraphs/Updated/data/GMSL_TPJAOS_5.1.txt",
+        "year": 2024,
+        "status": "NASA SVS 存檔中含欄位定義的 ASCII 資料",
+        "verificationScope": "逐列讀取第 3、12、13 欄。用 2024 年初以前的有效列重算導數、截尾結果及兩種 GIA 處理。",
+        "dossierIds": [
+          "G06-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-004-B",
+    "title": "On the “Cal-Mode” Correction to TOPEX Satellite Altimetry and Its Effect on the Global Mean Sea Level Time Series",
+    "url": "https://doi.org/10.1002/2017JC013090",
+    "authors": [
+      "B. D. Beckley",
+      "P. S. Callahan",
+      "D. W. Hancock",
+      "G. T. Mitchum",
+      "R. D. Ray"
+    ],
+    "year": 2017,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1002/2017JC013090",
+    "status": "Journal of Geophysical Research: Oceans 原始校準研究",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對儀器校正、驗潮站交叉比較與早期 TOPEX 漂移對長期海面序列的影響。",
+    "dossierIds": [
+      "G06-004"
+    ],
+    "variants": [
+      {
+        "title": "On the “Cal-Mode” Correction to TOPEX Satellite Altimetry and Its Effect on the Global Mean Sea Level Time Series",
+        "url": "https://doi.org/10.1002/2017JC013090",
+        "year": 2017,
+        "status": "Journal of Geophysical Research: Oceans 原始校準研究",
+        "verificationScope": "核對儀器校正、驗潮站交叉比較與早期 TOPEX 漂移對長期海面序列的影響。",
+        "dossierIds": [
+          "G06-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-005-P",
+    "title": "Probing quantum mechanics with nanoparticle matter-wave interferometry",
+    "url": "https://www.nature.com/articles/s41586-025-09917-9",
+    "authors": [
+      "Sebastian Pedalino",
+      "Bruno E. Ramírez-Galindo",
+      "Richard Ferstl",
+      "Klaus Hornberger",
+      "Markus Arndt",
+      "Stefan Gerlich"
+    ],
+    "year": 2026,
+    "date": "2026-01-21",
+    "type": "paper",
+    "doi": "10.1038/s41586-025-09917-9",
+    "status": "Nature 649, 866–870，已出版",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對圖 2–3、式 (1)–(4)、實驗條件與掃描擬合方法。",
+    "dossierIds": [
+      "G06-005"
+    ],
+    "variants": [
+      {
+        "title": "Probing quantum mechanics with nanoparticle matter-wave interferometry",
+        "url": "https://www.nature.com/articles/s41586-025-09917-9",
+        "year": 2026,
+        "status": "Nature 649, 866–870，已出版",
+        "verificationScope": "核對圖 2–3、式 (1)–(4)、實驗條件與掃描擬合方法。",
+        "dossierIds": [
+          "G06-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-005-D",
+    "title": "Probing quantum mechanics with nanoparticle matter-wave interferometry – Dataset and code",
+    "url": "https://zenodo.org/records/17502163",
+    "authors": [
+      "Sebastian Pedalino 等"
+    ],
+    "year": 2025,
+    "date": "2025-11-01",
+    "type": "dataset",
+    "doi": "10.5281/zenodo.17502163",
+    "status": "作者公開資料與程式 v1，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "已下載核實整包 MD5、功率表三列與作者擬合程式，重算選定掃描與質譜。",
+    "dossierIds": [
+      "G06-005"
+    ],
+    "variants": [
+      {
+        "title": "Probing quantum mechanics with nanoparticle matter-wave interferometry – Dataset and code",
+        "url": "https://zenodo.org/records/17502163",
+        "year": 2025,
+        "status": "作者公開資料與程式 v1，CC BY 4.0",
+        "verificationScope": "已下載核實整包 MD5、功率表三列與作者擬合程式，重算選定掃描與質譜。",
+        "dossierIds": [
+          "G06-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-005-I",
+    "title": "Metal clumps in quantum state: Vienna research team breaks records",
+    "url": "https://www.univie.ac.at/en/news/detail/metal-clumps-in-quantum-state-vienna-research-team-breaks-records",
+    "authors": [
+      "University of Vienna"
+    ],
+    "year": 2026,
+    "date": "2026-01-22",
+    "type": "institution",
+    "doi": null,
+    "status": "維也納大學原始機構說明",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對作者機構與合作分工，定量值採期刊正文。",
+    "dossierIds": [
+      "G06-005"
+    ],
+    "variants": [
+      {
+        "title": "Metal clumps in quantum state: Vienna research team breaks records",
+        "url": "https://www.univie.ac.at/en/news/detail/metal-clumps-in-quantum-state-vienna-research-team-breaks-records",
+        "year": 2026,
+        "status": "維也納大學原始機構說明",
+        "verificationScope": "核對作者機構與合作分工，定量值採期刊正文。",
+        "dossierIds": [
+          "G06-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-005-J",
+    "title": "de Broglie and moiré metrology: From atoms to massive metal clusters",
+    "url": "https://ucrisportal.univie.ac.at/en/publications/de-broglie-and-moir%C3%A9-metrology-from-atoms-to-massive-metal-cluste/",
+    "authors": [
+      "Sebastian Pedalino 等"
+    ],
+    "year": 2026,
+    "date": "2026-03-01",
+    "type": "paper",
+    "doi": "10.1116/5.0301389",
+    "status": "AVS Quantum Science 8, 013201",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "同組後續研究的作者摘要與出版紀錄；核對古典莫爾對比恢復及半週期相位翻轉。",
+    "dossierIds": [
+      "G06-005"
+    ],
+    "variants": [
+      {
+        "title": "de Broglie and moiré metrology: From atoms to massive metal clusters",
+        "url": "https://ucrisportal.univie.ac.at/en/publications/de-broglie-and-moir%C3%A9-metrology-from-atoms-to-massive-metal-cluste/",
+        "year": 2026,
+        "status": "AVS Quantum Science 8, 013201",
+        "verificationScope": "同組後續研究的作者摘要與出版紀錄；核對古典莫爾對比恢復及半週期相位翻轉。",
+        "dossierIds": [
+          "G06-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-006-P",
+    "title": "The helion charge radius from laser spectroscopy of muonic helium-3 ions",
+    "url": "https://doi.org/10.1126/science.adj2610",
+    "authors": [
+      "Karsten Schuhmann 等",
+      "CREMA Collaboration"
+    ],
+    "year": 2025,
+    "date": "2025-05-22",
+    "type": "paper",
+    "doi": "10.1126/science.adj2610",
+    "status": "Science 388, 854–858，已出版",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "對讀期刊典藏全文的三條量測、式 (8)–(18) 的能階與核結構補正，以及理論誤差。",
+    "dossierIds": [
+      "G06-006"
+    ],
+    "variants": [
+      {
+        "title": "The helion charge radius from laser spectroscopy of muonic helium-3 ions",
+        "url": "https://doi.org/10.1126/science.adj2610",
+        "year": 2025,
+        "status": "Science 388, 854–858，已出版",
+        "verificationScope": "對讀期刊典藏全文的三條量測、式 (8)–(18) 的能階與核結構補正，以及理論誤差。",
+        "dossierIds": [
+          "G06-006"
+        ]
+      },
+      {
+        "title": "The helion charge radius from laser spectroscopy of muonic helium-3 ions — journal text",
+        "url": "https://pure.mpg.de/rest/items/item_3652495_1/component/file_3652612/content",
+        "year": 2025,
+        "status": "馬普學會典藏之期刊全文",
+        "verificationScope": "原文第 854–856 頁核對 PSI 作者隸屬、三線各自的能量誤差、F=1 混合與 15.499(378) meV 的核結構項。",
+        "dossierIds": [
+          "G06-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-006-I",
+    "title": "New standards in nuclear physics",
+    "url": "https://www.psi.ch/en/news/media-releases/new-standards-in-nuclear-physics",
+    "authors": [
+      "Paul Scherrer Institute"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "PSI 研究成果說明",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對 CHRISP 測量場址、緲子氦三的共振偵測及與普通氦的比較範圍。",
+    "dossierIds": [
+      "G06-006"
+    ],
+    "variants": [
+      {
+        "title": "New standards in nuclear physics",
+        "url": "https://www.psi.ch/en/news/media-releases/new-standards-in-nuclear-physics",
+        "year": 2025,
+        "status": "PSI 研究成果說明",
+        "verificationScope": "核對 CHRISP 測量場址、緲子氦三的共振偵測及與普通氦的比較範圍。",
+        "dossierIds": [
+          "G06-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-006-D",
+    "title": "The helion charge radius from laser spectroscopy of muonic helium-3 ions — OpenScience data and analysis software",
+    "url": "https://doi.org/10.25358/openscience-11269",
+    "authors": [
+      "Karsten Schuhmann 等"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "dataset",
+    "doi": "10.25358/openscience-11269",
+    "status": "作者列於期刊參考文獻 56 的 OpenScience 資料與分析軟體",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "以期刊第 858 頁資料可用性聲明與文獻 56 查核 DOI。此次以刊載線心核算，未下載資料庫內事件檔。",
+    "dossierIds": [
+      "G06-006"
+    ],
+    "variants": [
+      {
+        "title": "The helion charge radius from laser spectroscopy of muonic helium-3 ions — OpenScience data and analysis software",
+        "url": "https://doi.org/10.25358/openscience-11269",
+        "year": 2025,
+        "status": "作者列於期刊參考文獻 56 的 OpenScience 資料與分析軟體",
+        "verificationScope": "以期刊第 858 頁資料可用性聲明與文獻 56 查核 DOI。此次以刊載線心核算，未下載資料庫內事件檔。",
+        "dossierIds": [
+          "G06-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-006-A",
+    "title": "The helion charge radius from laser spectroscopy of muonic helium-3 ions — author manuscript",
+    "url": "https://arxiv.org/abs/2305.11679",
+    "authors": [
+      "CREMA Collaboration",
+      "Karsten Schuhmann 等"
+    ],
+    "year": 2023,
+    "date": "2023-05-19",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2305.11679",
+    "status": "作者預印本，首版於 2023 年發布",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "對讀作者稿第 III–V 節的線心、矩陣元素與加入 F 理論值的動機；本文數值基準採期刊版。",
+    "dossierIds": [
+      "G06-006"
+    ],
+    "variants": [
+      {
+        "title": "The helion charge radius from laser spectroscopy of muonic helium-3 ions — author manuscript",
+        "url": "https://arxiv.org/abs/2305.11679",
+        "year": 2023,
+        "status": "作者預印本，首版於 2023 年發布",
+        "verificationScope": "對讀作者稿第 III–V 節的線心、矩陣元素與加入 F 理論值的動機；本文數值基準採期刊版。",
+        "dossierIds": [
+          "G06-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-007-P",
+    "type": "paper",
+    "title": "False discovery rate control with compound p-values",
+    "url": "https://doi.org/10.1093/jrsssb/qkag116",
+    "authors": [
+      "Rina Foygel Barber",
+      "Richard J. Samworth"
+    ],
+    "year": 2026,
+    "date": "2026-07-31",
+    "doi": "10.1093/jrsssb/qkag116",
+    "status": "Journal of the Royal Statistical Society Series B，已刊",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查讀定理一、命題二、全域虛無情形、第 4 節表一與第 5.2 節。",
+    "dossierIds": [
+      "G06-007"
+    ],
+    "variants": [
+      {
+        "title": "False discovery rate control with compound p-values",
+        "url": "https://doi.org/10.1093/jrsssb/qkag116",
+        "year": 2026,
+        "status": "Journal of the Royal Statistical Society Series B，已刊",
+        "verificationScope": "查讀定理一、命題二、全域虛無情形、第 4 節表一與第 5.2 節。",
+        "dossierIds": [
+          "G06-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-007-F",
+    "type": "preprint",
+    "title": "False discovery rate control with compound p-values",
+    "url": "https://arxiv.org/html/2507.21465v2",
+    "authors": [
+      "Rina Foygel Barber",
+      "Richard J. Samworth"
+    ],
+    "year": 2026,
+    "date": "2026-08-05",
+    "doi": "10.48550/arXiv.2507.21465",
+    "status": "arXiv v2 作者稿，含附錄",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對附錄 B.1、B.2 的離散分布、獨立性、兩種門檻以及錯誤發現率。",
+    "dossierIds": [
+      "G06-007"
+    ],
+    "variants": [
+      {
+        "title": "False discovery rate control with compound p-values",
+        "url": "https://arxiv.org/html/2507.21465v2",
+        "year": 2026,
+        "status": "arXiv v2 作者稿，含附錄",
+        "verificationScope": "核對附錄 B.1、B.2 的離散分布、獨立性、兩種門檻以及錯誤發現率。",
+        "dossierIds": [
+          "G06-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-007-C",
+    "type": "code",
+    "title": "FDR_compound — Upworthy_data_BH.ipynb",
+    "url": "https://github.com/rinafb/FDR_compound/blob/9608bcfbfdf20e61d53def8f989bdf1fb2e81fdf/Upworthy_data_BH.ipynb",
+    "authors": [
+      "Rina Foygel Barber",
+      "Richard J. Samworth"
+    ],
+    "year": 2026,
+    "date": "2026-01-18",
+    "doi": null,
+    "status": "作者公開實驗筆記本",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查閱按文章與標題去重、篩選含數字與無數字標題、置換及 BH 統計量等程式。此次實作另寫程式重算數學反例。",
+    "dossierIds": [
+      "G06-007"
+    ],
+    "variants": [
+      {
+        "title": "FDR_compound — Upworthy_data_BH.ipynb",
+        "url": "https://github.com/rinafb/FDR_compound/blob/9608bcfbfdf20e61d53def8f989bdf1fb2e81fdf/Upworthy_data_BH.ipynb",
+        "year": 2026,
+        "status": "作者公開實驗筆記本",
+        "verificationScope": "查閱按文章與標題去重、篩選含數字與無數字標題、置換及 BH 統計量等程式。此次實作另寫程式重算數學反例。",
+        "dossierIds": [
+          "G06-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-007-I",
+    "type": "institution",
+    "title": "Rina Foygel Barber — Department of Statistics",
+    "url": "https://stat.uchicago.edu/people/profile/rina-foygel-barber/",
+    "authors": [
+      "University of Chicago Department of Statistics"
+    ],
+    "year": 2024,
+    "date": null,
+    "doi": null,
+    "status": "芝加哥大學統計系教師頁",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對作者任職與高維統計、多重檢定研究方向。",
+    "dossierIds": [
+      "G06-007"
+    ],
+    "variants": [
+      {
+        "title": "Rina Foygel Barber — Department of Statistics",
+        "url": "https://stat.uchicago.edu/people/profile/rina-foygel-barber/",
+        "year": 2024,
+        "status": "芝加哥大學統計系教師頁",
+        "verificationScope": "核對作者任職與高維統計、多重檢定研究方向。",
+        "dossierIds": [
+          "G06-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06-007-J",
+    "type": "institution",
+    "title": "Professor Richard Samworth — Statistical Laboratory",
+    "url": "https://www.statslab.cam.ac.uk/person/rjs57",
+    "authors": [
+      "University of Cambridge Statistical Laboratory"
+    ],
+    "year": null,
+    "date": null,
+    "doi": null,
+    "status": "劍橋大學統計實驗室教師頁",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對合作者隸屬及該論文列於其著作。",
+    "dossierIds": [
+      "G06-007"
+    ],
+    "variants": [
+      {
+        "title": "Professor Richard Samworth — Statistical Laboratory",
+        "url": "https://www.statslab.cam.ac.uk/person/rjs57",
+        "year": null,
+        "status": "劍橋大學統計實驗室教師頁",
+        "verificationScope": "核對合作者隸屬及該論文列於其著作。",
+        "dossierIds": [
+          "G06-007"
+        ]
+      }
+    ]
+  },
+  {
     "id": "G05-001-P",
     "type": "paper",
     "title": "The persistent shadow of the supermassive black hole of M 87. I. Observations, calibration, imaging, and analysis",

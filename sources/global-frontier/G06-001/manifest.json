@@ -1,0 +1,15 @@
+{
+  "dossierId": "G06-001",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G06-001/check_lens.py",
+      "sha256": "40ad9d5489c1c76392ac116b6eab0e525ea5e41d29fd085d0728e070268b015e"
+    },
+    "summary": "依刊載的紅移與角半徑算得 2.13904 kpc 及 1.527989×10¹¹ 個太陽質量，與原文取位值一致。"
+  },
+  "notes": [
+    "程式由本站撰寫。採用作者已刊數值，未打包天文影像或作者全文。"
+  ]
+}

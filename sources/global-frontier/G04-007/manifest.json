@@ -1,0 +1,15 @@
+{
+  "dossierId": "G04-007",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "notes": [
+    "程式收錄公布的數值、門檻與行星平均半徑。完整事件目錄與原論文另列於來源。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G04-007/check_flux.py",
+      "sha256": "7668393d77946916310b27885cef33425e0d1bb7444d6624490294d8c58f544b"
+    },
+    "summary": "從表 1 的冪律係數重算 8 m 與 100 m 門檻的四個全球年率。與論文中央值的最大相對差為 0.79%。"
+  }
+}

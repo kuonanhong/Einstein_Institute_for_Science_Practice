@@ -1,0 +1,15 @@
+{
+  "dossierId": "G04-008",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "notes": [
+    "論文、模型與資料的適用範圍見本篇來源記錄。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G04-008/check_exposure.py",
+      "sha256": "0bdbb3592035f2a3d0321b8b77fd8c2e1b42dbc9920b23b07a0a2a045fa030a4"
+    },
+    "summary": "六期共 5003.0 日；2.6σ 對應單側 p=0.00466119，信賴水準 99.5339%。"
+  }
+}

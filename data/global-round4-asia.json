@@ -1,0 +1,1087 @@
+[
+  {
+    "id": "G04-008",
+    "collectionId": "G04",
+    "title": "五千天的水槽訊號，能辨認來自歷代超新星的反微中子嗎？",
+    "titleEn": "A joint spectral search for the diffuse supernova neutrino background",
+    "focusDisciplineId": "P08",
+    "group": "物理",
+    "disciplineIds": [
+      "P08",
+      "E05",
+      "M06"
+    ],
+    "institutionKey": "ni2026-016",
+    "institutionIds": [
+      "ni2026-016"
+    ],
+    "institutionName": "The University of Tokyo (UTokyo)",
+    "institutionRelation": "超級神岡合作組的署名包含東京大學宇宙線研究所神岡觀測所。東京大學與合作組先於 2026 年 6 月介紹初步結果，10 月預印本給出六期完整曝光與擬合方法。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-016",
+        "relation": "超級神岡合作組的署名包含東京大學宇宙線研究所神岡觀測所。東京大學與合作組先於 2026 年 6 月介紹初步結果，10 月預印本給出六期完整曝光與擬合方法。",
+        "sourceIds": [
+          "G04-008-P",
+          "G04-008-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "status": "已執行論文指定數值核對",
+    "summary": "歷代核心塌縮超新星形成一個微弱的全天反微中子背景。水中反貝塔衰變留下正子與延遲中子兩個訊號；不同操作期能否標出中子的效率不同。導讀以六期資料的共同訊號強度為線索，追蹤能譜、偵測效率與背景側帶如何一起決定顯著度。",
+    "researchQuestion": "哪些觀測量能把反貝塔衰變從大氣微中子與偶然符合中分離？同一組事件為何對計數和能譜分析提供不同的統計力度？",
+    "whyFrontier": "將純水和摻釓期接合，要同時估計共享的大氣背景誤差與每期的標記效率。最新資料在指定能譜下對背景假設給出 2.6σ 張力，全球超新星率與平均能譜的退化仍限制物理解讀。",
+    "prerequisites": [
+      "宇宙紅移與單位體積核心塌縮率",
+      "反貝塔衰變、契忍可夫光與中子俘獲",
+      "非分箱延伸概似與干擾參數"
+    ],
+    "formalism": {
+      "equation": "λⱼ(x)=Tⱼ[μsⱼ(x)+Σₖ βⱼₖbⱼₖ(x)]",
+      "notation": [
+        "j 是操作期或事件子樣本，x 包含重建能量、角區間與中子標記。T 是活時間；s、b 是含效率的微分率。",
+        "μ 為各期共用的訊號強度，β 為各背景強度的縮放。"
+      ],
+      "assumptions": [
+        "將每個事件按唯一選樣區間歸類；訊號能譜形狀取一個指定超新星模型。"
+      ],
+      "interpretation": "只有同時正確描述訊號區與控制區的組合，才可能由能量分布約束共同通量。"
+    },
+    "derivation": [
+      {
+        "title": "對宇宙塌縮率做紅移積分",
+        "equation": "dΦ/dE = c ∫ [Rcc(z)/H(z)] (dN/dE′)|E′=(1+z)E dz",
+        "reason": "以共動體積率 Rcc 計算到達頻率時有 1/(1+z) 的時間伸長，發射能量寬度 dE′=(1+z)dE 則補回。塌縮率和每次發射譜同時影響結果。",
+        "assumptions": [
+          "Rcc 按源端時間定義，發射譜採已計入味轉換的有效譜。"
+        ],
+        "sourceIds": [
+          "G04-008-T",
+          "G04-008-P"
+        ]
+      },
+      {
+        "title": "把天體通量轉成可觀測譜",
+        "equation": "dNⱼ/dx = Np Tⱼ ∫ dE Φ′(E) σIBD(E) εⱼ(E) Rⱼ(x|E)",
+        "reason": "反應 ν̄ₑ+p→e⁺+n 生成提示光與延遲俘獲訊號。若 x 指正子重建動能，Eν 約為 Erec+1.8 MeV；動能門檻及能量解析度決定可見範圍。",
+        "assumptions": [
+          "忽略小的核子反沖才有簡單的能量平移。回應核及效率應按操作期處理。"
+        ],
+        "sourceIds": [
+          "G04-008-P",
+          "G04-008-B"
+        ]
+      },
+      {
+        "title": "預測偶然符合的尺度行為",
+        "equation": "Pacc=1−exp(−rΔt) ≃ rΔt",
+        "reason": "若偶然背景是平穩泊松過程，提示訊號後開窗越久，誤配機率越大。摻釓增加俘獲訊號能量並縮短捕獲時間，改變真、假符合可分性。",
+        "assumptions": [
+          "此式是估算，不替代合作組依各期建立的偶然符合樣本；誤觸發也受辨識閾值影響。"
+        ],
+        "sourceIds": [
+          "G04-008-P",
+          "G04-008-I"
+        ]
+      },
+      {
+        "title": "從事件強度寫出聯合概似",
+        "equation": "log L = Σⱼ[−∫λⱼ(x)dx+Σᵢ log λⱼ(xᵢ)] − ½ηᵀV⁻¹η",
+        "reason": "負積分約束總事件數，對數項保留每個事件在能譜與分類中的識別力。共享的大氣及散裂背景參數跨期傳遞資訊，各期偶然符合另有干擾參數。",
+        "assumptions": [
+          "末項示意高斯約束，實際包含正規化、分類遷移與譜形誤差。"
+        ],
+        "sourceIds": [
+          "G04-008-P"
+        ]
+      },
+      {
+        "title": "比較零通量與可變通量",
+        "equation": "q₀=−2 log[L(0,η̂₀)/L(μ̂,η̂)]；p=½ erfc(Z/√2)",
+        "reason": "分別在兩個假設下重新最佳化干擾參數。作者用剖面概似得 Z=2.6；單側常態尾積分給 0.00466119。由擬合通量除以對稱誤差，無法取代零點附近的概似曲線。",
+        "assumptions": [
+          "p 換算使用作者提供的 Z。本站未使用事件清單重做顯著度推斷。"
+        ],
+        "sourceIds": [
+          "G04-008-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "2026 年 10 月的預印本在 Eν>13.3 MeV、Horiuchi 等人 6 MeV 譜形下得到通量 3.6（+1.6、−1.5）cm⁻²s⁻¹，對零通量假設為 2.6σ。",
+        "limits": "這是單側指標。只用摻釓期或純水期時，文中分別報告 2.2σ 與 1.4σ。不同模型下數值可變。",
+        "sourceIds": [
+          "G04-008-P",
+          "G04-008-T"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "六期活時間相加得 3349.3 日純水與 1653.7 日摻釓，合計 5003.0 日。將 Z 轉成單側信賴水準得 99.5339%，吻合文中所列 99.5%。",
+        "limits": "核對涵蓋曝露帳與已報告顯著度的表示法；事件篩選、背景模擬與非分箱擬合仍需事件資料。",
+        "sourceIds": [
+          "G04-008-P",
+          "G04-008-I"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "正子與中子符合選樣",
+      "多區間非分箱延伸概似",
+      "跨操作期共享干擾參數",
+      "源能譜與探測器回應摺積"
+    ],
+    "openQuestions": [
+      {
+        "question": "若將 Horiuchi 譜形的固定平均能量一併估計，哪些能量區間能區分塌縮率與能譜改變？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-008-P",
+          "G04-008-T"
+        ]
+      },
+      {
+        "question": "能否用純水和摻釓期的控制區單獨預測對方時期的背景譜，檢驗跨期共用的大氣模型？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-008-P",
+          "G04-008-B"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重算六期活時間及單側尾積分",
+      "inputs": "預印本 Detector 段落的六期日數、結果段落的 Z，以及 check_exposure.py。",
+      "steps": [
+        "按水質狀態將 IV、V 與其餘四期分組。",
+        "執行 python3 check_exposure.py，檢查總和與文中精度。",
+        "從已報告的 Z 取單側常態補累積機率。",
+        "比對背景專屬計數檢驗與完整能譜分析的定義。"
+      ],
+      "baseline": "5003.0 日與 99.5%（單側）。",
+      "diagnostics": [
+        "操作期 VII.5 及 VIII 必須計入。",
+        "切換成雙側機率會多出一倍。"
+      ],
+      "deliverables": [
+        "純水、摻釓分組與總日數。",
+        "單側 p 與百分比形式。"
+      ],
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已核對曝光量與顯著度換算。合作組的非分箱擬合仍待事件級資料與完整似然。",
+      "expectedOutcome": "可解釋六月速報的約數與十月完整分析，以及何者能由公開輸入直接驗算。"
+    },
+    "sources": [
+      {
+        "id": "G04-008-P",
+        "title": "Indication of Electron Antineutrinos from the Diffuse Supernova Neutrino Background",
+        "url": "https://arxiv.org/html/2610.35619v1",
+        "authors": [
+          "K. Abe 等，Super-Kamiokande Collaboration"
+        ],
+        "year": 2026,
+        "date": "2026-10-26",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2610.35619",
+        "status": "預印本 v1",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對偵測器六期、表 3、圖 2 與結果段落。"
+      },
+      {
+        "id": "G04-008-I",
+        "title": "Super-Kamiokande Reports the First Indication of the Diffuse Supernova Neutrino Background",
+        "url": "https://www.icrr.u-tokyo.ac.jp/en/news/18046/",
+        "authors": [
+          "Institute for Cosmic Ray Research, University of Tokyo",
+          "Super-Kamiokande Collaboration"
+        ],
+        "year": 2026,
+        "date": "2026-06-26",
+        "type": "institution",
+        "doi": null,
+        "status": "機構公告",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對合作組、先行速報與摻釓偵測說明。"
+      },
+      {
+        "id": "G04-008-B",
+        "title": "Search for Diffuse Supernova Neutrino Background with 956.2 Days of Super-Kamiokande Gadolinium Dataset",
+        "url": "https://arxiv.org/abs/2511.02222",
+        "authors": [
+          "Super-Kamiokande Collaboration"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "paper",
+        "doi": "10.3847/1538-4357/ae6c20",
+        "status": "已刊論文的作者稿",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "前一階段的摻釓資料與能量範圍。"
+      },
+      {
+        "id": "G04-008-T",
+        "title": "Diffuse supernova neutrino background is detectable in Super-Kamiokande",
+        "url": "https://doi.org/10.1103/PhysRevD.79.083013",
+        "authors": [
+          "Shunsaku Horiuchi",
+          "John F. Beacom",
+          "Eli Dwek"
+        ],
+        "year": 2009,
+        "date": "2009-04-28",
+        "type": "paper",
+        "doi": "10.1103/PhysRevD.79.083013",
+        "status": "同儕審查期刊論文",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對作者以核心塌縮率與發射譜預測 DSNB 的研究。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G04-008-T",
+        "purpose": "先讀塌縮率到通量的映射。"
+      },
+      {
+        "sourceId": "G04-008-B",
+        "purpose": "找出摻釓子樣本的門檻與背景。"
+      },
+      {
+        "sourceId": "G04-008-P",
+        "purpose": "檢查六期聯合的共享參數及剖面概似。"
+      }
+    ],
+    "tags": [
+      "超新星背景",
+      "反微中子",
+      "剖面概似"
+    ],
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/G04-008/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  },
+  {
+    "id": "G04-009",
+    "collectionId": "G04",
+    "title": "晶體仍是單晶，分子的左右手性如何在加熱時重新排列？",
+    "titleEn": "Tracking spontaneous chiral symmetry breaking in a single crystal",
+    "focusDisciplineId": "C03",
+    "group": "化學",
+    "disciplineIds": [
+      "C03",
+      "C04",
+      "P07"
+    ],
+    "institutionKey": "ni2026-094",
+    "institutionIds": [
+      "ni2026-094"
+    ],
+    "institutionName": "The University of Osaka (UOsaka)",
+    "institutionRelation": "共同第一作者 Ryusei Oketani、Musashi Okada 與通訊作者 Ichiro Hisaki 署名大阪大學基礎工學研究科。結構鑑定與偏振光學量測是跨組合作成果。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-094",
+        "relation": "共同第一作者 Ryusei Oketani、Musashi Okada 與通訊作者 Ichiro Hisaki 署名大阪大學基礎工學研究科。結構鑑定與偏振光學量測是跨組合作成果。",
+        "sourceIds": [
+          "G04-009-P",
+          "G04-009-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "status": "已執行論文指定數值核對",
+    "summary": "同一分子可形成含兩種手性的晶型 II，也可形成單一手性的晶型 I。作者將熱量測與繞射、單晶轉換和光譜對照，追蹤手性從分子構形變成整顆晶體可讀的訊號。讀者可以直接從作者公開的光譜與熱流曲線，檢查不同「相變溫度」讀值。",
+    "researchQuestion": "空間群、熱訊號與圓偏振發光分別測到什麼？哪一項證據能連起熱驅動的分子重排與晶體手性？",
+    "whyFrontier": "單一晶體的轉換保留了起始晶面與產物方位之間的關係，使研究者能比較手性反轉、成核方向與轉換前緣。晶體的選向與成核歷史仍可能共同影響結果。",
+    "prerequisites": [
+      "空間群、滑移面與手性晶體",
+      "多晶型與單晶繞射",
+      "差示掃描量熱和圓偏振發光"
+    ],
+    "formalism": {
+      "equation": "g_lum = 2(I_L−I_R)/(I_L+I_R)",
+      "notation": [
+        "I_L、I_R 是相同波長下左右圓偏振發光的強度。",
+        "以 η=(N_R−N_S)/(N_R+N_S) 描述一個取樣體積的手性組成；η 與 g_lum 是不同量。"
+      ],
+      "assumptions": [
+        "兩個偏振通道的光學增益需有校準，樣品的線性各向異性需另作控制。"
+      ],
+      "interpretation": "晶體手性允許非零 g_lum，其大小還依賴躍遷與測量方向。空間群或熱流訊號個別都不能直接決定 g_lum。"
+    },
+    "derivation": [
+      {
+        "title": "從空間群制約手性",
+        "equation": "η ⟶ −η（反射或滑移）；等量配對時 η=0",
+        "reason": "晶型 II 的 Pna2₁ 具有反轉局部手性的滑移對稱，使 R 與 S 位置成對。晶型 I 的 P2₁ 只含保向操作，結合作者的單晶結構精修可辨認其單一手性排列。",
+        "assumptions": [
+          "僅由 P2₁ 群名不能推明每個樣品皆為單一手性；需要實際佔位與分子構形。"
+        ],
+        "sourceIds": [
+          "G04-009-P",
+          "G04-009-A"
+        ]
+      },
+      {
+        "title": "從晶胞與構形找重排座標",
+        "equation": "Δθ = 149.58°−135.57°=14.01°",
+        "reason": "比較兩種晶型的吩噻嗪骨架彎折角，辨認轉換所需的構形柔性。作者也觀察到取向重新排列，單一彎折角只能作為投影座標。",
+        "assumptions": [
+          "兩角均取作者報告的晶體結構，角差無法直接給出自由能障。"
+        ],
+        "sourceIds": [
+          "G04-009-P",
+          "G04-009-A"
+        ]
+      },
+      {
+        "title": "將熱掃描轉為相變焓",
+        "equation": "ΔH = [1/(nβ)]∫(P(T)−P₀(T))dT",
+        "reason": "掃描速率 β=dT/dt，把扣除基線的功率對溫度積分，再除以莫耳數。比較晶型 II 首、次升溫可定位僅首掃出現的轉換。峰頂、切線外推起始溫度和結構開始轉換可有不同值。",
+        "assumptions": [
+          "要重算莫耳焓需知道樣品質量及採用基線。本文只重算未扣基線的熱流極小位置。"
+        ],
+        "sourceIds": [
+          "G04-009-P",
+          "G04-009-D"
+        ]
+      },
+      {
+        "title": "為兩種手性建立最小對稱模型",
+        "equation": "F(η)=aη²/2+bη⁴/4−hη；∂F/∂η=aη+bη³−h",
+        "reason": "對互為鏡像且外場為零的兩種狀態，最低階自由能須為偶函數，a<0 且 b>0 時有兩個對稱極小。種晶可在接觸處偏好一個成核方向。",
+        "assumptions": [
+          "此為導讀的對稱性模型。晶型轉換含晶格與分子重排，此模型沒有擬合實際轉換溫度或相變階數。"
+        ],
+        "sourceIds": [
+          "G04-009-P",
+          "G04-009-I"
+        ]
+      },
+      {
+        "title": "把左右發光差換成可比較的無因次量",
+        "equation": "I_L/I_R=(2+g_lum)/(2−g_lum)",
+        "reason": "由不對稱因子定義反解通道比。g_lum 約 10⁻³ 時，亮度差只有平均強度的千分之一量級；原文另測線性二色性以檢查假訊號。資料表提供已處理的 g_lum 與 ΔI。",
+        "assumptions": [
+          "標為 R/S 的列是兩種樣品手性。未校準的兩支儀器輸出不能直接帶入公式。"
+        ],
+        "sourceIds": [
+          "G04-009-P",
+          "G04-009-D"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "圖 S7 工作表在 500 nm 的晶型 I R、S 樣品分別為 +0.000891168 和 −0.000538323。R 列取二位有效數得 8.9×10⁻⁴，符合論文數值。轉換後兩列為 +0.000204797、−0.000194342。",
+        "limits": "數值取自作者處理後的 g_lum 光譜，兩種手性符號相反而絕對值有差。未由儀器的兩通道原始光子數重建。",
+        "sourceIds": [
+          "G04-009-P",
+          "G04-009-D"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "圖 3a 晶型 II 首次升溫 145–175 °C 區間的原始取樣點中，熱流極小位於 162.138 °C；正文將這個吸熱特徵標為 159 °C，相差 3.138 °C。",
+        "limits": "該區間是本站為此核對固定的搜尋窗，正文未在所查段落明定 159 °C 的取點算法。這個差異不足以據此推翻相變鑑定。",
+        "sourceIds": [
+          "G04-009-P",
+          "G04-009-D"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "單晶與變溫粉末繞射",
+      "首掃與複掃量熱曲線比較",
+      "圓二色性及圓偏振發光",
+      "定波長擷取與區間極值搜尋"
+    ],
+    "openQuestions": [
+      {
+        "question": "若逐顆晶體記錄缺陷與轉換前緣的位置，能否以成核率解釋不同晶體過熱程度及種晶接觸處的選向？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-009-P",
+          "G04-009-A"
+        ]
+      },
+      {
+        "question": "相同晶體多個方向的 g_lum 和偏振背景改變多少？角度平均能否分離晶域比例和儀器各向異性的貢獻？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-009-P",
+          "G04-009-D"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "核對光譜的 500 nm 讀值與首掃熱流極小",
+      "inputs": "Figshare v1 的 Figure3a_DSC.xlsx、FigureS7_CPLproperties.xlsx 與 check_spectra.py，置於同一目錄。",
+      "steps": [
+        "安裝 openpyxl，執行 python3 check_spectra.py。",
+        "核對原檔 SHA-256，依完整欄名配對各波長與 g 值。",
+        "四個樣品各取唯一 500 nm 的取樣點，檢查 R 晶對正文數字的有效位數。",
+        "在首掃 145–175 °C 視窗取最低熱流點，再與正文標值分別列出。"
+      ],
+      "baseline": "原文 g_lum=8.9×10⁻⁴（500 nm），正文轉換熱特徵標為 159 °C。",
+      "diagnostics": [
+        "分開 R/S 樣品與 afterST 處理標籤。",
+        "將極小點、基線切線與焓積分三種讀取規則分開。"
+      ],
+      "deliverables": [
+        "四列 g_lum 及極小溫度。",
+        "兩份原始工作表、授權及雜湊。"
+      ],
+      "compute": "Python 3、openpyxl，已離線執行。",
+      "scope": "核對作者公開曲線，尚未重建單晶繞射精修、量熱基線或光譜校準。",
+      "expectedOutcome": "能指出哪個實際資料系列重現 8.9×10⁻⁴，以及熱相變讀值對定義的敏感性。"
+    },
+    "sources": [
+      {
+        "id": "G04-009-P",
+        "title": "Spontaneous chiral symmetry breaking in a single crystal",
+        "url": "https://doi.org/10.1039/D5SC02623G",
+        "authors": [
+          "Ryusei Oketani",
+          "Musashi Okada",
+          "Kentaro Takaji",
+          "Hajime Shigemitsu",
+          "Toshiyuki Kida",
+          "Takuya Nakashima",
+          "Ichiro Hisaki"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1039/D5SC02623G",
+        "status": "同儕審查期刊論文",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "晶型、彎折角、圖 3 至 4 及 500 nm 的 g_lum 數值。"
+      },
+      {
+        "id": "G04-009-I",
+        "title": "Scientists discover new phenomenon in chiral symmetry breaking",
+        "url": "https://resou.osaka-u.ac.jp/en/research/2025/20250819_1",
+        "authors": [
+          "The University of Osaka"
+        ],
+        "year": 2025,
+        "date": "2025-08-19",
+        "type": "institution",
+        "doi": null,
+        "status": "機構公告",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對大阪大學團隊與單晶轉換。"
+      },
+      {
+        "id": "G04-009-D",
+        "title": "Spontaneous chiral symmetry breaking in a single crystal — source data",
+        "url": "https://doi.org/10.6084/m9.figshare.28746668.v1",
+        "authors": [
+          "Ryusei Oketani"
+        ],
+        "year": 2025,
+        "date": "2025-04-08",
+        "type": "data",
+        "doi": "10.6084/m9.figshare.28746668.v1",
+        "status": "作者存放的資料 v1，CC BY 4.0",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "查核 Figshare 授權與檔案 MD5，實際讀取圖 3a、S7 工作表。"
+      },
+      {
+        "id": "G04-009-A",
+        "title": "Spontaneous chiral symmetry breaking in a single crystal — author preprint",
+        "url": "https://doi.org/10.26434/chemrxiv-2025-2cb9k",
+        "authors": [
+          "Ryusei Oketani 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "preprint",
+        "doi": "10.26434/chemrxiv-2025-2cb9k",
+        "status": "期刊前作者稿",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核讀晶型空間群、種晶條件、圖 3 溫度與圖 4 量測設計。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G04-009-I",
+        "purpose": "先區分晶體手性與分子手性。"
+      },
+      {
+        "sourceId": "G04-009-P",
+        "purpose": "以結構、熱流與偏振三種訊號交叉閱讀。"
+      },
+      {
+        "sourceId": "G04-009-D",
+        "purpose": "依欄名與波長追溯用來比較的原值。"
+      }
+    ],
+    "tags": [
+      "手性對稱破缺",
+      "晶型轉換",
+      "圓偏振發光",
+      "差示掃描量熱"
+    ],
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/G04-009/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  },
+  {
+    "id": "G04-010",
+    "collectionId": "G04",
+    "title": "同一段增亮，為何能把第二顆行星的質量比改變一個數量級？",
+    "titleEn": "Topology-dependent planet mass ratios in KMT-2022-BLG-1818",
+    "focusDisciplineId": "E06",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E06",
+      "P06",
+      "M06"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionName": "Tsinghua University",
+    "institutionRelation": "共同第一作者 Hongyu Li 與 Jiyuan Zhang 署名北京清華大學天文系。清華團隊參與 LCO 高倍率追蹤，KMTNet、OGLE、MOA、μFUN 等合作團隊提供觀測。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "共同第一作者 Hongyu Li 與 Jiyuan Zhang 署名北京清華大學天文系。清華團隊參與 LCO 高倍率追蹤，KMTNet、OGLE、MOA、μFUN 等合作團隊提供觀測。",
+        "sourceIds": [
+          "G04-010-P",
+          "G04-010-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "status": "已執行論文指定數值核對",
+    "summary": "背景星短暫增亮時出現三個小峰。主行星的兩種位置都能產生相似的中心焦散，但改變主行星分支後，第二顆行星得以不同的質量比補回殘差。這個例子說明，局部最佳擬合的窄區間仍可能漏掉另一個物理解。",
+    "researchQuestion": "為什麼把第一顆行星從愛因斯坦環內移至環外，會系統性改變第二顆行星由光變推得的質量？",
+    "whyFrontier": "兩顆行星的訊號強度相差懸殊，第一顆行星模型的微小變動可與較弱訊號互換。密集取樣使本事件能比較不同拓撲，但相同問題會限制取樣稀疏的多行星調查。",
+    "prerequisites": [
+      "多點質量的引力透鏡方程",
+      "焦散、有限光源與投影分離度",
+      "非線性迴歸、參數退化及多峰概似"
+    ],
+    "formalism": {
+      "equation": "ζ=z−Σⱼ εⱼ/(z̄−z̄ⱼ)，A=Σ影像 |det J|⁻¹",
+      "notation": [
+        "ζ、z 及 zⱼ 是光源、像與質點在愛因斯坦角半徑單位中的複座標。εⱼ 是各透鏡的歸一化質量。",
+        "q₂、q₃ 定義為兩顆行星分別對母星的質量比，s₂、s₃ 為投影分離度。"
+      ],
+      "assumptions": [
+        "點質量與薄透鏡近似，近焦散的實際光變需積分有限光源。"
+      ],
+      "interpretation": "許多鏡像幾何可能產生相近的總放大率，觀測只量得沿光源路徑的亮度投影。"
+    },
+    "derivation": [
+      {
+        "title": "從光線映射到單一光度點",
+        "equation": "det J = 1−|Σⱼ εⱼ/(z̄−z̄ⱼ)²|²；Fⱼ(t)=Fₛ,ⱼ A(t)+Fᵦ,ⱼ",
+        "reason": "對複透鏡方程微分求像面到源面的面積比，再把所有影像絕對放大率相加。同一個 A(t) 必須在不同望遠鏡的混光、零點與誤差調整下比較。",
+        "assumptions": [
+          "近 det J=0 時，作者實際擬合的有限源會抹平點源發散。"
+        ],
+        "sourceIds": [
+          "G04-010-P",
+          "G04-010-A"
+        ]
+      },
+      {
+        "title": "從中心焦散的近似看出兩個拓撲",
+        "equation": "Δξc ≃ 4q/(s−1/s)²，故 Δξc(s)=Δξc(1/s)",
+        "reason": "行星質量遠小於母星時，中心焦散的領先尺度在投影間距倒數變換下不變，產生環內與環外兩種候選模型。更細的焦散形狀仍可能留下不同殘差。",
+        "assumptions": [
+          "此為小 q 且遠離 s≈1 共振區的尺度式，不應逐點取代三透鏡光變。"
+        ],
+        "sourceIds": [
+          "G04-010-P",
+          "G04-010-A"
+        ]
+      },
+      {
+        "title": "把模型誤差投影到弱行星",
+        "equation": "δq₃ ≈ (J₃ᵀWJ₃)⁻¹J₃ᵀWδF₂",
+        "reason": "固定其他參數，在第二顆行星的候選解附近線性化，J₃ 是通量對 q₃ 的偏導。主行星分支改變留下的殘差 δF₂ 若與 J₃ 同向，便能被 q₃ 吸收。",
+        "assumptions": [
+          "此為導讀的局部最小平方法示意。多峰分支的完整解仍應分別搜尋各局部極小。"
+        ],
+        "sourceIds": [
+          "G04-010-A"
+        ]
+      },
+      {
+        "title": "剖面比較四組行星構型",
+        "equation": "Δχ²=min(χ²wide-close, χ²wide-wide)−min(χ²close-close, χ²close-wide)",
+        "reason": "兩個標籤依序指第一顆、第二顆行星。對每組再取兩個衝擊參數符號的最佳視差擬合。表 4、5 的最佳主行星環內及環外解分別為 10557.7 和 10583.7。",
+        "assumptions": [
+          "比較視差模型的同類欄位，固定資料與自由度。Δχ² 本身不是兩種非巢狀拓撲的後驗機率。"
+        ],
+        "sourceIds": [
+          "G04-010-P",
+          "G04-010-A"
+        ]
+      },
+      {
+        "title": "計算弱行星依賴分支的幅度",
+        "equation": "u₀>0：10.09/1.14=8.85；7.91/0.51=15.51",
+        "reason": "前一比值固定第二顆行星在環內，後一比值固定它在環外。分子與分母都以 10⁻³ 為單位，因此單位消去。乘上母星質量才得到物理質量。",
+        "assumptions": [
+          "這些是作者表格中特定視差欄的中心值比。q 與 s、路徑角及視差共變，不可把比值當成獨立信賴界。"
+        ],
+        "sourceIds": [
+          "G04-010-A",
+          "G04-010-D"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者表 4、5 的視差模型中，兩個主行星拓撲的最佳 χ² 差為 26.0，環內分支較佳。",
+        "limits": "數值只使用表內已最佳化的結果。重新擬合需處理全部測光、各站誤差縮放、有限源與取樣。",
+        "sourceIds": [
+          "G04-010-P",
+          "G04-010-A"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "固定 u₀>0 後，主行星換到環外使 q₃ 中心估計增為原來的 8.85 倍或 15.51 倍，視第三透鏡的拓撲而定。",
+        "limits": "兩個比值來自不同分支，不能平均當作精確的質量修正因子。",
+        "sourceIds": [
+          "G04-010-A"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "多站差分測光與誤差縮放",
+      "三透鏡單光源的拓撲格點搜尋",
+      "有限源放大率與視差 MCMC",
+      "逐分支概似與參數耦合診斷"
+    ],
+    "openQuestions": [
+      {
+        "question": "依序拿掉覆蓋第一及第二峰的測站後，主行星拓撲的 Δχ² 和 q₃ 的邊際區間會如何改變？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-010-P",
+          "G04-010-D"
+        ]
+      },
+      {
+        "question": "若在相同取樣時刻注入強弱比不同的雙行星訊號，哪些幾何條件最容易把弱行星誤分類至錯誤的質量區間？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-010-P",
+          "G04-010-A"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "由作者表 4 與表 5 重算拓撲差與質量比",
+      "inputs": "check_lens.py 內標註的已發表 χ² 與 q₃，另附 CDS 作者光變資料入口。",
+      "steps": [
+        "列出 4 組拓撲的正、負 u₀ 視差欄。",
+        "執行 python3 check_lens.py，先逐組取最低 χ²，再比較主行星環內與環外。",
+        "固定第三透鏡拓撲和 u₀ 符號，計算 q₃ 的跨分支比值。",
+        "對照資料庫的光變曲線，標記最密集的峰段，評估下一次事件級重擬合所需輸入。"
+      ],
+      "baseline": "摘要所述 Δχ²=26、質量比出現約一個數量級的分支依賴。",
+      "diagnostics": [
+        "不要把同表的靜態與視差 χ² 混在一起。",
+        "把 10⁻³ 乘在兩個質量比上後檢查比值不變。"
+      ],
+      "deliverables": [
+        "拓撲分組的四個 χ² 最小值。",
+        "兩個條件化質量比及其解讀。"
+      ],
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已核對作者表格；未重做事件測光、三透鏡光變格點或 MCMC。",
+      "expectedOutcome": "能由表列數字判別分支改變與同一分支內的不確定度。"
+    },
+    "sources": [
+      {
+        "id": "G04-010-P",
+        "title": "KMT-2022-BLG-1818Lb,c: A Cold Super-Jupiter with a Saturn Sibling",
+        "url": "https://doi.org/10.3847/1538-3881/ae1b8f",
+        "authors": [
+          "Hongyu Li",
+          "Jiyuan Zhang",
+          "Cheongho Han 等"
+        ],
+        "year": 2025,
+        "date": "2025-12-17",
+        "type": "paper",
+        "doi": "10.3847/1538-3881/ae1b8f",
+        "status": "2025 年 12 月線上發表，收入 2026 年 AJ 171 卷",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "期刊條目及清華公告核對發表日，表格核算使用作者全文版本。"
+      },
+      {
+        "id": "G04-010-I",
+        "title": "A Newly Identified Degeneracy in Microlensing Two-Planet Systems",
+        "url": "https://astro.tsinghua.edu.cn/en/info/1026/2794.htm",
+        "authors": [
+          "Department of Astronomy, Tsinghua University"
+        ],
+        "year": 2026,
+        "date": "2026-01-07",
+        "type": "institution",
+        "doi": null,
+        "status": "清華大學天文系研究公告",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對共同第一作者、LCO 追蹤與多機構參與。"
+      },
+      {
+        "id": "G04-010-A",
+        "title": "KMT-2022-BLG-1818Lb,c: A Cold Super-Jupiter with a Saturn Sibling — author version",
+        "url": "https://arxiv.org/html/2505.05093v2",
+        "authors": [
+          "Hongyu Li 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2505.05093",
+        "status": "作者稿 v2",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "全文 §III–VI、表 2 至 5、q₃ 與視差各分支。"
+      },
+      {
+        "id": "G04-010-D",
+        "title": "Light curves of KMT-2022-BLG-1818Lb,c (J/AJ/171/41)",
+        "url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/171/41",
+        "authors": [
+          "Hongyu Li 等",
+          "CDS VizieR"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "data",
+        "doi": null,
+        "status": "作者測光資料目錄",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對目錄標識、觀測產品與其關聯期刊。本站的核算使用表列擬合值。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G04-010-I",
+        "purpose": "先讀三峰相對各測站的觀測時段。"
+      },
+      {
+        "sourceId": "G04-010-A",
+        "purpose": "逐分支讀取表 4、5 與 §VI 的退化討論。"
+      },
+      {
+        "sourceId": "G04-010-D",
+        "purpose": "追索事件級測光的儲存位置。"
+      }
+    ],
+    "tags": [
+      "引力微透鏡",
+      "多行星系統",
+      "參數退化"
+    ],
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/G04-010/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  },
+  {
+    "id": "G04-011",
+    "collectionId": "G04",
+    "title": "已知如何製備一個量子態，為什麼仍難複製測量後的同一系綜成員？",
+    "titleEn": "Sample versus time complexity of cloning a projected quantum ensemble",
+    "focusDisciplineId": "X05",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X05",
+      "M06",
+      "P05"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionName": "Peking University (PKU)",
+    "institutionRelation": "通訊作者之一 Xiao Yuan 署名北京大學前沿計算研究中心與計算機學院。主文的其他合作者來自香港大學及清華大學等單位；論證為團隊共同成果。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "通訊作者之一 Xiao Yuan 署名北京大學前沿計算研究中心與計算機學院。主文的其他合作者來自香港大學及清華大學等單位；論證為團隊共同成果。",
+        "sourceIds": [
+          "G04-011-P",
+          "G04-011-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "status": "已核讀證明與適用條件",
+    "summary": "對糾纏環境量測一次，會在子系統留下依結果而異的純態。把整個實驗重做兩次容易得到兩個不同結果，研究者想取得的卻是同一次隨機結果所對應狀態的兩份副本。這個差別出現在二階矩中，也改變了完成任務所需的樣本數與運算時間。",
+    "researchQuestion": "如果能取用許多份系綜的純化態，甚至知道其製備電路，在哪些假設下仍無法有效生成相同條件態的兩份副本？",
+    "whyFrontier": "論文區分三種資源：未知純化的副本、已知製備門數上界、以及完整電路描述。這三者分別導出資訊論下界、樣本數上界與條件式計算時間下界，影響對測量誘導多體現象的實驗詮釋。",
+    "prerequisites": [
+      "張量積、部分跡與 Born 機率",
+      "跡距、交換算符與純度",
+      "量子演算法的樣本與時間複雜度"
+    ],
+    "formalism": {
+      "equation": "σψ⁽²⁾ = Σ_z p_z (ψ_z⊗ψ_z) ⊗ |z⟩⟨z|",
+      "notation": [
+        "ψ_z 是給定結果 z 的純態密度矩陣。p_z 為其發生機率。",
+        "σ 包含經典量測標籤；將標籤跡掉後得到系綜二階矩 M₂。"
+      ],
+      "assumptions": [
+        "在既定計算基底測量 B。複製任務的目標和容許誤差以原文的跡距定義。"
+      ],
+      "interpretation": "這個輸出在兩份子系統之間保留同一個隨機標籤，是非線性統計量所需的相關性。"
+    },
+    "derivation": [
+      {
+        "title": "從純化態取得條件分布",
+        "equation": "|v_z⟩=(I_A⊗⟨z|)|Ψ⟩，p_z=⟨v_z|v_z⟩，ψ_z=|v_z⟩⟨v_z|/p_z",
+        "reason": "將純態振幅投影到環境基底，再用 Born 機率正規化。直接在 A 上觀測只能取得 ρ_A=Σp_z ψ_z 的一階統計。",
+        "assumptions": [
+          "只對 p_z>0 定義條件態，零機率標籤對總和沒有貢獻。"
+        ],
+        "sourceIds": [
+          "G04-011-P",
+          "G04-011-A"
+        ]
+      },
+      {
+        "title": "由兩次獨立抽樣看到缺少的相關性",
+        "equation": "M₂ = Σp_z ψ_z⊗ψ_z；ρ_A⊗ρ_A = Σp_z p_w ψ_z⊗ψ_w",
+        "reason": "第二式允許 z≠w，而第一式每對副本都共享同一標籤。因此重新製備同一個全系統電路兩次無法直接替代系綜複製。",
+        "assumptions": [
+          "比較的是二階矩密度矩陣。原文較強的複製目標還要求輸出標籤。"
+        ],
+        "sourceIds": [
+          "G04-011-P",
+          "G04-011-A"
+        ]
+      },
+      {
+        "title": "直接用一個雙量子位例子拆開兩種矩",
+        "equation": "|Ψ⟩=(|00⟩+|11⟩)/√2；Tr[(Z⊗Z)M₂]=1，Tr[(Z⊗Z)(ρ_A⊗ρ_A)]=0",
+        "reason": "對環境做 Z 量測後，條件態為 |0⟩ 或 |1⟩，兩份同標籤的自旋符號乘積總為 +1。兩份獨立製備則正、負號抵消。",
+        "assumptions": [
+          "此為本站的可手算示例，不能用兩量子位驗證漸近複雜度下界。式中第二項指對兩份 ρ_A 的張量積取期望。"
+        ],
+        "sourceIds": [
+          "G04-011-A"
+        ]
+      },
+      {
+        "title": "說明只留相同標籤有何代價",
+        "equation": "P(z₁=z₂)=Σp_z²；P(z|相同)=p_z²/Σp_w²",
+        "reason": "若環境標籤近似均勻分布於 2ⁿᴮ 種結果，兩次獨立測量恰好相同的機率是 2⁻ⁿᴮ。對非均勻分布單純挑出重複標籤還會扭曲系綜權重。",
+        "assumptions": [
+          "這只是直觀瓶頸。定理 1 的下界對任意跨副本聯合量測亦成立，不能由碰撞法的代價直接證明。"
+        ],
+        "sourceIds": [
+          "G04-011-P",
+          "G04-011-A"
+        ]
+      },
+      {
+        "title": "比較資訊論下界和有先驗時的學習上界",
+        "equation": "未知純化、常數誤差：N ≥ 2^Ω(n_B)；門數 ≤G：N=Θ̃(k²G/ε²)",
+        "reason": "定理 1 複製部分對 Haar 隨機純化取平均，估計部分取最壞輸入及指定類觀察量。定理 2 利用純化的門數上界，以多項式份數學習 k 階目標的近似描述。",
+        "assumptions": [
+          "上界以跡距 ε 計，波浪號隱藏對數項。先驗不同，兩個界並無衝突。"
+        ],
+        "sourceIds": [
+          "G04-011-P",
+          "G04-011-A"
+        ]
+      },
+      {
+        "title": "從樣本數轉向計算時間的困難性",
+        "equation": "n_A,n_B=Ω(nᶜ)，0<c≤1；ε<1/10，δ<1/3",
+        "reason": "定理 3 的完整電路輸入分支指出：若 LWE 對量子多項式時間仍困難，就沒有能普遍在多項式時間估計指定二階觀察量的演算法。門數先驗有助節省副本，未必足以節省後處理時間。",
+        "assumptions": [
+          "這裡是有密碼學假設的最壞情況結論；精確門檻、電路輸入與觀察量的效率條件見原文定理 3。"
+        ],
+        "sourceIds": [
+          "G04-011-P",
+          "G04-011-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "定理 1 在可做任意跨副本測量的模型下仍有指數級樣本障礙。複製任務的定理涵蓋 Haar 純化的平均情況，對某些二階觀察量的估計則是最壞情況。",
+        "limits": "此結論適用小常數誤差及相應系統尺度。特定可解系綜可容許高效率方法。",
+        "sourceIds": [
+          "G04-011-P",
+          "G04-011-A"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "定理 2 的有界製備門數情形將樣本需求控制在 Θ̃(k²G/ε²)。定理 3 的電路描述版本則在量子 LWE 困難的假設下給出超多項式時間下界。",
+        "limits": "前者是得到近似目標描述所需的樣本，後者是最壞情況演算時間，兩者資源口徑不同。",
+        "sourceIds": [
+          "G04-011-P",
+          "G04-011-A"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "條件量子態與系綜矩",
+      "Haar 對稱性下的樣本下界",
+      "有界門數純化態的學習",
+      "以計算困難性歸約界定最壞情況"
+    ],
+    "openQuestions": [
+      {
+        "question": "如果能直接取得 k=poly(n) 階系綜矩，計算能力能否對應於具有後選擇的量子計算 PostBQP？這是作者在討論計算層級時提出的問題。",
+        "kind": "author-stated",
+        "sourceIds": [
+          "G04-011-A"
+        ]
+      },
+      {
+        "question": "對具有守恆量或淺層局部結構的製備電路，何種可量測的結構資訊能同時降低二階矩估計的樣本與時間成本？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-011-P",
+          "G04-011-A"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "手算貝爾對系綜，再逐項核對三條定理的量詞",
+      "inputs": "貝爾對、Pauli Z 與論文定理 1 至 3。",
+      "steps": [
+        "在環境的 Z 基底展開純化，列出兩個純條件態。",
+        "明寫同標籤 M₂ 與獨立抽樣 ρ_A⊗ρ_A 的四個對角元素。",
+        "以 Z⊗Z 驗算兩種期望，再用非均勻 p 檢查配對後權重。",
+        "逐一定義輸入、誤差、成功率、樣本數、時間及密碼學假設，畫出定理適用區域。"
+      ],
+      "baseline": "同標籤期望為 1，獨立抽樣為 0。",
+      "diagnostics": [
+        "檢驗每個矩陣跡等於 1。",
+        "區分帶結果標籤的目標與跡掉標籤的矩。"
+      ],
+      "deliverables": [
+        "兩份顯式密度矩陣與觀察量計算。",
+        "三條定理的輸入模型及資源比較。"
+      ],
+      "compute": "紙筆矩陣計算。",
+      "scope": "這是解析閱讀實作。未重建補充材料中的完整複雜度歸約。",
+      "expectedOutcome": "能用一個觀察量展示同標籤的必要性，並辨識何處引入計算假設。"
+    },
+    "sources": [
+      {
+        "id": "G04-011-P",
+        "title": "No cloning of quantum ensembles",
+        "url": "https://www.nature.com/articles/s41467-026-74924-x",
+        "authors": [
+          "Zhenyu Du",
+          "Siyuan Cheng",
+          "Qi Zhao",
+          "Xiongfeng Ma",
+          "Xiao Yuan"
+        ],
+        "year": 2026,
+        "date": "2026-06-27",
+        "type": "paper",
+        "doi": "10.1038/s41467-026-74924-x",
+        "status": "同儕審查期刊論文",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "出版資料、機構署名、定理與作者版本對讀。"
+      },
+      {
+        "id": "G04-011-I",
+        "title": "Xiao Yuan — Center on Frontiers of Computing Studies, Peking University",
+        "url": "https://cfcs.pku.edu.cn/english/people/faculty/xiaoyuan/index.htm",
+        "authors": [
+          "Peking University"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "機構研究者頁",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對北大研究者及所屬研究中心。"
+      },
+      {
+        "id": "G04-011-A",
+        "title": "No Cloning of Quantum Ensembles — author version",
+        "url": "https://arxiv.org/html/2606.27756v1",
+        "authors": [
+          "Zhenyu Du",
+          "Siyuan Cheng",
+          "Qi Zhao",
+          "Xiongfeng Ma",
+          "Xiao Yuan"
+        ],
+        "year": 2026,
+        "date": "2026-06-26",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2606.27756",
+        "status": "作者預印本 v1",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "§II 的式 (1)、定理 1–3、§II.4 與討論的後續問題。"
+      },
+      {
+        "id": "G04-011-C",
+        "title": "A single quantum cannot be cloned",
+        "url": "https://doi.org/10.1038/299802a0",
+        "authors": [
+          "William K. Wootters",
+          "Wojciech H. Zurek"
+        ],
+        "year": 1982,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1038/299802a0",
+        "status": "同儕審查期刊論文",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "對讀傳統未知單一量子態不可複製的輸入前提。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G04-011-C",
+        "purpose": "先列傳統未知態複製機的輸入與輸出。"
+      },
+      {
+        "sourceId": "G04-011-A",
+        "purpose": "以式 (1) 定義新任務，再比較定理 1、2、3。"
+      },
+      {
+        "sourceId": "G04-011-P",
+        "purpose": "核對正式出版資訊及共同作者的分工。"
+      }
+    ],
+    "tags": [
+      "量子系綜",
+      "二階矩",
+      "樣本複雜度",
+      "不可複製定理"
+    ],
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/G04-011/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  }
+]

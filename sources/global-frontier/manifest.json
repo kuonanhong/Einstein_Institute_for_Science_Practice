@@ -3,6 +3,286 @@
   "checkedOn": "2026-12-01",
   "records": [
     {
+      "dossierId": "G04-001",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G04-001/check_capacity.py",
+          "sha256": "81e3cf3c52cdd04d99dd36cac58fc0cfc369a576877b615c29bd038f2c75976b"
+        },
+        "summary": "重算已刊模型基準與實驗容量的比值：較軟陷阱單一網路 6.9638 倍，常規條件五網路平均 3.3148 倍。"
+      },
+      "notes": [
+        "固定作者稿 v1 的數字，腳本為本站獨立撰寫。"
+      ]
+    },
+    {
+      "dossierId": "G04-002",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G04-002/spectra-public.zip",
+          "url": "https://zenodo.org/records/15390460/files/spectra.zip",
+          "license": "CC BY 4.0",
+          "description": "Yao、Ward、Liu、Wise、Fremling (2025)，Zenodo v1。重新封裝原檔中的八個 spectra/*.dat，有效資料檔逐位元保留。",
+          "sha256": "c7961a5b0a30205e0020a7bc197685e939792166ae302d09d39f9e6fc2a0ca19"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G04-002/check_transient.py",
+          "sha256": "6c9119adfe3002b8b2c2a049d0a610898b407840d6d27ff60a39a9844d7e2f83"
+        },
+        "summary": "實算八條時相皆與原表吻合，由 HST 擬合座標重算 0.913734″ 與 0.807615 kpc。"
+      },
+      "notes": [
+        "致謝原作者，doi:10.5281/zenodo.15390460，https://creativecommons.org/licenses/by/4.0/ 。原 spectra.zip MD5 為 d634a69b5e643cc475d408859b2388a7。"
+      ]
+    },
+    {
+      "dossierId": "G04-003",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G04-003/area-posteriors.npz",
+          "url": "https://zenodo.org/records/16877102/files/GW250114_data_release.tar.gz",
+          "license": "CC BY 4.0",
+          "description": "LVK (2025) 的四個面積陣列，本站從 HDF5 與 NPY 抽取指定欄位，以無損壓縮 NPZ 再封裝。",
+          "sha256": "4ade2337c8f08bb1422b596117785d328f2277e82818ff702abdba30f5c7255b"
+        },
+        {
+          "path": "sources/global-frontier/G04-003/lvk-analysis-scripts.zip",
+          "url": "https://zenodo.org/records/16877102/files/GW250114_data_release.tar.gz",
+          "license": "CC BY 4.0",
+          "description": "LVK (2025) 原作者的 data_sources.py、define_area_and_ringdown_macros.py、significance_estimate_variance.py。三個檔案逐位元保留。",
+          "sha256": "95d1ca07cf218ff35d3d60a5f308b21a27b7c5357366d6916fcd08431bc99c3d"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G04-003/check_area.py",
+          "sha256": "e6d029015b52298d169b80744d925e6b2e009cb5cd6416ff1bb8129f44b95771"
+        },
+        "summary": "從釋出後驗重現 −40 tM 截點的 4.447211σ 與 3.633389σ；取一位小數均與論文吻合。"
+      },
+      "notes": [
+        "資料及原始腳本作者為 LIGO、Virgo 與 KAGRA 合作組，doi:10.5281/zenodo.16877102，授權 https://creativecommons.org/licenses/by/4.0/ 。作圖包 MD5 為 58c00488e66bc87d588b642cbdf33e2d。",
+        "initial 取 data/area_law_inspiral_data.hdf5 的 area_insp_7。ringdown 與 overtone 取 data/ringdown_areas/ 下 220_10.5M_final_mass_spin_area.hdf5 及 220+221_6M_final_mass_spin_area.hdf5 的 Area_f。pyring 取 data/remnant_area_pyring_reweighted.npy。原始樣本排列保留。"
+      ]
+    },
+    {
+      "dossierId": "G04-004",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "本篇保存原創導讀與逐步推導。完整一般函數類定理及其證明可查作者稿。"
+      ]
+    },
+    {
+      "dossierId": "G04-005",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G04-005/Example_ForcedNutation_Observation.txt",
+          "sha256": "c0e576124cc0fff3eef37ab620f9a08d077775638763ffe4ecff1d140bd637b4",
+          "url": "https://zenodo.org/records/15650985/files/Example_ForcedNutation_Observation.txt",
+          "license": "CC BY 4.0",
+          "description": "Schreiber、Hugentobler (2025) v2。未修改三欄強迫章動模型與觀測示例。"
+        },
+        {
+          "path": "sources/global-frontier/G04-005/Stable32_AllanOut.txt",
+          "sha256": "d6152916a0b3523bb31cf5716e6fedcd0ca84d4d30a4e209f82a27358a151354",
+          "url": "https://zenodo.org/records/15650985/files/Stable32_AllanOut.txt",
+          "license": "CC BY 4.0",
+          "description": "同一作者資料包的 Stable32 四欄原始輸出，未修改。"
+        }
+      ],
+      "notes": [
+        "資料授權 https://creativecommons.org/licenses/by/4.0/ 。原作者指令、完整向量資料及 LabVIEW 21 程式見 Zenodo v2。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G04-005/check_ring.py",
+          "sha256": "5574ed6aae1778e15e8d6066d437153d55500f3cdaee23cf2619c4963b054b74"
+        },
+        "summary": "使用作者 v2 資料，399 點的指定模型殘差 RMS 為 6.3853 µHz。全時段 Allan 偏差表最低中央值為 4.5127×10⁻⁹。"
+      }
+    },
+    {
+      "dossierId": "G04-006",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G04-006/source-data.xlsx",
+          "sha256": "29dda0552275b23c11682cce441b1d6da409b05302c2df0c914ebb8ea79139a6",
+          "url": "https://ndownloader.figshare.com/files/43925244",
+          "license": "CC BY 4.0",
+          "description": "Francisco Cáceres 等，figshare v1 原始工作簿，八個分頁完整封存；僅變更檔名。"
+        }
+      ],
+      "notes": [
+        "資料授權 https://creativecommons.org/licenses/by/4.0/ 。圖 4B 的合成樣本未併入本次平均。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G04-006/check_viscosity.py",
+          "sha256": "a2f002911c3e680f5ac0e4169c303fe7e9092038f3d397f52cd2f5d76d52e271"
+        },
+        "summary": "由作者 875 °C 的兩筆有效緩冷樣本讀值重算 log₁₀η=9.115，取兩位小數得 9.12。"
+      }
+    },
+    {
+      "dossierId": "G04-007",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "程式收錄公布的數值、門檻與行星平均半徑。完整事件目錄與原論文另列於來源。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G04-007/check_flux.py",
+          "sha256": "7668393d77946916310b27885cef33425e0d1bb7444d6624490294d8c58f544b"
+        },
+        "summary": "從表 1 的冪律係數重算 8 m 與 100 m 門檻的四個全球年率。與論文中央值的最大相對差為 0.79%。"
+      }
+    },
+    {
+      "dossierId": "G04-008",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "論文、模型與資料的適用範圍見本篇來源記錄。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G04-008/check_exposure.py",
+          "sha256": "0bdbb3592035f2a3d0321b8b77fd8c2e1b42dbc9920b23b07a0a2a045fa030a4"
+        },
+        "summary": "六期共 5003.0 日；2.6σ 對應單側 p=0.00466119，信賴水準 99.5339%。"
+      }
+    },
+    {
+      "dossierId": "G04-009",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G04-009/Figure3a_DSC.xlsx",
+          "sha256": "505c7fc8d7fb5d27d6f6006189331a8c352ad7a8792b2b0a726cc949ea47c50c",
+          "url": "https://ndownloader.figshare.com/files/53482022",
+          "license": "CC BY 4.0",
+          "description": "Ryusei Oketani（2025），Figshare v1 原檔。圖 3a 的首掃及複掃熱流，下載檔 MD5 9e30ef9d8a86797b0cdf705fc7eaaaa4。"
+        },
+        {
+          "path": "sources/global-frontier/G04-009/FigureS7_CPLproperties.xlsx",
+          "sha256": "d09c30e6da4d303d8b56bbaf9174d2dff16eb814b9fa945ede257f49707442e5",
+          "url": "https://ndownloader.figshare.com/files/53482055",
+          "license": "CC BY 4.0",
+          "description": "Ryusei Oketani（2025），Figshare v1 原檔。圖 S7 的 g_lum 與強度差光譜，下載檔 MD5 a85644c3d380571c21fe21cef5d741cb。"
+        }
+      ],
+      "notes": [
+        "原始工作表由 Ryusei Oketani 以 CC BY 4.0 授權。原檔未修改。資料集 https://doi.org/10.6084/m9.figshare.28746668.v1 ，授權 https://creativecommons.org/licenses/by/4.0/ 。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G04-009/check_spectra.py",
+          "sha256": "5c37310c69a7cd24d983673b673c01326b278b5b45705fbe48d671c237b159cb"
+        },
+        "summary": "核對 500 nm 的四條 g_lum 曲線。R 晶為 8.91168×10⁻⁴；晶型 II 首掃的局部熱流極小為 162.138 °C，與正文標示的 159 °C 保留 3.138 °C 差異。"
+      }
+    },
+    {
+      "dossierId": "G04-010",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "論文、模型與資料的適用範圍見本篇來源記錄。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G04-010/check_lens.py",
+          "sha256": "067d55a95f78a8fc7c7c523babc6c19eb9ccabf7bf79ed504bbc8102718a5b14"
+        },
+        "summary": "由表 4、5 重得 Δχ²=26.0；固定 u₀>0 和第二顆行星拓撲時，兩個 q₃ 比值分別為 8.85 與 15.51。"
+      }
+    },
+    {
+      "dossierId": "G04-011",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "論文、模型與資料的適用範圍見本篇來源記錄。"
+      ]
+    },
+    {
+      "dossierId": "G04-012",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G04-012/check_cap.py",
+          "sha256": "bae299cae8ec7e8a401424a4996279e58dfa32b48796bdb10d0274d13c7f42b7"
+        },
+        "summary": "離線數值積分確認三個維度的球冠尺度，另算得兩篇漸近係數比 3.44247460。執行 python3 check_cap.py。"
+      },
+      "notes": [
+        "各維度的積分為本站例算，期刊的主要結果為漸近存在定理。"
+      ]
+    },
+    {
+      "dossierId": "G04-013",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G04-013/check_q_value.py",
+          "sha256": "64cea59e40a8d1a7005c0a500fead8a43ade03012a3cfcbf1d7940ad9189360c"
+        },
+        "summary": "執行 python3 check_q_value.py 可由表列值重算三項電子校正，以及 2863.23051±0.58585 eV 的合併結果。"
+      },
+      "notes": [
+        "輸入為署名論文上述兩表的少量數值，程式由本站獨立撰寫。"
+      ]
+    },
+    {
+      "dossierId": "G04-014",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G04-014/epochast.dat",
+          "sha256": "20448913e931c71f0ddff4be437d3138330ac7fcc3a2d2bc56305e6d96b129bb",
+          "url": "https://raw.githubusercontent.com/esa/gaia-bhthree/c5c7165bd13ca7bdad0454719b10c5637b4b2d32/epochast.dat",
+          "license": "European Space Agency Public License (ESA-PL), Permissive Type 3 v2.4",
+          "description": "© European Space Agency, 2024。ESA 固定提交 c5c7165b 的原始 CCD 位置檔，未修改。"
+        },
+        {
+          "path": "sources/global-frontier/G04-014/LICENSE.txt",
+          "sha256": "f0f611389ecc07b84c387e44cf20ba7734ae439027224b0ed5d0c73c6864f60c",
+          "url": "https://raw.githubusercontent.com/esa/gaia-bhthree/c5c7165bd13ca7bdad0454719b10c5637b4b2d32/LICENSE.txt",
+          "license": "European Space Agency Public License (ESA-PL), Permissive Type 3 v2.4",
+          "description": "ESA 儲存庫隨附之完整授權與權利聲明。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G04-014/check_orbit.py",
+          "sha256": "2fd87baf0980923ba39b9ef67f9f486d5873d2f459d67c084ee9acf1660d4303"
+        },
+        "summary": "兩組初值對 599 筆 CCD 量測重作軌道擬合，得到週期 4235.861 日、伴星質量 33.34183 M☉。將原始資料與程式放在同一目錄，使用 NumPy 執行。",
+        "figure": {
+          "path": "sources/global-frontier/G04-014/gaia-bh3-residuals.png",
+          "sha256": "33c92c239e9ef881c22e68dead14d3879c55bf8319d74d1e900889c43fbb2802",
+          "alt": "Gaia BH3 逐次掃描的標準化殘差。上圖單星模型達正負約 150，下圖加入雙體軌道後落在正負約 3。",
+          "caption": "同一批 599 筆有效 CCD 位置。橫軸是距 J2017.5 的日數，縱軸是觀測減擬合再除以該筆標準誤。上下圖各自標度，同次掃描中的多筆 CCD 量測在圖上成簇。以 python3 check_orbit.py --plot 和 gnuplot 可重繪。"
+        }
+      },
+      "notes": [
+        "資料著作權 © European Space Agency, 2024，依附檔 ESA-PL Type 3 v2.4 散布。Gaia Collaboration 的發現論文及原始資料出處見導讀。重新散布時請附完整授權與原始著作權聲明。",
+        "本站程式獨立實作變參數消去法。資料比對目標是 ESA 公開筆記本的純天體測量分支。"
+      ]
+    },
+    {
       "dossierId": "G03-001",
       "checkedOn": "2026-12-01",
       "files": [

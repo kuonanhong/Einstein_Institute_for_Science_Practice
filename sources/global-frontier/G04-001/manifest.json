@@ -1,0 +1,15 @@
+{
+  "dossierId": "G04-001",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G04-001/check_capacity.py",
+      "sha256": "81e3cf3c52cdd04d99dd36cac58fc0cfc369a576877b615c29bd038f2c75976b"
+    },
+    "summary": "重算已刊模型基準與實驗容量的比值：較軟陷阱單一網路 6.9638 倍，常規條件五網路平均 3.3148 倍。"
+  },
+  "notes": [
+    "固定作者稿 v1 的數字，腳本為本站獨立撰寫。"
+  ]
+}

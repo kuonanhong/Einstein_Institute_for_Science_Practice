@@ -51,7 +51,7 @@ test('Failed checks cannot be published as a reproduced original result',()=>{
 });
 test('Batch and original-result metadata survive the website and text exports',()=>{
   const data=loadResearch(disciplines,institutions);
-  assert.equal(data.researchDossiers.length,112);
+  assert.equal(data.researchDossiers.length,126);
   assert.equal(data.researchDossiers.filter(d=>d.primaryDisciplineId).length,40);
   assert.equal(data.researchBatches[0].scopedProfiles,25);
   for(const r of report.records){const md=R.originalMarkdown([r]);assert.ok(md.includes(r.target.locator));assert.ok(md.includes(r.limitations));assert.ok(md.includes(r.dataSources[0].sha256));assert.ok(md.includes(r.sourceCode.revision));assert.ok(md.includes(r.environment.python));assert.ok(md.includes(r.environment.numpy));assert.ok(md.includes(JSON.stringify(r.environment,null,2)));}

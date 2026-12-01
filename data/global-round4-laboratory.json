@@ -1,0 +1,877 @@
+[
+  {
+    "id": "G04-012",
+    "collectionId": "G04",
+    "title": "高維接吻數如何提高下界？從球冠面積到硬球冠模型",
+    "titleEn": "Kissing numbers from spherical cap area and the hard cap model",
+    "focusDisciplineId": "M04",
+    "group": "數學",
+    "disciplineIds": [
+      "M04",
+      "M08",
+      "P04"
+    ],
+    "institutionKey": "ni2026-349",
+    "institutionName": "華威大學數學研究所／DIMAP 與合作者",
+    "institutionIds": [
+      "ni2026-349"
+    ],
+    "institutionRelation": "Irene Gil Fernández 與 Oleg Pikhurko 在作者稿列華威大學數學研究所及 DIMAP，與 Jaehoon Kim、Hong Liu 合作。華威著錄的期刊版刊於 2025 年，早期預印本於 2021 年公開。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-349",
+        "relation": "Irene Gil Fernández 與 Oleg Pikhurko 在作者稿列華威大學數學研究所及 DIMAP，與 Jaehoon Kim、Hong Liu 合作。華威著錄的期刊版刊於 2025 年，早期預印本於 2021 年公開。",
+        "sourceIds": [
+          "G04-012-P",
+          "G04-012-F",
+          "G04-012-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "summary": "若等半徑球都接觸中央球，它們的球心方向必須彼此相隔至少六十度。研究者用球冠面積衡量一個方向會排除多少其他方向，再用隨機球面碼的平均大小證明至少有一組排列比單純覆蓋論證更大。",
+    "researchQuestion": "如何從幾何限制得到高維接吻數的下界？相較於前作，常數增益藏在球面碼計數的哪一步？",
+    "whyFrontier": "這個問題把球面幾何接到統計物理的配分函數。漸近下界中的指數底數、維度的冪次與乘法常數分別來自不同步驟，可以逐一核查。",
+    "prerequisites": [
+      "球面面積元與高維漸近",
+      "組合極值與球面碼",
+      "機率配分函數與對數導數"
+    ],
+    "formalism": {
+      "equation": "K(d) ≥ (1+o(1)) [√(3π)/(4√2)] log(3/2) d^(3/2) (2/√3)^d",
+      "notation": [
+        "K(d) 是 d 維單位球可同時接觸的等大、內部不相交球的最大數。",
+        "s_d(θ) 是單位球面上角半徑 θ 的球冠所佔面積比例，log 為自然對數。"
+      ],
+      "assumptions": [
+        "θ 固定且 0<θ<π/2，再令 d→∞。接吻問題採 θ=π/3。"
+      ],
+      "interpretation": "單純球冠覆蓋給出 1/s_d，硬球冠模型補上與 d 成正比的因子，改善後的常數出自條件可用空間的估計。"
+    },
+    "status": "已核對定理 1.1、1.2、4.2 及球冠漸近式，已執行定理常數與積分核算",
+    "derivation": [
+      {
+        "title": "將接觸與不重疊化為內積限制",
+        "equation": "中心 2u、2v 滿足 |2u−2v|≥2 ⇔ ⟨u,v⟩≤1/2",
+        "reason": "把中央球心設為原點。每個外球的球心距原點等於兩倍半徑，除以 2 後都落在單位球面。因此原問題等於尋找最小夾角 π/3 的最大球面碼。",
+        "assumptions": [
+          "所有球半徑相同，允許在邊界相切。"
+        ],
+        "sourceIds": [
+          "G04-012-F"
+        ]
+      },
+      {
+        "title": "由極大碼導出第一個體積界",
+        "equation": "A(d,θ) s_d(θ) ≥ 1",
+        "reason": "一組無法再加點的碼，其每個碼字周圍的 θ 球冠合起來必覆蓋球面，否則可在未覆蓋處添一點。聯集測度不超過各球冠測度和，得到粗下界。",
+        "assumptions": [
+          "極大指無法擴充，碼長可小於最大值 A。邊界為零測集。"
+        ],
+        "sourceIds": [
+          "G04-012-P",
+          "G04-012-F"
+        ]
+      },
+      {
+        "title": "從球面面積元抽出指數尺度",
+        "equation": "s_d(θ)=∫₀^θ sin(t)^(d−2)dt / ∫₀^π sin(t)^(d−2)dt ∼ sin(θ)^(d−1)/(√(2πd) cos θ)",
+        "reason": "在分子做端點拉普拉斯估計，因 θ 小於 π/2，最大值在積分上端。分母在赤道附近作高斯近似。這給出固定 θ 下球冠的指數與平方根因子。",
+        "assumptions": [
+          "θ 必須和 π/2 保持固定距離。逼近赤道時需另做一致估計。"
+        ],
+        "sourceIds": [
+          "G04-012-F"
+        ]
+      },
+      {
+        "title": "把存在性轉成隨機碼的平均大小",
+        "equation": "Z(λ)=Σₖ λᵏ/k! ∫1[所有點對夾角≥θ]dσᵏ；E|X|=λ∂λ log Z",
+        "reason": "σ 採歸一化球面測度，λ 為活度。將配分函數逐項微分會抽出構形中的點數 k。既然樣本最多 A 個點，控制期望的下界就足以證明同樣大的碼存在。",
+        "assumptions": [
+          "同一無序構形在積分中有 k! 種排列，需除以此數。"
+        ],
+        "sourceIds": [
+          "G04-012-F",
+          "G04-012-J"
+        ]
+      },
+      {
+        "title": "找出改良常數出現的位置",
+        "equation": "A(d,θ) ≥ (1+o(1)) log[sin θ/(√2 sin(θ/2))] d/s_d(θ)",
+        "reason": "原稿式 (21) 先固定隨機方向 v，把 v 周圍球冠中仍能容許新增碼字的部分記為 T。作者控制外部碼字如何截去 T，再以定理 4.2 下界估計平均碼長。這一步才帶來新的係數。",
+        "assumptions": [
+          "此處引用硬球冠定理；獨立均勻撒點後直接套一個平均重疊率，無法推出該定理。"
+        ],
+        "sourceIds": [
+          "G04-012-P",
+          "G04-012-F",
+          "G04-012-J"
+        ]
+      },
+      {
+        "title": "代入六十度，拆開維度冪與改善倍率",
+        "equation": "log[sin(π/3)/(√2 sin(π/6))]=½ log(3/2)；c新/c舊=log(3/2)/log(9/8)",
+        "reason": "將上一式乘上球冠面積倒數的端點近似。d 和面積倒數的 √d 組成 d^(3/2)，sin(π/3) 的倒數產生 (2/√3)^d。兩篇的相同因子約掉，係數比約 3.44247。",
+        "assumptions": [
+          "比較的是所引前作的漸近下界，不能把比值用於宣稱某一有限維的最優碼長。"
+        ],
+        "sourceIds": [
+          "G04-012-F",
+          "G04-012-J"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "2025 年期刊版證明高維接吻數至少達到上述漸近量。相對於文中比較的 Jenssen、Joos、Perkins 下界，乘法常數比為 3.44247460。",
+        "limits": "此結果是存在性下界。維度 d 的最優整數值、有限維的誤差閾值仍需額外資訊。",
+        "sourceIds": [
+          "G04-012-P",
+          "G04-012-F",
+          "G04-012-J"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "在 θ=π/3，直接積分的球冠面積與漸近近似之比分別為 0.8883526、0.9627462、0.9896769，對應 d=16、64、256。",
+        "limits": "這三項為本站對解析公式的有限維核算。它們驗證面積近似的尺度，沒有產生新的球面碼構形。",
+        "sourceIds": [
+          "G04-012-F"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "球冠覆蓋與極值論證",
+      "端點拉普拉斯估計與球面積分",
+      "硬球冠配分函數與條件期望"
+    ],
+    "openQuestions": [
+      {
+        "question": "能否從定理 4.2 證明用到的各個誤差項，算出一個可用在指定維度的 ε 與 d₀？這與單獨估計球冠面積的誤差相差多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-012-P",
+          "G04-012-F"
+        ]
+      },
+      {
+        "question": "若角半徑隨 d 向 π/2 靠近，在哪個尺度端點近似會失準？能否用球面一個座標的常態極限定理得到過渡區的面積近似？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-012-F",
+          "G04-012-J"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "核算漸近係數與有限維球冠積分",
+      "inputs": "check_cap.py 以 Python 標準函式庫執行。",
+      "steps": [
+        "從定理中抽出 d 依賴及新舊係數。",
+        "以 d=3 時的解析球冠面積檢查數值積分。",
+        "對三個維度將 Simpson 積分面板數加倍，比較兩次結果。",
+        "輸出面積對近似的比值與新舊係數比。"
+      ],
+      "baseline": "三維球冠的 (1−cos θ)/2 和原稿摘要求出的 3.442… 倍。",
+      "scope": "核對定理係數與面積公式，定理的機率估計須回到證明。",
+      "compute": "已於本機以 Python 3 執行。",
+      "diagnostics": [
+        "加倍積分面板的相對差須小於 10⁻⁷。",
+        "θ=π/3 使用弧度，兩次積分使用同一個面積規範。"
+      ],
+      "deliverables": [
+        "可重跑的 Python 檔",
+        "三組有限維面積及係數比"
+      ],
+      "expectedOutcome": "得到 3.44247460，並可讀出球冠面積的有限維偏差。"
+    },
+    "sources": [
+      {
+        "id": "G04-012-P",
+        "title": "New lower bounds on kissing numbers and spherical codes in high dimensions",
+        "url": "https://doi.org/10.1353/ajm.2025.a966288",
+        "authors": [
+          "Irene Gil Fernández",
+          "Jaehoon Kim",
+          "Hong Liu",
+          "Oleg Pikhurko"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1353/ajm.2025.a966288",
+        "status": "American Journal of Mathematics 147(4), 901–925",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "已對照作者稿、期刊與華威的出版資訊。"
+      },
+      {
+        "id": "G04-012-F",
+        "title": "New lower bounds on kissing numbers and spherical codes in high dimensions",
+        "url": "https://arxiv.org/pdf/2111.01255v3",
+        "authors": [
+          "Irene Gil Fernández",
+          "Jaehoon Kim",
+          "Hong Liu",
+          "Oleg Pikhurko"
+        ],
+        "year": 2023,
+        "date": "2023-12-18",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2111.01255",
+        "status": "作者修訂稿 v3",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "查閱作者隸屬、式 (5)、定理 1.1、1.2、4.2 與引理 4.3。"
+      },
+      {
+        "id": "G04-012-I",
+        "title": "WRAP record for New lower bounds on kissing numbers and spherical codes in high dimensions",
+        "url": "https://wrap.warwick.ac.uk/id/eprint/181274/",
+        "authors": [
+          "University of Warwick"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "華威大學研究典藏",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對卷期、頁碼、作者與早期公開稿的關係。"
+      },
+      {
+        "id": "G04-012-J",
+        "title": "On kissing numbers and spherical codes in high dimensions",
+        "url": "https://doi.org/10.1016/j.aim.2018.07.001",
+        "authors": [
+          "Matthew Jenssen",
+          "Felix Joos",
+          "Will Perkins"
+        ],
+        "year": 2018,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1016/j.aim.2018.07.001",
+        "status": "Advances in Mathematics，前作",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "對照硬球冠方法、原先的維度因子與後作比較的下界。"
+      }
+    ],
+    "tags": [
+      "幾何組合",
+      "球面碼",
+      "接吻數",
+      "統計物理"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G04-012-I",
+        "purpose": "確認論文所屬版本與團隊。"
+      },
+      {
+        "sourceId": "G04-012-J",
+        "purpose": "了解線性維度因子來自哪項機率估計。"
+      },
+      {
+        "sourceId": "G04-012-F",
+        "purpose": "對照定理 1.2 與 4.2，推回 θ=π/3。"
+      },
+      {
+        "sourceId": "G04-012-P",
+        "purpose": "核對期刊版結論與書目。"
+      }
+    ]
+  },
+  {
+    "id": "G04-013",
+    "collectionId": "G04",
+    "title": "三種離子電荷如何量出同一個電子捕獲能量？",
+    "titleEn": "A three-charge-state check of the holmium-163 electron-capture energy",
+    "focusDisciplineId": "X06",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X06",
+      "P08",
+      "P05"
+    ],
+    "institutionKey": "ni2026-005",
+    "institutionName": "馬克斯普朗克核物理研究所／海德堡大學與 PENTATRAP 團隊",
+    "institutionIds": [
+      "ni2026-005",
+      "ni2026-141"
+    ],
+    "institutionRelation": "Christoph Schweiger 等作者隸屬海德堡的馬克斯普朗克核物理研究所。海德堡大學理論物理所的 Martin Braß、Maurits Haverkort 等人參與原子結構分析，合作團隊聯合發表。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-005",
+        "relation": "Christoph Schweiger 等作者隸屬海德堡的馬克斯普朗克核物理研究所。海德堡大學理論物理所的 Martin Braß、Maurits Haverkort 等人參與原子結構分析，合作團隊聯合發表。",
+        "sourceIds": [
+          "G04-013-P",
+          "G04-013-F",
+          "G04-013-I"
+        ]
+      },
+      {
+        "id": "ni2026-141",
+        "relation": "Christoph Schweiger 等作者隸屬海德堡的馬克斯普朗克核物理研究所。海德堡大學理論物理所的 Martin Braß、Maurits Haverkort 等人參與原子結構分析，合作團隊聯合發表。",
+        "sourceIds": [
+          "G04-013-P",
+          "G04-013-F",
+          "G04-013-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "summary": "兩個中性原子的微小質量差決定電子捕獲能釋放多少能量。實驗量的卻是少了數十個電子的離子。研究團隊在三個電荷態各量一次，再計算移除電子所改變的束縛能。三次不同的校正應當還原同一個中性原子質量差。",
+    "researchQuestion": "頻率比、原子束縛能與共同系統誤差，如何進入 ¹⁶³Ho 電子捕獲能量及其不確定度？",
+    "whyFrontier": "對數千電子伏特的衰變能做次電子伏特定標，可給量熱法的譜端點提供獨立參照。頻率比的精度已使多電子理論的誤差直接影響最後結果。",
+    "prerequisites": [
+      "回旋運動與 Penning trap 本徵模",
+      "原子總結合能與離子化能",
+      "逆方差平均與共變異數"
+    ],
+    "formalism": {
+      "equation": "Q_E = (R_q−1)m(Dyᵠ⁺)c² + I_Dy(q) − I_Ho(q)",
+      "notation": [
+        "Q_E 定義為中性 Ho 和 Dy 原子質量差乘 c²，以 eV 表示。原論文亦用 eV/c² 表示質量差。",
+        "R_q=νc(Dyᵠ⁺)/νc(Hoᵠ⁺)。I_X(q) 是由中性原子移除 q 個電子所需的總能量。"
+      ],
+      "assumptions": [
+        "比較同一 q 的兩個物種，能量零點採電子在無限遠靜止。離子參考質量與理論電子態必須相容。"
+      ],
+      "interpretation": "R_q 本身量到的是帶電離子的質量比。兩種元素的移除電子能量不同，需補回差額才能連到中性原子。"
+    },
+    "status": "已由兩份作者表格重算三個束縛能校正與最終能量估計",
+    "derivation": [
+      {
+        "title": "重建未受困束的回旋頻率",
+        "equation": "νc²=ν₊²+νz²+ν₋²，理想自由頻率 νc=qB/(2πm)",
+        "reason": "受困離子有兩個徑向模態與一個軸向模態。實驗以本徵頻率的不變關係重建自由回旋頻率，並在兩個量測阱間交替比較兩核種。",
+        "assumptions": [
+          "不變定理可抵消一階特定阱缺陷；真實的磁場漂移仍需時間插值和系統誤差評估。"
+        ],
+        "sourceIds": [
+          "G04-013-F",
+          "G04-013-I"
+        ]
+      },
+      {
+        "title": "利用同電荷消去共同磁場",
+        "equation": "R_q = νc(Dyᵠ⁺)/νc(Hoᵠ⁺) = m(Hoᵠ⁺)/m(Dyᵠ⁺)",
+        "reason": "比較相同電荷，同一磁場項從頻率比中消去。用比值偏離 1 的微小量乘參考質量，避免將兩個原子完整質量分別作差。",
+        "assumptions": [
+          "磁場由交替量測估到相同時刻。同時段的共用漂移會影響相鄰比值的相關性。"
+        ],
+        "sourceIds": [
+          "G04-013-F"
+        ]
+      },
+      {
+        "title": "從離子質量換回中性原子",
+        "equation": "m(Xᵠ⁺)=M(X)−q mₑ+I_X(q)/c²",
+        "reason": "將移除的電子送至無限遠要輸入正能量，所以帶電離子及自由電子的總質量比原中性原子略大。對 Ho 與 Dy 各列一式並相減，得到形式系統中的 Q_E。",
+        "assumptions": [
+          "兩個核種失去相同數目的電子，q mₑ 在差中相消。此符號約定不能和負的電子軌域能直接混用。"
+        ],
+        "sourceIds": [
+          "G04-013-F"
+        ]
+      },
+      {
+        "title": "分三種電荷態求原子校正",
+        "equation": "ΔI_q = Σ wⱼ ΔI_qⱼ / Σ wⱼ，wⱼ=1/uⱼ²",
+        "reason": "表 1 採組態交互作用（CI）及多組態 Dirac–Hartree–Fock（MCDHF）的加權中心，保留第三種方法作交叉比對。相同權重規則下，三種電荷態得到 37.398、1147.285、1115.685 eV。",
+        "assumptions": [
+          "作者另檢查理論分歧；表中最後的不確定度有自己的選取程序，不能直接把同一理論輸入當成三個獨立量測。"
+        ],
+        "sourceIds": [
+          "G04-013-F",
+          "G04-013-P"
+        ]
+      },
+      {
+        "title": "比較量測與理論各貢獻多少誤差",
+        "equation": "u²(Q_q) ≈ [m(Dyᵠ⁺)c²]² u²(R_q) + u²(ΔI_q)",
+        "reason": "對兩項做一階傳播。比值雖接近 1，參考質量的靜能很大，使 10⁻¹² 級的頻率比誤差仍能變成可觀的能量誤差。三個電荷態的最終能量高度接近。",
+        "assumptions": [
+          "此式將頻率與原子計算視為獨立；多個電荷態共用的理論近似會改變跨態的共變異。"
+        ],
+        "sourceIds": [
+          "G04-013-P",
+          "G04-013-F"
+        ]
+      },
+      {
+        "title": "以表列量形成共同估計",
+        "equation": "Q̂=(1ᵀV⁻¹q)/(1ᵀV⁻¹1)，u(Q̂)=(1ᵀV⁻¹1)^(−½)",
+        "reason": "先取 V 對角線為表 2 所列誤差平方。以 2863.4、2863.2、2863.2 eV 和 1.5、0.9、0.9 eV 核算，共同能量 2863.23051 eV、不確定度 0.58585 eV。",
+        "assumptions": [
+          "這項重算使用作者已四捨五入的三列；若要分析共同理論偏移，必須另給 V 的非對角元。"
+        ],
+        "sourceIds": [
+          "G04-013-F",
+          "G04-013-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "三個電荷態經電子結構校正後，作者報告電子捕獲的中性原子質量差 2863.2±0.6 eV/c²。",
+        "limits": "此量作為端點能量標尺，微中子質量則要從衰變能譜另行估計。",
+        "sourceIds": [
+          "G04-013-P",
+          "G04-013-F"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "用表 2 的數字得到加權殘差 χ²=0.01507（2 個自由度）。重算最終均值及標準差，在原文顯示精度上均吻合。",
+        "limits": "很小的 χ² 表示三個已校正中心彼此接近。它沒有檢驗所有電荷態都受相同偏移的可能性。",
+        "sourceIds": [
+          "G04-013-F"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "陷阱內三種本徵模與頻率比",
+      "多組態電子束縛能計算",
+      "跨電荷態的加權殘差檢查"
+    ],
+    "openQuestions": [
+      {
+        "question": "若三種電荷態的理論誤差有一個共同分量，怎樣以正定共變異矩陣重算最終區間？何種共同分量幾乎不改變三組殘差，卻會改變合併精度？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-013-P",
+          "G04-013-F"
+        ]
+      },
+      {
+        "question": "將獨立測得的 Q_E 作為量熱端點先驗時，端點參數與微中子質量平方的相關會如何改變？請明列原子終態模型與儀器解析度兩個必要輸入。",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-013-P",
+          "G04-013-J"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "由兩張公開表格重算三項電子校正與最終 Q_E",
+      "inputs": "check_q_value.py 包含表 1、2 的指定列與原文定位。",
+      "steps": [
+        "先用 CI 與 MCDHF 各自的誤差為三個電荷態求中心。",
+        "分別對照表 1 的最終校正欄。",
+        "用表 2 最後一欄建立三個 Q_E 的逆方差平均。",
+        "算出兩個自由度的殘差平方和，並以作者報告的位數比較結果。"
+      ],
+      "baseline": "研究論文的 2863.2±0.6 eV/c²。",
+      "scope": "已重算表列組合，原始離子頻率時間列及多電子波函數未重新估計。",
+      "compute": "Python 3 標準函式庫，可離線執行。",
+      "diagnostics": [
+        "三個束縛能校正須各自吻合至 0.1 eV。",
+        "輸出平方法殘差及其自由度，區分共同偏差與方法間離散。"
+      ],
+      "deliverables": [
+        "可執行的試算程式",
+        "各電荷態校正和最後合併的數值"
+      ],
+      "expectedOutcome": "重算 2863.23051±0.58585 eV，取原精度即得已刊數值。"
+    },
+    "sources": [
+      {
+        "id": "G04-013-P",
+        "title": "Penning-trap measurement of the Q value of electron capture in ¹⁶³Ho for the determination of the electron neutrino mass",
+        "url": "https://www.nature.com/articles/s41567-024-02461-9",
+        "authors": [
+          "Christoph Schweiger",
+          "Martin Braß",
+          "Vincent Debierre",
+          "Klaus Blaum 等"
+        ],
+        "year": 2024,
+        "date": "2024-04-19",
+        "type": "paper",
+        "doi": "10.1038/s41567-024-02461-9",
+        "status": "Nature Physics，已同儕審查",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對研究團隊、實驗目的、出版日期、表 1 和最終能量。"
+      },
+      {
+        "id": "G04-013-F",
+        "title": "Penning-trap measurement of the Q-value of the electron capture in ¹⁶³Ho for the determination of the electron neutrino mass",
+        "url": "https://arxiv.org/pdf/2402.06464v1",
+        "authors": [
+          "Christoph Schweiger 等"
+        ],
+        "year": 2024,
+        "date": "2024-02-09",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2402.06464",
+        "status": "作者稿 v1",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對式 (1)、三模頻率、表 1、表 2 和式 (4) 的合併方式。"
+      },
+      {
+        "id": "G04-013-I",
+        "title": "PENTATRAP",
+        "url": "https://www.mpi-hd.mpg.de/mpi/en/research/scientific-divisions-and-groups/stored-and-cooled-ions/research/pentatrap",
+        "authors": [
+          "Max Planck Institute for Nuclear Physics"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "研究所實驗設施",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對量測設施與機構關係。"
+      },
+      {
+        "id": "G04-013-J",
+        "title": "Direct Measurement of the Mass Difference of ¹⁶³Ho and ¹⁶³Dy Solves the Q-Value Puzzle for the Neutrino Mass Determination",
+        "url": "https://arxiv.org/abs/1604.04210",
+        "authors": [
+          "S. Eliseev 等"
+        ],
+        "year": 2016,
+        "date": null,
+        "type": "preprint",
+        "doi": "10.48550/arXiv.1604.04210",
+        "status": "前一代 SHIPTRAP 研究的作者稿",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "查閱摘要中既有的直接質量差尺度，與本研究及量熱端點的分工對讀。"
+      }
+    ],
+    "tags": [
+      "離子阱",
+      "原子質量",
+      "微中子",
+      "不確定度"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G04-013-I",
+        "purpose": "辨認裝置測得的頻率。"
+      },
+      {
+        "sourceId": "G04-013-J",
+        "purpose": "對照上一代質量差約束。"
+      },
+      {
+        "sourceId": "G04-013-F",
+        "purpose": "由式 (1) 依序重建表 1、表 2。"
+      },
+      {
+        "sourceId": "G04-013-P",
+        "purpose": "回到正式出版的結論與定標用途。"
+      }
+    ]
+  },
+  {
+    "id": "G04-014",
+    "collectionId": "G04",
+    "title": "由 599 筆掃描重建 Gaia BH3：看不見的伴星有多重？",
+    "titleEn": "Refitting the Gaia BH3 orbit from individual along-scan CCD positions",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "M02",
+      "X01"
+    ],
+    "institutionKey": "ni2026-009",
+    "institutionName": "法國國家科學研究中心（CNRS）／Gaia Collaboration",
+    "institutionIds": [
+      "ni2026-009"
+    ],
+    "institutionRelation": "通訊作者 Pasquale Panuzzo 列巴黎天文台、PSL、CNRS 的 GEPI 實驗室。Gaia 合作組提供發現論文與軌道，ESA 公開同一系統的逐時量測及分析範例；研究由多國團隊共同完成。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-009",
+        "relation": "通訊作者 Pasquale Panuzzo 列巴黎天文台、PSL、CNRS 的 GEPI 實驗室。Gaia 合作組提供發現論文與軌道，ESA 公開同一系統的逐時量測及分析範例；研究由多國團隊共同完成。",
+        "sourceIds": [
+          "G04-014-P",
+          "G04-014-I",
+          "G04-014-C"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "summary": "Gaia 在每次掃描只精確量到天空中一個方向的位置。把各次掃描方向、視差因子和量測時間合併，便能辨識亮星繞暗伴星的橢圓運動。本站從公開 CCD 位置重新擬合，先檢查純天體測量，再與論文的光譜聯合解對讀。",
+    "researchQuestion": "怎樣從一維掃描中將自行、周年視差和多年軌道分離？為何同一系統有兩個略為不同、各有明確定義的質量估計？",
+    "whyFrontier": "暗伴星的質量來自可見星的反射運動，避免依賴吸積輻射。時間基線短於完整軌道時，週期、半長軸及視差之間的共變異會直接進入推論。",
+    "prerequisites": [
+      "橢圓軌道與克卜勒方程",
+      "掃描幾何、視差與自行",
+      "加權最小平方與非線性反演"
+    ],
+    "formalism": {
+      "equation": "f(M)=(a₀/ϖ)³/(P/年)²=M₂³/(M₁+M₂)²",
+      "notation": [
+        "a₀ 是光心軌道的角半長軸，與視差 ϖ 使用相同的角度單位。比值給出以 AU 計的線性半長軸。",
+        "M₁ 是可見星質量，M₂ 是暗伴星質量，兩者以太陽質量表示。"
+      ],
+      "assumptions": [
+        "暗伴星在 Gaia 光帶對光心貢獻可忽略，以雙體克卜勒問題近似，展式中的軌道週期換算為儒略年。"
+      ],
+      "interpretation": "f(M) 提供質量下限。要解出 M₂，還需要對 M₁ 的獨立估計；這裡採用論文的 0.76 個太陽質量。"
+    },
+    "status": "已由 ESA 原始逐次掃描資料獨立擬合作者範例的純天體測量軌道",
+    "derivation": [
+      {
+        "title": "先寫單星的沿掃描模型",
+        "equation": "wᵢ = sinψᵢ(Δα*+μα* tᵢ) + cosψᵢ(Δδ+μδ tᵢ) + pᵢϖ",
+        "reason": "每一列只量到天球切平面位移在掃描方向的投影。五個線性參數由全部時刻的設計矩陣共同估計。若忽略軌道，視差會吸收一部分軌道位移。",
+        "assumptions": [
+          "ψ 用 ESA 的掃描角定義，t 以 J2017.5 為零點，此式的自行單位為 mas/年。"
+        ],
+        "sourceIds": [
+          "G04-014-C",
+          "G04-014-D"
+        ]
+      },
+      {
+        "title": "從時間產生橢圓上的兩個座標",
+        "equation": "E−e sin E=2π(t−Tₚ)/P，X=cos E−e，Y=√(1−e²) sin E",
+        "reason": "給定週期 P、偏心率 e 與近日點時刻 Tₚ，以牛頓法解偏近點角。X、Y 的零點與尺度固定，軌道大小和投影方向留給下一步的線性係數。",
+        "assumptions": [
+          "橢圓軌道滿足 0≤e<1，時間與週期都轉成日。"
+        ],
+        "sourceIds": [
+          "G04-014-P",
+          "G04-014-C"
+        ]
+      },
+      {
+        "title": "把四個投影係數從非線性搜尋中消去",
+        "equation": "w軌,ᵢ = cosψᵢ(A Xᵢ+F Yᵢ) + sinψᵢ(B Xᵢ+G Yᵢ)",
+        "reason": "A、B、F、G 是 Thiele–Innes 係數。固定三個時間軌道參數時，連同單星的五個係數一次求加權線性最小平方；再只對三個非線性參數更新。",
+        "assumptions": [
+          "本站用公布的位置誤差除每列殘差，沿用範例的零額外抖動；並未引入未公開的 CCD 相關矩陣。"
+        ],
+        "sourceIds": [
+          "G04-014-C",
+          "G04-014-D",
+          "G04-014-P"
+        ]
+      },
+      {
+        "title": "從線性係數恢復真軌道角尺度",
+        "equation": "σmax([[A,F],[B,G]])=a₀；σmin=a₀ |cos i|",
+        "reason": "矩陣表示先在軌道平面旋轉，再投影傾斜角 i，最後在天空平面旋轉。兩次旋轉不改變奇異值。因此大奇異值給出半長軸，沒有把天球投影橢圓的某條弦誤當半長軸。",
+        "assumptions": [
+          "X、Y 已包含偏心率。此分解只給 |cos i|，節點與視向速度的方向需額外資訊。"
+        ],
+        "sourceIds": [
+          "G04-014-P",
+          "G04-014-C"
+        ]
+      },
+      {
+        "title": "由角尺度與週期回推質量函數",
+        "equation": "a₁=a₀/ϖ，a₁=a_rel M₂/(M₁+M₂)，a_rel³/P²=M₁+M₂",
+        "reason": "用視差換距離，再將可見星的軌道半徑換成雙星相對半徑，代入克卜勒第三定律。所得 f(M) 對 M₂ 單調，固定 M₁ 後可用二分法解正根。",
+        "assumptions": [
+          "採 AU、年及太陽質量。若兩個天體都發光，光心受光度比影響，不能直接代入此式。"
+        ],
+        "sourceIds": [
+          "G04-014-P",
+          "G04-014-C"
+        ]
+      },
+      {
+        "title": "分別檢查模型選擇與質量不確定度",
+        "equation": "d log f = 3 d log a₀ − 3 d log ϖ − 2 d log P",
+        "reason": "同一批 599 筆資料，單星視差為 0.71520 mas，加入克卜勒軌道後為 1.680807 mas。論文在推算 f 的不確定度時保留軌道半長軸與週期等參數的相關，另以徑向速度提供線性軌道尺度。",
+        "assumptions": [
+          "兩個中心值的變動屬模型差異。本站重算中心估計與殘差；文中聯合解的誤差來自作者分析。"
+        ],
+        "sourceIds": [
+          "G04-014-P",
+          "G04-014-C",
+          "G04-014-D"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "ESA 的固定版本含 622 筆 CCD 位置，依旗標取 599 筆後獨立擬合 P=4235.861 日、e=0.728239、a₀=27.30380 mas。得到 f=31.87227、M₂=33.34183 個太陽質量，與作者筆記本顯示的 31.87、33.34 吻合。",
+        "limits": "這是 ESA 教學筆記本的純天體測量解。中央值受擬合程序和輸入資料集影響；本次未重作完整發現流水線或誤差重抽樣。",
+        "sourceIds": [
+          "G04-014-C",
+          "G04-014-D"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "發現論文表 2 另報純天體測量質量函數 32.03±0.64、聯合質量函數 31.23±0.81 個太陽質量；作者據聯合解推得暗伴星 32.70±0.82 個太陽質量。",
+        "limits": "31.23 是質量函數，32.70 是採可見星質量之後的伴星質量。聯合解使用徑向速度並以角軌道與線性尺度推得視差。",
+        "sourceIds": [
+          "G04-014-P",
+          "G04-014-I"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "逐次掃描的誤差加權擬合",
+      "線性參數剖面化及非線性最小平方",
+      "Thiele–Innes 矩陣奇異值分解",
+      "雙體質量函數反解"
+    ],
+    "openQuestions": [
+      {
+        "question": "若同一次凌日的 CCD 誤差有共同分量，週期與質量的區間會如何改變？以 transit_id 為群分別重抽樣，與逐 CCD 獨立重抽樣比較。",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-014-P",
+          "G04-014-C",
+          "G04-014-D"
+        ]
+      },
+      {
+        "question": "將可見星光帶中的伴星光度比當成自由參數時，單靠天體測量可識別哪些質量與光度的組合？需要多強的光譜或多波段約束，才能限定對 M₂ 的偏差？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-014-P",
+          "G04-014-I"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "由 ESA 的逐次 CCD 量測重新估軌",
+      "inputs": "下載 epochast.dat 與 check_orbit.py 置於同一目錄。環境需要 Python 3 與 NumPy。",
+      "steps": [
+        "執行 python3 check_orbit.py，讀取原始資料並排除 outlier_flag=1 的列。",
+        "以五參數模型求單星解，再加入克卜勒的 X、Y 基底。",
+        "從兩組不同的週期與偏心率初值估計三個非線性參數，比對收斂點。",
+        "從線性係數的奇異值取角半長軸，套入視差與暗伴星質量方程，比對 ESA 筆記本。"
+      ],
+      "baseline": "ESA c5c7165b 的 astrometry-only 輸出，週期約 4236 日，M₂=33.34 M☉。",
+      "scope": "重作逐時天體測量的軌道與質量中心值。光譜、恆星演化、RV 聯合解及完整後驗均另列為原論文結果。",
+      "compute": "已在本機使用 Python 3 與 NumPy，直接求解帶權線性系統。",
+      "diagnostics": [
+        "兩個起始點的最佳解須相容。",
+        "檢查純天體測量與聯合解欄位、單星基線、週期、視差與質量容差。"
+      ],
+      "deliverables": [
+        "622 筆公開原始資料與完整授權",
+        "可獨立執行的軌道擬合程式與殘差檢查"
+      ],
+      "expectedOutcome": "單星 χ² 約 1,835,661，軌道模型約 538.84；得到約 33.34 M☉。"
+    },
+    "sources": [
+      {
+        "id": "G04-014-P",
+        "title": "Discovery of a dormant 33 solar-mass black hole in pre-release Gaia astrometry",
+        "url": "https://doi.org/10.1051/0004-6361/202449763",
+        "authors": [
+          "Gaia Collaboration",
+          "P. Panuzzo 等"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1051/0004-6361/202449763",
+        "status": "Astronomy & Astrophysics 686, L2",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "查閱表 2、§2.2–2.3、附錄 B 及可見星質量，區分兩種擬合。"
+      },
+      {
+        "id": "G04-014-I",
+        "title": "Gaia BH3, the black hole that shouldn’t exist",
+        "url": "https://news.cnrs.fr/articles/gaia-bh3-the-black-hole-that-shouldnt-exist",
+        "authors": [
+          "CNRS"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "CNRS 訪談與機構紀錄",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "查核作者隸屬、調查流程及跨團隊的發現歸屬。"
+      },
+      {
+        "id": "G04-014-C",
+        "title": "Gaia BH3 fit astrometric orbit — ESA reproducibility notebook",
+        "url": "https://github.com/esa/gaia-bhthree/blob/c5c7165bd13ca7bdad0454719b10c5637b4b2d32/Gaia_BH3_fit_astrometric_orbit.ipynb",
+        "authors": [
+          "European Space Agency",
+          "Gaia Collaboration"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "code",
+        "doi": null,
+        "status": "ESA 作者公開程式，固定 Git 修訂",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "比對旗標、設計矩陣、時間原點、純天體測量軌道與作者保存的數值輸出。"
+      },
+      {
+        "id": "G04-014-D",
+        "title": "Gaia BH3 along-scan epoch astrometry, epochast.dat",
+        "url": "https://raw.githubusercontent.com/esa/gaia-bhthree/c5c7165bd13ca7bdad0454719b10c5637b4b2d32/epochast.dat",
+        "authors": [
+          "European Space Agency",
+          "Gaia Collaboration"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "data",
+        "doi": null,
+        "status": "固定版本的逐次掃描資料",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "實際讀取全部 622 筆，第八欄剔除 23 筆；校驗原始資料雜湊。"
+      },
+      {
+        "id": "G04-014-V",
+        "title": "Dormant 33 solar-masses black hole (Gaia Collaboration+, 2024), J/A+A/686/L2",
+        "url": "https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/J/A+A/686/L2",
+        "authors": [
+          "Centre de données astronomiques de Strasbourg",
+          "Gaia Collaboration"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "data",
+        "doi": null,
+        "status": "VizieR 配套目錄",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "定位兩份逐時資料表，區分 sky scan 與 radial velocity。"
+      }
+    ],
+    "tags": [
+      "Gaia BH3",
+      "黑洞",
+      "軌道反演",
+      "最小平方法"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G04-014-P",
+        "purpose": "先在表 2 標明天體測量及聯合解各自的觀測量。"
+      },
+      {
+        "sourceId": "G04-014-I",
+        "purpose": "追蹤觀測團隊與地面光譜的分工。"
+      },
+      {
+        "sourceId": "G04-014-D",
+        "purpose": "辨讀每筆 CCD 量測的方向、單位與旗標。"
+      },
+      {
+        "sourceId": "G04-014-C",
+        "purpose": "核對資料選擇和基線模型，再與獨立擬合交叉檢查。"
+      },
+      {
+        "sourceId": "G04-014-V",
+        "purpose": "進一步取得徑向速度做聯合模型。"
+      }
+    ]
+  }
+]

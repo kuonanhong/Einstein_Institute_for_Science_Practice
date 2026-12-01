@@ -129,10 +129,14 @@ export function validateSourceArchive(record,dossierIds){
     assert(createHash('sha256').update(fs.readFileSync(path.join(root,f.path))).digest('hex')===f.sha256,'Source archive hash mismatch: '+f.path);
   }
   if(record.exercise){
-    const {script,summary}=record.exercise;
+    const {script,summary,figure}=record.exercise;
     const base='sources/global-frontier/'+record.dossierId+'/';
     assert(nonempty(summary)&&script?.path.startsWith(base)&&/^[\w-]+\.py$/.test(script.path.slice(base.length)),'Invalid table-check script');
     assert(createHash('sha256').update(fs.readFileSync(path.join(root,script.path))).digest('hex')===script.sha256,'Table-check script hash mismatch: '+script.path);
+    if(figure){
+      assert(figure.path?.startsWith(base)&&/^[\w-]+\.png$/.test(figure.path.slice(base.length))&&nonempty(figure.alt)&&nonempty(figure.caption),'Invalid check figure');
+      assert(createHash('sha256').update(fs.readFileSync(path.join(root,figure.path))).digest('hex')===figure.sha256,'Check figure hash mismatch: '+figure.path);
+    }
   }
   return record;
 }

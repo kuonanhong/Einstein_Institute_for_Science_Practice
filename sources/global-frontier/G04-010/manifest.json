@@ -1,0 +1,15 @@
+{
+  "dossierId": "G04-010",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "notes": [
+    "論文、模型與資料的適用範圍見本篇來源記錄。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G04-010/check_lens.py",
+      "sha256": "067d55a95f78a8fc7c7c523babc6c19eb9ccabf7bf79ed504bbc8102718a5b14"
+    },
+    "summary": "由表 4、5 重得 Δχ²=26.0；固定 u₀>0 和第二顆行星拓撲時，兩個 q₃ 比值分別為 8.85 與 15.51。"
+  }
+}

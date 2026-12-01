@@ -1,0 +1,15 @@
+{
+  "dossierId": "G04-013",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G04-013/check_q_value.py",
+      "sha256": "64cea59e40a8d1a7005c0a500fead8a43ade03012a3cfcbf1d7940ad9189360c"
+    },
+    "summary": "執行 python3 check_q_value.py 可由表列值重算三項電子校正，以及 2863.23051±0.58585 eV 的合併結果。"
+  },
+  "notes": [
+    "輸入為署名論文上述兩表的少量數值，程式由本站獨立撰寫。"
+  ]
+}

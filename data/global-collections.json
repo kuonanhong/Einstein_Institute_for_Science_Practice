@@ -1,5 +1,18 @@
 [
   {
+    "id": "G04",
+    "label": "第四輯",
+    "count": 14,
+    "filePrefix": "global-round4-",
+    "regions": [
+      "americas",
+      "europe",
+      "asia",
+      "laboratory"
+    ],
+    "description": "史丹佛的自旋玻璃能記住哪些狀態？Gaia 如何從逐次掃描秤出暗伴星？沿九所大學與 Caltech、ETH Zürich、華威大學、馬普研究所及 CNRS 的研究，從觀測、理論假設一路查到原始數值。"
+  },
+  {
     "id": "G03",
     "label": "第三輯",
     "count": 13,

@@ -1,0 +1,30 @@
+{
+  "dossierId": "G04-009",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G04-009/Figure3a_DSC.xlsx",
+      "sha256": "505c7fc8d7fb5d27d6f6006189331a8c352ad7a8792b2b0a726cc949ea47c50c",
+      "url": "https://ndownloader.figshare.com/files/53482022",
+      "license": "CC BY 4.0",
+      "description": "Ryusei Oketani（2025），Figshare v1 原檔。圖 3a 的首掃及複掃熱流，下載檔 MD5 9e30ef9d8a86797b0cdf705fc7eaaaa4。"
+    },
+    {
+      "path": "sources/global-frontier/G04-009/FigureS7_CPLproperties.xlsx",
+      "sha256": "d09c30e6da4d303d8b56bbaf9174d2dff16eb814b9fa945ede257f49707442e5",
+      "url": "https://ndownloader.figshare.com/files/53482055",
+      "license": "CC BY 4.0",
+      "description": "Ryusei Oketani（2025），Figshare v1 原檔。圖 S7 的 g_lum 與強度差光譜，下載檔 MD5 a85644c3d380571c21fe21cef5d741cb。"
+    }
+  ],
+  "notes": [
+    "原始工作表由 Ryusei Oketani 以 CC BY 4.0 授權。原檔未修改。資料集 https://doi.org/10.6084/m9.figshare.28746668.v1 ，授權 https://creativecommons.org/licenses/by/4.0/ 。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G04-009/check_spectra.py",
+      "sha256": "5c37310c69a7cd24d983673b673c01326b278b5b45705fbe48d671c237b159cb"
+    },
+    "summary": "核對 500 nm 的四條 g_lum 曲線。R 晶為 8.91168×10⁻⁴；晶型 II 首掃的局部熱流極小為 162.138 °C，與正文標示的 159 °C 保留 3.138 °C 差異。"
+  }
+}

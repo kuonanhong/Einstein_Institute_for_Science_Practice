@@ -6998,6 +6998,1891 @@
     ]
   },
   {
+    "id": "G04-001-P",
+    "type": "paper",
+    "title": "High-capacity associative memory in a quantum-optical spin glass",
+    "url": "https://doi.org/10.1126/science.aec3917",
+    "authors": [
+      "Brendan P. Marsh",
+      "David Atri Schuller",
+      "Yunpeng Ji",
+      "Henry S. Hunt",
+      "Surya Ganguli",
+      "Sarang Gopalakrishnan",
+      "Jonathan Keeling",
+      "Benjamin L. Lev"
+    ],
+    "year": 2026,
+    "date": "2026-09-03",
+    "doi": "10.1126/science.aec3917",
+    "status": "Science 正式論文",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對正式題名、作者與摘要的七倍容量主張。",
+    "dossierIds": [
+      "G04-001"
+    ],
+    "variants": [
+      {
+        "title": "High-capacity associative memory in a quantum-optical spin glass",
+        "url": "https://doi.org/10.1126/science.aec3917",
+        "year": 2026,
+        "status": "Science 正式論文",
+        "verificationScope": "核對正式題名、作者與摘要的七倍容量主張。",
+        "dossierIds": [
+          "G04-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-001-F",
+    "type": "preprint",
+    "title": "High-capacity associative memory in a quantum-optical spin glass — author manuscript and supplement",
+    "url": "https://arxiv.org/html/2509.12202v1",
+    "authors": [
+      "Brendan P. Marsh 等"
+    ],
+    "year": 2025,
+    "date": "2025-09-15",
+    "doi": "10.48550/arXiv.2509.12202",
+    "status": "作者稿 v1，含補充方法",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查閱式 (1)、圖 2–4、圖 S4、補充方法 II 及 V。數值核對使用此固定版本。",
+    "dossierIds": [
+      "G04-001"
+    ],
+    "variants": [
+      {
+        "title": "High-capacity associative memory in a quantum-optical spin glass — author manuscript and supplement",
+        "url": "https://arxiv.org/html/2509.12202v1",
+        "year": 2025,
+        "status": "作者稿 v1，含補充方法",
+        "verificationScope": "查閱式 (1)、圖 2–4、圖 S4、補充方法 II 及 V。數值核對使用此固定版本。",
+        "dossierIds": [
+          "G04-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-001-I",
+    "type": "institution",
+    "title": "Physics advance could improve how AI remembers and learns",
+    "url": "https://news.stanford.edu/stories/2026/09/spin-glass-memory-ai-research",
+    "authors": [
+      "Stanford University"
+    ],
+    "year": 2026,
+    "date": "2026-09-11",
+    "doi": null,
+    "status": "史丹佛研究報導",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對實驗地點、作者職務及光腔平台。",
+    "dossierIds": [
+      "G04-001"
+    ],
+    "variants": [
+      {
+        "title": "Physics advance could improve how AI remembers and learns",
+        "url": "https://news.stanford.edu/stories/2026/09/spin-glass-memory-ai-research",
+        "year": 2026,
+        "status": "史丹佛研究報導",
+        "verificationScope": "核對實驗地點、作者職務及光腔平台。",
+        "dossierIds": [
+          "G04-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-001-T",
+    "type": "paper",
+    "title": "Enhancing Associative Memory Recall and Storage Capacity Using Confocal Cavity QED",
+    "url": "https://doi.org/10.1103/PhysRevX.11.021048",
+    "authors": [
+      "Brendan P. Marsh 等"
+    ],
+    "year": 2021,
+    "date": null,
+    "doi": "10.1103/PhysRevX.11.021048",
+    "status": "Physical Review X 理論前作",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對共焦腔耦合產生可回想吸引域的理論背景。",
+    "dossierIds": [
+      "G04-001"
+    ],
+    "variants": [
+      {
+        "title": "Enhancing Associative Memory Recall and Storage Capacity Using Confocal Cavity QED",
+        "url": "https://doi.org/10.1103/PhysRevX.11.021048",
+        "year": 2021,
+        "status": "Physical Review X 理論前作",
+        "verificationScope": "核對共焦腔耦合產生可回想吸引域的理論背景。",
+        "dossierIds": [
+          "G04-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-002-P",
+    "type": "paper",
+    "title": "A Massive Black Hole 0.8 kpc from the Host Nucleus Revealed by the Offset Tidal Disruption Event AT2024tvd",
+    "url": "https://doi.org/10.3847/2041-8213/add7de",
+    "authors": [
+      "Yuhan Yao 等"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": "10.3847/2041-8213/add7de",
+    "status": "The Astrophysical Journal Letters 985, L48",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對正式出版資料與投影距離。",
+    "dossierIds": [
+      "G04-002"
+    ],
+    "variants": [
+      {
+        "title": "A Massive Black Hole 0.8 kpc from the Host Nucleus Revealed by the Offset Tidal Disruption Event AT2024tvd",
+        "url": "https://doi.org/10.3847/2041-8213/add7de",
+        "year": 2025,
+        "status": "The Astrophysical Journal Letters 985, L48",
+        "verificationScope": "核對正式出版資料與投影距離。",
+        "dossierIds": [
+          "G04-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-002-F",
+    "type": "preprint",
+    "title": "A Massive Black Hole 0.8 kpc from the Host Nucleus Revealed by the Offset Tidal Disruption Event AT2024tvd — author manuscript",
+    "url": "https://arxiv.org/html/2502.17661v2",
+    "authors": [
+      "Yuhan Yao 等"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": "10.48550/arXiv.2502.17661",
+    "status": "作者稿 v2",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "全文第 2、3.2、3.6、4 節與表 1；核對天球座標、PSF、紅移、觀測日期與形成情境。",
+    "dossierIds": [
+      "G04-002"
+    ],
+    "variants": [
+      {
+        "title": "A Massive Black Hole 0.8 kpc from the Host Nucleus Revealed by the Offset Tidal Disruption Event AT2024tvd — author manuscript",
+        "url": "https://arxiv.org/html/2502.17661v2",
+        "year": 2025,
+        "status": "作者稿 v2",
+        "verificationScope": "全文第 2、3.2、3.6、4 節與表 1；核對天球座標、PSF、紅移、觀測日期與形成情境。",
+        "dossierIds": [
+          "G04-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-002-D",
+    "type": "dataset",
+    "title": "Data for “A Massive Black Hole 0.8 kpc from the Host Nucleus Revealed by the Offset Tidal Disruption Event AT2024tvd”",
+    "url": "https://zenodo.org/records/15390460",
+    "authors": [
+      "Yuhan Yao",
+      "Charlotte Ward",
+      "Chang Liu",
+      "Jacob Wise",
+      "Christoffer Fremling"
+    ],
+    "year": 2025,
+    "date": "2025-05-12",
+    "doi": "10.5281/zenodo.15390460",
+    "status": "作者資料集 v1，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對八份光譜及 Zenodo MD5。另列的 Scarlet2 筆記本處理其他巡天測位，未用於本篇 HST 數值核對。",
+    "dossierIds": [
+      "G04-002"
+    ],
+    "variants": [
+      {
+        "title": "Data for “A Massive Black Hole 0.8 kpc from the Host Nucleus Revealed by the Offset Tidal Disruption Event AT2024tvd”",
+        "url": "https://zenodo.org/records/15390460",
+        "year": 2025,
+        "status": "作者資料集 v1，CC BY 4.0",
+        "verificationScope": "核對八份光譜及 Zenodo MD5。另列的 Scarlet2 筆記本處理其他巡天測位，未用於本篇 HST 數值核對。",
+        "dossierIds": [
+          "G04-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-002-I",
+    "type": "institution",
+    "title": "Not one, but two massive black holes are eating away at this galaxy",
+    "url": "https://news.berkeley.edu/2025/05/08/not-one-but-two-massive-black-holes-are-eating-away-at-this-galaxy/",
+    "authors": [
+      "UC Berkeley"
+    ],
+    "year": 2025,
+    "date": "2025-05-08",
+    "doi": null,
+    "status": "柏克萊研究報導",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對第一作者與研究團隊、巡天選樣及多波段定位策略。",
+    "dossierIds": [
+      "G04-002"
+    ],
+    "variants": [
+      {
+        "title": "Not one, but two massive black holes are eating away at this galaxy",
+        "url": "https://news.berkeley.edu/2025/05/08/not-one-but-two-massive-black-holes-are-eating-away-at-this-galaxy/",
+        "year": 2025,
+        "status": "柏克萊研究報導",
+        "verificationScope": "核對第一作者與研究團隊、巡天選樣及多波段定位策略。",
+        "dossierIds": [
+          "G04-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-002-L",
+    "type": "preprint",
+    "title": "The Wandering Supermassive Black Hole Powering the off-nuclear TDE AT2024tvd",
+    "url": "https://arxiv.org/abs/2602.12272v2",
+    "authors": [
+      "M. Guolo 等"
+    ],
+    "year": 2026,
+    "date": "2026-11-19",
+    "doi": "10.48550/arXiv.2602.12272",
+    "status": "作者修訂稿，註記已刊 ApJ Letters",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對摘要的晚期盤能譜模型、質量與局部星光上限；此處未重做該模型。",
+    "dossierIds": [
+      "G04-002"
+    ],
+    "variants": [
+      {
+        "title": "The Wandering Supermassive Black Hole Powering the off-nuclear TDE AT2024tvd",
+        "url": "https://arxiv.org/abs/2602.12272v2",
+        "year": 2026,
+        "status": "作者修訂稿，註記已刊 ApJ Letters",
+        "verificationScope": "核對摘要的晚期盤能譜模型、質量與局部星光上限；此處未重做該模型。",
+        "dossierIds": [
+          "G04-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-003-P",
+    "type": "paper",
+    "title": "GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes",
+    "url": "https://doi.org/10.1103/kw5g-d732",
+    "authors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration",
+      "KAGRA Collaboration"
+    ],
+    "year": 2025,
+    "date": "2025-09-10",
+    "doi": "10.1103/kw5g-d732",
+    "status": "Physical Review Letters 135, 111403",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對出版與論文摘要的質量、訊噪比和面積定律主張。",
+    "dossierIds": [
+      "G04-003"
+    ],
+    "variants": [
+      {
+        "title": "GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes",
+        "url": "https://doi.org/10.1103/kw5g-d732",
+        "year": 2025,
+        "status": "Physical Review Letters 135, 111403",
+        "verificationScope": "核對出版與論文摘要的質量、訊噪比和面積定律主張。",
+        "dossierIds": [
+          "G04-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-003-F",
+    "type": "preprint",
+    "title": "GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes — author manuscript and supplement",
+    "url": "https://arxiv.org/html/2509.08054v1",
+    "authors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration",
+      "KAGRA Collaboration"
+    ],
+    "year": 2025,
+    "date": "2025-09-09",
+    "doi": "10.48550/arXiv.2509.08054",
+    "status": "作者稿 v1，含補充分析",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "閱讀第 V 節、圖 5 與補充方法的時間截點、Kerr 假設與顯著度定義。",
+    "dossierIds": [
+      "G04-003"
+    ],
+    "variants": [
+      {
+        "title": "GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes — author manuscript and supplement",
+        "url": "https://arxiv.org/html/2509.08054v1",
+        "year": 2025,
+        "status": "作者稿 v1，含補充分析",
+        "verificationScope": "閱讀第 V 節、圖 5 與補充方法的時間截點、Kerr 假設與顯著度定義。",
+        "dossierIds": [
+          "G04-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-003-I",
+    "type": "institution",
+    "title": "Ten Years Later, LIGO is a Black-Hole Hunting Machine",
+    "url": "https://www.ligo.caltech.edu/news/ligo20250910",
+    "authors": [
+      "LIGO Laboratory"
+    ],
+    "year": 2025,
+    "date": "2025-09-10",
+    "doi": null,
+    "status": "LIGO Caltech 機構報導",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查核加州理工團隊、實驗室與兩座天文台的分工。",
+    "dossierIds": [
+      "G04-003"
+    ],
+    "variants": [
+      {
+        "title": "Ten Years Later, LIGO is a Black-Hole Hunting Machine",
+        "url": "https://www.ligo.caltech.edu/news/ligo20250910",
+        "year": 2025,
+        "status": "LIGO Caltech 機構報導",
+        "verificationScope": "查核加州理工團隊、實驗室與兩座天文台的分工。",
+        "dossierIds": [
+          "G04-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-003-D",
+    "type": "dataset",
+    "title": "GW250114 discovery paper figure scripts",
+    "url": "https://zenodo.org/records/16877102",
+    "authors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration",
+      "KAGRA Collaboration"
+    ],
+    "year": 2025,
+    "date": "2025-09-10",
+    "doi": "10.5281/zenodo.16877102",
+    "status": "合作組固定版 v1，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "下載原始作圖包、核對 Zenodo MD5，讀取四組後驗與三份分析腳本，重算 −40 tM 的兩個結果。",
+    "dossierIds": [
+      "G04-003"
+    ],
+    "variants": [
+      {
+        "title": "GW250114 discovery paper figure scripts",
+        "url": "https://zenodo.org/records/16877102",
+        "year": 2025,
+        "status": "合作組固定版 v1，CC BY 4.0",
+        "verificationScope": "下載原始作圖包、核對 Zenodo MD5，讀取四組後驗與三份分析腳本，重算 −40 tM 的兩個結果。",
+        "dossierIds": [
+          "G04-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-003-O",
+    "type": "dataset",
+    "title": "GW250114 event strain data and data release",
+    "url": "https://doi.org/10.7935/1g4j-2028",
+    "authors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration",
+      "KAGRA Collaboration"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": "10.7935/1g4j-2028",
+    "status": "Gravitational Wave Open Science Center 事件資料",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "確認合作組引用的應變資料入口，供進一步由時間序列重作波形分析。",
+    "dossierIds": [
+      "G04-003"
+    ],
+    "variants": [
+      {
+        "title": "GW250114 event strain data and data release",
+        "url": "https://doi.org/10.7935/1g4j-2028",
+        "year": 2025,
+        "status": "Gravitational Wave Open Science Center 事件資料",
+        "verificationScope": "確認合作組引用的應變資料入口，供進一步由時間序列重作波形分析。",
+        "dossierIds": [
+          "G04-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-004-P",
+    "title": "Optimal transport map estimation in general function spaces",
+    "url": "https://doi.org/10.1214/24-AOS2482",
+    "authors": [
+      "Vincent Divol",
+      "Jonathan Niles-Weed",
+      "Aram-Alexandre Pooladian"
+    ],
+    "year": 2025,
+    "date": "2025-06",
+    "type": "paper",
+    "doi": "10.1214/24-AOS2482",
+    "status": "已同儕審查",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "期刊出版資訊與正式文章識別碼。",
+    "dossierIds": [
+      "G04-004"
+    ],
+    "variants": [
+      {
+        "title": "Optimal transport map estimation in general function spaces",
+        "url": "https://doi.org/10.1214/24-AOS2482",
+        "year": 2025,
+        "status": "已同儕審查",
+        "verificationScope": "期刊出版資訊與正式文章識別碼。",
+        "dossierIds": [
+          "G04-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-004-F",
+    "title": "Optimal transport map estimation in general function spaces — author manuscript",
+    "url": "https://arxiv.org/html/2212.03722",
+    "authors": [
+      "Vincent Divol",
+      "Jonathan Niles-Weed",
+      "Aram-Alexandre Pooladian"
+    ],
+    "year": 2022,
+    "date": "2022-12",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2212.03722",
+    "status": "作者稿，年份標記初版",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查閱式 (5)–(7)、命題 1、2 及式 (25) 的條件、模型族與風險單位。",
+    "dossierIds": [
+      "G04-004"
+    ],
+    "variants": [
+      {
+        "title": "Optimal transport map estimation in general function spaces — author manuscript",
+        "url": "https://arxiv.org/html/2212.03722",
+        "year": 2022,
+        "status": "作者稿，年份標記初版",
+        "verificationScope": "查閱式 (5)–(7)、命題 1、2 及式 (25) 的條件、模型族與風險單位。",
+        "dossierIds": [
+          "G04-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-004-I",
+    "title": "Vincent Divol — ENSAE Paris faculty",
+    "url": "https://www.ensae.fr/en/faculty/6201-vincent-divol",
+    "authors": [
+      "ENSAE Paris"
+    ],
+    "year": null,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "機構紀錄",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對作者的 ENSAE／CREST 任職及研究方向。",
+    "dossierIds": [
+      "G04-004"
+    ],
+    "variants": [
+      {
+        "title": "Vincent Divol — ENSAE Paris faculty",
+        "url": "https://www.ensae.fr/en/faculty/6201-vincent-divol",
+        "year": null,
+        "status": "機構紀錄",
+        "verificationScope": "核對作者的 ENSAE／CREST 任職及研究方向。",
+        "dossierIds": [
+          "G04-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-004-A",
+    "title": "Optimal transport map estimation in general function spaces — IP Paris research portal",
+    "url": "https://researchportal.ip-paris.fr/en/publications/optimal-transport-map-estimation-in-general-function-spaces/",
+    "authors": [
+      "Institut Polytechnique de Paris"
+    ],
+    "year": 2025,
+    "date": "2025-06",
+    "type": "institution",
+    "doi": null,
+    "status": "研究產出索引",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對三名作者、期刊卷期及 ENSAE 與 IP Paris 入口。",
+    "dossierIds": [
+      "G04-004"
+    ],
+    "variants": [
+      {
+        "title": "Optimal transport map estimation in general function spaces — IP Paris research portal",
+        "url": "https://researchportal.ip-paris.fr/en/publications/optimal-transport-map-estimation-in-general-function-spaces/",
+        "year": 2025,
+        "status": "研究產出索引",
+        "verificationScope": "核對三名作者、期刊卷期及 ENSAE 與 IP Paris 入口。",
+        "dossierIds": [
+          "G04-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-004-B",
+    "title": "Minimax estimation of smooth optimal transport maps",
+    "url": "https://doi.org/10.1214/20-AOS1997",
+    "authors": [
+      "Jan-Christian Hütter",
+      "Philippe Rigollet"
+    ],
+    "year": 2021,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1214/20-AOS1997",
+    "status": "已同儕審查之前作",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "對照平滑映射的 minimax 問題與經驗半對偶路線。",
+    "dossierIds": [
+      "G04-004"
+    ],
+    "variants": [
+      {
+        "title": "Minimax estimation of smooth optimal transport maps",
+        "url": "https://doi.org/10.1214/20-AOS1997",
+        "year": 2021,
+        "status": "已同儕審查之前作",
+        "verificationScope": "對照平滑映射的 minimax 問題與經驗半對偶路線。",
+        "dossierIds": [
+          "G04-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-005-P",
+    "title": "Gyroscope measurements of the precession and nutation of Earth’s axis",
+    "url": "https://doi.org/10.1126/sciadv.adx6634",
+    "authors": [
+      "K. Ulrich Schreiber",
+      "Urs Hugentobler",
+      "Jan Kodet",
+      "Simon Stellmer",
+      "Thomas Klügel",
+      "Jon-Paul R. Wells"
+    ],
+    "year": 2025,
+    "date": "2025-09",
+    "type": "paper",
+    "doi": "10.1126/sciadv.adx6634",
+    "status": "已同儕審查",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對圖 1–3、比例因子、全模型 250 天殘差與省略項比較。",
+    "dossierIds": [
+      "G04-005"
+    ],
+    "variants": [
+      {
+        "title": "Gyroscope measurements of the precession and nutation of Earth’s axis",
+        "url": "https://doi.org/10.1126/sciadv.adx6634",
+        "year": 2025,
+        "status": "已同儕審查",
+        "verificationScope": "核對圖 1–3、比例因子、全模型 250 天殘差與省略項比較。",
+        "dossierIds": [
+          "G04-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-005-I",
+    "title": "Gyroscope measurements of the precession and nutation of Earth’s axis — TUM research record",
+    "url": "https://portal.fis.tum.de/en/publications/gyroscope-measurements-of-the-precession-and-nutation-of-earths-a/",
+    "authors": [
+      "Technical University of Munich"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "校方成果目錄",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對機構、作者與摘要報告的長期量測範圍。",
+    "dossierIds": [
+      "G04-005"
+    ],
+    "variants": [
+      {
+        "title": "Gyroscope measurements of the precession and nutation of Earth’s axis — TUM research record",
+        "url": "https://portal.fis.tum.de/en/publications/gyroscope-measurements-of-the-precession-and-nutation-of-earths-a/",
+        "year": 2025,
+        "status": "校方成果目錄",
+        "verificationScope": "核對機構、作者與摘要報告的長期量測範圍。",
+        "dossierIds": [
+          "G04-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-005-D",
+    "title": "Ring Laser transformation between ICRF and ITRF including applicable data files, v2",
+    "url": "https://zenodo.org/records/15650985",
+    "authors": [
+      "K. Ulrich Schreiber",
+      "Urs Hugentobler"
+    ],
+    "year": 2025,
+    "date": "2025-06-12",
+    "type": "data",
+    "doi": "10.5281/zenodo.15650985",
+    "status": "作者資料與 LabVIEW 程式，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對作者說明、兩份讀取檔的 MD5、頻率欄及 Stable32 的中央和邊界欄。",
+    "dossierIds": [
+      "G04-005"
+    ],
+    "variants": [
+      {
+        "title": "Ring Laser transformation between ICRF and ITRF including applicable data files, v2",
+        "url": "https://zenodo.org/records/15650985",
+        "year": 2025,
+        "status": "作者資料與 LabVIEW 程式，CC BY 4.0",
+        "verificationScope": "核對作者說明、兩份讀取檔的 MD5、頻率欄及 Stable32 的中央和邊界欄。",
+        "dossierIds": [
+          "G04-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-005-C",
+    "title": "IERS Conventions (2010), Chapter 5: Transformation between the ITRS and the GCRS",
+    "url": "https://iers-conventions.obspm.fr/chapter5.php",
+    "authors": [
+      "IERS Conventions Centre"
+    ],
+    "year": 2010,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "參考系轉換標準與更新索引",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查對地固、地球旋轉與天球極移矩陣的方向慣例。",
+    "dossierIds": [
+      "G04-005"
+    ],
+    "variants": [
+      {
+        "title": "IERS Conventions (2010), Chapter 5: Transformation between the ITRS and the GCRS",
+        "url": "https://iers-conventions.obspm.fr/chapter5.php",
+        "year": 2010,
+        "status": "參考系轉換標準與更新索引",
+        "verificationScope": "查對地固、地球旋轉與天球極移矩陣的方向慣例。",
+        "dossierIds": [
+          "G04-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-006-P",
+    "title": "Oxide nanolitisation-induced melt iron extraction causes viscosity jumps and enhanced explosivity in silicic magma",
+    "url": "https://doi.org/10.1038/s41467-024-44850-x",
+    "authors": [
+      "Francisco Cáceres",
+      "Kai-Uwe Hess",
+      "Michael Eitel",
+      "Markus Döblinger",
+      "Kelly N. McCartney",
+      "Mathieu Colombier",
+      "Stuart A. Gilder",
+      "Bettina Scheu",
+      "Melanie Kaliwoda",
+      "Donald B. Dingwell"
+    ],
+    "year": 2024,
+    "date": "2024-01-19",
+    "type": "paper",
+    "doi": "10.1038/s41467-024-44850-x",
+    "status": "已同儕審查",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對表 1、圖 3–5、875 °C 比較、流變外推及碎裂判據。",
+    "dossierIds": [
+      "G04-006"
+    ],
+    "variants": [
+      {
+        "title": "Oxide nanolitisation-induced melt iron extraction causes viscosity jumps and enhanced explosivity in silicic magma",
+        "url": "https://doi.org/10.1038/s41467-024-44850-x",
+        "year": 2024,
+        "status": "已同儕審查",
+        "verificationScope": "核對表 1、圖 3–5、875 °C 比較、流變外推及碎裂判據。",
+        "dossierIds": [
+          "G04-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-006-D",
+    "title": "Source Data for the oxide nanolitisation viscosity study (v1)",
+    "url": "https://doi.org/10.6084/m9.figshare.24949119.v1",
+    "authors": [
+      "Francisco Cáceres 等"
+    ],
+    "year": 2024,
+    "date": "2024-01-21",
+    "type": "data",
+    "doi": "10.6084/m9.figshare.24949119.v1",
+    "status": "作者原始數據，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "下載並核對檔案 43925244 的 MD5，查讀圖 4 微壓入、同軸圓筒及量熱衍生黏度工作表。",
+    "dossierIds": [
+      "G04-006"
+    ],
+    "variants": [
+      {
+        "title": "Source Data for the oxide nanolitisation viscosity study (v1)",
+        "url": "https://doi.org/10.6084/m9.figshare.24949119.v1",
+        "year": 2024,
+        "status": "作者原始數據，CC BY 4.0",
+        "verificationScope": "下載並核對檔案 43925244 的 MD5，查讀圖 4 微壓入、同軸圓筒及量熱衍生黏度工作表。",
+        "dossierIds": [
+          "G04-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-006-I",
+    "title": "LMU Open Access repository — oxide nanolitisation and viscosity",
+    "url": "https://epub.ub.uni-muenchen.de/134033/",
+    "authors": [
+      "LMU München"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "機構典藏",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "對照正式出版紀錄與 LMU 地球與環境科學、化學單位。",
+    "dossierIds": [
+      "G04-006"
+    ],
+    "variants": [
+      {
+        "title": "LMU Open Access repository — oxide nanolitisation and viscosity",
+        "url": "https://epub.ub.uni-muenchen.de/134033/",
+        "year": 2024,
+        "status": "機構典藏",
+        "verificationScope": "對照正式出版紀錄與 LMU 地球與環境科學、化學單位。",
+        "dossierIds": [
+          "G04-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-006-M",
+    "title": "Viscosity of magmatic liquids: A model",
+    "url": "https://doi.org/10.1016/j.epsl.2008.03.038",
+    "authors": [
+      "Daniele Giordano",
+      "J. K. Russell",
+      "D. B. Dingwell"
+    ],
+    "year": 2008,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1016/j.epsl.2008.03.038",
+    "status": "已同儕審查之模型論文",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "作為圖 4 中基於組成預測熔體黏度的比較方法，與本次 DSC 曲線外推分開閱讀。",
+    "dossierIds": [
+      "G04-006"
+    ],
+    "variants": [
+      {
+        "title": "Viscosity of magmatic liquids: A model",
+        "url": "https://doi.org/10.1016/j.epsl.2008.03.038",
+        "year": 2008,
+        "status": "已同儕審查之模型論文",
+        "verificationScope": "作為圖 4 中基於組成預測熔體黏度的比較方法，與本次 DSC 曲線外推分開閱讀。",
+        "dossierIds": [
+          "G04-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-007-P",
+    "title": "An estimate of the impact rate on Mars from statistics of very-high-frequency marsquakes",
+    "url": "https://doi.org/10.1038/s41550-024-02301-z",
+    "authors": [
+      "Géraldine Zenhäusern",
+      "Natalia Wójcicka",
+      "Simon C. Stähler",
+      "Gareth S. Collins",
+      "Ingrid J. Daubar",
+      "Martin Knapmeyer",
+      "Savas Ceylan",
+      "John F. Clinton",
+      "Domenico Giardini"
+    ],
+    "year": 2024,
+    "date": "2024-06-28",
+    "type": "paper",
+    "doi": "10.1038/s41550-024-02301-z",
+    "status": "已同儕審查",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對方程 (1)–(3)、(7)–(9)、圖 3–4、表 1、ATF 與區域性尾波限制。",
+    "dossierIds": [
+      "G04-007"
+    ],
+    "variants": [
+      {
+        "title": "An estimate of the impact rate on Mars from statistics of very-high-frequency marsquakes",
+        "url": "https://doi.org/10.1038/s41550-024-02301-z",
+        "year": 2024,
+        "status": "已同儕審查",
+        "verificationScope": "核對方程 (1)–(3)、(7)–(9)、圖 3–4、表 1、ATF 與區域性尾波限制。",
+        "dossierIds": [
+          "G04-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-007-I",
+    "title": "New class of Mars quakes reveals daily meteorite strikes",
+    "url": "https://space.ethz.ch/new-class-of-mars-quakes-reveals-daily-meteorite-strikes/",
+    "authors": [
+      "ETH Zürich Space"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "校方研究紀錄",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對 ETH、Imperial 參與者與 InSight 任務脈絡。",
+    "dossierIds": [
+      "G04-007"
+    ],
+    "variants": [
+      {
+        "title": "New class of Mars quakes reveals daily meteorite strikes",
+        "url": "https://space.ethz.ch/new-class-of-mars-quakes-reveals-daily-meteorite-strikes/",
+        "year": 2024,
+        "status": "校方研究紀錄",
+        "verificationScope": "核對 ETH、Imperial 參與者與 InSight 任務脈絡。",
+        "dossierIds": [
+          "G04-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-007-D",
+    "title": "Mars Seismic Catalogue, InSight Mission, V12",
+    "url": "https://doi.org/10.12686/a18",
+    "authors": [
+      "InSight Marsquake Service"
+    ],
+    "year": 2022,
+    "date": null,
+    "type": "data",
+    "doi": "10.12686/a18",
+    "status": "作者指定的事件目錄版本",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "依原文 Data Availability 定位 V12。提供獨立重建事件篩選的起點，本站核查使用表 1。",
+    "dossierIds": [
+      "G04-007"
+    ],
+    "variants": [
+      {
+        "title": "Mars Seismic Catalogue, InSight Mission, V12",
+        "url": "https://doi.org/10.12686/a18",
+        "year": 2022,
+        "status": "作者指定的事件目錄版本",
+        "verificationScope": "依原文 Data Availability 定位 V12。提供獨立重建事件篩選的起點，本站核查使用表 1。",
+        "dossierIds": [
+          "G04-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-007-J",
+    "title": "Planetary Physical Parameters — Mars volumetric mean radius",
+    "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+    "authors": [
+      "NASA Jet Propulsion Laboratory, Solar System Dynamics"
+    ],
+    "year": null,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "行星物理參考表",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "取 Mars 的 volumetric mean radius 3389.50 km 供球面面積換算。使用欄位區別赤道半徑 3396.19 km。",
+    "dossierIds": [
+      "G04-007"
+    ],
+    "variants": [
+      {
+        "title": "Planetary Physical Parameters — Mars volumetric mean radius",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "year": null,
+        "status": "行星物理參考表",
+        "verificationScope": "取 Mars 的 volumetric mean radius 3389.50 km 供球面面積換算。使用欄位區別赤道半徑 3396.19 km。",
+        "dossierIds": [
+          "G04-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-008-P",
+    "title": "Indication of Electron Antineutrinos from the Diffuse Supernova Neutrino Background",
+    "url": "https://arxiv.org/html/2610.35619v1",
+    "authors": [
+      "K. Abe 等，Super-Kamiokande Collaboration"
+    ],
+    "year": 2026,
+    "date": "2026-10-26",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2610.35619",
+    "status": "預印本 v1",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對偵測器六期、表 3、圖 2 與結果段落。",
+    "dossierIds": [
+      "G04-008"
+    ],
+    "variants": [
+      {
+        "title": "Indication of Electron Antineutrinos from the Diffuse Supernova Neutrino Background",
+        "url": "https://arxiv.org/html/2610.35619v1",
+        "year": 2026,
+        "status": "預印本 v1",
+        "verificationScope": "核對偵測器六期、表 3、圖 2 與結果段落。",
+        "dossierIds": [
+          "G04-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-008-I",
+    "title": "Super-Kamiokande Reports the First Indication of the Diffuse Supernova Neutrino Background",
+    "url": "https://www.icrr.u-tokyo.ac.jp/en/news/18046/",
+    "authors": [
+      "Institute for Cosmic Ray Research, University of Tokyo",
+      "Super-Kamiokande Collaboration"
+    ],
+    "year": 2026,
+    "date": "2026-06-26",
+    "type": "institution",
+    "doi": null,
+    "status": "機構公告",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對合作組、先行速報與摻釓偵測說明。",
+    "dossierIds": [
+      "G04-008"
+    ],
+    "variants": [
+      {
+        "title": "Super-Kamiokande Reports the First Indication of the Diffuse Supernova Neutrino Background",
+        "url": "https://www.icrr.u-tokyo.ac.jp/en/news/18046/",
+        "year": 2026,
+        "status": "機構公告",
+        "verificationScope": "核對合作組、先行速報與摻釓偵測說明。",
+        "dossierIds": [
+          "G04-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-008-B",
+    "title": "Search for Diffuse Supernova Neutrino Background with 956.2 Days of Super-Kamiokande Gadolinium Dataset",
+    "url": "https://arxiv.org/abs/2511.02222",
+    "authors": [
+      "Super-Kamiokande Collaboration"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "paper",
+    "doi": "10.3847/1538-4357/ae6c20",
+    "status": "已刊論文的作者稿",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "前一階段的摻釓資料與能量範圍。",
+    "dossierIds": [
+      "G04-008"
+    ],
+    "variants": [
+      {
+        "title": "Search for Diffuse Supernova Neutrino Background with 956.2 Days of Super-Kamiokande Gadolinium Dataset",
+        "url": "https://arxiv.org/abs/2511.02222",
+        "year": 2026,
+        "status": "已刊論文的作者稿",
+        "verificationScope": "前一階段的摻釓資料與能量範圍。",
+        "dossierIds": [
+          "G04-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-008-T",
+    "title": "Diffuse supernova neutrino background is detectable in Super-Kamiokande",
+    "url": "https://doi.org/10.1103/PhysRevD.79.083013",
+    "authors": [
+      "Shunsaku Horiuchi",
+      "John F. Beacom",
+      "Eli Dwek"
+    ],
+    "year": 2009,
+    "date": "2009-04-28",
+    "type": "paper",
+    "doi": "10.1103/PhysRevD.79.083013",
+    "status": "同儕審查期刊論文",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對作者以核心塌縮率與發射譜預測 DSNB 的研究。",
+    "dossierIds": [
+      "G04-008"
+    ],
+    "variants": [
+      {
+        "title": "Diffuse supernova neutrino background is detectable in Super-Kamiokande",
+        "url": "https://doi.org/10.1103/PhysRevD.79.083013",
+        "year": 2009,
+        "status": "同儕審查期刊論文",
+        "verificationScope": "核對作者以核心塌縮率與發射譜預測 DSNB 的研究。",
+        "dossierIds": [
+          "G04-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-009-P",
+    "title": "Spontaneous chiral symmetry breaking in a single crystal",
+    "url": "https://doi.org/10.1039/D5SC02623G",
+    "authors": [
+      "Ryusei Oketani",
+      "Musashi Okada",
+      "Kentaro Takaji",
+      "Hajime Shigemitsu",
+      "Toshiyuki Kida",
+      "Takuya Nakashima",
+      "Ichiro Hisaki"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1039/D5SC02623G",
+    "status": "同儕審查期刊論文",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "晶型、彎折角、圖 3 至 4 及 500 nm 的 g_lum 數值。",
+    "dossierIds": [
+      "G04-009"
+    ],
+    "variants": [
+      {
+        "title": "Spontaneous chiral symmetry breaking in a single crystal",
+        "url": "https://doi.org/10.1039/D5SC02623G",
+        "year": 2025,
+        "status": "同儕審查期刊論文",
+        "verificationScope": "晶型、彎折角、圖 3 至 4 及 500 nm 的 g_lum 數值。",
+        "dossierIds": [
+          "G04-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-009-I",
+    "title": "Scientists discover new phenomenon in chiral symmetry breaking",
+    "url": "https://resou.osaka-u.ac.jp/en/research/2025/20250819_1",
+    "authors": [
+      "The University of Osaka"
+    ],
+    "year": 2025,
+    "date": "2025-08-19",
+    "type": "institution",
+    "doi": null,
+    "status": "機構公告",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對大阪大學團隊與單晶轉換。",
+    "dossierIds": [
+      "G04-009"
+    ],
+    "variants": [
+      {
+        "title": "Scientists discover new phenomenon in chiral symmetry breaking",
+        "url": "https://resou.osaka-u.ac.jp/en/research/2025/20250819_1",
+        "year": 2025,
+        "status": "機構公告",
+        "verificationScope": "核對大阪大學團隊與單晶轉換。",
+        "dossierIds": [
+          "G04-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-009-D",
+    "title": "Spontaneous chiral symmetry breaking in a single crystal — source data",
+    "url": "https://doi.org/10.6084/m9.figshare.28746668.v1",
+    "authors": [
+      "Ryusei Oketani"
+    ],
+    "year": 2025,
+    "date": "2025-04-08",
+    "type": "data",
+    "doi": "10.6084/m9.figshare.28746668.v1",
+    "status": "作者存放的資料 v1，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查核 Figshare 授權與檔案 MD5，實際讀取圖 3a、S7 工作表。",
+    "dossierIds": [
+      "G04-009"
+    ],
+    "variants": [
+      {
+        "title": "Spontaneous chiral symmetry breaking in a single crystal — source data",
+        "url": "https://doi.org/10.6084/m9.figshare.28746668.v1",
+        "year": 2025,
+        "status": "作者存放的資料 v1，CC BY 4.0",
+        "verificationScope": "查核 Figshare 授權與檔案 MD5，實際讀取圖 3a、S7 工作表。",
+        "dossierIds": [
+          "G04-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-009-A",
+    "title": "Spontaneous chiral symmetry breaking in a single crystal — author preprint",
+    "url": "https://doi.org/10.26434/chemrxiv-2025-2cb9k",
+    "authors": [
+      "Ryusei Oketani 等"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "preprint",
+    "doi": "10.26434/chemrxiv-2025-2cb9k",
+    "status": "期刊前作者稿",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核讀晶型空間群、種晶條件、圖 3 溫度與圖 4 量測設計。",
+    "dossierIds": [
+      "G04-009"
+    ],
+    "variants": [
+      {
+        "title": "Spontaneous chiral symmetry breaking in a single crystal — author preprint",
+        "url": "https://doi.org/10.26434/chemrxiv-2025-2cb9k",
+        "year": 2025,
+        "status": "期刊前作者稿",
+        "verificationScope": "核讀晶型空間群、種晶條件、圖 3 溫度與圖 4 量測設計。",
+        "dossierIds": [
+          "G04-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-010-P",
+    "title": "KMT-2022-BLG-1818Lb,c: A Cold Super-Jupiter with a Saturn Sibling",
+    "url": "https://doi.org/10.3847/1538-3881/ae1b8f",
+    "authors": [
+      "Hongyu Li",
+      "Jiyuan Zhang",
+      "Cheongho Han 等"
+    ],
+    "year": 2025,
+    "date": "2025-12-17",
+    "type": "paper",
+    "doi": "10.3847/1538-3881/ae1b8f",
+    "status": "2025 年 12 月線上發表，收入 2026 年 AJ 171 卷",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "期刊條目及清華公告核對發表日，表格核算使用作者全文版本。",
+    "dossierIds": [
+      "G04-010"
+    ],
+    "variants": [
+      {
+        "title": "KMT-2022-BLG-1818Lb,c: A Cold Super-Jupiter with a Saturn Sibling",
+        "url": "https://doi.org/10.3847/1538-3881/ae1b8f",
+        "year": 2025,
+        "status": "2025 年 12 月線上發表，收入 2026 年 AJ 171 卷",
+        "verificationScope": "期刊條目及清華公告核對發表日，表格核算使用作者全文版本。",
+        "dossierIds": [
+          "G04-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-010-I",
+    "title": "A Newly Identified Degeneracy in Microlensing Two-Planet Systems",
+    "url": "https://astro.tsinghua.edu.cn/en/info/1026/2794.htm",
+    "authors": [
+      "Department of Astronomy, Tsinghua University"
+    ],
+    "year": 2026,
+    "date": "2026-01-07",
+    "type": "institution",
+    "doi": null,
+    "status": "清華大學天文系研究公告",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對共同第一作者、LCO 追蹤與多機構參與。",
+    "dossierIds": [
+      "G04-010"
+    ],
+    "variants": [
+      {
+        "title": "A Newly Identified Degeneracy in Microlensing Two-Planet Systems",
+        "url": "https://astro.tsinghua.edu.cn/en/info/1026/2794.htm",
+        "year": 2026,
+        "status": "清華大學天文系研究公告",
+        "verificationScope": "核對共同第一作者、LCO 追蹤與多機構參與。",
+        "dossierIds": [
+          "G04-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-010-A",
+    "title": "KMT-2022-BLG-1818Lb,c: A Cold Super-Jupiter with a Saturn Sibling — author version",
+    "url": "https://arxiv.org/html/2505.05093v2",
+    "authors": [
+      "Hongyu Li 等"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2505.05093",
+    "status": "作者稿 v2",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "全文 §III–VI、表 2 至 5、q₃ 與視差各分支。",
+    "dossierIds": [
+      "G04-010"
+    ],
+    "variants": [
+      {
+        "title": "KMT-2022-BLG-1818Lb,c: A Cold Super-Jupiter with a Saturn Sibling — author version",
+        "url": "https://arxiv.org/html/2505.05093v2",
+        "year": 2025,
+        "status": "作者稿 v2",
+        "verificationScope": "全文 §III–VI、表 2 至 5、q₃ 與視差各分支。",
+        "dossierIds": [
+          "G04-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-010-D",
+    "title": "Light curves of KMT-2022-BLG-1818Lb,c (J/AJ/171/41)",
+    "url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/171/41",
+    "authors": [
+      "Hongyu Li 等",
+      "CDS VizieR"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "data",
+    "doi": null,
+    "status": "作者測光資料目錄",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對目錄標識、觀測產品與其關聯期刊。本站的核算使用表列擬合值。",
+    "dossierIds": [
+      "G04-010"
+    ],
+    "variants": [
+      {
+        "title": "Light curves of KMT-2022-BLG-1818Lb,c (J/AJ/171/41)",
+        "url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/171/41",
+        "year": 2026,
+        "status": "作者測光資料目錄",
+        "verificationScope": "核對目錄標識、觀測產品與其關聯期刊。本站的核算使用表列擬合值。",
+        "dossierIds": [
+          "G04-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-011-P",
+    "title": "No cloning of quantum ensembles",
+    "url": "https://www.nature.com/articles/s41467-026-74924-x",
+    "authors": [
+      "Zhenyu Du",
+      "Siyuan Cheng",
+      "Qi Zhao",
+      "Xiongfeng Ma",
+      "Xiao Yuan"
+    ],
+    "year": 2026,
+    "date": "2026-06-27",
+    "type": "paper",
+    "doi": "10.1038/s41467-026-74924-x",
+    "status": "同儕審查期刊論文",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "出版資料、機構署名、定理與作者版本對讀。",
+    "dossierIds": [
+      "G04-011"
+    ],
+    "variants": [
+      {
+        "title": "No cloning of quantum ensembles",
+        "url": "https://www.nature.com/articles/s41467-026-74924-x",
+        "year": 2026,
+        "status": "同儕審查期刊論文",
+        "verificationScope": "出版資料、機構署名、定理與作者版本對讀。",
+        "dossierIds": [
+          "G04-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-011-I",
+    "title": "Xiao Yuan — Center on Frontiers of Computing Studies, Peking University",
+    "url": "https://cfcs.pku.edu.cn/english/people/faculty/xiaoyuan/index.htm",
+    "authors": [
+      "Peking University"
+    ],
+    "year": null,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "機構研究者頁",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對北大研究者及所屬研究中心。",
+    "dossierIds": [
+      "G04-011"
+    ],
+    "variants": [
+      {
+        "title": "Xiao Yuan — Center on Frontiers of Computing Studies, Peking University",
+        "url": "https://cfcs.pku.edu.cn/english/people/faculty/xiaoyuan/index.htm",
+        "year": null,
+        "status": "機構研究者頁",
+        "verificationScope": "核對北大研究者及所屬研究中心。",
+        "dossierIds": [
+          "G04-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-011-A",
+    "title": "No Cloning of Quantum Ensembles — author version",
+    "url": "https://arxiv.org/html/2606.27756v1",
+    "authors": [
+      "Zhenyu Du",
+      "Siyuan Cheng",
+      "Qi Zhao",
+      "Xiongfeng Ma",
+      "Xiao Yuan"
+    ],
+    "year": 2026,
+    "date": "2026-06-26",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2606.27756",
+    "status": "作者預印本 v1",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "§II 的式 (1)、定理 1–3、§II.4 與討論的後續問題。",
+    "dossierIds": [
+      "G04-011"
+    ],
+    "variants": [
+      {
+        "title": "No Cloning of Quantum Ensembles — author version",
+        "url": "https://arxiv.org/html/2606.27756v1",
+        "year": 2026,
+        "status": "作者預印本 v1",
+        "verificationScope": "§II 的式 (1)、定理 1–3、§II.4 與討論的後續問題。",
+        "dossierIds": [
+          "G04-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-011-C",
+    "title": "A single quantum cannot be cloned",
+    "url": "https://doi.org/10.1038/299802a0",
+    "authors": [
+      "William K. Wootters",
+      "Wojciech H. Zurek"
+    ],
+    "year": 1982,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1038/299802a0",
+    "status": "同儕審查期刊論文",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "對讀傳統未知單一量子態不可複製的輸入前提。",
+    "dossierIds": [
+      "G04-011"
+    ],
+    "variants": [
+      {
+        "title": "A single quantum cannot be cloned",
+        "url": "https://doi.org/10.1038/299802a0",
+        "year": 1982,
+        "status": "同儕審查期刊論文",
+        "verificationScope": "對讀傳統未知單一量子態不可複製的輸入前提。",
+        "dossierIds": [
+          "G04-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-012-P",
+    "title": "New lower bounds on kissing numbers and spherical codes in high dimensions",
+    "url": "https://doi.org/10.1353/ajm.2025.a966288",
+    "authors": [
+      "Irene Gil Fernández",
+      "Jaehoon Kim",
+      "Hong Liu",
+      "Oleg Pikhurko"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1353/ajm.2025.a966288",
+    "status": "American Journal of Mathematics 147(4), 901–925",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "已對照作者稿、期刊與華威的出版資訊。",
+    "dossierIds": [
+      "G04-012"
+    ],
+    "variants": [
+      {
+        "title": "New lower bounds on kissing numbers and spherical codes in high dimensions",
+        "url": "https://doi.org/10.1353/ajm.2025.a966288",
+        "year": 2025,
+        "status": "American Journal of Mathematics 147(4), 901–925",
+        "verificationScope": "已對照作者稿、期刊與華威的出版資訊。",
+        "dossierIds": [
+          "G04-012"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-012-F",
+    "title": "New lower bounds on kissing numbers and spherical codes in high dimensions",
+    "url": "https://arxiv.org/pdf/2111.01255v3",
+    "authors": [
+      "Irene Gil Fernández",
+      "Jaehoon Kim",
+      "Hong Liu",
+      "Oleg Pikhurko"
+    ],
+    "year": 2023,
+    "date": "2023-12-18",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2111.01255",
+    "status": "作者修訂稿 v3",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查閱作者隸屬、式 (5)、定理 1.1、1.2、4.2 與引理 4.3。",
+    "dossierIds": [
+      "G04-012"
+    ],
+    "variants": [
+      {
+        "title": "New lower bounds on kissing numbers and spherical codes in high dimensions",
+        "url": "https://arxiv.org/pdf/2111.01255v3",
+        "year": 2023,
+        "status": "作者修訂稿 v3",
+        "verificationScope": "查閱作者隸屬、式 (5)、定理 1.1、1.2、4.2 與引理 4.3。",
+        "dossierIds": [
+          "G04-012"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-012-I",
+    "title": "WRAP record for New lower bounds on kissing numbers and spherical codes in high dimensions",
+    "url": "https://wrap.warwick.ac.uk/id/eprint/181274/",
+    "authors": [
+      "University of Warwick"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "華威大學研究典藏",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對卷期、頁碼、作者與早期公開稿的關係。",
+    "dossierIds": [
+      "G04-012"
+    ],
+    "variants": [
+      {
+        "title": "WRAP record for New lower bounds on kissing numbers and spherical codes in high dimensions",
+        "url": "https://wrap.warwick.ac.uk/id/eprint/181274/",
+        "year": 2025,
+        "status": "華威大學研究典藏",
+        "verificationScope": "核對卷期、頁碼、作者與早期公開稿的關係。",
+        "dossierIds": [
+          "G04-012"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-012-J",
+    "title": "On kissing numbers and spherical codes in high dimensions",
+    "url": "https://doi.org/10.1016/j.aim.2018.07.001",
+    "authors": [
+      "Matthew Jenssen",
+      "Felix Joos",
+      "Will Perkins"
+    ],
+    "year": 2018,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1016/j.aim.2018.07.001",
+    "status": "Advances in Mathematics，前作",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "對照硬球冠方法、原先的維度因子與後作比較的下界。",
+    "dossierIds": [
+      "G04-012"
+    ],
+    "variants": [
+      {
+        "title": "On kissing numbers and spherical codes in high dimensions",
+        "url": "https://doi.org/10.1016/j.aim.2018.07.001",
+        "year": 2018,
+        "status": "Advances in Mathematics，前作",
+        "verificationScope": "對照硬球冠方法、原先的維度因子與後作比較的下界。",
+        "dossierIds": [
+          "G04-012"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-013-P",
+    "title": "Penning-trap measurement of the Q value of electron capture in ¹⁶³Ho for the determination of the electron neutrino mass",
+    "url": "https://www.nature.com/articles/s41567-024-02461-9",
+    "authors": [
+      "Christoph Schweiger",
+      "Martin Braß",
+      "Vincent Debierre",
+      "Klaus Blaum 等"
+    ],
+    "year": 2024,
+    "date": "2024-04-19",
+    "type": "paper",
+    "doi": "10.1038/s41567-024-02461-9",
+    "status": "Nature Physics，已同儕審查",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對研究團隊、實驗目的、出版日期、表 1 和最終能量。",
+    "dossierIds": [
+      "G04-013"
+    ],
+    "variants": [
+      {
+        "title": "Penning-trap measurement of the Q value of electron capture in ¹⁶³Ho for the determination of the electron neutrino mass",
+        "url": "https://www.nature.com/articles/s41567-024-02461-9",
+        "year": 2024,
+        "status": "Nature Physics，已同儕審查",
+        "verificationScope": "核對研究團隊、實驗目的、出版日期、表 1 和最終能量。",
+        "dossierIds": [
+          "G04-013"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-013-F",
+    "title": "Penning-trap measurement of the Q-value of the electron capture in ¹⁶³Ho for the determination of the electron neutrino mass",
+    "url": "https://arxiv.org/pdf/2402.06464v1",
+    "authors": [
+      "Christoph Schweiger 等"
+    ],
+    "year": 2024,
+    "date": "2024-02-09",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2402.06464",
+    "status": "作者稿 v1",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對式 (1)、三模頻率、表 1、表 2 和式 (4) 的合併方式。",
+    "dossierIds": [
+      "G04-013"
+    ],
+    "variants": [
+      {
+        "title": "Penning-trap measurement of the Q-value of the electron capture in ¹⁶³Ho for the determination of the electron neutrino mass",
+        "url": "https://arxiv.org/pdf/2402.06464v1",
+        "year": 2024,
+        "status": "作者稿 v1",
+        "verificationScope": "核對式 (1)、三模頻率、表 1、表 2 和式 (4) 的合併方式。",
+        "dossierIds": [
+          "G04-013"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-013-I",
+    "title": "PENTATRAP",
+    "url": "https://www.mpi-hd.mpg.de/mpi/en/research/scientific-divisions-and-groups/stored-and-cooled-ions/research/pentatrap",
+    "authors": [
+      "Max Planck Institute for Nuclear Physics"
+    ],
+    "year": null,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "研究所實驗設施",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對量測設施與機構關係。",
+    "dossierIds": [
+      "G04-013"
+    ],
+    "variants": [
+      {
+        "title": "PENTATRAP",
+        "url": "https://www.mpi-hd.mpg.de/mpi/en/research/scientific-divisions-and-groups/stored-and-cooled-ions/research/pentatrap",
+        "year": null,
+        "status": "研究所實驗設施",
+        "verificationScope": "核對量測設施與機構關係。",
+        "dossierIds": [
+          "G04-013"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-013-J",
+    "title": "Direct Measurement of the Mass Difference of ¹⁶³Ho and ¹⁶³Dy Solves the Q-Value Puzzle for the Neutrino Mass Determination",
+    "url": "https://arxiv.org/abs/1604.04210",
+    "authors": [
+      "S. Eliseev 等"
+    ],
+    "year": 2016,
+    "date": null,
+    "type": "preprint",
+    "doi": "10.48550/arXiv.1604.04210",
+    "status": "前一代 SHIPTRAP 研究的作者稿",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查閱摘要中既有的直接質量差尺度，與本研究及量熱端點的分工對讀。",
+    "dossierIds": [
+      "G04-013"
+    ],
+    "variants": [
+      {
+        "title": "Direct Measurement of the Mass Difference of ¹⁶³Ho and ¹⁶³Dy Solves the Q-Value Puzzle for the Neutrino Mass Determination",
+        "url": "https://arxiv.org/abs/1604.04210",
+        "year": 2016,
+        "status": "前一代 SHIPTRAP 研究的作者稿",
+        "verificationScope": "查閱摘要中既有的直接質量差尺度，與本研究及量熱端點的分工對讀。",
+        "dossierIds": [
+          "G04-013"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-014-P",
+    "title": "Discovery of a dormant 33 solar-mass black hole in pre-release Gaia astrometry",
+    "url": "https://doi.org/10.1051/0004-6361/202449763",
+    "authors": [
+      "Gaia Collaboration",
+      "P. Panuzzo 等"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1051/0004-6361/202449763",
+    "status": "Astronomy & Astrophysics 686, L2",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查閱表 2、§2.2–2.3、附錄 B 及可見星質量，區分兩種擬合。",
+    "dossierIds": [
+      "G04-014"
+    ],
+    "variants": [
+      {
+        "title": "Discovery of a dormant 33 solar-mass black hole in pre-release Gaia astrometry",
+        "url": "https://doi.org/10.1051/0004-6361/202449763",
+        "year": 2024,
+        "status": "Astronomy & Astrophysics 686, L2",
+        "verificationScope": "查閱表 2、§2.2–2.3、附錄 B 及可見星質量，區分兩種擬合。",
+        "dossierIds": [
+          "G04-014"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-014-I",
+    "title": "Gaia BH3, the black hole that shouldn’t exist",
+    "url": "https://news.cnrs.fr/articles/gaia-bh3-the-black-hole-that-shouldnt-exist",
+    "authors": [
+      "CNRS"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "CNRS 訪談與機構紀錄",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查核作者隸屬、調查流程及跨團隊的發現歸屬。",
+    "dossierIds": [
+      "G04-014"
+    ],
+    "variants": [
+      {
+        "title": "Gaia BH3, the black hole that shouldn’t exist",
+        "url": "https://news.cnrs.fr/articles/gaia-bh3-the-black-hole-that-shouldnt-exist",
+        "year": 2024,
+        "status": "CNRS 訪談與機構紀錄",
+        "verificationScope": "查核作者隸屬、調查流程及跨團隊的發現歸屬。",
+        "dossierIds": [
+          "G04-014"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-014-C",
+    "title": "Gaia BH3 fit astrometric orbit — ESA reproducibility notebook",
+    "url": "https://github.com/esa/gaia-bhthree/blob/c5c7165bd13ca7bdad0454719b10c5637b4b2d32/Gaia_BH3_fit_astrometric_orbit.ipynb",
+    "authors": [
+      "European Space Agency",
+      "Gaia Collaboration"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "code",
+    "doi": null,
+    "status": "ESA 作者公開程式，固定 Git 修訂",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "比對旗標、設計矩陣、時間原點、純天體測量軌道與作者保存的數值輸出。",
+    "dossierIds": [
+      "G04-014"
+    ],
+    "variants": [
+      {
+        "title": "Gaia BH3 fit astrometric orbit — ESA reproducibility notebook",
+        "url": "https://github.com/esa/gaia-bhthree/blob/c5c7165bd13ca7bdad0454719b10c5637b4b2d32/Gaia_BH3_fit_astrometric_orbit.ipynb",
+        "year": 2024,
+        "status": "ESA 作者公開程式，固定 Git 修訂",
+        "verificationScope": "比對旗標、設計矩陣、時間原點、純天體測量軌道與作者保存的數值輸出。",
+        "dossierIds": [
+          "G04-014"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-014-D",
+    "title": "Gaia BH3 along-scan epoch astrometry, epochast.dat",
+    "url": "https://raw.githubusercontent.com/esa/gaia-bhthree/c5c7165bd13ca7bdad0454719b10c5637b4b2d32/epochast.dat",
+    "authors": [
+      "European Space Agency",
+      "Gaia Collaboration"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "data",
+    "doi": null,
+    "status": "固定版本的逐次掃描資料",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "實際讀取全部 622 筆，第八欄剔除 23 筆；校驗原始資料雜湊。",
+    "dossierIds": [
+      "G04-014"
+    ],
+    "variants": [
+      {
+        "title": "Gaia BH3 along-scan epoch astrometry, epochast.dat",
+        "url": "https://raw.githubusercontent.com/esa/gaia-bhthree/c5c7165bd13ca7bdad0454719b10c5637b4b2d32/epochast.dat",
+        "year": 2024,
+        "status": "固定版本的逐次掃描資料",
+        "verificationScope": "實際讀取全部 622 筆，第八欄剔除 23 筆；校驗原始資料雜湊。",
+        "dossierIds": [
+          "G04-014"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G04-014-V",
+    "title": "Dormant 33 solar-masses black hole (Gaia Collaboration+, 2024), J/A+A/686/L2",
+    "url": "https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/J/A+A/686/L2",
+    "authors": [
+      "Centre de données astronomiques de Strasbourg",
+      "Gaia Collaboration"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "data",
+    "doi": null,
+    "status": "VizieR 配套目錄",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "定位兩份逐時資料表，區分 sky scan 與 radial velocity。",
+    "dossierIds": [
+      "G04-014"
+    ],
+    "variants": [
+      {
+        "title": "Dormant 33 solar-masses black hole (Gaia Collaboration+, 2024), J/A+A/686/L2",
+        "url": "https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/J/A+A/686/L2",
+        "year": 2024,
+        "status": "VizieR 配套目錄",
+        "verificationScope": "定位兩份逐時資料表，區分 sky scan 與 radial velocity。",
+        "dossierIds": [
+          "G04-014"
+        ]
+      }
+    ]
+  },
+  {
     "id": "G03-001-P",
     "title": "Anisotropic Melt Inclusions as a Confounding Signal for Ice-Penetrating Radar Observations",
     "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025GL120182",

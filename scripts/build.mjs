@@ -25,9 +25,10 @@ for(const {id,label} of data.globalCollections){
   const references=dossiers.flatMap(d=>d.sources.map(source=>({
     dossierId:d.id,dossierTitle:d.title,institution:d.institutionName,...source,
     derivationSteps:d.derivation.flatMap((step,i)=>step.sourceIds.includes(source.id)?[i+1]:[]),
-    resultNumbers:d.results.flatMap((claim,i)=>claim.sourceIds.includes(source.id)?[i+1]:[])
+    resultNumbers:d.results.flatMap((claim,i)=>claim.sourceIds.includes(source.id)?[i+1]:[]),
+    questionNumbers:d.openQuestions.flatMap((question,i)=>question.sourceIds.includes(source.id)?[i+1]:[])
   })));
-  write(`exports/global-${id}-sources.csv`,C.csv(references,['dossierId','dossierTitle','institution','id','type','title','authors','year','date','doi','url','status','verificationScope','verifiedOn','derivationSteps','resultNumbers']));
+  write(`exports/global-${id}-sources.csv`,C.csv(references,['dossierId','dossierTitle','institution','id','type','title','authors','year','date','doi','url','status','verificationScope','verifiedOn','derivationSteps','resultNumbers','questionNumbers']));
   write(`exports/global-${id}.md`,'# 全球前沿'+label+' · 博士級論文導讀\n\n'+anthology(dossiers));
 }
 write('sources/global-frontier/manifest.json',JSON.stringify({schemaVersion:1,checkedOn:data.updatedAt,records:data.sourceArchives},null,2)+'\n');

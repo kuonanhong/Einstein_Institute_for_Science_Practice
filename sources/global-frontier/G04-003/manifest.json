@@ -1,0 +1,31 @@
+{
+  "dossierId": "G04-003",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G04-003/area-posteriors.npz",
+      "url": "https://zenodo.org/records/16877102/files/GW250114_data_release.tar.gz",
+      "license": "CC BY 4.0",
+      "description": "LVK (2025) 的四個面積陣列，本站從 HDF5 與 NPY 抽取指定欄位，以無損壓縮 NPZ 再封裝。",
+      "sha256": "4ade2337c8f08bb1422b596117785d328f2277e82818ff702abdba30f5c7255b"
+    },
+    {
+      "path": "sources/global-frontier/G04-003/lvk-analysis-scripts.zip",
+      "url": "https://zenodo.org/records/16877102/files/GW250114_data_release.tar.gz",
+      "license": "CC BY 4.0",
+      "description": "LVK (2025) 原作者的 data_sources.py、define_area_and_ringdown_macros.py、significance_estimate_variance.py。三個檔案逐位元保留。",
+      "sha256": "95d1ca07cf218ff35d3d60a5f308b21a27b7c5357366d6916fcd08431bc99c3d"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G04-003/check_area.py",
+      "sha256": "e6d029015b52298d169b80744d925e6b2e009cb5cd6416ff1bb8129f44b95771"
+    },
+    "summary": "從釋出後驗重現 −40 tM 截點的 4.447211σ 與 3.633389σ；取一位小數均與論文吻合。"
+  },
+  "notes": [
+    "資料及原始腳本作者為 LIGO、Virgo 與 KAGRA 合作組，doi:10.5281/zenodo.16877102，授權 https://creativecommons.org/licenses/by/4.0/ 。作圖包 MD5 為 58c00488e66bc87d588b642cbdf33e2d。",
+    "initial 取 data/area_law_inspiral_data.hdf5 的 area_insp_7。ringdown 與 overtone 取 data/ringdown_areas/ 下 220_10.5M_final_mass_spin_area.hdf5 及 220+221_6M_final_mass_spin_area.hdf5 的 Area_f。pyring 取 data/remnant_area_pyring_reweighted.npy。原始樣本排列保留。"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "dossierId": "G04-002",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G04-002/spectra-public.zip",
+      "url": "https://zenodo.org/records/15390460/files/spectra.zip",
+      "license": "CC BY 4.0",
+      "description": "Yao、Ward、Liu、Wise、Fremling (2025)，Zenodo v1。重新封裝原檔中的八個 spectra/*.dat，有效資料檔逐位元保留。",
+      "sha256": "c7961a5b0a30205e0020a7bc197685e939792166ae302d09d39f9e6fc2a0ca19"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G04-002/check_transient.py",
+      "sha256": "6c9119adfe3002b8b2c2a049d0a610898b407840d6d27ff60a39a9844d7e2f83"
+    },
+    "summary": "實算八條時相皆與原表吻合，由 HST 擬合座標重算 0.913734″ 與 0.807615 kpc。"
+  },
+  "notes": [
+    "致謝原作者，doi:10.5281/zenodo.15390460，https://creativecommons.org/licenses/by/4.0/ 。原 spectra.zip MD5 為 d634a69b5e643cc475d408859b2388a7。"
+  ]
+}

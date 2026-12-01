@@ -1,0 +1,15 @@
+{
+  "dossierId": "G04-012",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G04-012/check_cap.py",
+      "sha256": "bae299cae8ec7e8a401424a4996279e58dfa32b48796bdb10d0274d13c7f42b7"
+    },
+    "summary": "離線數值積分確認三個維度的球冠尺度，另算得兩篇漸近係數比 3.44247460。執行 python3 check_cap.py。"
+  },
+  "notes": [
+    "各維度的積分為本站例算，期刊的主要結果為漸近存在定理。"
+  ]
+}

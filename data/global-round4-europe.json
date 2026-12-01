@@ -1,0 +1,1097 @@
+[
+  {
+    "id": "G04-004",
+    "collectionId": "G04",
+    "title": "兩群樣本之間沒有配對，最省位移的映射還能估到多準？",
+    "titleEn": "Learning an optimal transport map from unpaired samples",
+    "focusDisciplineId": "M06",
+    "group": "數學",
+    "disciplineIds": [
+      "M06",
+      "M01",
+      "X01"
+    ],
+    "institutionKey": "ip-paris",
+    "institutionName": "巴黎理工學院聯盟／ENSAE Paris、CREST",
+    "institutionIds": [],
+    "institutionRelation": "Vincent Divol 任教 ENSAE Paris 並隸屬 CREST。IP Paris 研究入口收錄本論文，合作者 Jonathan Niles-Weed 與 Aram-Alexandre Pooladian 共同建立估計理論。巴黎理工在此指 ENSAE 所屬的 Institut Polytechnique de Paris。",
+    "institutionLinks": [],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "status": "已核對期刊版本、作者稿的公式及命題 2",
+    "summary": "兩批樣本只告訴我們各自落在哪裡，沒有任何點對點對應。平方位移代價將問題化作凸勢函數的估計。這篇從半對偶目標追到映射的均方誤差，再利用仿射情形說明估計速度何時能接近參數模型。",
+    "researchQuestion": "只見獨立來源與目標樣本，如何把經驗目標函數估得好，轉化成對整張輸運映射的誤差保證？",
+    "whyFrontier": "傳統平滑函數族的收斂速率會依賴維度。研究把近似誤差與函數類複雜度放在同一分析框架，使二次勢、特定神經網路與不同光滑性假設可由相同的風險準則對讀。",
+    "prerequisites": [
+      "凸分析與 Legendre–Fenchel 共軛",
+      "平方可積機率測度與推前映射",
+      "經驗過程、覆蓋數與均方風險"
+    ],
+    "methods": [
+      "Brenier 勢與二次代價",
+      "經驗半對偶最小化",
+      "局部度量熵與風險界"
+    ],
+    "tags": [
+      "最佳運輸",
+      "非參數統計",
+      "凸分析"
+    ],
+    "formalism": {
+      "equation": "S(φ)=Eₚφ(X)+E_Qφ*(Y)，T₀=∇φ₀",
+      "notation": [
+        "φ*(y)=supₓ[x·y−φ(x)] 是凸共軛。推前條件 T♯P=Q 表示所有可測集合 B 都有 P(T⁻¹B)=Q(B)。",
+        "風險以來源分布為權重，R=E∫‖∇φ̂−∇φ₀‖²dP。外層平均針對反覆抽樣。"
+      ],
+      "assumptions": [
+        "兩批樣本分別獨立來自 P、Q。存在可微凸勢使其梯度將 P 推向 Q。"
+      ],
+      "interpretation": "只有在指定代價和正則性後，邊際分布才選定統計目標。"
+    },
+    "derivation": [
+      {
+        "title": "把平方代價拆成固定項與內積",
+        "equation": "½‖x−y‖²=½‖x‖²+½‖y‖²−x·y",
+        "reason": "固定邊際後，前兩項的期望不隨匹配方式改變。故極小化平均運送代價相當於在可行匹配中極大化內積。",
+        "assumptions": [
+          "P、Q 具有限二階矩。"
+        ],
+        "sourceIds": [
+          "G04-004-P",
+          "G04-004-F"
+        ]
+      },
+      {
+        "title": "以凸共軛界定未配對樣本的目標",
+        "equation": "x·y≤φ(x)+φ*(y)，y=∇φ(x) 時取等",
+        "reason": "對任一可行匹配積分，右側只依賴各自的邊際。真實勢函數在最優匹配上達到等號，得到作者稿式 (6) 的半對偶。",
+        "assumptions": [
+          "取適當的可微凸勢且共軛在目標支撐上可積。"
+        ],
+        "sourceIds": [
+          "G04-004-F"
+        ]
+      },
+      {
+        "title": "用獨立樣本取代兩個期望",
+        "equation": "Ŝ(φ)=n⁻¹Σφ(Xᵢ)+n⁻¹Σφ*(Yⱼ)",
+        "reason": "兩個樣本平均各自估計一個積分，毋須指定哪個 X 對應哪個 Y。加常數 c 令共軛減 c，目標值相消，可固定 φ(0)=0。",
+        "assumptions": [
+          "採兩邊各 n 個獨立樣本，候選集合須使經驗目標有限。"
+        ],
+        "sourceIds": [
+          "G04-004-F"
+        ]
+      },
+      {
+        "title": "從目標值的差距取得梯度誤差",
+        "equation": "S(φ)−S(φ₀) ≥ (2L)⁻¹ Eₚ‖∇φ(X)−T₀(X)‖²",
+        "reason": "代入 Y=T₀(X)，差距是 Fenchel 不等式的餘量。對全域 L-光滑凸勢，φ* 為 1/L-強凸，於 ∇φ(X) 展開即得此下界。此簡化推導呈現原文命題 1 背後的穩定性。",
+        "assumptions": [
+          "此行採強於一般定理的全域光滑凸條件；有界域或成長型 Hessian 需使用作者的局部界。"
+        ],
+        "sourceIds": [
+          "G04-004-F"
+        ]
+      },
+      {
+        "title": "驗算對稱正定的仿射特例",
+        "equation": "φ(x)=½xᵀBx+bᵀx，T(x)=Bx+b；ΣQ=BΣP B",
+        "reason": "分別匹配平均和共變異。置 C=ΣP¹ᐟ²BΣP¹ᐟ²，得 C²=ΣP¹ᐟ²ΣQΣP¹ᐟ²。取正定平方根，再由 b=μQ−BμP 求平移。",
+        "assumptions": [
+          "對可由此仿射映射推送的分布（例如非退化高斯）。一般分布各有相同前兩矩不保證能互相推送。"
+        ],
+        "sourceIds": [
+          "G04-004-F"
+        ]
+      },
+      {
+        "title": "解讀估計誤差的尺度",
+        "equation": "E‖T̂−T₀‖²_L²(P) ≲log(n) n⁻¹",
+        "reason": "作者稿命題 2 對指定位置尺度族以二次勢估計，規範化後可控制覆蓋數，平方誤差得到 n⁻¹ 乘對數因子的上界。比較前作的平滑映射率，可看出模型結構直接影響估計難度。",
+        "assumptions": [
+          "依該命題，基底測度滿足 (A2) 的 Poincaré 條件，且所有一維投影的密度有界；常數與維度等條件有關。"
+        ],
+        "sourceIds": [
+          "G04-004-F",
+          "G04-004-B"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "式 (6) 的經驗半對偶可在未配對樣本上計算。在二次勢情形，解與以樣本動差代入的估計式相符。",
+        "sourceIds": [
+          "G04-004-F"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "結論針對作者的特定二次勢與模型族。任意可行映射都需另行檢查是否為最優。"
+      },
+      {
+        "claim": "命題 2 在其分布條件下給出平方 L²(P) 風險接近 n⁻¹ 的上界，差距可為對數因子。",
+        "sourceIds": [
+          "G04-004-F"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "此處是數學上界，沒有從有限個樣本測出經驗誤差斜率。"
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "只固定兩邊的平均與共變異、改用多峰分布時，二次勢的矩匹配仍能做到哪一步？用多峰反例量出近似偏差。",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-004-F"
+        ]
+      },
+      {
+        "question": "將最小特徵值逐步移向零，樣本共變異的平方根反演對估計誤差有多敏感？如何分辨估計條件數與真正的維度效應？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-004-F",
+          "G04-004-B"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G04-004-P",
+        "title": "Optimal transport map estimation in general function spaces",
+        "url": "https://doi.org/10.1214/24-AOS2482",
+        "authors": [
+          "Vincent Divol",
+          "Jonathan Niles-Weed",
+          "Aram-Alexandre Pooladian"
+        ],
+        "year": 2025,
+        "date": "2025-06",
+        "type": "paper",
+        "doi": "10.1214/24-AOS2482",
+        "status": "已同儕審查",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "期刊出版資訊與正式文章識別碼。"
+      },
+      {
+        "id": "G04-004-F",
+        "title": "Optimal transport map estimation in general function spaces — author manuscript",
+        "url": "https://arxiv.org/html/2212.03722",
+        "authors": [
+          "Vincent Divol",
+          "Jonathan Niles-Weed",
+          "Aram-Alexandre Pooladian"
+        ],
+        "year": 2022,
+        "date": "2022-12",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2212.03722",
+        "status": "作者稿，年份標記初版",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "查閱式 (5)–(7)、命題 1、2 及式 (25) 的條件、模型族與風險單位。"
+      },
+      {
+        "id": "G04-004-I",
+        "title": "Vincent Divol — ENSAE Paris faculty",
+        "url": "https://www.ensae.fr/en/faculty/6201-vincent-divol",
+        "authors": [
+          "ENSAE Paris"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "機構紀錄",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對作者的 ENSAE／CREST 任職及研究方向。"
+      },
+      {
+        "id": "G04-004-A",
+        "title": "Optimal transport map estimation in general function spaces — IP Paris research portal",
+        "url": "https://researchportal.ip-paris.fr/en/publications/optimal-transport-map-estimation-in-general-function-spaces/",
+        "authors": [
+          "Institut Polytechnique de Paris"
+        ],
+        "year": 2025,
+        "date": "2025-06",
+        "type": "institution",
+        "doi": null,
+        "status": "研究產出索引",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對三名作者、期刊卷期及 ENSAE 與 IP Paris 入口。"
+      },
+      {
+        "id": "G04-004-B",
+        "title": "Minimax estimation of smooth optimal transport maps",
+        "url": "https://doi.org/10.1214/20-AOS1997",
+        "authors": [
+          "Jan-Christian Hütter",
+          "Philippe Rigollet"
+        ],
+        "year": 2021,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1214/20-AOS1997",
+        "status": "已同儕審查之前作",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "對照平滑映射的 minimax 問題與經驗半對偶路線。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G04-004-I",
+        "purpose": "辨識本文的機構與作者。"
+      },
+      {
+        "sourceId": "G04-004-F",
+        "purpose": "先讀第 2 節的半對偶，再以第 4 節的二次勢檢查統計目標。"
+      },
+      {
+        "sourceId": "G04-004-B",
+        "purpose": "比較一般平滑映射與結構化位置尺度族。"
+      }
+    ],
+    "reproduction": {
+      "title": "二次勢的紙筆核算與數值研究設計",
+      "inputs": "兩個正定共變異矩陣、兩個均值及作者稿命題 2。",
+      "steps": [
+        "從二次型求共軛與梯度。",
+        "解正定矩陣平方根，確認推前共變異與均值。",
+        "在可同時對角化與不可同時對角化兩種情況檢查乘法順序。",
+        "規劃反覆抽樣，在獨立來源樣本評估平方風險。"
+      ],
+      "baseline": "高斯特例的解析仿射傳輸映射。",
+      "compute": "紙筆或具對稱矩陣分解的數值環境。",
+      "scope": "本篇提供解析推論與實驗設計，抽樣實驗尚未執行。",
+      "diagnostics": [
+        "驗算 BΣP B=ΣQ 及 B 對稱正定。",
+        "風險與均方根風險須按不同冪次比較。"
+      ],
+      "deliverables": [
+        "仿射推前推導",
+        "不同樣本量的風險評估方案"
+      ],
+      "expectedOutcome": "可辨認目標函數誤差、映射誤差與模型近似偏差的來源。"
+    }
+  },
+  {
+    "id": "G04-005",
+    "collectionId": "G04",
+    "title": "一道環形雷射如何分辨地球歲差、章動與儀器傾斜？",
+    "titleEn": "Observing Earth-axis precession and nutation with a ring laser",
+    "focusDisciplineId": "E02",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E02",
+      "P03",
+      "X06"
+    ],
+    "institutionKey": "ni2026-083",
+    "institutionName": "慕尼黑工業大學／Wettzell 大地測量觀測站",
+    "institutionIds": [
+      "ni2026-083"
+    ],
+    "institutionRelation": "Schreiber、Hugentobler 與合作者使用 Wettzell 的 G 環形雷射。TUM 研究產出頁列出論文，公開資料由標註 TUM 的 Schreiber 與 Hugentobler 整理。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-083",
+        "relation": "Schreiber、Hugentobler 與合作者使用 Wettzell 的 G 環形雷射。TUM 研究產出頁列出論文，公開資料由標註 TUM 的 Schreiber 與 Hugentobler 整理。",
+        "sourceIds": [
+          "G04-005-P",
+          "G04-005-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "status": "已核對模型與 399 筆觀測的殘差及公開 Allan 偏差序列",
+    "summary": "地面上的單軸光學陀螺同時感受地球轉軸與鏡架朝向的變化。研究把地固與天球坐標系之間的轉換帶進光學拍頻方程，在 250 天觀測中測試歲差與章動項是否在殘差留下可辨認的訊號。",
+    "researchQuestion": "哪些隨時間變化的拍頻可歸於地球姿態，哪些還與雷射腔面積、光程和局部傾斜混合？",
+    "whyFrontier": "相對於慣性空間的單站觀測可以和多站空間大地測量交叉檢驗。關鍵是扣除已知的大訊號後，還要解釋日週期殘差及長期穩定性。",
+    "prerequisites": [
+      "Sagnac 效應、縱模頻率與干涉",
+      "旋轉矩陣與地球姿態參數",
+      "頻譜與 Allan 方差"
+    ],
+    "methods": [
+      "單軸環形雷射角速率量測",
+      "天球／地固姿態轉換",
+      "完整模型與省略項殘差比較"
+    ],
+    "tags": [
+      "光學陀螺",
+      "地球自轉",
+      "大地測量"
+    ],
+    "formalism": {
+      "equation": "fS = [4A/(λP)] Ω · n̂",
+      "notation": [
+        "A 為腔面積，P 為周長，λ 為波長，n̂ 為環面單位法向。S=4A/(λP) 是幾何比例因子。",
+        "Ω 及 n̂ 必須在同一坐標系表示。頻率 fS 的單位為 Hz。"
+      ],
+      "assumptions": [
+        "先使用理想環形腔的一階轉動近似，再校正實際雷射回散射、光學色散與儀器傾斜。"
+      ],
+      "interpretation": "同一個拍頻只觀察角速度在環面法向的一個投影。"
+    },
+    "derivation": [
+      {
+        "title": "從反向傳播讀出旋轉投影",
+        "equation": "Δt ≃ 4A (Ω·n̂)/c²，Δf ≃ 4A(Ω·n̂)/(λP)",
+        "reason": "反向傳播的兩束光在旋轉環內取得相反的傳播時間修正。用腔往返時間 P/c 和光頻 c/λ 將時間差轉成共振頻率差。",
+        "assumptions": [
+          "旋轉速度相對光速很小；實際環形雷射的有效比例須用作者的光學修正。"
+        ],
+        "sourceIds": [
+          "G04-005-P"
+        ]
+      },
+      {
+        "title": "將傾斜與比例漂移分開",
+        "equation": "f=SΩcosθ ⇒ δf/f ≈ δS/S + δΩ/Ω − tanθ δθ",
+        "reason": "對拍頻取對數微分，θ 是當地環面法向與轉軸夾角。局部傾斜可產生看似自轉的同頻變化，作者以共置傾斜儀約束。",
+        "assumptions": [
+          "展開點須有非零投影，各變化只留一階。"
+        ],
+        "sourceIds": [
+          "G04-005-P"
+        ]
+      },
+      {
+        "title": "先變換參考架，再計算拍頻",
+        "equation": "n̂_C(t)=Q(t)R(t)W(t)n̂_T，fmod(t)=S′Ω_C(t)·n̂_C(t)",
+        "reason": "依 IERS 由地固指向天球的慣例，極移、地球角旋轉與天極運動按序作用。不同坐標系的向量直接點乘會把周期性姿態變化帶入殘差。",
+        "assumptions": [
+          "此為讀解投影的簡式。作者以 Bernese 產生方向時序，再加各儀器與定向校正；旋轉順序依使用的矩陣方向定義。"
+        ],
+        "sourceIds": [
+          "G04-005-P",
+          "G04-005-C",
+          "G04-005-D"
+        ]
+      },
+      {
+        "title": "用省略項實驗識別姿態訊號",
+        "equation": "rfull=fobs−ffull；r−prec−rfull=ffull−f−prec",
+        "reason": "在同一批觀測上比較完整模型和拿掉歲差的模型，差中消去觀測值。圖 2c 顯示省略歲差會留下日週期和約 −100 ppb 位移；拿掉章動則得到另一組週期。",
+        "assumptions": [
+          "兩次計算使用相同曆元、其他模型項及零點。這個差分反映模型貢獻而非獨立新增資料。"
+        ],
+        "sourceIds": [
+          "G04-005-P",
+          "G04-005-D"
+        ]
+      },
+      {
+        "title": "區別取樣殘差與時間穩定度",
+        "equation": "RMS=√mean[(fobs−fmodel)²]；σA²(τ)=½〈(ȳₖ₊₁−ȳₖ)²〉",
+        "reason": "前者比較同一曆元的觀測與指定模型，後者比較相鄰時間窗的平均相對角速度。兩者有不同單位和參考量，可以揭露不同類型的漂移。",
+        "assumptions": [
+          "使用規則分窗時採教科書形式。本文程式從作者 Stable32 已輸出的欄選最小值，不從短樣本重新合成全時段 ADEV。"
+        ],
+        "sourceIds": [
+          "G04-005-P",
+          "G04-005-D"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "圖 1b 中，完整轉換後 250 天角速率殘差的標準差為 48 ppb。圖 3b 的短期穩定度進入數個十億分之一的區間。",
+        "sourceIds": [
+          "G04-005-P",
+          "G04-005-I"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "48 ppb 描述相對 IERS 模型的長時標殘差。Allan 偏差的低點對應另一項統計量。"
+      },
+      {
+        "claim": "作者 v2 檔案的 399 筆示例跨 49.8306 天。觀測減去強迫章動模型的 RMS 為 6.3853 µHz。另在完整 Stable32 表的中央欄取得最低值 4.5127×10⁻⁹，τ=0.088889 日。",
+        "sourceIds": [
+          "G04-005-D",
+          "G04-005-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "399 筆只含一段示例和指定模型。此核對使用作者整理後的資料，未由原始拍頻與全部儀器校正重建 48 ppb。"
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若潮汐與局部熱傾斜在日週期附近重疊，哪些獨立傾斜儀或氣壓量測能將兩者的振幅分開？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-005-P",
+          "G04-005-C"
+        ]
+      },
+      {
+        "question": "將時間窗從數小時推到數天，能否以分段估計及相關誤差區間判定 Allan 偏差的上升來自漂移還是時段異質性？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-005-P",
+          "G04-005-D"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G04-005-P",
+        "title": "Gyroscope measurements of the precession and nutation of Earth’s axis",
+        "url": "https://doi.org/10.1126/sciadv.adx6634",
+        "authors": [
+          "K. Ulrich Schreiber",
+          "Urs Hugentobler",
+          "Jan Kodet",
+          "Simon Stellmer",
+          "Thomas Klügel",
+          "Jon-Paul R. Wells"
+        ],
+        "year": 2025,
+        "date": "2025-09",
+        "type": "paper",
+        "doi": "10.1126/sciadv.adx6634",
+        "status": "已同儕審查",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對圖 1–3、比例因子、全模型 250 天殘差與省略項比較。"
+      },
+      {
+        "id": "G04-005-I",
+        "title": "Gyroscope measurements of the precession and nutation of Earth’s axis — TUM research record",
+        "url": "https://portal.fis.tum.de/en/publications/gyroscope-measurements-of-the-precession-and-nutation-of-earths-a/",
+        "authors": [
+          "Technical University of Munich"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "校方成果目錄",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對機構、作者與摘要報告的長期量測範圍。"
+      },
+      {
+        "id": "G04-005-D",
+        "title": "Ring Laser transformation between ICRF and ITRF including applicable data files, v2",
+        "url": "https://zenodo.org/records/15650985",
+        "authors": [
+          "K. Ulrich Schreiber",
+          "Urs Hugentobler"
+        ],
+        "year": 2025,
+        "date": "2025-06-12",
+        "type": "data",
+        "doi": "10.5281/zenodo.15650985",
+        "status": "作者資料與 LabVIEW 程式，CC BY 4.0",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對作者說明、兩份讀取檔的 MD5、頻率欄及 Stable32 的中央和邊界欄。"
+      },
+      {
+        "id": "G04-005-C",
+        "title": "IERS Conventions (2010), Chapter 5: Transformation between the ITRS and the GCRS",
+        "url": "https://iers-conventions.obspm.fr/chapter5.php",
+        "authors": [
+          "IERS Conventions Centre"
+        ],
+        "year": 2010,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "參考系轉換標準與更新索引",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "查對地固、地球旋轉與天球極移矩陣的方向慣例。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G04-005-C",
+        "purpose": "定義兩套參考架及旋轉方向。"
+      },
+      {
+        "sourceId": "G04-005-P",
+        "purpose": "對照省略歲差與省略章動後的殘差曲線。"
+      },
+      {
+        "sourceId": "G04-005-D",
+        "purpose": "以檔案的實際時間跨度檢查範例與全觀測期的差別。"
+      }
+    ],
+    "reproduction": {
+      "title": "核查作者公開的強迫章動觀測與穩定度輸出",
+      "inputs": "兩個原始 TXT 與本站 check_ring.py 放同目錄。",
+      "steps": [
+        "執行 python3 check_ring.py，先核查 MD5。",
+        "逐列以第三欄減第二欄，保留 Hz，從首末曆元計算跨期。",
+        "以差值平方平均開根號，乘 10⁶ 換算成 µHz。",
+        "在 Stable32 表比較中央欄並讀出同列時間尺度及區間。"
+      ],
+      "baseline": "v2 的示例序列與 Stable32 中央欄，圖 3b 的穩定度量級。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已重算公開示例殘差與穩定度輸出低點。",
+      "diagnostics": [
+        "確認只用實測曆元，時間軸為 MJD。",
+        "確認上下界含中央估計，時間尺度單位為日。"
+      ],
+      "deliverables": [
+        "兩份原始純文字檔及來源雜湊",
+        "可離線執行的比對程式"
+      ],
+      "expectedOutcome": "取得示例 RMS 與全資料穩定度表的最小中央值。"
+    }
+  },
+  {
+    "id": "G04-006",
+    "collectionId": "G04",
+    "title": "岩漿裡只有約 1% 的奈米晶體，為什麼黏度能增加近一個數量級？",
+    "titleEn": "Separating suspension and melt chemistry in the viscosity of nanolite-bearing rhyolite",
+    "focusDisciplineId": "E01",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E01",
+      "C03",
+      "P04"
+    ],
+    "institutionKey": "ni2026-105",
+    "institutionName": "慕尼黑大學（LMU）地球與環境科學系／化學系",
+    "institutionIds": [
+      "ni2026-105"
+    ],
+    "institutionRelation": "原文列 LMU 地球與環境科學系及化學系為參與單位。研究亦聯合智利 Universidad Católica del Maule、夏威夷大學及巴伐利亞自然科學典藏單位，LMU 保存已刊版本。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-105",
+        "relation": "原文列 LMU 地球與環境科學系及化學系為參與單位。研究亦聯合智利 Universidad Católica del Maule、夏威夷大學及巴伐利亞自然科學典藏單位，LMU 保存已刊版本。",
+        "sourceIds": [
+          "G04-006-P",
+          "G04-006-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "status": "已從作者原始工作簿重算圖 4 的 875 °C 微壓入量測平均",
+    "summary": "氧化物奈米晶體出現時，同時改變懸浮顆粒濃度與剩餘熔體成分。作者把磁性、拉曼、量熱及黏度量測放到同一個冷卻歷程中比較，再以不同鐵含量的合成熔體檢驗化學效應。",
+    "researchQuestion": "如何量化總黏度變化中，顆粒懸浮與熔體失鐵所能各自解釋的部分？",
+    "whyFrontier": "接近玻璃轉換的矽質岩漿對成分與溫度極敏感。若只用晶體含量建立流變律，會把成分演化誤歸因於黏滯懸浮作用。這也改變了估計何種應變率會跨過脆性破裂門檻的方式。",
+    "prerequisites": [
+      "矽酸鹽熔體與玻璃轉換",
+      "黏彈性鬆弛與 Maxwell 時間",
+      "質量分率、體積分率與對數黏度"
+    ],
+    "methods": [
+      "差示掃描量熱與磁滯、拉曼檢定",
+      "熱歷程控制與微壓入黏度測量",
+      "共同溫度的熔體／整體黏度對照"
+    ],
+    "tags": [
+      "岩漿流變",
+      "奈米結晶",
+      "火山學"
+    ],
+    "formalism": {
+      "equation": "Δlog₁₀ηbulk = log₁₀(ηbulk/ηresidual) + log₁₀(ηresidual/ηinitial)",
+      "notation": [
+        "ηbulk 是含晶岩漿整體黏度，ηresidual 是結晶後剩餘熔體黏度，ηinitial 為初始熔體黏度。",
+        "各值須在同一溫度比較。表中 log η 均以 Pa·s 為單位再取常用對數。"
+      ],
+      "assumptions": [
+        "量測組別與成分模型能近似各階段的材料。兩個熔體黏度係由溫度擬合外推。"
+      ],
+      "interpretation": "對數相加等價於實際黏度比相乘，可把兩種效應放到同一個刻度比較。"
+    },
+    "derivation": [
+      {
+        "title": "在質量平衡中分出氧化物與殘餘液",
+        "equation": "wFe,bulk=fmass wFe,crystal+(1−fmass)wFe,liquid",
+        "reason": "鐵進入晶體會改寫殘餘熔體的總鐵含量。表 1 正規化總 Fe₂O₃ 的整體值約 3.31 wt%，對 1.12 vol% 奈米晶體所模擬的殘餘熔體約 1.03 wt%。",
+        "assumptions": [
+          "fmass 是質量分率。將 1.12 vol% 代入質量平衡前必須先用各相密度換算；殘餘熔體數字來自模型。"
+        ],
+        "sourceIds": [
+          "G04-006-P"
+        ]
+      },
+      {
+        "title": "用稀懸浮極限建立力學量級",
+        "equation": "ηsusp/ηliquid ≈ 1+(5/2)ϕ ≈ 1.028（ϕ=0.0112）",
+        "reason": "把體積分率乘上球形剛性粒子的稀懸浮內禀黏度 2.5，得到僅數個百分點的量級。這個簡化基線解釋為何需要測量剩餘液相本身。",
+        "assumptions": [
+          "編輯對照採不聚集、近球形的稀薄牛頓懸浮液。粒子形狀及相互作用會破壞此近似。"
+        ],
+        "sourceIds": [
+          "G04-006-P"
+        ]
+      },
+      {
+        "title": "共同溫度比較需要外推",
+        "equation": "log₁₀η(T)=A+B/(T−C)",
+        "reason": "不同冷卻歷程使玻璃轉換溫度不同。作者以非 Arrhenius 的 VFT 曲線將量熱得到的熔體黏度移到 875 °C，結晶前後分別預測 8.15 與 8.99 個對數單位。",
+        "assumptions": [
+          "T、C 必須採相同溫標。VFT 擬合外推比在實測溫度內插入更多參數不確定度。"
+        ],
+        "sourceIds": [
+          "G04-006-P",
+          "G04-006-M"
+        ]
+      },
+      {
+        "title": "從圖 4 的原始工作表還原整體黏度",
+        "equation": "(9.07+9.16)/2=9.115 → 9.12",
+        "reason": "在 875 °C 微壓入列，只取有效的受控緩冷樣本。中間三列標為量測錯誤，快淬樣本有不同熱歷程。取兩個對數讀值算術平均，四捨五入後重現正文。",
+        "assumptions": [
+          "兩個讀值的單位均為 log₁₀(Pa·s)。這是幾何平均黏度的對數。"
+        ],
+        "sourceIds": [
+          "G04-006-P",
+          "G04-006-D"
+        ]
+      },
+      {
+        "title": "化學效應與懸浮差額落在不同尺度",
+        "equation": "9.115−8.99=0.125；8.99−8.15=0.84；10^(9.115−8.15)=9.226",
+        "reason": "結晶後液相相對初始液相增加約 0.84 log 單位，整體量測相對結晶後液相僅高約 0.13。相減使用未四捨五入的整體平均。",
+        "assumptions": [
+          "0.13 是特定樣本與擬合下歸給懸浮效應的最大差額。原文微壓入讀數的不確定度約 ±0.1 log 單位。"
+        ],
+        "sourceIds": [
+          "G04-006-P",
+          "G04-006-D"
+        ]
+      },
+      {
+        "title": "把流變差異傳至破裂條件",
+        "equation": "τM=η/G∞，應變率臨界值 ε̇c=κG∞/η",
+        "reason": "若黏度增為原來的約九倍，達到同一鬆弛時間／形變時間比值所需的應變率約降為九分之一。原文圖 5 採 κ=0.01、G∞=10 GPa 演示條件移動。",
+        "assumptions": [
+          "門檻是模型，岩漿中的氣泡、揮發物與真實應力歷程需另行約束。"
+        ],
+        "sourceIds": [
+          "G04-006-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者資料表重算出 875 °C 的受控緩冷樣本 log₁₀η 平均 9.115，按正文位數為 9.12。與原文初始熔體擬合值的比為 9.226。",
+        "sourceIds": [
+          "G04-006-P",
+          "G04-006-D"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "本站重算兩筆微壓入量測的平均；8.15 及 8.99 直接取自作者 VFT 外推，並未重新擬合。"
+      },
+      {
+        "claim": "圖 3 結合顯微及磁學方法估得，微壓入分析後緩冷樣本的結晶度約 1.12 vol%，原先快淬樣本約 0.61 vol%。溫度相同時，成分改變可解釋黏度增加的主要部分。",
+        "sourceIds": [
+          "G04-006-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "結論限於這批流紋岩與熱歷程；成分、晶體形狀和結晶速度在其他火山系統可顯著不同。"
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "在相同總鐵含量與溫度下，氧逸度改變鐵價態後，哪一組獨立光譜能協助辨認黏度變化來自成分還是鍵結結構？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-006-P",
+          "G04-006-M"
+        ]
+      },
+      {
+        "question": "若把 VFT 外推不確定度及兩次微壓入量測誤差共同傳播，純顆粒效應 0.13 log 單位的可解析範圍是多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-006-P",
+          "G04-006-D"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G04-006-P",
+        "title": "Oxide nanolitisation-induced melt iron extraction causes viscosity jumps and enhanced explosivity in silicic magma",
+        "url": "https://doi.org/10.1038/s41467-024-44850-x",
+        "authors": [
+          "Francisco Cáceres",
+          "Kai-Uwe Hess",
+          "Michael Eitel",
+          "Markus Döblinger",
+          "Kelly N. McCartney",
+          "Mathieu Colombier",
+          "Stuart A. Gilder",
+          "Bettina Scheu",
+          "Melanie Kaliwoda",
+          "Donald B. Dingwell"
+        ],
+        "year": 2024,
+        "date": "2024-01-19",
+        "type": "paper",
+        "doi": "10.1038/s41467-024-44850-x",
+        "status": "已同儕審查",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對表 1、圖 3–5、875 °C 比較、流變外推及碎裂判據。"
+      },
+      {
+        "id": "G04-006-D",
+        "title": "Source Data for the oxide nanolitisation viscosity study (v1)",
+        "url": "https://doi.org/10.6084/m9.figshare.24949119.v1",
+        "authors": [
+          "Francisco Cáceres 等"
+        ],
+        "year": 2024,
+        "date": "2024-01-21",
+        "type": "data",
+        "doi": "10.6084/m9.figshare.24949119.v1",
+        "status": "作者原始數據，CC BY 4.0",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "下載並核對檔案 43925244 的 MD5，查讀圖 4 微壓入、同軸圓筒及量熱衍生黏度工作表。"
+      },
+      {
+        "id": "G04-006-I",
+        "title": "LMU Open Access repository — oxide nanolitisation and viscosity",
+        "url": "https://epub.ub.uni-muenchen.de/134033/",
+        "authors": [
+          "LMU München"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "機構典藏",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "對照正式出版紀錄與 LMU 地球與環境科學、化學單位。"
+      },
+      {
+        "id": "G04-006-M",
+        "title": "Viscosity of magmatic liquids: A model",
+        "url": "https://doi.org/10.1016/j.epsl.2008.03.038",
+        "authors": [
+          "Daniele Giordano",
+          "J. K. Russell",
+          "D. B. Dingwell"
+        ],
+        "year": 2008,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1016/j.epsl.2008.03.038",
+        "status": "已同儕審查之模型論文",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "作為圖 4 中基於組成預測熔體黏度的比較方法，與本次 DSC 曲線外推分開閱讀。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G04-006-P",
+        "purpose": "先分辨量測的 bulk 黏度與擬合的液相黏度。"
+      },
+      {
+        "sourceId": "G04-006-D",
+        "purpose": "以原始欄名辨認有效測量及錯誤列。"
+      },
+      {
+        "sourceId": "G04-006-M",
+        "purpose": "檢查組成預測模型在這個樣本的適用程度。"
+      }
+    ],
+    "reproduction": {
+      "title": "重算圖 4A 的受控冷卻樣本平均值",
+      "inputs": "source-data.xlsx 與 check_viscosity.py 置同一目錄，需 openpyxl。",
+      "steps": [
+        "安裝 openpyxl 並執行 python3 check_viscosity.py。",
+        "核對來源 MD5 及 Fig. 4 Viscosity MP 的欄名。",
+        "在 875 °C 受控冷卻組讀取兩筆數值，逐一對照其餘錯誤列。",
+        "先在對數尺度平均，再用正文的兩個獨立液相外推值計算差額。"
+      ],
+      "baseline": "正文的 9.12±0.1 與結晶後熔體擬合值 8.99。",
+      "compute": "Python 3 與 openpyxl。",
+      "scope": "已重算微壓入組的平均值及由正文外推值換算的比值。",
+      "diagnostics": [
+        "排除原資料明列 measurement error 的列。",
+        "確認快淬樣本與合成樣本沒有進入緩冷組平均。"
+      ],
+      "deliverables": [
+        "未修改的來源工作簿",
+        "可離線執行的微壓入平均值程式"
+      ],
+      "expectedOutcome": "兩個原始讀值重建出 9.12，並呈現兩種熔體基準的差額。"
+    }
+  },
+  {
+    "id": "G04-007",
+    "collectionId": "G04",
+    "title": "一座地震站如何推估整個火星每年形成多少新隕石坑？",
+    "titleEn": "From a single-station marsquake catalogue to a global impact rate",
+    "focusDisciplineId": "E06",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E06",
+      "E02",
+      "M06"
+    ],
+    "institutionKey": "ni2026-022",
+    "institutionName": "蘇黎世聯邦理工學院（ETH Zürich）／InSight 合作團隊",
+    "institutionIds": [
+      "ni2026-022"
+    ],
+    "institutionRelation": "共同第一作者 Géraldine Zenhäusern 和多位作者隸屬 ETH Zürich 地球物理研究所或瑞士地震局，Natalia Wójcicka 任職 Imperial College London。分析使用 NASA InSight 的 SEIS 地震儀與軌道影像確認的小型撞擊。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-022",
+        "relation": "共同第一作者 Géraldine Zenhäusern 和多位作者隸屬 ETH Zürich 地球物理研究所或瑞士地震局，Natalia Wójcicka 任職 Imperial College London。分析使用 NASA InSight 的 SEIS 地震儀與軌道影像確認的小型撞擊。",
+        "sourceIds": [
+          "G04-007-P",
+          "G04-007-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "status": "已重算表 1 的兩種方法、兩個坑徑門檻之全球中心值",
+    "summary": "一個站點在安靜時能聽到較遠的撞擊，噪音較大時只能看到附近的大事件。將很高頻的震動事件當成撞擊候選後，必須將震級換成坑徑，再為每段直徑範圍估算實際搜尋過多大面積、多久。",
+    "researchQuestion": "哪些假設讓區域性地震紀錄支持全球撞擊率？若很高頻事件中有構造地震，哪個推論會最先受影響？",
+    "whyFrontier": "軌道影像發現新坑的能力受地表亮度和重複拍攝影響。地震方法有不同的選擇偏差，兩者的差異可用來檢查小坑形成率及地表定年所需的通量模型。",
+    "prerequisites": [
+      "地震矩與矩震級",
+      "累積冪律與計數抽樣",
+      "地震波衰減、噪音與偵測距離"
+    ],
+    "methods": [
+      "高頻波形分類與撞擊校準",
+      "依坑徑分組的面積時間校正",
+      "頻度–震級擬合與全球面積換算"
+    ],
+    "tags": [
+      "火星",
+      "地震學",
+      "隕石坑",
+      "偵測機率"
+    ],
+    "formalism": {
+      "equation": "Nglobal(≥D)=4πR² k(D/1 m)^(−bᵢ)",
+      "notation": [
+        "R 取火星平均半徑，單位 km。k 為每 km²、每年的累積通量尺度。",
+        "D 為有效坑徑，bᵢ 控制坑徑門檻提高時累積數量下降的速率。"
+      ],
+      "assumptions": [
+        "適用於原文研究的小坑範圍與背景模型。震動候選分類及空間、時間選擇效應的校正會影響 k 與 bᵢ。"
+      ],
+      "interpretation": "整體年率是校正後的面通量乘以行星面積。"
+    },
+    "derivation": [
+      {
+        "title": "由少數已知撞擊建立尺寸轉換",
+        "equation": "M₀=(8.1±3.0)×10⁸ (D/1 m)^3.3 N·m",
+        "reason": "以六個小型已確認撞擊校準振幅尺度，指數 3.3 取不同地面材質預測的中間值，再由地震矩反推坑徑。",
+        "assumptions": [
+          "六個小撞擊的傳播路徑、地層與撞擊效率若不具代表性，外推會帶有共同系統誤差。"
+        ],
+        "sourceIds": [
+          "G04-007-P"
+        ]
+      },
+      {
+        "title": "將震級斜率傳給坑徑斜率",
+        "equation": "Mᵥ=(2/3)log₁₀ M₀+常數；N(≥Mᵥ)∝10^(−bₛMᵥ) ⇒ bᵢ=(2/3)·3.3·bₛ",
+        "reason": "把 M₀∝D³·³ 代入震級與 Gutenberg–Richter 關係，常數進截距，斜率乘上 2.2。第一條路徑由地震事件的整體分布推得坑徑分布。",
+        "assumptions": [
+          "符號 Mᵥ 在此表示矩震級 M_W。冪律僅在選定範圍近似有效。"
+        ],
+        "sourceIds": [
+          "G04-007-P"
+        ]
+      },
+      {
+        "title": "從振幅閾值推導可見距離",
+        "equation": "vpeak∝D^3.3 x^(−1.56) ⇒ xmax∝D^(3.3/1.56)",
+        "reason": "固定背景噪音閾值，較大的坑可在更遠的地方留下可見訊號。若沒有此修正，把觀測到的大小坑直接相除，就會低估較小的坑。",
+        "assumptions": [
+          "原文式 (7)–(9) 以特定頻帶、距離定標與傳播模型校準；不宜向全球所有區域無限外推。"
+        ],
+        "sourceIds": [
+          "G04-007-P"
+        ]
+      },
+      {
+        "title": "逐組估算有效暴露面積與時間",
+        "equation": "ATFⱼ=∫dt ∫dA pdet(Dⱼ,x,t)，Fⱼ ≈ nⱼ/ATFⱼ",
+        "reason": "第二條路徑先把每個震動換成估計坑徑，再對各個直徑箱計數。將噪音與距離的可見範圍整合成 km²·年，以 nⱼ 除之才是單位面積年率。",
+        "assumptions": [
+          "此積分是讀解 ATF 的通式。原文使用衰減曲線、任務期間噪音統計與區域上限，細節列於 Methods 與補充表。"
+        ],
+        "sourceIds": [
+          "G04-007-P",
+          "G04-007-D"
+        ]
+      },
+      {
+        "title": "由單位面積擬合還原全球年率",
+        "equation": "R=3389.50 km；N₈=4πR²k·8^(−bᵢ)",
+        "reason": "以表 1 的坑計數法 k=3.9×10⁻⁴、bᵢ=2.55 得 280.33 次／年。地震法取 3.7×10⁻⁴、2.40 得 363.30，原表分別報 280 與 362。",
+        "assumptions": [
+          "k 和斜率均使用作者已取整的中央估計。實際坑徑以公尺除以 1 m，使用平均半徑而非赤道半徑。"
+        ],
+        "sourceIds": [
+          "G04-007-P",
+          "G04-007-J"
+        ]
+      },
+      {
+        "title": "區分歸一化與斜率的不確定度",
+        "equation": "δ ln N ≈ δk/k − ln(D/1 m) δbᵢ + 2δR/R",
+        "reason": "較大門檻時，斜率的不確定度被對數坑徑放大。同一批事件同時決定 k 與 bᵢ，若需區間應保留二者的共變異。",
+        "assumptions": [
+          "一階局部近似，沒有從已取整的獨立邊際誤差重建表 1 的聯合分布。"
+        ],
+        "sourceIds": [
+          "G04-007-P",
+          "G04-007-J"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "表 1 的地震法與坑計數法分別報告每年 362±170、280±99 個直徑至少 8 m 的新坑。兩條方法使用不同估計步驟，但都依賴候選高頻事件的解釋。",
+        "sourceIds": [
+          "G04-007-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "若部分候選高頻事件與撞擊無關，歸給撞擊的總率可偏高；兩個方法結果不宜視為兩個獨立樣本。"
+      },
+      {
+        "claim": "用表列 k、bᵢ 及 JPL 平均半徑重算，在 8 m 得 363.301、280.328，在 100 m 得 0.84661、0.44725 次／年。四個中心值與表列值的相對差皆小於 0.8%。",
+        "sourceIds": [
+          "G04-007-P",
+          "G04-007-J"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這是以出版精度重做尺度換算。未從地震波形重新判定震源、重新擬合斜率或重算不確定度。"
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "造成很高頻事件延長尾波的傳播機制，是否取決於能困住地震波的區域性地殼分層？若是，如何約束觀測區域以外的有效面積？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "G04-007-P"
+        ]
+      },
+      {
+        "question": "僅取有前後影像識別的撞擊當校準資料，以時間分層的交叉驗證檢查偵測率，能將候選污染與季節噪音的影響分開多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G04-007-P",
+          "G04-007-D",
+          "G04-007-I"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G04-007-P",
+        "title": "An estimate of the impact rate on Mars from statistics of very-high-frequency marsquakes",
+        "url": "https://doi.org/10.1038/s41550-024-02301-z",
+        "authors": [
+          "Géraldine Zenhäusern",
+          "Natalia Wójcicka",
+          "Simon C. Stähler",
+          "Gareth S. Collins",
+          "Ingrid J. Daubar",
+          "Martin Knapmeyer",
+          "Savas Ceylan",
+          "John F. Clinton",
+          "Domenico Giardini"
+        ],
+        "year": 2024,
+        "date": "2024-06-28",
+        "type": "paper",
+        "doi": "10.1038/s41550-024-02301-z",
+        "status": "已同儕審查",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對方程 (1)–(3)、(7)–(9)、圖 3–4、表 1、ATF 與區域性尾波限制。"
+      },
+      {
+        "id": "G04-007-I",
+        "title": "New class of Mars quakes reveals daily meteorite strikes",
+        "url": "https://space.ethz.ch/new-class-of-mars-quakes-reveals-daily-meteorite-strikes/",
+        "authors": [
+          "ETH Zürich Space"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "校方研究紀錄",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對 ETH、Imperial 參與者與 InSight 任務脈絡。"
+      },
+      {
+        "id": "G04-007-D",
+        "title": "Mars Seismic Catalogue, InSight Mission, V12",
+        "url": "https://doi.org/10.12686/a18",
+        "authors": [
+          "InSight Marsquake Service"
+        ],
+        "year": 2022,
+        "date": null,
+        "type": "data",
+        "doi": "10.12686/a18",
+        "status": "作者指定的事件目錄版本",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "依原文 Data Availability 定位 V12。提供獨立重建事件篩選的起點，本站核查使用表 1。"
+      },
+      {
+        "id": "G04-007-J",
+        "title": "Planetary Physical Parameters — Mars volumetric mean radius",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "authors": [
+          "NASA Jet Propulsion Laboratory, Solar System Dynamics"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "行星物理參考表",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "取 Mars 的 volumetric mean radius 3389.50 km 供球面面積換算。使用欄位區別赤道半徑 3396.19 km。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G04-007-I",
+        "purpose": "確認單站觀測與影像兩種證據的關係。"
+      },
+      {
+        "sourceId": "G04-007-P",
+        "purpose": "先讀圖 3 的校準，再逐列對照表 1。"
+      },
+      {
+        "sourceId": "G04-007-D",
+        "purpose": "追溯原作者選用的地震事件資料版本。"
+      },
+      {
+        "sourceId": "G04-007-J",
+        "purpose": "確認面積換算所使用的半徑。"
+      }
+    ],
+    "reproduction": {
+      "title": "從表 1 的公布係數核對兩個坑徑門檻",
+      "inputs": "check_flux.py 內含表 1 的兩組中央係數、原值及 JPL 參考半徑。",
+      "steps": [
+        "執行 python3 check_flux.py。",
+        "用平均半徑換算整個火星的表面積。",
+        "對兩組 k 與 bᵢ 分別代入 8 m、100 m。",
+        "保留計算精度至最後一位，比對原表中心值與相對差。"
+      ],
+      "baseline": "原表依序列出 362、0.84、280、0.45 次／年。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已實跑中央值換算。目錄篩選、波形校準與原始參數推論待獨立重作。",
+      "diagnostics": [
+        "單位為 km² 乘 km⁻²·年⁻¹。",
+        "2% 為捕捉已公布係數的取整誤差所設檢核，實際最大相對差為 0.79%。"
+      ],
+      "deliverables": [
+        "四組原文與核算的並列表",
+        "含輸入常數與來源說明的 Python 程式"
+      ],
+      "expectedOutcome": "讀者可量化有限印刷精度引入的差異，再檢查不同直徑下的斜率敏感度。"
+    }
+  }
+]

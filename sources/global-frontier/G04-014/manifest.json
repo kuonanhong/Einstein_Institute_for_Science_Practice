@@ -1,0 +1,37 @@
+{
+  "dossierId": "G04-014",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G04-014/epochast.dat",
+      "sha256": "20448913e931c71f0ddff4be437d3138330ac7fcc3a2d2bc56305e6d96b129bb",
+      "url": "https://raw.githubusercontent.com/esa/gaia-bhthree/c5c7165bd13ca7bdad0454719b10c5637b4b2d32/epochast.dat",
+      "license": "European Space Agency Public License (ESA-PL), Permissive Type 3 v2.4",
+      "description": "© European Space Agency, 2024。ESA 固定提交 c5c7165b 的原始 CCD 位置檔，未修改。"
+    },
+    {
+      "path": "sources/global-frontier/G04-014/LICENSE.txt",
+      "sha256": "f0f611389ecc07b84c387e44cf20ba7734ae439027224b0ed5d0c73c6864f60c",
+      "url": "https://raw.githubusercontent.com/esa/gaia-bhthree/c5c7165bd13ca7bdad0454719b10c5637b4b2d32/LICENSE.txt",
+      "license": "European Space Agency Public License (ESA-PL), Permissive Type 3 v2.4",
+      "description": "ESA 儲存庫隨附之完整授權與權利聲明。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G04-014/check_orbit.py",
+      "sha256": "2fd87baf0980923ba39b9ef67f9f486d5873d2f459d67c084ee9acf1660d4303"
+    },
+    "summary": "兩組初值對 599 筆 CCD 量測重作軌道擬合，得到週期 4235.861 日、伴星質量 33.34183 M☉。將原始資料與程式放在同一目錄，使用 NumPy 執行。",
+    "figure": {
+      "path": "sources/global-frontier/G04-014/gaia-bh3-residuals.png",
+      "sha256": "33c92c239e9ef881c22e68dead14d3879c55bf8319d74d1e900889c43fbb2802",
+      "alt": "Gaia BH3 逐次掃描的標準化殘差。上圖單星模型達正負約 150，下圖加入雙體軌道後落在正負約 3。",
+      "caption": "同一批 599 筆有效 CCD 位置。橫軸是距 J2017.5 的日數，縱軸是觀測減擬合再除以該筆標準誤。上下圖各自標度，同次掃描中的多筆 CCD 量測在圖上成簇。以 python3 check_orbit.py --plot 和 gnuplot 可重繪。"
+    }
+  },
+  "notes": [
+    "資料著作權 © European Space Agency, 2024，依附檔 ESA-PL Type 3 v2.4 散布。Gaia Collaboration 的發現論文及原始資料出處見導讀。重新散布時請附完整授權與原始著作權聲明。",
+    "本站程式獨立實作變參數消去法。資料比對目標是 ESA 公開筆記本的純天體測量分支。"
+  ]
+}

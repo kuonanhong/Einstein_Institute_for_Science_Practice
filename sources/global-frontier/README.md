@@ -4,6 +4,126 @@
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；MIT／Apache 程式授權全文隨相應目錄保存。其他權利聲明以原來源為準。
 
+## G04-001 史丹佛｜十六個自旋能記住幾種圖案？用吸引域衡量光腔自旋玻璃的聯想記憶
+
+Brendan P. Marsh, David Atri Schuller, Yunpeng Ji, Henry S. Hunt, Surya Ganguli, Sarang Gopalakrishnan, Jonathan Keeling, Benjamin L. Lev. [High-capacity associative memory in a quantum-optical spin glass](https://doi.org/10.1126/science.aec3917). 2026.
+
+Brendan P. Marsh 等. [High-capacity associative memory in a quantum-optical spin glass — author manuscript and supplement](https://arxiv.org/html/2509.12202v1). 2025.
+
+Brendan P. Marsh 等. [Enhancing Associative Memory Recall and Storage Capacity Using Confocal Cavity QED](https://doi.org/10.1103/PhysRevX.11.021048). 2021.
+
+[材料清單與 SHA-256](G04-001/manifest.json)
+
+## G04-002 柏克萊｜從離核 0.914 角秒的恆星瓦解，如何推斷一顆游離黑洞？
+
+Yuhan Yao 等. [A Massive Black Hole 0.8 kpc from the Host Nucleus Revealed by the Offset Tidal Disruption Event AT2024tvd](https://doi.org/10.3847/2041-8213/add7de). 2025.
+
+Yuhan Yao 等. [A Massive Black Hole 0.8 kpc from the Host Nucleus Revealed by the Offset Tidal Disruption Event AT2024tvd — author manuscript](https://arxiv.org/html/2502.17661v2). 2025.
+
+M. Guolo 等. [The Wandering Supermassive Black Hole Powering the off-nuclear TDE AT2024tvd](https://arxiv.org/abs/2602.12272v2). 2026.
+
+[材料清單與 SHA-256](G04-002/manifest.json)
+
+## G04-003 加州理工與 LIGO｜如何把一次黑洞合併拆成兩次量測，檢驗事件視界面積是否增加？
+
+LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration. [GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes](https://doi.org/10.1103/kw5g-d732). 2025.
+
+LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration. [GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes — author manuscript and supplement](https://arxiv.org/html/2509.08054v1). 2025.
+
+[材料清單與 SHA-256](G04-003/manifest.json)
+
+## G04-004 兩群樣本之間沒有配對，最省位移的映射還能估到多準？
+
+Vincent Divol, Jonathan Niles-Weed, Aram-Alexandre Pooladian. [Optimal transport map estimation in general function spaces](https://doi.org/10.1214/24-AOS2482). 2025.
+
+Vincent Divol, Jonathan Niles-Weed, Aram-Alexandre Pooladian. [Optimal transport map estimation in general function spaces — author manuscript](https://arxiv.org/html/2212.03722). 2022.
+
+Jan-Christian Hütter, Philippe Rigollet. [Minimax estimation of smooth optimal transport maps](https://doi.org/10.1214/20-AOS1997). 2021.
+
+[材料清單與 SHA-256](G04-004/manifest.json)
+
+## G04-005 一道環形雷射如何分辨地球歲差、章動與儀器傾斜？
+
+K. Ulrich Schreiber, Urs Hugentobler, Jan Kodet, Simon Stellmer, Thomas Klügel, Jon-Paul R. Wells. [Gyroscope measurements of the precession and nutation of Earth’s axis](https://doi.org/10.1126/sciadv.adx6634). 2025.
+
+[材料清單與 SHA-256](G04-005/manifest.json)
+
+## G04-006 岩漿裡只有約 1% 的奈米晶體，為什麼黏度能增加近一個數量級？
+
+Francisco Cáceres, Kai-Uwe Hess, Michael Eitel, Markus Döblinger, Kelly N. McCartney, Mathieu Colombier, Stuart A. Gilder, Bettina Scheu, Melanie Kaliwoda, Donald B. Dingwell. [Oxide nanolitisation-induced melt iron extraction causes viscosity jumps and enhanced explosivity in silicic magma](https://doi.org/10.1038/s41467-024-44850-x). 2024.
+
+Daniele Giordano, J. K. Russell, D. B. Dingwell. [Viscosity of magmatic liquids: A model](https://doi.org/10.1016/j.epsl.2008.03.038). 2008.
+
+[材料清單與 SHA-256](G04-006/manifest.json)
+
+## G04-007 一座地震站如何推估整個火星每年形成多少新隕石坑？
+
+Géraldine Zenhäusern, Natalia Wójcicka, Simon C. Stähler, Gareth S. Collins, Ingrid J. Daubar, Martin Knapmeyer, Savas Ceylan, John F. Clinton, Domenico Giardini. [An estimate of the impact rate on Mars from statistics of very-high-frequency marsquakes](https://doi.org/10.1038/s41550-024-02301-z). 2024.
+
+[材料清單與 SHA-256](G04-007/manifest.json)
+
+## G04-008 五千天的水槽訊號，能辨認來自歷代超新星的反微中子嗎？
+
+K. Abe 等，Super-Kamiokande Collaboration. [Indication of Electron Antineutrinos from the Diffuse Supernova Neutrino Background](https://arxiv.org/html/2610.35619v1). 2026.
+
+Super-Kamiokande Collaboration. [Search for Diffuse Supernova Neutrino Background with 956.2 Days of Super-Kamiokande Gadolinium Dataset](https://arxiv.org/abs/2511.02222). 2026.
+
+Shunsaku Horiuchi, John F. Beacom, Eli Dwek. [Diffuse supernova neutrino background is detectable in Super-Kamiokande](https://doi.org/10.1103/PhysRevD.79.083013). 2009.
+
+[材料清單與 SHA-256](G04-008/manifest.json)
+
+## G04-009 晶體仍是單晶，分子的左右手性如何在加熱時重新排列？
+
+Ryusei Oketani, Musashi Okada, Kentaro Takaji, Hajime Shigemitsu, Toshiyuki Kida, Takuya Nakashima, Ichiro Hisaki. [Spontaneous chiral symmetry breaking in a single crystal](https://doi.org/10.1039/D5SC02623G). 2025.
+
+Ryusei Oketani 等. [Spontaneous chiral symmetry breaking in a single crystal — author preprint](https://doi.org/10.26434/chemrxiv-2025-2cb9k). 2025.
+
+[材料清單與 SHA-256](G04-009/manifest.json)
+
+## G04-010 同一段增亮，為何能把第二顆行星的質量比改變一個數量級？
+
+Hongyu Li, Jiyuan Zhang, Cheongho Han 等. [KMT-2022-BLG-1818Lb,c: A Cold Super-Jupiter with a Saturn Sibling](https://doi.org/10.3847/1538-3881/ae1b8f). 2025.
+
+Hongyu Li 等. [KMT-2022-BLG-1818Lb,c: A Cold Super-Jupiter with a Saturn Sibling — author version](https://arxiv.org/html/2505.05093v2). 2025.
+
+[材料清單與 SHA-256](G04-010/manifest.json)
+
+## G04-011 已知如何製備一個量子態，為什麼仍難複製測量後的同一系綜成員？
+
+Zhenyu Du, Siyuan Cheng, Qi Zhao, Xiongfeng Ma, Xiao Yuan. [No cloning of quantum ensembles](https://www.nature.com/articles/s41467-026-74924-x). 2026.
+
+Zhenyu Du, Siyuan Cheng, Qi Zhao, Xiongfeng Ma, Xiao Yuan. [No Cloning of Quantum Ensembles — author version](https://arxiv.org/html/2606.27756v1). 2026.
+
+William K. Wootters, Wojciech H. Zurek. [A single quantum cannot be cloned](https://doi.org/10.1038/299802a0). 1982.
+
+[材料清單與 SHA-256](G04-011/manifest.json)
+
+## G04-012 高維接吻數如何提高下界？從球冠面積到硬球冠模型
+
+Irene Gil Fernández, Jaehoon Kim, Hong Liu, Oleg Pikhurko. [New lower bounds on kissing numbers and spherical codes in high dimensions](https://doi.org/10.1353/ajm.2025.a966288). 2025.
+
+Irene Gil Fernández, Jaehoon Kim, Hong Liu, Oleg Pikhurko. [New lower bounds on kissing numbers and spherical codes in high dimensions](https://arxiv.org/pdf/2111.01255v3). 2023.
+
+Matthew Jenssen, Felix Joos, Will Perkins. [On kissing numbers and spherical codes in high dimensions](https://doi.org/10.1016/j.aim.2018.07.001). 2018.
+
+[材料清單與 SHA-256](G04-012/manifest.json)
+
+## G04-013 三種離子電荷如何量出同一個電子捕獲能量？
+
+Christoph Schweiger, Martin Braß, Vincent Debierre, Klaus Blaum 等. [Penning-trap measurement of the Q value of electron capture in ¹⁶³Ho for the determination of the electron neutrino mass](https://www.nature.com/articles/s41567-024-02461-9). 2024.
+
+Christoph Schweiger 等. [Penning-trap measurement of the Q-value of the electron capture in ¹⁶³Ho for the determination of the electron neutrino mass](https://arxiv.org/pdf/2402.06464v1). 2024.
+
+S. Eliseev 等. [Direct Measurement of the Mass Difference of ¹⁶³Ho and ¹⁶³Dy Solves the Q-Value Puzzle for the Neutrino Mass Determination](https://arxiv.org/abs/1604.04210). 2016.
+
+[材料清單與 SHA-256](G04-013/manifest.json)
+
+## G04-014 由 599 筆掃描重建 Gaia BH3：看不見的伴星有多重？
+
+Gaia Collaboration, P. Panuzzo 等. [Discovery of a dormant 33 solar-mass black hole in pre-release Gaia astrometry](https://doi.org/10.1051/0004-6361/202449763). 2024.
+
+[材料清單與 SHA-256](G04-014/manifest.json)
+
 ## G03-001 史丹佛的冰層雷達模型如何區分晶體織構與定向融水？
 
 Annie H. Cheng, Dustin M. Schroeder 等. [Anisotropic Melt Inclusions as a Confounding Signal for Ice-Penetrating Radar Observations](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025GL120182). 2026.

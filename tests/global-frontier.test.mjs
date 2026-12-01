@@ -36,7 +36,8 @@ test('New topic selections do not claim an unexecuted original reproduction',()=
 
 const editions={
   G02:['ni2026-021','ni2026-025','ni2026-093','ip-paris','ni2026-083','ni2026-105','ni2026-278','ni2026-016','ni2026-094','ni2026-008','ni2026-006','ni2026-238'],
-  G03:['ni2026-021','ni2026-025','ni2026-335','ip-paris','ni2026-083','ni2026-105','ni2026-278','ni2026-016','ni2026-094','ni2026-008','ni2026-006','ni2026-097','ni2026-226']
+  G03:['ni2026-021','ni2026-025','ni2026-335','ip-paris','ni2026-083','ni2026-105','ni2026-278','ni2026-016','ni2026-094','ni2026-008','ni2026-006','ni2026-097','ni2026-226'],
+  G04:['ni2026-021','ni2026-025','ni2026-045','ip-paris','ni2026-083','ni2026-105','ni2026-022','ni2026-016','ni2026-094','ni2026-008','ni2026-006','ni2026-349','ni2026-005','ni2026-009']
 };
 for(const [id,expected] of Object.entries(editions))test(id+' covers the named institutions with new lead papers',()=>{
   const next=data.researchDossiers.filter(d=>d.collectionId===id);
@@ -58,4 +59,15 @@ for(const [id,expected] of Object.entries(editions))test(id+' covers the named i
       assert.deepEqual(d.reproduction.tableCheck,archive.exercise);
     }
   }
+});
+
+test('Published residual plot is present, attributed and matches its checksum',()=>{
+  const record=data.sourceArchives.find(a=>a.dossierId==='G04-014');
+  const {figure}=record.exercise;
+  assert.ok(figure.alt && figure.caption);
+  const d=data.researchDossiers.find(d=>d.id===record.dossierId);
+  assert.deepEqual(d.reproduction.tableCheck.figure,figure);
+  const stale=structuredClone(record);
+  stale.exercise.figure.sha256='0'.repeat(64);
+  assert.throws(()=>validateSourceArchive(stale,new Set([record.dossierId])),/figure hash mismatch/);
 });

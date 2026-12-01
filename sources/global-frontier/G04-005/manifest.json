@@ -1,0 +1,30 @@
+{
+  "dossierId": "G04-005",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G04-005/Example_ForcedNutation_Observation.txt",
+      "sha256": "c0e576124cc0fff3eef37ab620f9a08d077775638763ffe4ecff1d140bd637b4",
+      "url": "https://zenodo.org/records/15650985/files/Example_ForcedNutation_Observation.txt",
+      "license": "CC BY 4.0",
+      "description": "Schreiber、Hugentobler (2025) v2。未修改三欄強迫章動模型與觀測示例。"
+    },
+    {
+      "path": "sources/global-frontier/G04-005/Stable32_AllanOut.txt",
+      "sha256": "d6152916a0b3523bb31cf5716e6fedcd0ca84d4d30a4e209f82a27358a151354",
+      "url": "https://zenodo.org/records/15650985/files/Stable32_AllanOut.txt",
+      "license": "CC BY 4.0",
+      "description": "同一作者資料包的 Stable32 四欄原始輸出，未修改。"
+    }
+  ],
+  "notes": [
+    "資料授權 https://creativecommons.org/licenses/by/4.0/ 。原作者指令、完整向量資料及 LabVIEW 21 程式見 Zenodo v2。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G04-005/check_ring.py",
+      "sha256": "5574ed6aae1778e15e8d6066d437153d55500f3cdaee23cf2619c4963b054b74"
+    },
+    "summary": "使用作者 v2 資料，399 點的指定模型殘差 RMS 為 6.3853 µHz。全時段 Allan 偏差表最低中央值為 4.5127×10⁻⁹。"
+  }
+}

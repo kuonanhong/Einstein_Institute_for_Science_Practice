@@ -1,7 +1,228 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-11-30",
+  "checkedOn": "2026-12-01",
   "records": [
+    {
+      "dossierId": "G03-001",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G03-001/birefringence.wl",
+          "url": "https://zenodo.org/api/records/18452673/files/birefringence.wl/content",
+          "license": "CC BY 4.0",
+          "description": "雙折射相干相位與拍長函式。Cheng 等人，2026，Zenodo，未修改。",
+          "sha256": "28d223bc4b482fda4b77956298c242d2f25288f1bf23d44154762adc964509b3"
+        },
+        {
+          "path": "sources/global-frontier/G03-001/EMcoef.wl",
+          "url": "https://zenodo.org/api/records/18452673/files/EMcoef.wl/content",
+          "license": "CC BY 4.0",
+          "description": "介面反射與電磁傳播衰減函式。Cheng 等人，2026，Zenodo，未修改。",
+          "sha256": "3e43395fd5d4b51fb0ec440871830f59cb9f435d67ac01d373e9b1016a8714a8"
+        },
+        {
+          "path": "sources/global-frontier/G03-001/mixing_models.wl",
+          "url": "https://zenodo.org/api/records/18452673/files/mixing_models.wl/content",
+          "license": "CC BY 4.0",
+          "description": "含水冰橢球的介電混合模型函式。Cheng 等人，2026，Zenodo，未修改。",
+          "sha256": "9b9b1311752a4f213451ecb70d31124bdb5d3ae606adcd8f9f60f817f117e0b6"
+        }
+      ],
+      "notes": [
+        "原始檔維持作者版本。Annie Cheng、Dustin Schroeder、Natalie Wolfenbarger、Riley Shaper、Cassandra Seltzer 及 Benjamin Hills，2026，Zenodo DOI 10.5281/zenodo.18452673。授權 CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。本站 Python 重算另行撰寫。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G03-001/check_reflectivity.py",
+          "sha256": "8b057cdf95950fe8d99ccbb3e72838f0f2cffea76d4fbb2daef218e175c5b571"
+        },
+        "summary": "使用原文圖 2 的純水端點與兩條公開混合方程，執行無耗散近似核對。Ba1 得 15.773、8.239、0 dB，CP1 得 14.939、7.867、0 dB。"
+      }
+    },
+    {
+      "dossierId": "G03-002",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "重算採用論文中少量事實數值，程式為本站撰寫。原始 HST 曝光由 MAST 提供。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G03-002/check_geometry.py",
+          "sha256": "d9733ca0ab07549cfe7f370a9342e04f1ba1d24bc145da1484d233859c18590f"
+        },
+        "summary": "已從論文座標重算兩次發現位置相距 1.2640″，角域條件比例為 0.100。cs1 的八年膨脹例給出 4.997 m/s。"
+      }
+    },
+    {
+      "dossierId": "G03-003",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "僅轉錄少量計量結果供逐項數值檢查。本站撰寫的程式列明表格 DOI、單位、上限與計算假設。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G03-003/check_budget.py",
+          "sha256": "f675e740017d4ecb1cdabab56af5b7c9991eb541a7ce1d1094c3d22762b603e9"
+        },
+        "summary": "已從表 I 重算 −6502.84×10⁻¹⁹。八項不確定度的中心值平方和開根為 5.5627×10⁻¹⁹，取位和三個上限與公布總值 5.5×10⁻¹⁹ 相容。"
+      }
+    },
+    {
+      "dossierId": "G03-004",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "來源與取用條件詳見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G03-005",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "來源與取用條件詳見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G03-006",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G03-006/analysis-masks.zip",
+          "sha256": "a345ffbdd397ab173fde451000fd359de67673d83b498d351b3079b68abc1981",
+          "url": "https://zenodo.org/records/15874385/files/H2S6P2019Condensed_v1.zip",
+          "license": "CC-BY-4.0",
+          "description": "Lothar Maisenbacher，Dataset for the hydrogen 2S-6P transition measurement at MPQ，Zenodo v1（2026）。本站從原始 ZIP 內層選出 17 份主分析遮罩並重新壓縮，CSV 逐位元保留原貌。"
+        }
+      ],
+      "notes": [
+        "原作 Lothar Maisenbacher（2026），Dataset for the hydrogen 2S-6P transition measurement at MPQ，https://doi.org/10.5281/zenodo.15874385 。CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。原始 ZIP 的 MD5 已核對為 55dcfccfde9b5c755faddd49cdc45d78。",
+        "由內層 2026-01-03_condensed_dataset.zip 擷取各 G 群組的 *_scans_valid_main_analysis_mask.csv，沿用原路徑及內容。程式亦可讀取完整原檔。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G03-006/check_hydrogen.py",
+          "sha256": "b1c26a7e3170f611599c661b6670d116e7aaab16da7ab346c1c3d019ad59b8e8"
+        },
+        "summary": "用完整作者檔與本站節錄各執行一次，均得到上方 3155、下方 2861，以及 730690248610.79 kHz。"
+      }
+    },
+    {
+      "dossierId": "G03-007",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "來源與取用條件詳見導讀。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G03-007/check_baryon.py",
+          "sha256": "0dae2a42f1bcfadab7c502afb4c928b66b17f559ddda14db23296d5c2bfea335"
+        },
+        "summary": "本版實跑得到全區 2.44554%、Z≈5.2045 和局部 Z≈5.9633。"
+      }
+    },
+    {
+      "dossierId": "G03-008",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "正文的資料定位、論文方法與機構署名見本專題來源紀錄。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G03-008/check_gravity.py",
+          "sha256": "a18be992bcd81e68e609705e4e5eebc8430e54983df3cc34049accda8659ba77"
+        },
+        "summary": "以三座測站的實測高程、重力變化核算論文表 2，三個整數殘差均吻合。"
+      }
+    },
+    {
+      "dossierId": "G03-009",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "正文的資料定位、論文方法與機構署名見本專題來源紀錄。"
+      ]
+    },
+    {
+      "dossierId": "G03-010",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "正文的資料定位、論文方法與機構署名見本專題來源紀錄。"
+      ]
+    },
+    {
+      "dossierId": "G03-011",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G03-011/city_means.csv",
+          "url": "https://raw.githubusercontent.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/875c4e782610ac51f55b8d2f14d4c7395212b573/data/01_fig1_city_summary/city_means.csv",
+          "license": "Apache-2.0",
+          "description": "Ren et al. 作者公開的圖 1 城市彙整值。29 城、原檔未修改。",
+          "sha256": "898e3c96ae36e939f5e1574d61626e47ffe123768bbc1f9b78effedf4749ae02"
+        },
+        {
+          "path": "sources/global-frontier/G03-011/city_cv_results_worldpop.csv",
+          "url": "https://raw.githubusercontent.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/875c4e782610ac51f55b8d2f14d4c7395212b573/data/02_fig2_cv/city_cv_results_worldpop.csv",
+          "license": "Apache-2.0",
+          "description": "Ren et al. 作者公開的 WorldPop 城內 CV 衍生表。29 城、原檔未修改。",
+          "sha256": "8e33b613ab062dd2576deb5105831f934f5286d636a3a06761821c0208b837fb"
+        },
+        {
+          "path": "sources/global-frontier/G03-011/LICENSE.txt",
+          "url": "https://raw.githubusercontent.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/875c4e782610ac51f55b8d2f14d4c7395212b573/LICENSE",
+          "license": "Apache-2.0",
+          "description": "作者儲存庫隨附的完整 Apache 2.0 授權原文。",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "notes": [
+        "正文的資料定位、論文方法與機構署名見本專題來源紀錄。"
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G03-011/check_city_cv.py",
+          "sha256": "8dc09e8a3d39d749dcc6b589249e9d75bdd1ac22d5814f8dcf3d31badebf06ef"
+        },
+        "summary": "重算 29 城市的跨城變異係數與綠覆率均值。樣本 CV 的前兩項吻合，容量 0.726174 與正文 0.72 有末位差異。 另外重現圖 2a 四項跨城平均的城內 CV。"
+      }
+    },
+    {
+      "dossierId": "G03-012",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "notes": [
+        "保留原創推導與五筆來源索引。兩種維度的推論在導讀中展開，完整體積定理可由作者原稿查閱。"
+      ]
+    },
+    {
+      "dossierId": "G03-013",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G03-013/Global_Carbon_Budget_2026_v0.1.xlsx",
+          "url": "https://meta.icos-cp.eu/objects/tGBR0_JV6zn3TGDzwaIEUNNn",
+          "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+          "sha256": "b46051d3f255eb39f74c60f3c1a20450d36795a34865bb2dfb90949c0bf3e4a2",
+          "description": "Global Carbon Project, Global Carbon Budget 2026 v0.1，doi:10.18160/GCP-2026。原始工作表完整保存，未修改。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G03-013/check_budget.py",
+          "sha256": "348cb31d2c2397c2956823b11d09f5bf45be56c735d6c2b743c8dfe176d2a2e3"
+        },
+        "summary": "本機重算 1959–2025 共 67 年收支差，與公布欄最大差 5.71×10⁻¹⁴ GtC/年。將資料與程式置於同一目錄，安裝 openpyxl 後執行 python3 check_budget.py。"
+      },
+      "notes": [
+        "資料及模式團隊的完整署名見工作表及 Friedlingstein 等人的 Global Carbon Budget 2026。資料授權 https://creativecommons.org/licenses/by/4.0/ 。"
+      ]
+    },
     {
       "dossierId": "G02-001",
       "checkedOn": "2026-11-30",

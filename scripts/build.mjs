@@ -19,19 +19,21 @@ write('exports/knowledge-index.json',JSON.stringify(data,null,2)+'\n');
 write('exports/frontier-dossiers.md','# 愛因斯坦理科實踐學院：博士級前沿研究導讀\n\n版本 '+data.version+' · '+data.updatedAt+'\n\n'+data.researchDossiers.map(d=>R.markdown(d,data.practiceResults,data.originalReproductions)).join('\n\n---\n\n'));
 write('exports/frontier-dossiers.json',JSON.stringify(data.researchDossiers,null,2)+'\n');
 const globalDossiers=data.researchDossiers.filter(d=>d.collectionId);
-const newDossiers=globalDossiers.filter(d=>d.collectionId==='G02');
 const anthology=ds=>ds.map(d=>R.markdown(d,data.practiceResults,data.originalReproductions)).join('\n\n---\n\n');
-const references=newDossiers.flatMap(d=>d.sources.map(source=>({
-  dossierId:d.id,dossierTitle:d.title,institution:d.institutionName,...source,
-  derivationSteps:d.derivation.flatMap((step,i)=>step.sourceIds.includes(source.id)?[i+1]:[]),
-  resultNumbers:d.results.flatMap((claim,i)=>claim.sourceIds.includes(source.id)?[i+1]:[])
-})));
-write('exports/global-G02-sources.csv',C.csv(references,['dossierId','dossierTitle','institution','id','type','title','authors','year','date','doi','url','status','verificationScope','verifiedOn','derivationSteps','resultNumbers']));
-write('exports/global-G02.md','# 全球前沿第二輯 · 博士級論文導讀\n\n'+anthology(newDossiers));
+for(const {id,label} of data.globalCollections){
+  const dossiers=globalDossiers.filter(d=>d.collectionId===id);
+  const references=dossiers.flatMap(d=>d.sources.map(source=>({
+    dossierId:d.id,dossierTitle:d.title,institution:d.institutionName,...source,
+    derivationSteps:d.derivation.flatMap((step,i)=>step.sourceIds.includes(source.id)?[i+1]:[]),
+    resultNumbers:d.results.flatMap((claim,i)=>claim.sourceIds.includes(source.id)?[i+1]:[])
+  })));
+  write(`exports/global-${id}-sources.csv`,C.csv(references,['dossierId','dossierTitle','institution','id','type','title','authors','year','date','doi','url','status','verificationScope','verifiedOn','derivationSteps','resultNumbers']));
+  write(`exports/global-${id}.md`,'# 全球前沿'+label+' · 博士級論文導讀\n\n'+anthology(dossiers));
+}
 write('sources/global-frontier/manifest.json',JSON.stringify({schemaVersion:1,checkedOn:data.updatedAt,records:data.sourceArchives},null,2)+'\n');
-write('sources/global-frontier/README.md','# 全球前沿：本機來源材料\n\n本包只保存各題 manifest 記錄的公開材料、來源中繼資料與原創查閱筆記；第二輯的數值核對範圍與執行方式見逐題清單。外部材料未修改，授權及固定版本依逐題清單。\n\n[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；MIT／Apache 程式授權全文隨相應目錄保存。其他權利聲明以原來源為準。\n\n'+globalDossiers.map(d=>`## ${d.id} ${d.title}\n\n${d.sources.filter(s=>['paper','preprint'].includes(s.type)).map(s=>`${s.authors.join(', ')}. [${s.title}](${s.url}). ${s.year}.`).join('\n\n')}\n\n[材料清單與 SHA-256](${d.id}/manifest.json)\n`).join('\n'));
+write('sources/global-frontier/README.md','# 全球前沿：本機來源材料\n\n本包只保存各題 manifest 記錄的公開材料、來源中繼資料與原創查閱筆記；各輯的數值核對範圍與執行方式見逐題清單。逐題清單記錄授權、固定版本與節錄範圍。\n\n[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；MIT／Apache 程式授權全文隨相應目錄保存。其他權利聲明以原來源為準。\n\n'+globalDossiers.map(d=>`## ${d.id} ${d.title}\n\n${d.sources.filter(s=>['paper','preprint'].includes(s.type)).map(s=>`${s.authors.join(', ')}. [${s.title}](${s.url}). ${s.year}.`).join('\n\n')}\n\n[材料清單與 SHA-256](${d.id}/manifest.json)\n`).join('\n'));
 write('exports/global-frontier.json',JSON.stringify(globalDossiers,null,2)+'\n');
-write('exports/global-frontier.md','# 全球前沿論文導讀 · 第二輯與第一輯\n\n'+anthology(globalDossiers));
+write('exports/global-frontier.md','# 全球前沿論文導讀合輯\n\n'+anthology(globalDossiers));
 
 write('exports/doctoral-tracks.csv',C.csv(data.researchTracks,['id','disciplineId','group','title','researchQuestion','prerequisites','methods','deliverable','criticalBoundary','status']));
 write('exports/research-literature.json',JSON.stringify(R.literature(data.researchDossiers),null,2)+'\n');
@@ -71,7 +73,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 with ZipFile('exports/global-source-materials.zip','w',ZIP_DEFLATED) as z:
     for p in sorted(Path('sources/global-frontier').rglob('*')):
         if p.is_file() and '__pycache__' not in p.parts and p.suffix != '.pyc': z.write(p,p.as_posix())
-    for name in ['exports/global-frontier.md','exports/global-frontier.json','exports/global-G02-sources.csv','docs/global-frontier-methodology.md']:
+    for name in ['exports/global-frontier.md','exports/global-frontier.json','docs/global-frontier-methodology.md',*sorted(Path('exports').glob('global-G*-sources.csv'))]:
         z.write(name,name)
 `],{cwd:root});
 // Only publish the explicit public allowlist; no local notes, credentials or hidden workspace files.

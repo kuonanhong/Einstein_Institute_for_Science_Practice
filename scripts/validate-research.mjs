@@ -111,7 +111,7 @@ export function validateOriginalReport(report,institutionIds){
 export function validateGlobalDossier(d,disciplineIds,institutionIds){
   validateDossier(d,disciplineIds);
   const sources=new Set(d.sources.map(s=>s.id));
-  assert(['G01','G02'].includes(d.collectionId)&&/^G\d{2}-\d{3}$/.test(d.id)&&d.id.startsWith(d.collectionId+'-')&&!d.batchId&&!d.primaryDisciplineId,'Global selection must not inflate ranked batch or primary discipline coverage');
+  assert(/^G\d{2}$/.test(d.collectionId)&&/^G\d{2}-\d{3}$/.test(d.id)&&d.id.startsWith(d.collectionId+'-')&&!d.batchId&&!d.primaryDisciplineId,'Global selection must not inflate ranked batch or primary discipline coverage');
   assert(disciplineIds.has(d.focusDisciplineId)&&d.disciplineIds.includes(d.focusDisciplineId)&&nonempty(d.group)&&strings(d.tags),'Invalid global focus metadata');
   assert(Array.isArray(d.institutionIds)&&d.institutionIds.every(id=>institutionIds.has(id)),'Unknown global ranked affiliation');
   assert(d.institutionKey==='ip-paris'||d.institutionIds.includes(d.institutionKey),'Missing global primary affiliation');
@@ -157,12 +157,14 @@ export function loadResearch(disciplines,institutions){
   const institutionProfiles=['01-13','14-25'].flatMap(n=>read('batch01-institutions-'+n));
   assert(batchDossiers.length===25&&new Set(batchDossiers.map(d=>d.institutionKey)).size===25,'Need 25 distinct B01 institution dossiers');
   assert(institutionProfiles.length===25&&new Set(institutionProfiles.map(p=>p.institutionId)).size===25,'Need 25 distinct B01 profiles');
-  const regions=['americas','europe','asia'];
-  const firstRound=regions.flatMap(n=>read('global-frontier-'+n));
-  const secondRound=[...regions,'laboratory'].flatMap(n=>read('global-round2-'+n));
-  assert(firstRound.length===10&&firstRound.every(d=>d.collectionId==='G01'),'Invalid global frontier first collection');
-  assert(secondRound.length===12&&secondRound.every(d=>d.collectionId==='G02'),'Invalid global frontier second collection');
-  const globalDossiers=[...secondRound,...firstRound];
+  const collections=read('global-collections');
+  const globalCollections=collections.map(({id,label,description,count})=>({id,label,description,count}));
+  assert(new Set(collections.map(c=>c.id)).size===collections.length,'Duplicate global collection');
+  const globalDossiers=collections.flatMap(c=>{
+    const rows=c.regions.flatMap(region=>read(c.filePrefix+region));
+    assert(rows.length===c.count&&rows.every(d=>d.collectionId===c.id),'Invalid collection '+c.id);
+    return rows;
+  });
   const globalIds=new Set(globalDossiers.map(d=>d.id));
   const sourceArchives=globalDossiers.map(d=>validateSourceArchive(JSON.parse(fs.readFileSync(path.join(root,'sources/global-frontier',d.id,'manifest.json'),'utf8')),globalIds));
   assert(sourceArchives.every((a,n)=>a.dossierId===globalDossiers[n].id),'Source archive must match its dossier directory');
@@ -196,5 +198,5 @@ export function loadResearch(disciplines,institutions){
   for(const d of researchDossiers)d.relatedStudies=researchConnections.filter(c=>c.from===d.id||c.to===d.id).map(c=>{const other=researchDossiers.find(x=>x.id===(c.from===d.id?c.to:c.from));return {id:other.id,title:other.title,reason:c.reason};});
   const institutionLedger=createInstitutionLedger(institutions,[...primary,...batchDossiers,...globalDossiers],institutionProfiles);
   const researchBatches=Array.from({length:20},(_,n)=>{const id='B'+String(n+1).padStart(2,'0'),rows=institutionLedger.filter(i=>i.batch===id);return {id,rankFrom:n*25+1,rankTo:(n+1)*25,total:25,linked:rows.filter(i=>i.dossierIds.length).length,scopedProfiles:rows.filter(i=>i.scopedProfileComplete).length,fullyReviewed:0,institutionIds:rows.map(i=>i.id)};});
-  return {researchDossiers,researchTracks,practiceResults,institutionLedger,researchBatches,researchConnections,institutionProfiles,originalReproductions,sourceArchives,additionalInstitutions};
+  return {globalCollections,researchDossiers,researchTracks,practiceResults,institutionLedger,researchBatches,researchConnections,institutionProfiles,originalReproductions,sourceArchives,additionalInstitutions};
 }

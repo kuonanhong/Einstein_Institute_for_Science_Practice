@@ -1,0 +1,15 @@
+{
+  "dossierId": "G03-007",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "notes": [
+    "來源與取用條件詳見導讀。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G03-007/check_baryon.py",
+      "sha256": "0dae2a42f1bcfadab7c502afb4c928b66b17f559ddda14db23296d5c2bfea335"
+    },
+    "summary": "本版實跑得到全區 2.44554%、Z≈5.2045 和局部 Z≈5.9633。"
+  }
+}

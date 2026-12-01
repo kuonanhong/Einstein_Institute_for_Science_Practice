@@ -1,0 +1,37 @@
+{
+  "dossierId": "G03-001",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G03-001/birefringence.wl",
+      "url": "https://zenodo.org/api/records/18452673/files/birefringence.wl/content",
+      "license": "CC BY 4.0",
+      "description": "雙折射相干相位與拍長函式。Cheng 等人，2026，Zenodo，未修改。",
+      "sha256": "28d223bc4b482fda4b77956298c242d2f25288f1bf23d44154762adc964509b3"
+    },
+    {
+      "path": "sources/global-frontier/G03-001/EMcoef.wl",
+      "url": "https://zenodo.org/api/records/18452673/files/EMcoef.wl/content",
+      "license": "CC BY 4.0",
+      "description": "介面反射與電磁傳播衰減函式。Cheng 等人，2026，Zenodo，未修改。",
+      "sha256": "3e43395fd5d4b51fb0ec440871830f59cb9f435d67ac01d373e9b1016a8714a8"
+    },
+    {
+      "path": "sources/global-frontier/G03-001/mixing_models.wl",
+      "url": "https://zenodo.org/api/records/18452673/files/mixing_models.wl/content",
+      "license": "CC BY 4.0",
+      "description": "含水冰橢球的介電混合模型函式。Cheng 等人，2026，Zenodo，未修改。",
+      "sha256": "9b9b1311752a4f213451ecb70d31124bdb5d3ae606adcd8f9f60f817f117e0b6"
+    }
+  ],
+  "notes": [
+    "原始檔維持作者版本。Annie Cheng、Dustin Schroeder、Natalie Wolfenbarger、Riley Shaper、Cassandra Seltzer 及 Benjamin Hills，2026，Zenodo DOI 10.5281/zenodo.18452673。授權 CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。本站 Python 重算另行撰寫。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G03-001/check_reflectivity.py",
+      "sha256": "8b057cdf95950fe8d99ccbb3e72838f0f2cffea76d4fbb2daef218e175c5b571"
+    },
+    "summary": "使用原文圖 2 的純水端點與兩條公開混合方程，執行無耗散近似核對。Ba1 得 15.773、8.239、0 dB，CP1 得 14.939、7.867、0 dB。"
+  }
+}

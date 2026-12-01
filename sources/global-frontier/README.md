@@ -1,8 +1,124 @@
 # 全球前沿：本機來源材料
 
-本包只保存各題 manifest 記錄的公開材料、來源中繼資料與原創查閱筆記；第二輯的數值核對範圍與執行方式見逐題清單。外部材料未修改，授權及固定版本依逐題清單。
+本包只保存各題 manifest 記錄的公開材料、來源中繼資料與原創查閱筆記；各輯的數值核對範圍與執行方式見逐題清單。逐題清單記錄授權、固定版本與節錄範圍。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；MIT／Apache 程式授權全文隨相應目錄保存。其他權利聲明以原來源為準。
+
+## G03-001 史丹佛的冰層雷達模型如何區分晶體織構與定向融水？
+
+Annie H. Cheng, Dustin M. Schroeder 等. [Anisotropic Melt Inclusions as a Confounding Signal for Ice-Penetrating Radar Observations](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025GL120182). 2026.
+
+M. Reza Ershadi, Reinhard Drews 等. [Polarimetric radar reveals the spatial distribution of ice fabric at domes and divides in East Antarctica](https://tc.copernicus.org/articles/16/1719/2022/). 2022.
+
+[材料清單與 SHA-256](G03-001/manifest.json)
+
+## G03-002 柏克萊如何從北落師門兩個塵雲的位置，檢驗微行星碰撞假說？
+
+Paul Kalas, Jason J. Wang, Maxwell A. Millar-Blanchaer, Thomas M. Esposito 等. [A second planetesimal collision in the Fomalhaut system](https://doi.org/10.1126/science.adu6266). 2025.
+
+Paul Kalas, Jason J. Wang, Maxwell A. Millar-Blanchaer, Thomas M. Esposito 等. [A second planetesimal collision in the Fomalhaut system（作者全文與補充材料）](https://arxiv.org/pdf/2512.15861v1). 2025.
+
+[材料清單與 SHA-256](G03-002/manifest.json)
+
+## G03-003 NIST 如何用單顆鋁離子光鐘建立 5.5×10⁻¹⁹ 的系統不確定度預算？
+
+Mason C. Marshall, Daniel A. Rodriguez Castillo, David B. Hume 等. [High-Stability Single-Ion Clock with 5.5×10⁻¹⁹ Systematic Uncertainty](https://journals.aps.org/prl/abstract/10.1103/hb3c-dk28). 2025.
+
+Mason C. Marshall, David B. Hume 等. [High-Stability Single-Ion Clock with 5.5×10⁻¹⁹ Systematic Uncertainty（作者稿與補充推導）](https://arxiv.org/html/2504.13071v1). 2025.
+
+Samuel M. Brewer 等. [²⁷Al⁺ Quantum-Logic Clock with a Systematic Uncertainty below 10⁻¹⁸](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.123.033201). 2019.
+
+[材料清單與 SHA-256](G03-003/manifest.json)
+
+## G03-004 巴黎理工 LadHyX｜柱陣為什麼特別容易把中等長度的纖維推向側面？
+
+Zhibo Li, Clément Bielinski, Anke Lindner, Blaise Delmotte, Olivia du Roure. [A microfluidic band-pass filter for flexible fiber separation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12890945/). 2026.
+
+Zhibo Li, Clément Bielinski, Anke Lindner, Blaise Delmotte, Olivia du Roure. [A microfluidic band-pass filter for flexible fiber separation (author preprint v1)](https://arxiv.org/html/2508.19166v1). 2025.
+
+Brato Chakrabarti, Charles Gaillard, David Saintillan. [Trapping, gliding, vaulting: transport of semiflexible polymers in periodic post arrays](https://pubs.rsc.org/en/content/articlehtml/2020/sm/d0sm00390e). 2020.
+
+[材料清單與 SHA-256](G03-004/manifest.json)
+
+## G03-005 慕尼黑工大｜用一層鑽石量出水樣本每個像素的核磁頻譜
+
+Karl D. Briegel, Nick R. von Grafenstein, Julia C. Draeger, Peter Blümler, Robin D. Allert, Dominik B. Bucher. [Optical widefield nuclear magnetic resonance microscopy](https://pmc.ncbi.nlm.nih.gov/articles/PMC11790880/). 2025.
+
+Fleming Bruckmaier, Karl D. Briegel, Dominik B. Bucher. [Geometry dependence of micron-scale NMR signals on NV-diamond chips](https://doi.org/10.1016/j.jmro.2021.100023). 2021.
+
+[材料清單與 SHA-256](G03-005/manifest.json)
+
+## G03-006 慕尼黑大學與馬普量子光學所｜用兩條氫光譜線求質子半徑，再用第三筆觀測檢驗理論
+
+Lothar Maisenbacher, Vitaly Wirthl, Arthur Matveev, Alexey Grinin, Randolf Pohl, Theodor W. Hänsch, Thomas Udem. [Sub-part-per-trillion test of the Standard Model with atomic hydrogen](https://doi.org/10.1038/s41586-026-10124-3). 2026.
+
+Lothar Maisenbacher. [Precision spectroscopy of the 2S-nP transitions in atomic hydrogen](https://arxiv.org/abs/2512.20543). 2025.
+
+Lothar Maisenbacher, Vitaly Wirthl, Arthur Matveev, Alexey Grinin, Randolf Pohl, Theodor W. Hänsch, Thomas Udem. [Sub-part-per-trillion test of the Standard Model with atomic hydrogen — author manuscript](https://arxiv.org/html/2602.14980v1). 2026.
+
+[材料清單與 SHA-256](G03-006/manifest.json)
+
+## G03-007 CERN LHCb｜如何從八萬筆擬合產額辨認重子的直接 CP 破壞？
+
+LHCb Collaboration. [Observation of charge–parity symmetry breaking in baryon decays](https://pmc.ncbi.nlm.nih.gov/articles/PMC12310544/). 2025.
+
+LHCb Collaboration. [Observation of charge-parity symmetry breaking in baryon decays (author preprint v1)](https://arxiv.org/html/2503.16954v1). 2025.
+
+LHCb Collaboration. [Measurement of CP asymmetries in Λᵦ⁰ → p h⁻ decays](https://doi.org/10.1103/PhysRevD.111.092004). 2025.
+
+[材料清單與 SHA-256](G03-007/manifest.json)
+
+## G03-008 能登半島抬升之後，三座重力站還剩下多少地下質量訊號？
+
+Yoshiyuki Tanaka 等. [A possibility of fluid migration due to the 2023 M6.5 Noto Peninsula earthquake suggested from precise gravity measurements](https://link.springer.com/article/10.1186/s40623-025-02153-5). 2025.
+
+Takuya Nishimura 等. [Episodic transient deformation revealed by the analysis of multiple GNSS networks in the Noto Peninsula, central Japan](https://doi.org/10.1038/s41598-023-35459-z). 2023.
+
+Keisuke Yoshida 等. [Updip Fluid Flow in the Crust of the Northeastern Noto Peninsula, Japan, Triggered the 2023 Mw 6.2 Suzu Earthquake During Swarm Activity](https://doi.org/10.1029/2023GL106023). 2023.
+
+[材料清單與 SHA-256](G03-008/manifest.json)
+
+## G03-009 絕緣鈦尖晶石的線性比熱與動態自旋，能否來自同一個隨機單態？
+
+Noriaki Hanasaki 等. [Frustrated random-singlet state with ice-type structural fluctuation in spinel titanates](https://doi.org/10.1073/pnas.2517926123). 2025.
+
+S. Torigoe 等. [Nanoscale ice-type structural fluctuation in spinel titanates](https://link.aps.org/accepted/10.1103/PhysRevB.98.134443). 2018.
+
+[材料清單與 SHA-256](G03-009/manifest.json)
+
+## G03-010 七層 MnBi₂Te₄ 的霍爾平台，如何分辨表層與內層的自旋重排？
+
+Zichen Lian、Yongchao Wang 等. [Antiferromagnetic quantum anomalous Hall effect under spin flips and flops](https://www.nature.com/articles/s41586-025-08860-z). 2025.
+
+Yujun Deng 等. [Quantum anomalous Hall effect in intrinsic magnetic topological insulator MnBi₂Te₄](https://doi.org/10.1126/science.aax8156). 2020.
+
+[材料清單與 SHA-256](G03-010/manifest.json)
+
+## G03-011 二十九座城市的綠地覆蓋差異，為何小於估計的降溫服務差異？
+
+Shuliang Ren、Zhou Huang 等. [Beyond inequality to inequity: rethinking spatial and population disparities in green cooling effects across China’s major cities](https://doi.org/10.1038/s42949-026-00438-6). 2026.
+
+[材料清單與 SHA-256](G03-011/manifest.json)
+
+## G03-012 三維掛谷集合為何一定有三維？從細管聯集推到豪斯多夫維度
+
+Hong Wang, Joshua Zahl. [Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions](https://arxiv.org/html/2502.17655v1). 2025.
+
+Hong Wang, Joshua Zahl. [Sticky Kakeya sets and the sticky Kakeya conjecture](https://arxiv.org/abs/2210.09581). 2022.
+
+Larry Guth, Hong Wang, Joshua Zahl. [A streamlined proof of the Kakeya set conjecture in ℝ³](https://arxiv.org/abs/2601.14411v2). 2026.
+
+OpenAI. [The Kakeya maximal conjecture in three dimensions](https://github.com/openai/math/tree/main/preprints/The-Kakeya-maximal-conjecture-in-three-dimensions-September-23-2026). 2026.
+
+[材料清單與 SHA-256](G03-012/manifest.json)
+
+## G03-013 一年的碳去了哪裡？用 67 年全球資料重算碳預算差額
+
+Pierre Friedlingstein 等. [Global Carbon Budget 2026](https://essd.copernicus.org/preprints/essd-2026-895/). 2026.
+
+Pierre Friedlingstein 等. [Global Carbon Budget 2025](https://doi.org/10.5194/essd-18-3211-2026). 2026.
+
+[材料清單與 SHA-256](G03-013/manifest.json)
 
 ## G02-001 史丹佛的鍶原子光鐘躍遷如何由兩條相消路徑重新出現？
 

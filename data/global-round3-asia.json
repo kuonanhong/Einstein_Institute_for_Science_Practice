@@ -1,0 +1,1025 @@
+[
+  {
+    "id": "G03-008",
+    "collectionId": "G03",
+    "focusDisciplineId": "E02",
+    "title": "能登半島抬升之後，三座重力站還剩下多少地下質量訊號？",
+    "titleEn": "Separating uplift and mass redistribution in Noto earthquake gravimetry",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E02",
+      "X06",
+      "M06"
+    ],
+    "institutionKey": "ni2026-016",
+    "institutionName": "The University of Tokyo (UTokyo)",
+    "institutionRelation": "第一作者 Yoshiyuki Tanaka 署名東京大學地球行星科學專攻，合作者亦來自該校地震研究所。東京大學的研究計畫目錄另列此文與 DOI。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-016"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-016",
+        "relation": "第一作者 Yoshiyuki Tanaka 署名東京大學地球行星科學專攻，合作者亦來自該校地震研究所。東京大學的研究計畫目錄另列此文與 DOI。",
+        "sourceIds": [
+          "G03-008-P",
+          "G03-008-I"
+        ]
+      }
+    ],
+    "summary": "2023 年 5 月能登地震前後，靠近震央的 SZHK 站上升 18 公分，重力下降 47 微伽。將地面抬升造成的幾何效應扣掉後，大部分訊號消失，留下約 −10 微伽。這個差值讓研究者能用不同於 GNSS 位移的資料檢驗地下源模型。",
+    "researchQuestion": "在同一套斷層參數下，地表形變與重力殘差能否區分剪切錯動、裂縫張開與地下水儲量變化？",
+    "whyFrontier": "重力同時響應觀測高度及質量重新分布。可用的精密站很少，聯合估計對各類觀測給予的權重，會實際改變模型較偏好的深度與體積。",
+    "prerequisites": [
+      "自由空間重力梯度與無限平板引力",
+      "GNSS 三分量位移與彈性半空間",
+      "含異質誤差的反演與模型辨識"
+    ],
+    "formalism": {
+      "equation": "rᵢ = Δgᵢ − (ΓFA + 2πGρ) Δhᵢ",
+      "notation": [
+        "上升為正，Δg＝震後減震前，1 μGal＝10⁻⁸ m s⁻²。",
+        "ΓFA 是自由空間梯度，ρ 是布格平板的假設密度。"
+      ],
+      "assumptions": [
+        "站點鄰近地表近似平板，採定密度；短距離高程改變可線性化。"
+      ],
+      "interpretation": "r 同時包含地下質量變化、未建模的水文及觀測誤差，需交叉參照 GNSS 和站點水文。"
+    },
+    "results": [
+      {
+        "claim": "表 2 三站以公開高度及定密度梯度重算後分別為 −9.568、−11.841、−0.761 μGal，取整後重現 SZHK、SZMS 與 SZOT 三個表列值。",
+        "sourceIds": [
+          "G03-008-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "三個值是表格層級核算。作者指出 SZMS 與 SZOT 的相對重力誤差約 10–20 μGal，限制單站判讀。"
+      },
+      {
+        "claim": "表 4 考察水文效應。作者以降水驅動的一維未飽和地下水模型估計，震前 3 月至震後 5 月的重力改變約為 −2.5 至 −0.5 μGal，並討論額外裂縫張開的可能。",
+        "sourceIds": [
+          "G03-008-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "另有未直接量測的地下水位變化。作者估計孔隙率 0.38 時，水位若下降 40 公分亦可解釋約 −6 μGal；這項替代解釋尚缺現地水位證據。"
+      }
+    ],
+    "methods": [
+      "將震前、震後的絕對與相對重力量測對齊 GNSS 高程。",
+      "用自由空間梯度與布格平板分解高度項，另查地下水與降水模型。",
+      "以相同資料比較純剪切與加入張開源的 GNSS／重力聯合目標函數。"
+    ],
+    "derivation": [
+      {
+        "title": "先估上升造成的變化",
+        "equation": "ΔgFA ≈ (−3.086 μGal/cm) Δh",
+        "reason": "SZHK 的 +18 cm 對應約 −55.55 μGal。觀測儀遠離地心會降低讀數。",
+        "assumptions": "以局部自由空間梯度近似小幅高程改變。",
+        "sourceIds": [
+          "G03-008-P"
+        ]
+      },
+      {
+        "title": "計入抬升岩層的自引力",
+        "equation": "ΓB = 2πGρ ≈ +1.006 μGal/cm",
+        "reason": "對垂直方向積分平板引力，代入 ρ＝2400 kg/m³，單位換算後與自由空間項相加。",
+        "assumptions": "平板沿水平延展，常密度近似忽略站旁地形與側向變化。",
+        "sourceIds": [
+          "G03-008-P"
+        ]
+      },
+      {
+        "title": "逐站抵消高程項",
+        "equation": "rSZHK = −47 − (−2.080)×18 ≈ −9.57 μGal",
+        "reason": "同一係數乘以其餘兩站 2 與 3 cm 的抬升，三站都能用表列精度核對。",
+        "assumptions": "重力以微伽、高度以公分輸入，未先將梯度捨入。",
+        "sourceIds": [
+          "G03-008-P"
+        ]
+      },
+      {
+        "title": "分組比較兩種觀測",
+        "equation": "Qgroup² = χ²GNSS/(3N) + χ²g，Qobs² = (χ²GNSS+χ²g)/(3N+1)",
+        "reason": "每個標準化殘差平方構成 χ²；對 N＝9 站的三分量先取平均，再與單一精密重力觀測相加，會提高該重力站相對權重。",
+        "assumptions": "沿用作者的 GNSS 誤差模型與 SZHK 重力精度，另兩站不代入此主要反演。",
+        "sourceIds": [
+          "G03-008-P"
+        ]
+      },
+      {
+        "title": "將不可辨識量寫成線性組合",
+        "equation": "δd ≈ Jslip δs + Jopen δv + Jwater δw",
+        "reason": "若兩列源靈敏度方向接近，有限觀測下的體積與水儲量可互相補償。可用跨時段 GNSS 與震源沿深度遷移檢驗源位置。",
+        "assumptions": "此式為導讀的局部線性化；各源項必須先計算獨立的前向響應。",
+        "sourceIds": [
+          "G03-008-P",
+          "G03-008-G",
+          "G03-008-S"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "SZHK 站在 3 月到 5 月期間的地下水位是否實際下降逾 40 公分，足以解釋約 −6 μGal 的殘差？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "G03-008-P"
+        ]
+      },
+      {
+        "question": "若依 GNSS 站方向保留共變異數，並輪流拿掉最近站，同一張開源仍能改善重力與留出站的預測嗎？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G03-008-P",
+          "G03-008-G"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "以三站抬升量重算布格修正後的重力變化",
+      "inputs": "論文表 2 的三組 Δg、Δh、r，及本頁封存的 check_gravity.py。",
+      "steps": [
+        "記錄表 2 的單位、測站名與差分方向。",
+        "以 2πGρ 換算每公分的平板貢獻，再加自由空間梯度。",
+        "執行 python3 check_gravity.py，對未捨入結果逐站比對。",
+        "只在最後取整，另外比較誤差約 2 μGal 的 SZHK 與其餘站可解析的訊號。"
+      ],
+      "baseline": "論文表 2 三站分別為 −10、−12、−1 μGal。",
+      "diagnostics": [
+        "交換高度正負號會讓首站殘差大幅偏離。",
+        "檢查 cm 與 m 的換算，以及 μGal 與 m s⁻² 的 10⁸ 倍。"
+      ],
+      "deliverables": [
+        "逐站殘差與論文表列值。",
+        "可重跑的 Python 標準函式庫腳本。"
+      ],
+      "compute": "一般電腦數秒內可完成。",
+      "scope": "已執行並核對表 2；斷層聯合反演和地面量測尚未重做。",
+      "expectedOutcome": "以同一套梯度和密度使三站各自回到表列精度。"
+    },
+    "sources": [
+      {
+        "id": "G03-008-P",
+        "title": "A possibility of fluid migration due to the 2023 M6.5 Noto Peninsula earthquake suggested from precise gravity measurements",
+        "url": "https://link.springer.com/article/10.1186/s40623-025-02153-5",
+        "type": "paper",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "Yoshiyuki Tanaka 等"
+        ],
+        "doi": "10.1186/s40623-025-02153-5",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "表 2、表 4、模型權重與作者署名。"
+      },
+      {
+        "id": "G03-008-I",
+        "title": "Optical Lattice Clocks Project – Achievements",
+        "url": "https://www.katori-project.t.u-tokyo.ac.jp/achievement.html",
+        "type": "institution",
+        "year": null,
+        "date": null,
+        "authors": [
+          "東京大学 KATORI 計畫"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "2025.3 的研究成果欄列全體作者、篇名與 DOI。"
+      },
+      {
+        "id": "G03-008-G",
+        "title": "Episodic transient deformation revealed by the analysis of multiple GNSS networks in the Noto Peninsula, central Japan",
+        "url": "https://doi.org/10.1038/s41598-023-35459-z",
+        "type": "paper",
+        "year": 2023,
+        "date": null,
+        "authors": [
+          "Takuya Nishimura 等"
+        ],
+        "doi": "10.1038/s41598-023-35459-z",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "多套 GNSS 網的非定常位移與震群期間源模型。"
+      },
+      {
+        "id": "G03-008-S",
+        "title": "Updip Fluid Flow in the Crust of the Northeastern Noto Peninsula, Japan, Triggered the 2023 Mw 6.2 Suzu Earthquake During Swarm Activity",
+        "url": "https://doi.org/10.1029/2023GL106023",
+        "type": "paper",
+        "year": 2023,
+        "date": null,
+        "authors": [
+          "Keisuke Yoshida 等"
+        ],
+        "doi": "10.1029/2023GL106023",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "同一事件採矩震級 Mw 6.2；原文依震源重定位與遷移估計流體作用。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G03-008-G",
+        "purpose": "先建立震群之前的形變時間序列與可能源深度。"
+      },
+      {
+        "sourceId": "G03-008-P",
+        "purpose": "從表 2 獨立重算變化，再看表 4 和作者選擇的聯合權重。"
+      },
+      {
+        "sourceId": "G03-008-S",
+        "purpose": "用震源遷移方向檢視重力模型容許的地下源位置。"
+      }
+    ],
+    "tags": [
+      "聯合反演",
+      "地震大地測量",
+      "地下流體",
+      "微伽"
+    ],
+    "checkedOn": "2026-12-01",
+    "status": "研究導讀，已執行局部數值核對",
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/G03-008/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  },
+  {
+    "id": "G03-009",
+    "collectionId": "G03",
+    "focusDisciplineId": "P07",
+    "title": "絕緣鈦尖晶石的線性比熱與動態自旋，能否來自同一個隨機單態？",
+    "titleEn": "Testing a frustrated random-singlet interpretation in insulating spinel titanates",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P04",
+      "C03"
+    ],
+    "institutionKey": "ni2026-094",
+    "institutionName": "The University of Osaka (UOsaka)",
+    "institutionRelation": "第一作者 Noriaki Hanasaki 任職大阪大學物理系。大阪大學理學研究科與共同作者公開說明比熱、核磁共振、中子及緲子實驗的分工。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-094"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-094",
+        "relation": "第一作者 Noriaki Hanasaki 任職大阪大學物理系。大阪大學理學研究科與共同作者公開說明比熱、核磁共振、中子及緲子實驗的分工。",
+        "sourceIds": [
+          "G03-009-P",
+          "G03-009-I"
+        ]
+      }
+    ],
+    "summary": "Mg 取代部分 Ti 後，鈦尖晶石的平均晶格保持立方形，局部的 Ti–Ti 距離卻分化。研究者以熱容追查低能激發，再用兩種時間尺度不同的磁性探針，判斷未能配對的自旋在亞開爾文溫度是否仍在變動。",
+    "researchQuestion": "交換作用強度的局部分散，能否同時解釋低溫比熱中的線性項與存在到 0.3 K 的自旋漲落？",
+    "whyFrontier": "少數雜質、許多微弱束縛的自旋對，或相互作用的集體激發，都可能留下低溫熱容。結構、熱與動力學三種觀測給這些解釋施加不同限制。",
+    "prerequisites": [
+      "四面體幾何受挫與交換作用",
+      "自旋二聚體配分函數及低溫熱容",
+      "NMR 與 μSR 的不同頻率視窗"
+    ],
+    "formalism": {
+      "equation": "H = Σ⟨ij⟩ Jᵢⱼ Sᵢ·Sⱼ；Cmag(T,H)/T ≈ γ(H)+a(H)T",
+      "notation": [
+        "Sᵢ 為 Ti³⁺ 局域自旋，Jᵢⱼ 隨鍵長與局部環境改變。",
+        "γ 是磁性比熱除以溫度後的低溫截距。"
+      ],
+      "assumptions": [
+        "第一式為解釋模型。低溫展開限於論文高場擬合的溫區與已估計的晶格背景。"
+      ],
+      "interpretation": "弱交換鍵提供低能尺度。測得截距本身並不能惟一決定有效自旋網路。"
+    },
+    "results": [
+      {
+        "claim": "圖 2B 在 x＝0.25、12.5 T 的樣品，報告 Cmag/T 截距約 4.0 ± 0.1 mJ mol⁻¹ K⁻²。",
+        "sourceIds": [
+          "G03-009-P"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "數值依賴因磁場、聲子與擬合窗所作的分解；絕緣樣品的線性比熱項可由磁激發產生。"
+      },
+      {
+        "claim": "局部結構可用四面體 Ti 位移的「二進二出」圖像描述。低溫緲子量測至 0.3 K 仍支持自旋有動態成分，作者用受挫的隨機單態及未成對自旋解釋多探針結果。",
+        "sourceIds": [
+          "G03-009-P",
+          "G03-009-B"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "結構位移遵守局域規則；其空間相關長度、自旋對的分布與完整基態波函數仍需不同量測限制。"
+      }
+    ],
+    "methods": [
+      "用中子對分布函數與晶格平均對稱性區分短程、長程結構。",
+      "對不同外場的熱容估計晶格背景，在強磁場檢查低溫截距。",
+      "對照核磁共振與縱場緲子緩和，檢驗靜止矩與緩慢漲落。"
+    ],
+    "derivation": [
+      {
+        "title": "清點磁性離子",
+        "equation": "n₃+n₄=2−x，3n₃+4n₄=8−2(1+x) ⇒ n₃=2−3x，n₄=2x",
+        "reason": "x＝0.25 對應每化學式名義上 1.25 個 Ti³⁺、0.50 個 Ti⁴⁺。這給出自旋數目的化學上限。",
+        "assumptions": "假設 Mg²⁺、O²⁻、化學計量氧與 Ti³⁺／Ti⁴⁺ 兩種價態。",
+        "sourceIds": [
+          "G03-009-P",
+          "G03-009-B"
+        ]
+      },
+      {
+        "title": "強交換鍵形成單態",
+        "equation": "S₁·S₂=[S(S+1)−3/2]/2 ⇒ E₀=−3J/4，E₁=J/4",
+        "reason": "一對自旋二分之一的反鐵磁鍵有能隙 J。兩種局域鍵距可造成不同交換尺度。",
+        "assumptions": "單一二聚體、J>0、零磁場；未含鄰近鍵與自旋軌道耦合。",
+        "sourceIds": [
+          "G03-009-P",
+          "G03-009-B"
+        ]
+      },
+      {
+        "title": "從局域能隙推導低溫權重",
+        "equation": "ZJ = 1+3e⁻ˣ，CJ/kB = 3x²e⁻ˣ/(1+3e⁻ˣ)²，x=J/(kBT)",
+        "reason": "把單態設為零能，再對 ln Z 微分。若 P(J) 在零附近有有限權重，代換 J＝xkBT 使 ∫P(J)CJ dJ 得到線性 T 尺度。",
+        "assumptions": "為導讀的獨立二聚體極限。強場會分裂三重態，本文高場截距的絕對值需要更完整模型。",
+        "sourceIds": [
+          "G03-009-P"
+        ]
+      },
+      {
+        "title": "界定聲子背景",
+        "equation": "Cphonon ≈ βT³，β ≤ Cp(9.9 K)/(9.9 K)³ ≈ 0.153 mJ mol⁻¹ K⁻⁴",
+        "reason": "代入論文約 148 mJ mol⁻¹ K⁻¹ 的熱容，以磁熱容非負給 β 上限，避免直接把整段熱容視作可扣掉的晶格基線。",
+        "assumptions": "9.9 K 附近採 Debye 低溫近似，其他成分為非負。",
+        "sourceIds": [
+          "G03-009-P"
+        ]
+      },
+      {
+        "title": "用頻率窗檢驗自旋是否運動",
+        "equation": "λ(B) ∝ ∫₀∞ ⟨S⊥(t)S⊥(0)⟩ cos(γμBt) dt",
+        "reason": "縱向磁場改變緲子取樣頻率。比較飽和溫區的場依賴與靜態隨機場解耦預期，再和 NMR 結果對讀。",
+        "assumptions": "弱耦合、平穩近似。多個緲子停駐位置與分布寬的時間尺度可改變線形。",
+        "sourceIds": [
+          "G03-009-P",
+          "G03-009-I"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若在不同 Mg 濃度固定相同的聲子背景推估策略，γ 的變化會更接近未配對自旋數量，還是極弱交換鍵的譜重？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G03-009-P",
+          "G03-009-B"
+        ]
+      },
+      {
+        "question": "能否用單一組局域相關時間分布同時預測 NMR 與 μSR 的場依賴，並在保留溫區外檢驗其適用性？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G03-009-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從圖 2 限制低溫熱容截距",
+      "inputs": "作者圖 2 的場別與溫度、晶格熱容估計說明、μSR 場與溫度曲線。",
+      "steps": [
+        "擷取各場的點位並保存圖像座標校正及擷取誤差。",
+        "以 9.9 K 的總熱容限制 β 範圍，建立 Cmag/T 對 T 的曲線。",
+        "固定外場依序改變最低與最高擬合溫度，估計截距與區間。",
+        "將可接受的截距範圍對照不同場與 μSR 低溫弛豫，記錄無法分辨的基態解釋。"
+      ],
+      "baseline": "在作者 12.5 T 的條件比較圖 2B 的截距。",
+      "diagnostics": [
+        "驗證每莫耳化學式與每莫耳自旋的正規化。",
+        "逐一報告背景 β 的系統誤差與圖像取值的差異。"
+      ],
+      "deliverables": [
+        "擬合窗、β 與截距的敏感度表。",
+        "附場標記的 Cmag/T 重畫圖及殘差。"
+      ],
+      "compute": "筆電即可分析圖像讀值；回到儀器時序需原始量熱與緲子計數。",
+      "scope": "已核對作者發表的結果與方法；此篇未執行圖像取點及聯合擬合。",
+      "expectedOutcome": "量化聲子上限和擬合窗對線性項的影響，定位不同探針可共同檢驗的溫區。"
+    },
+    "sources": [
+      {
+        "id": "G03-009-P",
+        "title": "Frustrated random-singlet state with ice-type structural fluctuation in spinel titanates",
+        "url": "https://doi.org/10.1073/pnas.2517926123",
+        "type": "paper",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "Noriaki Hanasaki 等"
+        ],
+        "doi": "10.1073/pnas.2517926123",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "2025 年 12 月 30 日先行刊出，編入 2026 年第 123 卷。核對圖 2 低溫比熱及文中 μSR 結果。"
+      },
+      {
+        "id": "G03-009-I",
+        "title": "大阪大学理学研究科・スピネルチタン酸化物のフラストレートしたランダムシングレット状態",
+        "url": "https://www.sci.osaka-u.ac.jp/ja/wp-content/uploads/2020/08/pr_hanasaki-2.pdf",
+        "type": "institution",
+        "year": 2026,
+        "date": null,
+        "authors": [
+          "大阪大学理学研究科 等"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "2026 年 1 月 19 日校方發布的實驗說明、作者與期刊資訊。"
+      },
+      {
+        "id": "G03-009-B",
+        "title": "Nanoscale ice-type structural fluctuation in spinel titanates",
+        "url": "https://link.aps.org/accepted/10.1103/PhysRevB.98.134443",
+        "type": "paper",
+        "year": 2018,
+        "date": null,
+        "authors": [
+          "S. Torigoe 等"
+        ],
+        "doi": "10.1103/PhysRevB.98.134443",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "作者接收稿 Fig. 1 及 PDF、EXAFS 對局域 Ti 位移的限制。"
+      },
+      {
+        "id": "G03-009-C",
+        "title": "Correction for Hanasaki et al., Frustrated random-singlet state with ice-type structural fluctuation in spinel titanates",
+        "url": "https://doi.org/10.1073/pnas.2601573123",
+        "type": "correction",
+        "year": 2026,
+        "date": null,
+        "authors": [
+          "PNAS 與原作者"
+        ],
+        "doi": "10.1073/pnas.2601573123",
+        "status": "publisher-correction",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "校勘 Takehito Nakano 的署名，以更正後的拼寫索引。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G03-009-B",
+        "purpose": "先從局域鍵長圖辨識結構冰規則。"
+      },
+      {
+        "sourceId": "G03-009-P",
+        "purpose": "重算聲子上限，再對照高場熱容和低溫緲子結果。"
+      },
+      {
+        "sourceId": "G03-009-C",
+        "purpose": "使用更正後的作者表追查資料及合作者。"
+      }
+    ],
+    "tags": [
+      "隨機單態",
+      "量子磁性",
+      "μSR",
+      "熱容"
+    ],
+    "checkedOn": "2026-12-01",
+    "status": "研究導讀，尚未重現",
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/G03-009/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  },
+  {
+    "id": "G03-010",
+    "collectionId": "G03",
+    "focusDisciplineId": "P07",
+    "title": "七層 MnBi₂Te₄ 的霍爾平台，如何分辨表層與內層的自旋重排？",
+    "titleEn": "Surface and bulk spin reorientation in antiferromagnetic quantum Hall transport",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P05",
+      "X06"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionName": "Tsinghua University",
+    "institutionRelation": "共同第一作者 Zichen Lian、Yongchao Wang 與通訊作者 Jinsong Zhang、Yayu Wang 署名北京清華大學物理系。本文由清華與中國人民大學等單位合作。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "共同第一作者 Zichen Lian、Yongchao Wang 與通訊作者 Jinsong Zhang、Yayu Wang 署名北京清華大學物理系。本文由清華與中國人民大學等單位合作。",
+        "sourceIds": [
+          "G03-010-P",
+          "G03-010-I"
+        ]
+      }
+    ],
+    "summary": "把七個磁性七原子層疊成元件後，MnBi₂Te₄ 的上下表面可以處在不同環境。研究藉雙方向磁場與閘極電壓追蹤霍爾量子化的變化，再問一端受到氧化鋁覆層影響的反鐵磁鏈，能否解釋七層樣品出現的兩個分離轉折。",
+    "researchQuestion": "什麼樣的端點交換與各向異性能在七層元件產生兩階段自旋傾轉？導電資料究竟對層別磁矩給了多少限制？",
+    "whyFrontier": "均勻、奇數層反鐵磁鏈原本預測一次主要傾轉。實驗中額外轉折與面內場增強量子化，都能拿來排除一部分端點參數與磁序圖像。",
+    "prerequisites": [
+      "二維導電張量、量子異常霍爾效應",
+      "反鐵磁交換、易軸各向異性與 Zeeman 能",
+      "熱活化輸運與亞穩態能量極小化"
+    ],
+    "formalism": {
+      "equation": "U/(μ₀Ms) = (HJ/2)Σjᵢcos(θᵢ−θᵢ₊₁) − (HK/2)Σkᵢcos²θᵢ − Σ(Hz cosθᵢ + Hx sinθᵢ)",
+      "notation": [
+        "θᵢ 相對層法線 z；相鄰層的 j₁、j₆ 分別為 Jb、Jt，第七層的 k₇＝Kt，其他係數為 1。",
+        "層間求和有六項，層內與磁場求和各有七項。"
+      ],
+      "assumptions": [
+        "每一層以固定長度的共面宏觀磁矩近似；忽略層內磁疇與空間不均勻。"
+      ],
+      "interpretation": "端點交換決定表層磁矩是否與內部一起轉動。能量的局部極小解可與輸運轉折場對照。"
+    },
+    "results": [
+      {
+        "claim": "作者觀察到適當面內場可擴大七層元件的量子異常霍爾平台，並提高特定場區的輸運活化能隙。",
+        "sourceIds": [
+          "G03-010-P",
+          "G03-010-I"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "輸運給出宏觀導電響應。將一個轉折指派給特定表面磁矩需要額外模型。"
+      },
+      {
+        "claim": "補充資料圖 S6b 的理想七層鏈只顯示整體傾轉。圖 S7 在 μ₀HJ＝5.14 T、HK＝0.3HJ、Jb＝1、Kt＝5 時，Jt≤0.3 的掃描出現兩個分離的傾轉。",
+        "sourceIds": [
+          "G03-010-S"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "0.3 是這組參數掃描的模型條件；圖中並未獨立量出表層交換常數。"
+      }
+    ],
+    "methods": [
+      "由同一閘極及溫度下的縱、橫向電阻識別低耗散量子化區域。",
+      "分別掃描垂直與面內磁場，保留掃場歷史，檢視轉折及活化能。",
+      "以補充資料 C 節的開邊界七自旋能量，比較均勻端點與不對稱端點。"
+    ],
+    "derivation": [
+      {
+        "title": "由量測求導電張量",
+        "equation": "σxx = ρxx/(ρxx²+ρyx²)，|σxy| = |ρyx|/(ρxx²+ρyx²)",
+        "reason": "反演反對稱的二維霍爾電阻率張量。在 ρxx 很小且 |ρyx|→h/e² 時，|σxy| 接近 e²/h。",
+        "assumptions": "假設面內縱向近似各向同性，幾何校正已將電阻換為方塊電阻率。",
+        "sourceIds": [
+          "G03-010-P",
+          "G03-010-B"
+        ]
+      },
+      {
+        "title": "計算奇數層低場磁矩",
+        "equation": "Mz/Ms = Σᵢcosθᵢ = 4−3 = 1",
+        "reason": "沿 z 軸交替排列的七層鏈兩端同向。低場每層獨立計數可作數值程式的起始檢查。",
+        "assumptions": "各層磁化強度相同、單疇、θ 為 0 或 π。",
+        "sourceIds": [
+          "G03-010-S"
+        ]
+      },
+      {
+        "title": "讓一個端點與其餘各層分開",
+        "equation": "ΔUexchange/(μ₀Ms) = (HJ/2)(Jt−1)cos(θ₆−θ₇)",
+        "reason": "改變末端鍵會移動第七層轉動的代價。再改 Kt 可測試端層更偏好 z 軸的影響。",
+        "assumptions": "僅改末端鍵的式子保持其餘角度不變；得到新平衡時需重新極小化所有角度。",
+        "sourceIds": [
+          "G03-010-S"
+        ]
+      },
+      {
+        "title": "追蹤穩定分支",
+        "equation": "∂U/∂θᵢ=0，λmin(∂²U/∂θᵢ∂θⱼ)>0",
+        "reason": "每一個場值尋找多組局部極小，再用前一場值的解繼續掃描。比較總能量、磁化與不同分支，可分辨能階交叉與局部失穩。",
+        "assumptions": "假設準靜態共同面內轉動；忽略熱激發躍遷和有限掃場速率。",
+        "sourceIds": [
+          "G03-010-S"
+        ]
+      },
+      {
+        "title": "由溫度掃描取活化尺度",
+        "equation": "d ln σxx/d(1/T) = −Δ/(2kB)",
+        "reason": "在啟動行為的溫區擬合直線，再於不同面內場比較斜率。和 Mz 的轉折對讀可檢驗輸運對磁序的敏感度。",
+        "assumptions": "依費米能階位於能隙附近的熱活化模型；跳躍導電與並聯通道可使低溫斜率偏離。",
+        "sourceIds": [
+          "G03-010-P",
+          "G03-010-I"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若同一總磁化曲線可由多組 Jt、Kt 產生，哪些面內場與閘極掃描能區分這些解？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G03-010-P",
+          "G03-010-S"
+        ]
+      },
+      {
+        "question": "若對同一元件取得局域磁性成像，兩個輸運轉折是否分別伴隨表面及內部磁矩的傾轉？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G03-010-P",
+          "G03-010-I",
+          "G03-010-S"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重建補充圖 S6、S7 的七層能量分支",
+      "inputs": "補充資料 C 節公式、圖 S6–S8 的 HJ、HK、Jb、Jt、Kt 與外場方向。",
+      "steps": [
+        "先設所有端點係數為 1，從交錯磁化與多組擾動角度出發。",
+        "在固定 Hz 上極小化 U，計算 Hessian 和 Mz，排除不穩定駐點。",
+        "用圖 S7 的 Jt 網格與 Kt＝5 重做升降場掃描，同時保存最低能量解與延續分支。",
+        "把表層角度、內層角度、dMz/dHz 的變化對到 S6、S7 的轉折，另做面內場敏感度。"
+      ],
+      "baseline": "以圖 S6b 的均勻七層和 S7 的端點掃描做兩種基線。",
+      "diagnostics": [
+        "將角度統一為弧度，確保端點只含一個交換鄰居。",
+        "縮小場步並增加初態，確認第二個轉折並非求解器跳枝。"
+      ],
+      "deliverables": [
+        "逐層 θᵢ 與場值的分支表。",
+        "端點耦合與轉折場圖、不同初態的穩定性比較。"
+      ],
+      "compute": "七變數非線性最佳化可在一般筆電執行。",
+      "scope": "已核對模型、參數與作者輸運解釋；本篇未重跑自旋鏈或元件電性量測。",
+      "expectedOutcome": "可重建均勻七層與不對稱端點的磁響應差異，並標示與實驗資料仍有歧義的區域。"
+    },
+    "sources": [
+      {
+        "id": "G03-010-P",
+        "title": "Antiferromagnetic quantum anomalous Hall effect under spin flips and flops",
+        "url": "https://www.nature.com/articles/s41586-025-08860-z",
+        "type": "paper",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "Zichen Lian、Yongchao Wang 等"
+        ],
+        "doi": "10.1038/s41586-025-08860-z",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "研究七個七原子層的器件。核對輸運量、磁場控制與活化能討論。"
+      },
+      {
+        "id": "G03-010-I",
+        "title": "Quantum Anomalous Hall effect in an Antiferromagnetic Topological Insulator",
+        "url": "https://www.tsinghua.edu.cn/en/info/1418/14802.htm",
+        "type": "institution",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "Tsinghua University"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "校方原始圖解與論文出處，包含面內場、元件結構與磁序控制。"
+      },
+      {
+        "id": "G03-010-S",
+        "title": "Supplementary Information for Antiferromagnetic quantum anomalous Hall effect under spin flips and flops",
+        "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-025-08860-z/MediaObjects/41586_2025_8860_MOESM1_ESM.pdf",
+        "type": "supplement",
+        "year": 2025,
+        "date": null,
+        "authors": [
+          "Zichen Lian 等"
+        ],
+        "doi": null,
+        "status": "publisher-supplement",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對作者署名、C 節七層能量式、S6 的對稱端點、S7–S9 的參數與面內場掃描。"
+      },
+      {
+        "id": "G03-010-B",
+        "title": "Quantum anomalous Hall effect in intrinsic magnetic topological insulator MnBi₂Te₄",
+        "url": "https://doi.org/10.1126/science.aax8156",
+        "type": "paper",
+        "year": 2020,
+        "date": null,
+        "authors": [
+          "Yujun Deng 等"
+        ],
+        "doi": "10.1126/science.aax8156",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "原始輸運實驗的材料、奇數層薄片及量子化電阻基準。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G03-010-B",
+        "purpose": "比較早期薄片的量子化量測與新元件的參數範圍。"
+      },
+      {
+        "sourceId": "G03-010-S",
+        "purpose": "先獨立推得理想鏈 Mz，再逐項檢查 S6、S7 的模型假設。"
+      },
+      {
+        "sourceId": "G03-010-P",
+        "purpose": "將模型得到的自旋重排與輸運平台對照。"
+      }
+    ],
+    "tags": [
+      "反鐵磁",
+      "量子異常霍爾",
+      "表面自旋傾轉",
+      "磁性拓樸材料"
+    ],
+    "checkedOn": "2026-12-01",
+    "status": "研究導讀，尚未重現",
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/G03-010/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  },
+  {
+    "id": "G03-011",
+    "collectionId": "G03",
+    "focusDisciplineId": "X04",
+    "title": "二十九座城市的綠地覆蓋差異，為何小於估計的降溫服務差異？",
+    "titleEn": "Reconstructing urban greenspace cooling disparities from spatial coefficients and city means",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X04",
+      "E03",
+      "M06"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionName": "Peking University (PKU)",
+    "institutionRelation": "共同第一作者 Shuliang Ren、Zhou Huang 署名北京大學遙感與地理信息系統研究所等單位，Huang 為通訊作者。北京大學時空感知實驗室公開研究說明。",
+    "level": "博士／研究",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "共同第一作者 Shuliang Ren、Zhou Huang 署名北京大學遙感與地理信息系統研究所等單位，Huang 為通訊作者。北京大學時空感知實驗室公開研究說明。",
+        "sourceIds": [
+          "G03-011-P",
+          "G03-011-I"
+        ]
+      }
+    ],
+    "summary": "相同面積的綠地在不同街區未必對應相同的極端高溫變化。研究者將 29 個中國城市劃成 1 公里格網，分別估計綠覆率、局部降溫效率與兩者乘積，再查各城之間、同一城內各地以及居民之間的差距。",
+    "researchQuestion": "在城市邊界及統計單位固定時，綠覆率與局部效率的共變異，會放大還是縮小降溫服務的離散程度？已公開的圖 1 彙整表能重算幾個跨城統計量？",
+    "whyFrontier": "由相同的衛星觀測推出規劃意義，需跨越三層尺度，分別是地表溫度的事件頻率、格網尺度的回歸關聯，以及以居住人口估計的受益分布。每次加總都可能改變排名。",
+    "prerequisites": [
+      "核加權最小平方法與局部共線性",
+      "遙測地表溫度及熱事件門檻",
+      "加權變異數與空間單元尺度問題"
+    ],
+    "formalism": {
+      "equation": "CCᵢ = GACᵢ |β̂green(uᵢ,vᵢ)|，CVw(x) = √[Σwᵢ(xᵢ−μw)²/Σwᵢ] / μw",
+      "notation": [
+        "GAC 是綠覆率（0 到 1），CE＝|β̂green| 為每單位覆蓋率對應的熱事件數變化尺度。",
+        "w 可取等權格網或居住人口，μw＝Σwᵢxᵢ/Σwᵢ。跨城市核算另列樣本及母體標準差。"
+      ],
+      "assumptions": [
+        "空間迴歸採高斯權重核與選定頻寬，城市格網與人口須對齊。"
+      ],
+      "interpretation": "綠覆率及效率的空間共變異可改變其乘積的分布；估計反映空間關聯，個人暴露仍需移動軌跡資訊。"
+    },
+    "results": [
+      {
+        "claim": "論文圖 1b 正文列出跨城 CV 為 0.24、0.56、0.72。從作者公開的 29 城平均表採樣本標準差重算，依序得到 0.242155、0.555967、0.726174。末項取兩位小數為 0.73，與正文相差 0.01。",
+        "sourceIds": [
+          "G03-011-P",
+          "G03-011-T",
+          "G03-011-K"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "改採母體標準差得到 0.237944、0.546297、0.713544，亦未同時吻合三項。城市等權平均綠覆率 29.897%，正文為 30.08%；現有檔案不足以確定差異原因。"
+      },
+      {
+        "claim": "圖 2a 對各城內部分別計算後再跨城平均。綠覆率與降溫容量的空間 CV 分別約 0.53、0.60，以居住人口加權後約 0.59、0.66。 從作者 WorldPop 彙整表實算分別為 0.531820、0.595647、0.588161、0.658729，四項均吻合正文精度。",
+        "sourceIds": [
+          "G03-011-P",
+          "G03-011-W"
+        ],
+        "evidenceLevel": "full-text",
+        "limits": "這組數字描述城市內部格網。單一城市平均值抹去了城內異質性，圖 1 資料表無法獨立推出圖 2。"
+      }
+    ],
+    "methods": [
+      "對每個城市分別建立日／夜高溫門檻，計算 2020 年每格超標次數。",
+      "用高斯核的地理加權回歸，以局部綠覆率斜率及其乘積估算效率、容量。",
+      "在不同空間層級及人口權重下比較 CV，並用作者固定版本城市表測試可重算性。"
+    ],
+    "derivation": [
+      {
+        "title": "先定義觀測量",
+        "equation": "EHIᵢ = Σt 1[Lday,ᵢt > Qday,0.9] + Σt 1[Lnight,ᵢt > Qnight,0.9]",
+        "reason": "以同城歷史日、夜地表溫度分布各定第 90 百分位，累計 2020 年超標次數。",
+        "assumptions": "依論文採 2002–2022 參考期；日夜可在同一日各貢獻一次。",
+        "sourceIds": [
+          "G03-011-P"
+        ]
+      },
+      {
+        "title": "在每個格網估局部斜率",
+        "equation": "∂β (y−Xβ)ᵀWᵢ(y−Xβ)=0 ⇒ β̂ᵢ=(XᵀWᵢX)⁻¹XᵀWᵢy",
+        "reason": "由式 1、2 的加權常態方程得到局部係數。近鄰對該格網的熱環境估計權重較高。",
+        "assumptions": "設計矩陣需在當地有足夠秩；頻寬與都市邊界均會影響近鄰。",
+        "sourceIds": [
+          "G03-011-P"
+        ]
+      },
+      {
+        "title": "把覆蓋關聯轉成服務量",
+        "equation": "CEᵢ=|β̂green,ᵢ|，CCᵢ=CEᵢGACᵢ",
+        "reason": "式 3、4 先取局部負斜率的大小，再乘上該格實際綠覆率。相同 GAC 仍可有不同 CC。",
+        "assumptions": "衛星熱事件及模型共變數固定。轉用其他地點前應檢查綠地係數符號。",
+        "sourceIds": [
+          "G03-011-P",
+          "G03-011-K"
+        ]
+      },
+      {
+        "title": "先乘後平均留下共變異",
+        "equation": "mean(CC) = mean(CE)mean(GAC)+cov₀(CE,GAC)",
+        "reason": "把兩個變數分解成平均加偏差後展開，可得均勻覆蓋與局部高效率是否重疊。",
+        "assumptions": "同一城市、同一格網集合與等權母體共變異。換權重須同步改平均與共變異。",
+        "sourceIds": [
+          "G03-011-P",
+          "G03-011-T"
+        ]
+      },
+      {
+        "title": "明確列出標準差分母",
+        "equation": "CV₁ = √[Σ(xc−x̄)²/(n−1)]/x̄；CV₀ = CV₁√[(n−1)/n]",
+        "reason": "由作者城市平均表逐欄計算 n＝29 的跨城變異。覆蓋率單位採比例或百分比會抵消，樣本分母則會影響最後一位。",
+        "assumptions": "各城等權且平均非零；這一步無法還原人口加權或各城內部 CV。",
+        "sourceIds": [
+          "G03-011-P",
+          "G03-011-T",
+          "G03-011-K"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若將居住人口換成通勤及季節遷徙的逐時位置，哪些人口群的降溫受益差距會改變？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "G03-011-P"
+        ]
+      },
+      {
+        "question": "若以同一批格網、同一城市遮罩重建城市表，再檢查綠地代理變數、缺值與分母，能否定位容量 CV 的 0.01 差異？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G03-011-P",
+          "G03-011-T",
+          "G03-011-K"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "分別核算圖 1b 的跨城 CV 與圖 2a 的城內 CV 平均",
+      "inputs": "作者的 city_means.csv 與 city_cv_results_worldpop.csv（各 29 城）、Apache 2.0 授權和 check_city_cv.py。",
+      "steps": [
+        "下載資料表和腳本到同一資料夾，執行 python3 check_city_cv.py。",
+        "由腳本核對 SHA-256、記錄數與城市名稱唯一性，再讀取 Coverage、Coefficient、Capacity。",
+        "分別用樣本與母體標準差計算跨城 CV，除以相同的城市等權平均。",
+        "只在最後取小數兩位，比對圖 1b 正文；保留容量差異並列出平均覆蓋率。",
+        "用第二個表中已計算的格網等權與人口加權 CV，各自對 29 城取平均，核對圖 2a 正文的四個值。"
+      ],
+      "baseline": "正文列 0.24、0.56、0.72 與平均覆蓋率 30.08%。 圖 2a 則列空間 0.53、0.60 與人口加權 0.59、0.66。",
+      "diagnostics": [
+        "確認沒有乘以人口或城市面積。",
+        "將樣本改為母體分母，驗證結果之比為 √(28/29)。"
+      ],
+      "deliverables": [
+        "兩份作者城市表、校驗碼與圖 2a 四個均值。",
+        "三欄均值、兩種 CV、逐項判讀的可重跑腳本。"
+      ],
+      "compute": "Python 3 標準函式庫即可離線執行。",
+      "scope": "已重算圖 1b 兩個吻合的樣本 CV 及一個末位差異，並由已彙整的圖 2 數據重現四個發表均值。公開庫未含 GWR 擬合程式及原始處理資料，本次未重做遙測前處理與局部迴歸。",
+      "expectedOutcome": "讀者可驗證跨城離散程度由覆蓋率至容量逐步升高，並定位不能照正文精度重算之處。"
+    },
+    "sources": [
+      {
+        "id": "G03-011-P",
+        "title": "Beyond inequality to inequity: rethinking spatial and population disparities in green cooling effects across China’s major cities",
+        "url": "https://doi.org/10.1038/s42949-026-00438-6",
+        "type": "paper",
+        "year": 2026,
+        "date": null,
+        "authors": [
+          "Shuliang Ren、Zhou Huang 等"
+        ],
+        "doi": "10.1038/s42949-026-00438-6",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "方法式 1–4、圖 1b、圖 2a 及個人移動／尺度限制。"
+      },
+      {
+        "id": "G03-011-I",
+        "title": "学术成果丨绿地一样多，降温服务就一样公平吗？",
+        "url": "https://3slab.pku.edu.cn/info/1028/3265.htm",
+        "type": "institution",
+        "year": 2026,
+        "date": null,
+        "authors": [
+          "北京大學時空感知實驗室"
+        ],
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "研究團隊的校方成果說明及論文出版資訊。"
+      },
+      {
+        "id": "G03-011-K",
+        "title": "Data and Code for Green Cooling Inequity in China’s Major Cities",
+        "url": "https://github.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/tree/875c4e782610ac51f55b8d2f14d4c7395212b573",
+        "type": "code",
+        "year": 2026,
+        "date": null,
+        "authors": [
+          "Shuliang Ren 等"
+        ],
+        "doi": null,
+        "status": "author-repository",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "固定 Git 提交的圖表程式與資料字典。README 說明公開內容由格網層級估計值開始。"
+      },
+      {
+        "id": "G03-011-T",
+        "title": "Figure 1 city-level means: Coverage, Coefficient, Capacity",
+        "url": "https://raw.githubusercontent.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/875c4e782610ac51f55b8d2f14d4c7395212b573/data/01_fig1_city_summary/city_means.csv",
+        "type": "data",
+        "year": 2026,
+        "date": null,
+        "authors": [
+          "Shuliang Ren 等"
+        ],
+        "doi": null,
+        "status": "author-data",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "已讀取全部 29 列，核對三項跨城 CV 與摘要表精度，並保存 SHA-256。"
+      },
+      {
+        "id": "G03-011-W",
+        "title": "Figure 2 WorldPop within-city spatial and population-weighted coefficients of variation",
+        "url": "https://raw.githubusercontent.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/875c4e782610ac51f55b8d2f14d4c7395212b573/data/02_fig2_cv/city_cv_results_worldpop.csv",
+        "type": "data",
+        "year": 2026,
+        "date": null,
+        "authors": [
+          "Shuliang Ren 等"
+        ],
+        "doi": null,
+        "status": "author-data",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "作者固定版本的 29 城內部格網等權與人口加權 CV。已自此表重算圖 2a 四項正文均值。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G03-011-P",
+        "purpose": "先讀圖 1b、2a 圖說，界定每個統計量針對哪一層樣本。"
+      },
+      {
+        "sourceId": "G03-011-K",
+        "purpose": "從作者 README 確認公開資料起點，再檢查圖表程式與欄名。"
+      },
+      {
+        "sourceId": "G03-011-T",
+        "purpose": "親自計算城市間的均值與 CV，同時保留不一致的末位。"
+      },
+      {
+        "sourceId": "G03-011-W",
+        "purpose": "對同城格網 CV 的 29 個值取平均，驗證圖 2a 並比較兩張圖使用的統計單位。"
+      }
+    ],
+    "tags": [
+      "城市氣候",
+      "空間迴歸",
+      "極端高溫",
+      "環境公平"
+    ],
+    "checkedOn": "2026-12-01",
+    "status": "研究導讀，已執行局部數值核對",
+    "sourceArchive": {
+      "manifest": "sources/global-frontier/G03-011/manifest.json",
+      "policy": "metadata-and-open-materials"
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "dossierId": "G03-003",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "notes": [
+    "僅轉錄少量計量結果供逐項數值檢查。本站撰寫的程式列明表格 DOI、單位、上限與計算假設。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G03-003/check_budget.py",
+      "sha256": "f675e740017d4ecb1cdabab56af5b7c9991eb541a7ce1d1094c3d22762b603e9"
+    },
+    "summary": "已從表 I 重算 −6502.84×10⁻¹⁹。八項不確定度的中心值平方和開根為 5.5627×10⁻¹⁹，取位和三個上限與公布總值 5.5×10⁻¹⁹ 相容。"
+  }
+}

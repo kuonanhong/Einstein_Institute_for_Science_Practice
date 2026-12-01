@@ -1,0 +1,37 @@
+{
+  "dossierId": "G03-011",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G03-011/city_means.csv",
+      "url": "https://raw.githubusercontent.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/875c4e782610ac51f55b8d2f14d4c7395212b573/data/01_fig1_city_summary/city_means.csv",
+      "license": "Apache-2.0",
+      "description": "Ren et al. 作者公開的圖 1 城市彙整值。29 城、原檔未修改。",
+      "sha256": "898e3c96ae36e939f5e1574d61626e47ffe123768bbc1f9b78effedf4749ae02"
+    },
+    {
+      "path": "sources/global-frontier/G03-011/city_cv_results_worldpop.csv",
+      "url": "https://raw.githubusercontent.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/875c4e782610ac51f55b8d2f14d4c7395212b573/data/02_fig2_cv/city_cv_results_worldpop.csv",
+      "license": "Apache-2.0",
+      "description": "Ren et al. 作者公開的 WorldPop 城內 CV 衍生表。29 城、原檔未修改。",
+      "sha256": "8e33b613ab062dd2576deb5105831f934f5286d636a3a06761821c0208b837fb"
+    },
+    {
+      "path": "sources/global-frontier/G03-011/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/875c4e782610ac51f55b8d2f14d4c7395212b573/LICENSE",
+      "license": "Apache-2.0",
+      "description": "作者儲存庫隨附的完整 Apache 2.0 授權原文。",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  ],
+  "notes": [
+    "正文的資料定位、論文方法與機構署名見本專題來源紀錄。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G03-011/check_city_cv.py",
+      "sha256": "8dc09e8a3d39d749dcc6b589249e9d75bdd1ac22d5814f8dcf3d31badebf06ef"
+    },
+    "summary": "重算 29 城市的跨城變異係數與綠覆率均值。樣本 CV 的前兩項吻合，容量 0.726174 與正文 0.72 有末位差異。 另外重現圖 2a 四項跨城平均的城內 CV。"
+  }
+}

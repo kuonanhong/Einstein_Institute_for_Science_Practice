@@ -1,0 +1,24 @@
+{
+  "dossierId": "G03-006",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G03-006/analysis-masks.zip",
+      "sha256": "a345ffbdd397ab173fde451000fd359de67673d83b498d351b3079b68abc1981",
+      "url": "https://zenodo.org/records/15874385/files/H2S6P2019Condensed_v1.zip",
+      "license": "CC-BY-4.0",
+      "description": "Lothar Maisenbacher，Dataset for the hydrogen 2S-6P transition measurement at MPQ，Zenodo v1（2026）。本站從原始 ZIP 內層選出 17 份主分析遮罩並重新壓縮，CSV 逐位元保留原貌。"
+    }
+  ],
+  "notes": [
+    "原作 Lothar Maisenbacher（2026），Dataset for the hydrogen 2S-6P transition measurement at MPQ，https://doi.org/10.5281/zenodo.15874385 。CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。原始 ZIP 的 MD5 已核對為 55dcfccfde9b5c755faddd49cdc45d78。",
+    "由內層 2026-01-03_condensed_dataset.zip 擷取各 G 群組的 *_scans_valid_main_analysis_mask.csv，沿用原路徑及內容。程式亦可讀取完整原檔。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G03-006/check_hydrogen.py",
+      "sha256": "b1c26a7e3170f611599c661b6670d116e7aaab16da7ab346c1c3d019ad59b8e8"
+    },
+    "summary": "用完整作者檔與本站節錄各執行一次，均得到上方 3155、下方 2861，以及 730690248610.79 kHz。"
+  }
+}

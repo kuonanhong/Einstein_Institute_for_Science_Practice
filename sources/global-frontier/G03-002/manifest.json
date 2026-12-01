@@ -1,0 +1,15 @@
+{
+  "dossierId": "G03-002",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "notes": [
+    "重算採用論文中少量事實數值，程式為本站撰寫。原始 HST 曝光由 MAST 提供。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G03-002/check_geometry.py",
+      "sha256": "d9733ca0ab07549cfe7f370a9342e04f1ba1d24bc145da1484d233859c18590f"
+    },
+    "summary": "已從論文座標重算兩次發現位置相距 1.2640″，角域條件比例為 0.100。cs1 的八年膨脹例給出 4.997 m/s。"
+  }
+}

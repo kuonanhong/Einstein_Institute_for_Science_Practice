@@ -228,12 +228,14 @@
     "dossierIds": [
       "D-E02",
       "B01-006",
+      "G03-011",
       "G02-011",
       "G01-010"
     ],
     "disciplineIds": [
       "E02",
       "X01",
+      "X04",
       "E06",
       "X02"
     ],
@@ -267,6 +269,22 @@
             "id": "B01-006-I",
             "url": "https://www.aais.pku.edu.cn/",
             "title": "北京大学前沿交叉学科研究院"
+          }
+        ]
+      },
+      {
+        "dossierId": "G03-011",
+        "relation": "共同第一作者 Shuliang Ren、Zhou Huang 署名北京大學遙感與地理信息系統研究所等單位，Huang 為通訊作者。北京大學時空感知實驗室公開研究說明。",
+        "sources": [
+          {
+            "id": "G03-011-P",
+            "url": "https://doi.org/10.1038/s42949-026-00438-6",
+            "title": "Beyond inequality to inequity: rethinking spatial and population disparities in green cooling effects across China’s major cities"
+          },
+          {
+            "id": "G03-011-I",
+            "url": "https://3slab.pku.edu.cn/info/1028/3265.htm",
+            "title": "学术成果丨绿地一样多，降温服务就一样公平吗？"
           }
         ]
       },
@@ -352,12 +370,14 @@
     "dossierIds": [
       "D-M05",
       "B01-008",
+      "G03-010",
       "G02-010",
       "G01-009"
     ],
     "disciplineIds": [
       "M05",
       "X02",
+      "P07",
       "P03",
       "X04"
     ],
@@ -386,6 +406,22 @@
             "id": "B01-008-I",
             "url": "https://www.au.tsinghua.edu.cn/info/1062/3677.htm",
             "title": "清华大学自动化系生命基础模型实验室合作发表人工智能细胞大模型"
+          }
+        ]
+      },
+      {
+        "dossierId": "G03-010",
+        "relation": "共同第一作者 Zichen Lian、Yongchao Wang 與通訊作者 Jinsong Zhang、Yayu Wang 署名北京清華大學物理系。本文由清華與中國人民大學等單位合作。",
+        "sources": [
+          {
+            "id": "G03-010-P",
+            "url": "https://www.nature.com/articles/s41586-025-08860-z",
+            "title": "Antiferromagnetic quantum anomalous Hall effect under spin flips and flops"
+          },
+          {
+            "id": "G03-010-I",
+            "url": "https://www.tsinghua.edu.cn/en/info/1418/14802.htm",
+            "title": "Quantum Anomalous Hall effect in an Antiferromagnetic Topological Insulator"
           }
         ]
       },
@@ -793,11 +829,13 @@
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
       "B01-016",
+      "G03-008",
       "G02-008",
       "G01-007"
     ],
     "disciplineIds": [
       "X05",
+      "E02",
       "E05",
       "C06"
     ],
@@ -815,6 +853,22 @@
             "id": "B01-016-I",
             "url": "https://www.t.u-tokyo.ac.jp/en/press/pr2025-11-26-002",
             "title": "Resolving the dilemma between hardware scale and computational speed in fault-tolerant quantum computers"
+          }
+        ]
+      },
+      {
+        "dossierId": "G03-008",
+        "relation": "第一作者 Yoshiyuki Tanaka 署名東京大學地球行星科學專攻，合作者亦來自該校地震研究所。東京大學的研究計畫目錄另列此文與 DOI。",
+        "sources": [
+          {
+            "id": "G03-008-P",
+            "url": "https://link.springer.com/article/10.1186/s40623-025-02153-5",
+            "title": "A possibility of fluid migration due to the 2023 M6.5 Noto Peninsula earthquake suggested from precise gravity measurements"
+          },
+          {
+            "id": "G03-008-I",
+            "url": "https://www.katori-project.t.u-tokyo.ac.jp/achievement.html",
+            "title": "Optical Lattice Clocks Project – Achievements"
           }
         ]
       },
@@ -1131,6 +1185,7 @@
     "dossierIds": [
       "D-P03",
       "B01-021",
+      "G03-001",
       "G02-001",
       "G01-001",
       "G01-003"
@@ -1138,6 +1193,7 @@
     "disciplineIds": [
       "P03",
       "M06",
+      "E02",
       "P05",
       "X02"
     ],
@@ -1171,6 +1227,22 @@
             "id": "B01-021-I",
             "url": "https://profiles.stanford.edu/emmanuel-candes?tab=bio",
             "title": "Emmanuel Candes — Stanford Profiles"
+          }
+        ]
+      },
+      {
+        "dossierId": "G03-001",
+        "relation": "第一作者 Annie H. Cheng 與合作者 Dustin M. Schroeder 署名史丹佛大學。論文列明作者單位，Schroeder 的史丹佛研究者頁面亦收錄同題成果。",
+        "sources": [
+          {
+            "id": "G03-001-P",
+            "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025GL120182",
+            "title": "Anisotropic Melt Inclusions as a Confounding Signal for Ice-Penetrating Radar Observations"
+          },
+          {
+            "id": "G03-001-I",
+            "url": "https://profiles.stanford.edu/dustin-schroeder",
+            "title": "Dustin Schroeder — Stanford Profiles"
           }
         ]
       },
@@ -1360,6 +1432,7 @@
     "dossierIds": [
       "D-P06",
       "B01-025",
+      "G03-002",
       "G02-002",
       "G01-001",
       "G01-002"
@@ -1367,6 +1440,7 @@
     "disciplineIds": [
       "P06",
       "M06",
+      "E06",
       "P07",
       "X02",
       "C05"
@@ -1401,6 +1475,22 @@
             "id": "B01-025-A",
             "url": "https://arxiv.org/html/2301.09633v4",
             "title": "Prediction-Powered Inference"
+          }
+        ]
+      },
+      {
+        "dossierId": "G03-002",
+        "relation": "第一作者 Paul Kalas 與合作者 Thomas Esposito 署名加州大學柏克萊分校天文系。柏克萊的作者訪談與論文署名可交叉核對。",
+        "sources": [
+          {
+            "id": "G03-002-P",
+            "url": "https://doi.org/10.1126/science.adu6266",
+            "title": "A second planetesimal collision in the Fomalhaut system"
+          },
+          {
+            "id": "G03-002-I",
+            "url": "https://news.berkeley.edu/2025/12/18/astronomers-see-fireworks-from-violent-collisions-around-nearby-star/",
+            "title": "Astronomers see fireworks from violent collisions around nearby star"
           }
         ]
       },
@@ -2431,14 +2521,32 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G03-005",
       "G02-005",
       "G01-005"
     ],
     "disciplineIds": [
+      "X06",
       "P08",
       "X01"
     ],
     "evidence": [
+      {
+        "dossierId": "G03-005",
+        "relation": "Briegel、Allert、von Grafenstein、Draeger 與 Bucher 的研究隸屬 TUM 及 Munich Center for Quantum Science and Technology。共同作者 Blümler 來自美因茲大學。",
+        "sources": [
+          {
+            "id": "G03-005-P",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11790880/",
+            "title": "Optical widefield nuclear magnetic resonance microscopy"
+          },
+          {
+            "id": "G03-005-I",
+            "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/a-completely-new-type-of-microscopy-based-on-quantum-sensors",
+            "title": "A completely new type of microscopy based on quantum sensors"
+          }
+        ]
+      },
       {
         "dossierId": "G02-005",
         "relation": "KATRIN 的實驗設在 KIT。TUM 自然科學院記載其 KATRIN 小組與 ORIGINS Data Science Lab 共同處理分析計算，公開資料登錄聯絡人 Christoph Wiesinger 隸屬 TUM。",
@@ -2689,14 +2797,32 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G03-009",
       "G02-009",
       "G01-008"
     ],
     "disciplineIds": [
+      "P07",
       "P06",
       "C03"
     ],
     "evidence": [
+      {
+        "dossierId": "G03-009",
+        "relation": "第一作者 Noriaki Hanasaki 任職大阪大學物理系。大阪大學理學研究科與共同作者公開說明比熱、核磁共振、中子及緲子實驗的分工。",
+        "sources": [
+          {
+            "id": "G03-009-P",
+            "url": "https://doi.org/10.1073/pnas.2517926123",
+            "title": "Frustrated random-singlet state with ice-type structural fluctuation in spinel titanates"
+          },
+          {
+            "id": "G03-009-I",
+            "url": "https://www.sci.osaka-u.ac.jp/ja/wp-content/uploads/2020/08/pr_hanasaki-2.pdf",
+            "title": "大阪大学理学研究科・スピネルチタン酸化物のフラストレートしたランダムシングレット状態"
+          }
+        ]
+      },
       {
         "dossierId": "G02-009",
         "relation": "論文列前三位作者 Kansuke Nunota、Takahiro Sumi、Naoki Koshimoto 均屬大阪大學理學研究科宇宙地球科學專攻。MOA-II 在紐西蘭 Mount John 天文台進行觀測，多國合作團隊共同產生測光資料。",
@@ -2765,13 +2891,34 @@
     "name": "New York University (NYU)",
     "country": "United States of America (USA)",
     "batch": "B04",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G03-012"
+    ],
+    "disciplineIds": [
+      "M01"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G03-012",
+        "relation": "依紐約大學對 2025 年原稿的公告，王虹當時任教於 NYU Courant，Joshua Zahl 任教於英屬哥倫比亞大學。兩人合著原證明。2026 年簡化證明另有合著者 Larry Guth。",
+        "sources": [
+          {
+            "id": "G03-012-I",
+            "url": "https://math.nyu.edu/dynamic/news/84/",
+            "title": "Hong Wang Solves Kakeya Set Conjecture"
+          },
+          {
+            "id": "G03-012-P",
+            "url": "https://arxiv.org/html/2502.17655v1",
+            "title": "Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-098",
@@ -2882,14 +3029,32 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G03-006",
       "G02-006",
       "G01-006"
     ],
     "disciplineIds": [
+      "P05",
       "E05",
       "P07"
     ],
     "evidence": [
+      {
+        "dossierId": "G03-006",
+        "relation": "主文作者機構列有 Ludwig-Maximilians-Universität München、馬普量子光學所及美因茲大學。實驗在 Garching 的 MPQ 進行，第一作者關於 2S–nP 系列的博士論文在 LMU 完成。",
+        "sources": [
+          {
+            "id": "G03-006-P",
+            "url": "https://doi.org/10.1038/s41586-026-10124-3",
+            "title": "Sub-part-per-trillion test of the Standard Model with atomic hydrogen"
+          },
+          {
+            "id": "G03-006-I",
+            "url": "https://www.mpq.mpg.de/7234174/sub-part-per-trillion-test-of-the-standard-model-with-atomic-hydrogen?c=2342",
+            "title": "Sub-part-per-trillion test of the Standard Model with atomic hydrogen — MPQ publication"
+          }
+        ]
+      },
       {
         "dossierId": "G02-006",
         "relation": "2024 年主文將 S. Grandis、D. Gruen、S. Krippendorf 等列在 LMU 物理學院。德國 eROSITA 聯盟由馬普外星物理研究所領導，LMU 參與弱透鏡質量校準。本案以 2024 年主文核對 LMU 關係，另讀 2026 年後續分析。",
@@ -3520,13 +3685,34 @@
     "name": "The University of British Columbia (UBC)",
     "country": "Canada",
     "batch": "B06",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G03-012"
+    ],
+    "disciplineIds": [
+      "M01"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G03-012",
+        "relation": "依紐約大學對 2025 年原稿的公告，王虹當時任教於 NYU Courant，Joshua Zahl 任教於英屬哥倫比亞大學。兩人合著原證明。2026 年簡化證明另有合著者 Larry Guth。",
+        "sources": [
+          {
+            "id": "G03-012-I",
+            "url": "https://math.nyu.edu/dynamic/news/84/",
+            "title": "Hong Wang Solves Kakeya Set Conjecture"
+          },
+          {
+            "id": "G03-012-P",
+            "url": "https://arxiv.org/html/2502.17655v1",
+            "title": "Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-145",
@@ -4721,13 +4907,39 @@
     "name": "National Oceanic and Atmospheric Administration (NOAA)",
     "country": "United States of America (USA)",
     "batch": "B10",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G03-013"
+    ],
+    "disciplineIds": [
+      "E03"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G03-013",
+        "relation": "Global Carbon Project 彙整全球團隊的成果。Andrew R. Jacobson、Xin Lan 等作者列有 NOAA 隸屬，Global Monitoring Laboratory 的大氣 CO₂ 網路支援大氣增量估計。化石排放、海洋與陸地碳匯由多個獨立團隊提供。",
+        "sources": [
+          {
+            "id": "G03-013-P",
+            "url": "https://essd.copernicus.org/preprints/essd-2026-895/",
+            "title": "Global Carbon Budget 2026"
+          },
+          {
+            "id": "G03-013-I",
+            "url": "https://gml.noaa.gov/ccgg/trends/gl_gr.html",
+            "title": "Trends in Atmospheric Carbon Dioxide — Global Annual Mean Growth Rate"
+          },
+          {
+            "id": "G03-013-D",
+            "url": "https://meta.icos-cp.eu/objects/tGBR0_JV6zn3TGDzwaIEUNNn",
+            "title": "Global Carbon Budget 2026, v0.1"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-227",
@@ -5555,12 +5767,29 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G03-007",
       "G02-007"
     ],
     "disciplineIds": [
       "P08"
     ],
     "evidence": [
+      {
+        "dossierId": "G03-007",
+        "relation": "本研究由國際 LHCb Collaboration 署名，使用 CERN 大型強子對撞機的質子碰撞資料。CERN 的實驗與研究人員和參與國際團隊共同完成分析。",
+        "sources": [
+          {
+            "id": "G03-007-P",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310544/",
+            "title": "Observation of charge–parity symmetry breaking in baryon decays"
+          },
+          {
+            "id": "G03-007-I",
+            "url": "https://home.cern/new-piece-matter-antimatter-puzzle/",
+            "title": "A new piece in the matter–antimatter puzzle"
+          }
+        ]
+      },
       {
         "dossierId": "G02-007",
         "relation": "作者是 ATLAS Collaboration。實驗以 CERN 的 LHC 碰撞資料進行，合作包含 CERN 與全球多所大學及實驗室。CMS 的獨立量測另列為比較文獻。",
@@ -6416,7 +6645,8 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
-      "D-X06"
+      "D-X06",
+      "G03-003"
     ],
     "disciplineIds": [
       "X06"
@@ -6435,6 +6665,27 @@
             "id": "X06-I2",
             "url": "https://www.nist.gov/news-events/news/2023/09/new-spin-squeezing-techniques-let-atoms-work-together-better-quantum",
             "title": "New Spin-Squeezing Techniques Let Atoms Work Together for Better Quantum Measurements"
+          }
+        ]
+      },
+      {
+        "dossierId": "G03-003",
+        "relation": "第一作者 Mason C. Marshall 與通訊作者 David B. Hume 署名美國國家標準暨技術研究院時間與頻率部門。合作團隊亦包括 JILA 與科羅拉多大學波德分校。",
+        "sources": [
+          {
+            "id": "G03-003-P",
+            "url": "https://journals.aps.org/prl/abstract/10.1103/hb3c-dk28",
+            "title": "High-Stability Single-Ion Clock with 5.5×10⁻¹⁹ Systematic Uncertainty"
+          },
+          {
+            "id": "G03-003-A",
+            "url": "https://arxiv.org/html/2504.13071v1",
+            "title": "High-Stability Single-Ion Clock with 5.5×10⁻¹⁹ Systematic Uncertainty（作者稿與補充推導）"
+          },
+          {
+            "id": "G03-003-I",
+            "url": "https://www.nist.gov/news-events/news/2025/07/nist-ion-clock-sets-new-record-most-accurate-clock-world",
+            "title": "NIST Ion Clock Sets New Record for Most Accurate Clock in the World"
           }
         ]
       }

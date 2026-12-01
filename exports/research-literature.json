@@ -6998,6 +6998,1766 @@
     ]
   },
   {
+    "id": "G03-001-P",
+    "title": "Anisotropic Melt Inclusions as a Confounding Signal for Ice-Penetrating Radar Observations",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025GL120182",
+    "authors": [
+      "Annie H. Cheng",
+      "Dustin M. Schroeder 等"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1029/2025GL120182",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對署名、正文混合公式、反射圖 2、相干相位圖 4 及作者存檔聲明。",
+    "dossierIds": [
+      "G03-001"
+    ],
+    "variants": [
+      {
+        "title": "Anisotropic Melt Inclusions as a Confounding Signal for Ice-Penetrating Radar Observations",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025GL120182",
+        "year": 2026,
+        "status": "peer-reviewed",
+        "verificationScope": "核對署名、正文混合公式、反射圖 2、相干相位圖 4 及作者存檔聲明。",
+        "dossierIds": [
+          "G03-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-001-I",
+    "title": "Dustin Schroeder — Stanford Profiles",
+    "url": "https://profiles.stanford.edu/dustin-schroeder",
+    "authors": [
+      "Stanford University"
+    ],
+    "year": null,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對研究者的史丹佛隸屬與同題論文編目。",
+    "dossierIds": [
+      "G03-001"
+    ],
+    "variants": [
+      {
+        "title": "Dustin Schroeder — Stanford Profiles",
+        "url": "https://profiles.stanford.edu/dustin-schroeder",
+        "year": null,
+        "status": "official",
+        "verificationScope": "核對研究者的史丹佛隸屬與同題論文編目。",
+        "dossierIds": [
+          "G03-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-001-C",
+    "title": "Mixing models for \"Anisotropic melt inclusions as a confounding signal for ice-penetrating radar observations\" (Cheng et al., 2026)",
+    "url": "https://doi.org/10.5281/zenodo.18452673",
+    "authors": [
+      "Annie Cheng",
+      "Dustin Schroeder",
+      "Natalie Wolfenbarger",
+      "Riley Shaper",
+      "Cassandra Seltzer",
+      "Benjamin Hills"
+    ],
+    "year": 2026,
+    "date": "2026-02-02",
+    "type": "code",
+    "doi": "10.5281/zenodo.18452673",
+    "status": "author-archive",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "已查核 CC BY 4.0 與三個原始 Wolfram Language 檔案的存檔校驗和。逐式對照 mixing_models.wl 的 Ba1、CP1、EMcoef.wl 的 Fresnel 函式及 birefringence.wl 的雙程相位。",
+    "dossierIds": [
+      "G03-001"
+    ],
+    "variants": [
+      {
+        "title": "Mixing models for \"Anisotropic melt inclusions as a confounding signal for ice-penetrating radar observations\" (Cheng et al., 2026)",
+        "url": "https://doi.org/10.5281/zenodo.18452673",
+        "year": 2026,
+        "status": "author-archive",
+        "verificationScope": "已查核 CC BY 4.0 與三個原始 Wolfram Language 檔案的存檔校驗和。逐式對照 mixing_models.wl 的 Ba1、CP1、EMcoef.wl 的 Fresnel 函式及 birefringence.wl 的雙程相位。",
+        "dossierIds": [
+          "G03-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-001-F",
+    "title": "Polarimetric radar reveals the spatial distribution of ice fabric at domes and divides in East Antarctica",
+    "url": "https://tc.copernicus.org/articles/16/1719/2022/",
+    "authors": [
+      "M. Reza Ershadi",
+      "Reinhard Drews 等"
+    ],
+    "year": 2022,
+    "date": "2022-05-06",
+    "type": "paper",
+    "doi": "10.5194/tc-16-1719-2022",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "對讀東南極冰穹和冰分水嶺的極化觀測與晶體織構反演。",
+    "dossierIds": [
+      "G03-001"
+    ],
+    "variants": [
+      {
+        "title": "Polarimetric radar reveals the spatial distribution of ice fabric at domes and divides in East Antarctica",
+        "url": "https://tc.copernicus.org/articles/16/1719/2022/",
+        "year": 2022,
+        "status": "peer-reviewed",
+        "verificationScope": "對讀東南極冰穹和冰分水嶺的極化觀測與晶體織構反演。",
+        "dossierIds": [
+          "G03-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-002-P",
+    "title": "A second planetesimal collision in the Fomalhaut system",
+    "url": "https://doi.org/10.1126/science.adu6266",
+    "authors": [
+      "Paul Kalas",
+      "Jason J. Wang",
+      "Maxwell A. Millar-Blanchaer",
+      "Thomas M. Esposito 等"
+    ],
+    "year": 2025,
+    "date": "2025-12-18",
+    "type": "paper",
+    "doi": "10.1126/science.adu6266",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "依 2025 年 12 月 18 日線上出版日期登錄，核對作者署名與兩個塵雲的解釋。",
+    "dossierIds": [
+      "G03-002"
+    ],
+    "variants": [
+      {
+        "title": "A second planetesimal collision in the Fomalhaut system",
+        "url": "https://doi.org/10.1126/science.adu6266",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "依 2025 年 12 月 18 日線上出版日期登錄，核對作者署名與兩個塵雲的解釋。",
+        "dossierIds": [
+          "G03-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-002-A",
+    "title": "A second planetesimal collision in the Fomalhaut system（作者全文與補充材料）",
+    "url": "https://arxiv.org/pdf/2512.15861v1",
+    "authors": [
+      "Paul Kalas",
+      "Jason J. Wang",
+      "Maxwell A. Millar-Blanchaer",
+      "Thomas M. Esposito 等"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2512.15861",
+    "status": "author-manuscript",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對兩次發現的天球座標、盤面角距、HST 計畫編號、2024 候選體與角域機率。",
+    "dossierIds": [
+      "G03-002"
+    ],
+    "variants": [
+      {
+        "title": "A second planetesimal collision in the Fomalhaut system（作者全文與補充材料）",
+        "url": "https://arxiv.org/pdf/2512.15861v1",
+        "year": 2025,
+        "status": "author-manuscript",
+        "verificationScope": "核對兩次發現的天球座標、盤面角距、HST 計畫編號、2024 候選體與角域機率。",
+        "dossierIds": [
+          "G03-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-002-I",
+    "title": "Astronomers see fireworks from violent collisions around nearby star",
+    "url": "https://news.berkeley.edu/2025/12/18/astronomers-see-fireworks-from-violent-collisions-around-nearby-star/",
+    "authors": [
+      "University of California, Berkeley"
+    ],
+    "year": 2025,
+    "date": "2025-12-18",
+    "type": "institution",
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "柏克萊訪問研究團隊，核對機構角色及預定的後續觀測。",
+    "dossierIds": [
+      "G03-002"
+    ],
+    "variants": [
+      {
+        "title": "Astronomers see fireworks from violent collisions around nearby star",
+        "url": "https://news.berkeley.edu/2025/12/18/astronomers-see-fireworks-from-violent-collisions-around-nearby-star/",
+        "year": 2025,
+        "status": "official",
+        "verificationScope": "柏克萊訪問研究團隊，核對機構角色及預定的後續觀測。",
+        "dossierIds": [
+          "G03-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-002-D",
+    "title": "MAST — Hubble Space Telescope archive, proposals 17139, 12576, 13037 and 13726",
+    "url": "https://mast.stsci.edu/search/ui/#/hst",
+    "authors": [
+      "Space Telescope Science Institute"
+    ],
+    "year": null,
+    "date": null,
+    "type": "data",
+    "doi": null,
+    "status": "official-archive",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "2023–2024 觀測可依計畫 17139 查詢。較早年度的計畫編號來自作者資料可用性段落。本次重算直接使用論文刊載的摘要量。",
+    "dossierIds": [
+      "G03-002"
+    ],
+    "variants": [
+      {
+        "title": "MAST — Hubble Space Telescope archive, proposals 17139, 12576, 13037 and 13726",
+        "url": "https://mast.stsci.edu/search/ui/#/hst",
+        "year": null,
+        "status": "official-archive",
+        "verificationScope": "2023–2024 觀測可依計畫 17139 查詢。較早年度的計畫編號來自作者資料可用性段落。本次重算直接使用論文刊載的摘要量。",
+        "dossierIds": [
+          "G03-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-003-P",
+    "title": "High-Stability Single-Ion Clock with 5.5×10⁻¹⁹ Systematic Uncertainty",
+    "url": "https://journals.aps.org/prl/abstract/10.1103/hb3c-dk28",
+    "authors": [
+      "Mason C. Marshall",
+      "Daniel A. Rodriguez Castillo",
+      "David B. Hume 等"
+    ],
+    "year": 2025,
+    "date": "2025-07-14",
+    "type": "paper",
+    "doi": "10.1103/hb3c-dk28",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對 PRL 135, 033201、發表日期、直接實驗量及表 I。",
+    "dossierIds": [
+      "G03-003"
+    ],
+    "variants": [
+      {
+        "title": "High-Stability Single-Ion Clock with 5.5×10⁻¹⁹ Systematic Uncertainty",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/hb3c-dk28",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "核對 PRL 135, 033201、發表日期、直接實驗量及表 I。",
+        "dossierIds": [
+          "G03-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-003-A",
+    "title": "High-Stability Single-Ion Clock with 5.5×10⁻¹⁹ Systematic Uncertainty（作者稿與補充推導）",
+    "url": "https://arxiv.org/html/2504.13071v1",
+    "authors": [
+      "Mason C. Marshall",
+      "David B. Hume 等"
+    ],
+    "year": 2025,
+    "date": "2025-04-17",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2504.13071",
+    "status": "author-manuscript",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對署名、圖 1–2、表 I 與附錄 I–V 的運動、磁場及光場校準。",
+    "dossierIds": [
+      "G03-003"
+    ],
+    "variants": [
+      {
+        "title": "High-Stability Single-Ion Clock with 5.5×10⁻¹⁹ Systematic Uncertainty（作者稿與補充推導）",
+        "url": "https://arxiv.org/html/2504.13071v1",
+        "year": 2025,
+        "status": "author-manuscript",
+        "verificationScope": "核對署名、圖 1–2、表 I 與附錄 I–V 的運動、磁場及光場校準。",
+        "dossierIds": [
+          "G03-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-003-I",
+    "title": "NIST Ion Clock Sets New Record for Most Accurate Clock in the World",
+    "url": "https://www.nist.gov/news-events/news/2025/07/nist-ion-clock-sets-new-record-most-accurate-clock-world",
+    "authors": [
+      "National Institute of Standards and Technology"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "由研究機構訪談核對鋁、鎂離子的角色、光纖參考與團隊分工。",
+    "dossierIds": [
+      "G03-003"
+    ],
+    "variants": [
+      {
+        "title": "NIST Ion Clock Sets New Record for Most Accurate Clock in the World",
+        "url": "https://www.nist.gov/news-events/news/2025/07/nist-ion-clock-sets-new-record-most-accurate-clock-world",
+        "year": 2025,
+        "status": "official",
+        "verificationScope": "由研究機構訪談核對鋁、鎂離子的角色、光纖參考與團隊分工。",
+        "dossierIds": [
+          "G03-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-003-B",
+    "title": "²⁷Al⁺ Quantum-Logic Clock with a Systematic Uncertainty below 10⁻¹⁸",
+    "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.123.033201",
+    "authors": [
+      "Samuel M. Brewer 等"
+    ],
+    "year": 2019,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1103/PhysRevLett.123.033201",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "對照前一代鋁鐘的穩定度 1.2×10⁻¹⁵/√(τ/s)。該文另有勘誤，DOI 10.1103/PhysRevLett.131.059901。",
+    "dossierIds": [
+      "G03-003"
+    ],
+    "variants": [
+      {
+        "title": "²⁷Al⁺ Quantum-Logic Clock with a Systematic Uncertainty below 10⁻¹⁸",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.123.033201",
+        "year": 2019,
+        "status": "peer-reviewed",
+        "verificationScope": "對照前一代鋁鐘的穩定度 1.2×10⁻¹⁵/√(τ/s)。該文另有勘誤，DOI 10.1103/PhysRevLett.131.059901。",
+        "dossierIds": [
+          "G03-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-004-P",
+    "title": "A microfluidic band-pass filter for flexible fiber separation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12890945/",
+    "authors": [
+      "Zhibo Li",
+      "Clément Bielinski",
+      "Anke Lindner",
+      "Blaise Delmotte",
+      "Olivia du Roure"
+    ],
+    "year": 2026,
+    "date": "2026-02-06",
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1073/pnas.2520537123",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "先讀圖 3 的繞柱順序，再讀圖 4 的長度分箱與角度。方法與資料聲明說明軌跡攝錄及取用條件。",
+    "dossierIds": [
+      "G03-004"
+    ],
+    "variants": [
+      {
+        "title": "A microfluidic band-pass filter for flexible fiber separation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12890945/",
+        "year": 2026,
+        "status": "peer-reviewed",
+        "verificationScope": "先讀圖 3 的繞柱順序，再讀圖 4 的長度分箱與角度。方法與資料聲明說明軌跡攝錄及取用條件。",
+        "dossierIds": [
+          "G03-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-004-A",
+    "title": "A microfluidic band-pass filter for flexible fiber separation (author preprint v1)",
+    "url": "https://arxiv.org/html/2508.19166v1",
+    "authors": [
+      "Zhibo Li",
+      "Clément Bielinski",
+      "Anke Lindner",
+      "Blaise Delmotte",
+      "Olivia du Roure"
+    ],
+    "year": 2025,
+    "date": "2025-08-26",
+    "type": "preprint",
+    "status": "preprint",
+    "doi": "10.48550/arXiv.2508.19166",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "對照作者稿對跨柱、流向及終點偏角的定義。比較時保留版本，以期刊版圖號為準。",
+    "dossierIds": [
+      "G03-004"
+    ],
+    "variants": [
+      {
+        "title": "A microfluidic band-pass filter for flexible fiber separation (author preprint v1)",
+        "url": "https://arxiv.org/html/2508.19166v1",
+        "year": 2025,
+        "status": "preprint",
+        "verificationScope": "對照作者稿對跨柱、流向及終點偏角的定義。比較時保留版本，以期刊版圖號為準。",
+        "dossierIds": [
+          "G03-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-004-I",
+    "title": "A new microfluidic separation technique",
+    "url": "https://www.polytechnique.edu/en/news/new-microfluidic-separation-technique",
+    "authors": [
+      "École polytechnique"
+    ],
+    "year": 2026,
+    "date": "2026-02-06",
+    "type": "institution",
+    "status": "official",
+    "doi": null,
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "讀 LadHyX 的聯合隸屬與研究人員分工，將 IP Paris 的參與對應到具名作者。",
+    "dossierIds": [
+      "G03-004"
+    ],
+    "variants": [
+      {
+        "title": "A new microfluidic separation technique",
+        "url": "https://www.polytechnique.edu/en/news/new-microfluidic-separation-technique",
+        "year": 2026,
+        "status": "official",
+        "verificationScope": "讀 LadHyX 的聯合隸屬與研究人員分工，將 IP Paris 的參與對應到具名作者。",
+        "dossierIds": [
+          "G03-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-004-B",
+    "title": "Trapping, gliding, vaulting: transport of semiflexible polymers in periodic post arrays",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2020/sm/d0sm00390e",
+    "authors": [
+      "Brato Chakrabarti",
+      "Charles Gaillard",
+      "David Saintillan"
+    ],
+    "year": 2020,
+    "date": null,
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1039/D0SM00390E",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "以早期的數值研究比較彈性纖維的捕捉、滑行與跨柱；讀兩篇作者如何分別用色層距離及出口偏角定義分離效果。",
+    "dossierIds": [
+      "G03-004"
+    ],
+    "variants": [
+      {
+        "title": "Trapping, gliding, vaulting: transport of semiflexible polymers in periodic post arrays",
+        "url": "https://pubs.rsc.org/en/content/articlehtml/2020/sm/d0sm00390e",
+        "year": 2020,
+        "status": "peer-reviewed",
+        "verificationScope": "以早期的數值研究比較彈性纖維的捕捉、滑行與跨柱；讀兩篇作者如何分別用色層距離及出口偏角定義分離效果。",
+        "dossierIds": [
+          "G03-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-004-R",
+    "title": "IP Paris Research Portal — A microfluidic band-pass filter for flexible fiber separation",
+    "url": "https://researchportal.ip-paris.fr/en/publications/a-microfluidic-band-pass-filter-for-flexible-fiber-separation/",
+    "authors": [
+      "Institut Polytechnique de Paris"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "institution",
+    "status": "official",
+    "doi": null,
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "以機構出版紀錄核對作者、期刊與 DOI，再回到期刊全文核對量測。",
+    "dossierIds": [
+      "G03-004"
+    ],
+    "variants": [
+      {
+        "title": "IP Paris Research Portal — A microfluidic band-pass filter for flexible fiber separation",
+        "url": "https://researchportal.ip-paris.fr/en/publications/a-microfluidic-band-pass-filter-for-flexible-fiber-separation/",
+        "year": 2026,
+        "status": "official",
+        "verificationScope": "以機構出版紀錄核對作者、期刊與 DOI，再回到期刊全文核對量測。",
+        "dossierIds": [
+          "G03-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-005-P",
+    "title": "Optical widefield nuclear magnetic resonance microscopy",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11790880/",
+    "authors": [
+      "Karl D. Briegel",
+      "Nick R. von Grafenstein",
+      "Julia C. Draeger",
+      "Peter Blümler",
+      "Robin D. Allert",
+      "Dominik B. Bucher"
+    ],
+    "year": 2025,
+    "date": "2025-02-03",
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1038/s41467-024-55003-5",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "從圖 3c–g 的單像素頻譜及流道截面，讀至式 (1)、圖 4b–e 與補充說明 7 的分段漂移校正。",
+    "dossierIds": [
+      "G03-005"
+    ],
+    "variants": [
+      {
+        "title": "Optical widefield nuclear magnetic resonance microscopy",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11790880/",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "從圖 3c–g 的單像素頻譜及流道截面，讀至式 (1)、圖 4b–e 與補充說明 7 的分段漂移校正。",
+        "dossierIds": [
+          "G03-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-005-D",
+    "title": "Optical widefield nuclear magnetic resonance microscopy — Main data",
+    "url": "https://zenodo.org/records/13617350",
+    "authors": [
+      "Karl Dustin Briegel",
+      "Dominik Benjamin Bucher"
+    ],
+    "year": 2025,
+    "date": "2025-02-03",
+    "type": "data",
+    "status": "open-data",
+    "doi": "10.5281/zenodo.13617350",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "作者的 v1 主量測資料為 11.1 GB，附 MD5 及 CC BY 4.0。資料頁另連結控制軟體 QuPyt。",
+    "dossierIds": [
+      "G03-005"
+    ],
+    "variants": [
+      {
+        "title": "Optical widefield nuclear magnetic resonance microscopy — Main data",
+        "url": "https://zenodo.org/records/13617350",
+        "year": 2025,
+        "status": "open-data",
+        "verificationScope": "作者的 v1 主量測資料為 11.1 GB，附 MD5 及 CC BY 4.0。資料頁另連結控制軟體 QuPyt。",
+        "dossierIds": [
+          "G03-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-005-C",
+    "title": "Micro_NV_NMR",
+    "url": "https://github.com/KarDB/Micro_NV_NMR",
+    "authors": [
+      "KarDB"
+    ],
+    "year": null,
+    "date": null,
+    "type": "code",
+    "status": "author-code",
+    "doi": null,
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "作者公開的 Rust 模擬器以三維幾何計算微米尺度偶極場，可對照圖 4 下排的幾何效應。重跑時應記錄所用提交。",
+    "dossierIds": [
+      "G03-005"
+    ],
+    "variants": [
+      {
+        "title": "Micro_NV_NMR",
+        "url": "https://github.com/KarDB/Micro_NV_NMR",
+        "year": null,
+        "status": "author-code",
+        "verificationScope": "作者公開的 Rust 模擬器以三維幾何計算微米尺度偶極場，可對照圖 4 下排的幾何效應。重跑時應記錄所用提交。",
+        "dossierIds": [
+          "G03-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-005-G",
+    "title": "Geometry dependence of micron-scale NMR signals on NV-diamond chips",
+    "url": "https://doi.org/10.1016/j.jmro.2021.100023",
+    "authors": [
+      "Fleming Bruckmaier",
+      "Karl D. Briegel",
+      "Dominik B. Bucher"
+    ],
+    "year": 2021,
+    "date": null,
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1016/j.jmro.2021.100023",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "追溯偶極核投影與樣本幾何如何改變感測視野。先比較柱狀及近平面樣本，再讀主研究旋轉流道的相位結果。",
+    "dossierIds": [
+      "G03-005"
+    ],
+    "variants": [
+      {
+        "title": "Geometry dependence of micron-scale NMR signals on NV-diamond chips",
+        "url": "https://doi.org/10.1016/j.jmro.2021.100023",
+        "year": 2021,
+        "status": "peer-reviewed",
+        "verificationScope": "追溯偶極核投影與樣本幾何如何改變感測視野。先比較柱狀及近平面樣本，再讀主研究旋轉流道的相位結果。",
+        "dossierIds": [
+          "G03-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-005-I",
+    "title": "A completely new type of microscopy based on quantum sensors",
+    "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/a-completely-new-type-of-microscopy-based-on-quantum-sensors",
+    "authors": [
+      "Technical University of Munich"
+    ],
+    "year": 2025,
+    "date": "2025-02-25",
+    "type": "institution",
+    "status": "official",
+    "doi": null,
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對 Bucher 團隊與 TUM 自然科學院的關係，再以主文作者隸屬區分美因茲的合作。",
+    "dossierIds": [
+      "G03-005"
+    ],
+    "variants": [
+      {
+        "title": "A completely new type of microscopy based on quantum sensors",
+        "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/a-completely-new-type-of-microscopy-based-on-quantum-sensors",
+        "year": 2025,
+        "status": "official",
+        "verificationScope": "核對 Bucher 團隊與 TUM 自然科學院的關係，再以主文作者隸屬區分美因茲的合作。",
+        "dossierIds": [
+          "G03-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-006-P",
+    "title": "Sub-part-per-trillion test of the Standard Model with atomic hydrogen",
+    "url": "https://doi.org/10.1038/s41586-026-10124-3",
+    "authors": [
+      "Lothar Maisenbacher",
+      "Vitaly Wirthl",
+      "Arthur Matveev",
+      "Alexey Grinin",
+      "Randolf Pohl",
+      "Theodor W. Hänsch",
+      "Thomas Udem"
+    ],
+    "year": 2026,
+    "date": "2026-02-11",
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1038/s41586-026-10124-3",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "讀式 (1)、圖 2、表 1 與式 (4)–(9)，再對照延伸資料表 3 的上、下偵測器掃描數。作者全文另見 arXiv:2602.14980。",
+    "dossierIds": [
+      "G03-006"
+    ],
+    "variants": [
+      {
+        "title": "Sub-part-per-trillion test of the Standard Model with atomic hydrogen",
+        "url": "https://doi.org/10.1038/s41586-026-10124-3",
+        "year": 2026,
+        "status": "peer-reviewed",
+        "verificationScope": "讀式 (1)、圖 2、表 1 與式 (4)–(9)，再對照延伸資料表 3 的上、下偵測器掃描數。作者全文另見 arXiv:2602.14980。",
+        "dossierIds": [
+          "G03-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-006-D",
+    "title": "Dataset for the hydrogen 2S-6P transition measurement at MPQ",
+    "url": "https://zenodo.org/records/15874385",
+    "authors": [
+      "Lothar Maisenbacher"
+    ],
+    "year": 2026,
+    "date": "2026-02-11",
+    "type": "data",
+    "status": "open-data",
+    "doi": "10.5281/zenodo.15874385",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "v1 是速度／延遲分箱後的資料。已核對原始 ZIP 的 MD5，取出 17 份主分析遮罩，以 ScanUID 對延伸資料表 3 逐格核算。",
+    "dossierIds": [
+      "G03-006"
+    ],
+    "variants": [
+      {
+        "title": "Dataset for the hydrogen 2S-6P transition measurement at MPQ",
+        "url": "https://zenodo.org/records/15874385",
+        "year": 2026,
+        "status": "open-data",
+        "verificationScope": "v1 是速度／延遲分箱後的資料。已核對原始 ZIP 的 MD5，取出 17 份主分析遮罩，以 ScanUID 對延伸資料表 3 逐格核算。",
+        "dossierIds": [
+          "G03-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-006-I",
+    "title": "Sub-part-per-trillion test of the Standard Model with atomic hydrogen — MPQ publication",
+    "url": "https://www.mpq.mpg.de/7234174/sub-part-per-trillion-test-of-the-standard-model-with-atomic-hydrogen?c=2342",
+    "authors": [
+      "Max Planck Institute of Quantum Optics"
+    ],
+    "year": 2026,
+    "date": "2026-02-11",
+    "type": "institution",
+    "status": "official",
+    "doi": null,
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對量測團隊與發表日期。作者論文首頁列出 LMU，資料集說明記載實驗在 MPQ Laser Spectroscopy Division 進行。",
+    "dossierIds": [
+      "G03-006"
+    ],
+    "variants": [
+      {
+        "title": "Sub-part-per-trillion test of the Standard Model with atomic hydrogen — MPQ publication",
+        "url": "https://www.mpq.mpg.de/7234174/sub-part-per-trillion-test-of-the-standard-model-with-atomic-hydrogen?c=2342",
+        "year": 2026,
+        "status": "official",
+        "verificationScope": "核對量測團隊與發表日期。作者論文首頁列出 LMU，資料集說明記載實驗在 MPQ Laser Spectroscopy Division 進行。",
+        "dossierIds": [
+          "G03-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-006-A",
+    "title": "Precision spectroscopy of the 2S-nP transitions in atomic hydrogen",
+    "url": "https://arxiv.org/abs/2512.20543",
+    "authors": [
+      "Lothar Maisenbacher"
+    ],
+    "year": 2025,
+    "date": "2025-12-23",
+    "type": "preprint",
+    "status": "preprint",
+    "doi": "10.48550/arXiv.2512.20543",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "閱讀第一作者 LMU 博士論文修訂本，以相向傳播光束、速度分組及單光子線形連接實驗設計與常數約束。",
+    "dossierIds": [
+      "G03-006"
+    ],
+    "variants": [
+      {
+        "title": "Precision spectroscopy of the 2S-nP transitions in atomic hydrogen",
+        "url": "https://arxiv.org/abs/2512.20543",
+        "year": 2025,
+        "status": "preprint",
+        "verificationScope": "閱讀第一作者 LMU 博士論文修訂本，以相向傳播光束、速度分組及單光子線形連接實驗設計與常數約束。",
+        "dossierIds": [
+          "G03-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-006-F",
+    "title": "Sub-part-per-trillion test of the Standard Model with atomic hydrogen — author manuscript",
+    "url": "https://arxiv.org/html/2602.14980v1",
+    "authors": [
+      "Lothar Maisenbacher",
+      "Vitaly Wirthl",
+      "Arthur Matveev",
+      "Alexey Grinin",
+      "Randolf Pohl",
+      "Theodor W. Hänsch",
+      "Thomas Udem"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "preprint",
+    "status": "preprint",
+    "doi": "10.48550/arXiv.2602.14980",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "在可搜尋的全文對照式 (6)–(8)、延伸資料表 3 完整分組及表 5 的修正相關。",
+    "dossierIds": [
+      "G03-006"
+    ],
+    "variants": [
+      {
+        "title": "Sub-part-per-trillion test of the Standard Model with atomic hydrogen — author manuscript",
+        "url": "https://arxiv.org/html/2602.14980v1",
+        "year": 2026,
+        "status": "preprint",
+        "verificationScope": "在可搜尋的全文對照式 (6)–(8)、延伸資料表 3 完整分組及表 5 的修正相關。",
+        "dossierIds": [
+          "G03-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-007-P",
+    "title": "Observation of charge–parity symmetry breaking in baryon decays",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310544/",
+    "authors": [
+      "LHCb Collaboration"
+    ],
+    "year": 2025,
+    "date": "2025-07-16",
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1038/s41586-025-09119-3",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對圖 2 的粒子與反粒子擬合產額、控制通道校正，及表 1、圖 3 的三體共振區。資料與程式聲明列出請求條件。",
+    "dossierIds": [
+      "G03-007"
+    ],
+    "variants": [
+      {
+        "title": "Observation of charge–parity symmetry breaking in baryon decays",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310544/",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "核對圖 2 的粒子與反粒子擬合產額、控制通道校正，及表 1、圖 3 的三體共振區。資料與程式聲明列出請求條件。",
+        "dossierIds": [
+          "G03-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-007-A",
+    "title": "Observation of charge-parity symmetry breaking in baryon decays (author preprint v1)",
+    "url": "https://arxiv.org/html/2503.16954v1",
+    "authors": [
+      "LHCb Collaboration"
+    ],
+    "year": 2025,
+    "date": "2025-03-21",
+    "type": "preprint",
+    "status": "preprint",
+    "doi": "10.48550/arXiv.2503.16954",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "固定在首版作者稿，逐項查信號產額、1.25% 控制通道及 0.01% 殘餘偏差的相減順序。",
+    "dossierIds": [
+      "G03-007"
+    ],
+    "variants": [
+      {
+        "title": "Observation of charge-parity symmetry breaking in baryon decays (author preprint v1)",
+        "url": "https://arxiv.org/html/2503.16954v1",
+        "year": 2025,
+        "status": "preprint",
+        "verificationScope": "固定在首版作者稿，逐項查信號產額、1.25% 控制通道及 0.01% 殘餘偏差的相減順序。",
+        "dossierIds": [
+          "G03-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-007-I",
+    "title": "A new piece in the matter–antimatter puzzle",
+    "url": "https://home.cern/new-piece-matter-antimatter-puzzle/",
+    "authors": [
+      "CERN"
+    ],
+    "year": 2025,
+    "date": "2025-03-25",
+    "type": "institution",
+    "status": "official",
+    "doi": null,
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "原公告與 7 月 16 日更新列明 LHCb、CERN 的實驗場址，以及論文由預印本轉為期刊出版的時間。",
+    "dossierIds": [
+      "G03-007"
+    ],
+    "variants": [
+      {
+        "title": "A new piece in the matter–antimatter puzzle",
+        "url": "https://home.cern/new-piece-matter-antimatter-puzzle/",
+        "year": 2025,
+        "status": "official",
+        "verificationScope": "原公告與 7 月 16 日更新列明 LHCb、CERN 的實驗場址，以及論文由預印本轉為期刊出版的時間。",
+        "dossierIds": [
+          "G03-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-007-R",
+    "title": "Measurement of CP asymmetries in Λᵦ⁰ → p h⁻ decays",
+    "url": "https://doi.org/10.1103/PhysRevD.111.092004",
+    "authors": [
+      "LHCb Collaboration"
+    ],
+    "year": 2025,
+    "date": "2025-05-08",
+    "type": "paper",
+    "status": "peer-reviewed",
+    "doi": "10.1103/PhysRevD.111.092004",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "比較同組在雙體末態的 invariant-mass fit 及 instrumental asymmetries 章節。雙體研究的率差不能直接用作本四體信號的校正。",
+    "dossierIds": [
+      "G03-007"
+    ],
+    "variants": [
+      {
+        "title": "Measurement of CP asymmetries in Λᵦ⁰ → p h⁻ decays",
+        "url": "https://doi.org/10.1103/PhysRevD.111.092004",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "比較同組在雙體末態的 invariant-mass fit 及 instrumental asymmetries 章節。雙體研究的率差不能直接用作本四體信號的校正。",
+        "dossierIds": [
+          "G03-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-008-P",
+    "title": "A possibility of fluid migration due to the 2023 M6.5 Noto Peninsula earthquake suggested from precise gravity measurements",
+    "url": "https://link.springer.com/article/10.1186/s40623-025-02153-5",
+    "type": "paper",
+    "year": 2025,
+    "date": null,
+    "authors": [
+      "Yoshiyuki Tanaka 等"
+    ],
+    "doi": "10.1186/s40623-025-02153-5",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "表 2、表 4、模型權重與作者署名。",
+    "dossierIds": [
+      "G03-008"
+    ],
+    "variants": [
+      {
+        "title": "A possibility of fluid migration due to the 2023 M6.5 Noto Peninsula earthquake suggested from precise gravity measurements",
+        "url": "https://link.springer.com/article/10.1186/s40623-025-02153-5",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "表 2、表 4、模型權重與作者署名。",
+        "dossierIds": [
+          "G03-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-008-I",
+    "title": "Optical Lattice Clocks Project – Achievements",
+    "url": "https://www.katori-project.t.u-tokyo.ac.jp/achievement.html",
+    "type": "institution",
+    "year": null,
+    "date": null,
+    "authors": [
+      "東京大学 KATORI 計畫"
+    ],
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "2025.3 的研究成果欄列全體作者、篇名與 DOI。",
+    "dossierIds": [
+      "G03-008"
+    ],
+    "variants": [
+      {
+        "title": "Optical Lattice Clocks Project – Achievements",
+        "url": "https://www.katori-project.t.u-tokyo.ac.jp/achievement.html",
+        "year": null,
+        "status": "official",
+        "verificationScope": "2025.3 的研究成果欄列全體作者、篇名與 DOI。",
+        "dossierIds": [
+          "G03-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-008-G",
+    "title": "Episodic transient deformation revealed by the analysis of multiple GNSS networks in the Noto Peninsula, central Japan",
+    "url": "https://doi.org/10.1038/s41598-023-35459-z",
+    "type": "paper",
+    "year": 2023,
+    "date": null,
+    "authors": [
+      "Takuya Nishimura 等"
+    ],
+    "doi": "10.1038/s41598-023-35459-z",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "多套 GNSS 網的非定常位移與震群期間源模型。",
+    "dossierIds": [
+      "G03-008"
+    ],
+    "variants": [
+      {
+        "title": "Episodic transient deformation revealed by the analysis of multiple GNSS networks in the Noto Peninsula, central Japan",
+        "url": "https://doi.org/10.1038/s41598-023-35459-z",
+        "year": 2023,
+        "status": "peer-reviewed",
+        "verificationScope": "多套 GNSS 網的非定常位移與震群期間源模型。",
+        "dossierIds": [
+          "G03-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-008-S",
+    "title": "Updip Fluid Flow in the Crust of the Northeastern Noto Peninsula, Japan, Triggered the 2023 Mw 6.2 Suzu Earthquake During Swarm Activity",
+    "url": "https://doi.org/10.1029/2023GL106023",
+    "type": "paper",
+    "year": 2023,
+    "date": null,
+    "authors": [
+      "Keisuke Yoshida 等"
+    ],
+    "doi": "10.1029/2023GL106023",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "同一事件採矩震級 Mw 6.2；原文依震源重定位與遷移估計流體作用。",
+    "dossierIds": [
+      "G03-008"
+    ],
+    "variants": [
+      {
+        "title": "Updip Fluid Flow in the Crust of the Northeastern Noto Peninsula, Japan, Triggered the 2023 Mw 6.2 Suzu Earthquake During Swarm Activity",
+        "url": "https://doi.org/10.1029/2023GL106023",
+        "year": 2023,
+        "status": "peer-reviewed",
+        "verificationScope": "同一事件採矩震級 Mw 6.2；原文依震源重定位與遷移估計流體作用。",
+        "dossierIds": [
+          "G03-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-009-P",
+    "title": "Frustrated random-singlet state with ice-type structural fluctuation in spinel titanates",
+    "url": "https://doi.org/10.1073/pnas.2517926123",
+    "type": "paper",
+    "year": 2025,
+    "date": null,
+    "authors": [
+      "Noriaki Hanasaki 等"
+    ],
+    "doi": "10.1073/pnas.2517926123",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "2025 年 12 月 30 日先行刊出，編入 2026 年第 123 卷。核對圖 2 低溫比熱及文中 μSR 結果。",
+    "dossierIds": [
+      "G03-009"
+    ],
+    "variants": [
+      {
+        "title": "Frustrated random-singlet state with ice-type structural fluctuation in spinel titanates",
+        "url": "https://doi.org/10.1073/pnas.2517926123",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "2025 年 12 月 30 日先行刊出，編入 2026 年第 123 卷。核對圖 2 低溫比熱及文中 μSR 結果。",
+        "dossierIds": [
+          "G03-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-009-I",
+    "title": "大阪大学理学研究科・スピネルチタン酸化物のフラストレートしたランダムシングレット状態",
+    "url": "https://www.sci.osaka-u.ac.jp/ja/wp-content/uploads/2020/08/pr_hanasaki-2.pdf",
+    "type": "institution",
+    "year": 2026,
+    "date": null,
+    "authors": [
+      "大阪大学理学研究科 等"
+    ],
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "2026 年 1 月 19 日校方發布的實驗說明、作者與期刊資訊。",
+    "dossierIds": [
+      "G03-009"
+    ],
+    "variants": [
+      {
+        "title": "大阪大学理学研究科・スピネルチタン酸化物のフラストレートしたランダムシングレット状態",
+        "url": "https://www.sci.osaka-u.ac.jp/ja/wp-content/uploads/2020/08/pr_hanasaki-2.pdf",
+        "year": 2026,
+        "status": "official",
+        "verificationScope": "2026 年 1 月 19 日校方發布的實驗說明、作者與期刊資訊。",
+        "dossierIds": [
+          "G03-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-009-B",
+    "title": "Nanoscale ice-type structural fluctuation in spinel titanates",
+    "url": "https://link.aps.org/accepted/10.1103/PhysRevB.98.134443",
+    "type": "paper",
+    "year": 2018,
+    "date": null,
+    "authors": [
+      "S. Torigoe 等"
+    ],
+    "doi": "10.1103/PhysRevB.98.134443",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "作者接收稿 Fig. 1 及 PDF、EXAFS 對局域 Ti 位移的限制。",
+    "dossierIds": [
+      "G03-009"
+    ],
+    "variants": [
+      {
+        "title": "Nanoscale ice-type structural fluctuation in spinel titanates",
+        "url": "https://link.aps.org/accepted/10.1103/PhysRevB.98.134443",
+        "year": 2018,
+        "status": "peer-reviewed",
+        "verificationScope": "作者接收稿 Fig. 1 及 PDF、EXAFS 對局域 Ti 位移的限制。",
+        "dossierIds": [
+          "G03-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-009-C",
+    "title": "Correction for Hanasaki et al., Frustrated random-singlet state with ice-type structural fluctuation in spinel titanates",
+    "url": "https://doi.org/10.1073/pnas.2601573123",
+    "type": "correction",
+    "year": 2026,
+    "date": null,
+    "authors": [
+      "PNAS 與原作者"
+    ],
+    "doi": "10.1073/pnas.2601573123",
+    "status": "publisher-correction",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "校勘 Takehito Nakano 的署名，以更正後的拼寫索引。",
+    "dossierIds": [
+      "G03-009"
+    ],
+    "variants": [
+      {
+        "title": "Correction for Hanasaki et al., Frustrated random-singlet state with ice-type structural fluctuation in spinel titanates",
+        "url": "https://doi.org/10.1073/pnas.2601573123",
+        "year": 2026,
+        "status": "publisher-correction",
+        "verificationScope": "校勘 Takehito Nakano 的署名，以更正後的拼寫索引。",
+        "dossierIds": [
+          "G03-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-010-P",
+    "title": "Antiferromagnetic quantum anomalous Hall effect under spin flips and flops",
+    "url": "https://www.nature.com/articles/s41586-025-08860-z",
+    "type": "paper",
+    "year": 2025,
+    "date": null,
+    "authors": [
+      "Zichen Lian、Yongchao Wang 等"
+    ],
+    "doi": "10.1038/s41586-025-08860-z",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "研究七個七原子層的器件。核對輸運量、磁場控制與活化能討論。",
+    "dossierIds": [
+      "G03-010"
+    ],
+    "variants": [
+      {
+        "title": "Antiferromagnetic quantum anomalous Hall effect under spin flips and flops",
+        "url": "https://www.nature.com/articles/s41586-025-08860-z",
+        "year": 2025,
+        "status": "peer-reviewed",
+        "verificationScope": "研究七個七原子層的器件。核對輸運量、磁場控制與活化能討論。",
+        "dossierIds": [
+          "G03-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-010-I",
+    "title": "Quantum Anomalous Hall effect in an Antiferromagnetic Topological Insulator",
+    "url": "https://www.tsinghua.edu.cn/en/info/1418/14802.htm",
+    "type": "institution",
+    "year": 2025,
+    "date": null,
+    "authors": [
+      "Tsinghua University"
+    ],
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "校方原始圖解與論文出處，包含面內場、元件結構與磁序控制。",
+    "dossierIds": [
+      "G03-010"
+    ],
+    "variants": [
+      {
+        "title": "Quantum Anomalous Hall effect in an Antiferromagnetic Topological Insulator",
+        "url": "https://www.tsinghua.edu.cn/en/info/1418/14802.htm",
+        "year": 2025,
+        "status": "official",
+        "verificationScope": "校方原始圖解與論文出處，包含面內場、元件結構與磁序控制。",
+        "dossierIds": [
+          "G03-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-010-S",
+    "title": "Supplementary Information for Antiferromagnetic quantum anomalous Hall effect under spin flips and flops",
+    "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-025-08860-z/MediaObjects/41586_2025_8860_MOESM1_ESM.pdf",
+    "type": "supplement",
+    "year": 2025,
+    "date": null,
+    "authors": [
+      "Zichen Lian 等"
+    ],
+    "doi": null,
+    "status": "publisher-supplement",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對作者署名、C 節七層能量式、S6 的對稱端點、S7–S9 的參數與面內場掃描。",
+    "dossierIds": [
+      "G03-010"
+    ],
+    "variants": [
+      {
+        "title": "Supplementary Information for Antiferromagnetic quantum anomalous Hall effect under spin flips and flops",
+        "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-025-08860-z/MediaObjects/41586_2025_8860_MOESM1_ESM.pdf",
+        "year": 2025,
+        "status": "publisher-supplement",
+        "verificationScope": "核對作者署名、C 節七層能量式、S6 的對稱端點、S7–S9 的參數與面內場掃描。",
+        "dossierIds": [
+          "G03-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-010-B",
+    "title": "Quantum anomalous Hall effect in intrinsic magnetic topological insulator MnBi₂Te₄",
+    "url": "https://doi.org/10.1126/science.aax8156",
+    "type": "paper",
+    "year": 2020,
+    "date": null,
+    "authors": [
+      "Yujun Deng 等"
+    ],
+    "doi": "10.1126/science.aax8156",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "原始輸運實驗的材料、奇數層薄片及量子化電阻基準。",
+    "dossierIds": [
+      "G03-010"
+    ],
+    "variants": [
+      {
+        "title": "Quantum anomalous Hall effect in intrinsic magnetic topological insulator MnBi₂Te₄",
+        "url": "https://doi.org/10.1126/science.aax8156",
+        "year": 2020,
+        "status": "peer-reviewed",
+        "verificationScope": "原始輸運實驗的材料、奇數層薄片及量子化電阻基準。",
+        "dossierIds": [
+          "G03-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-011-P",
+    "title": "Beyond inequality to inequity: rethinking spatial and population disparities in green cooling effects across China’s major cities",
+    "url": "https://doi.org/10.1038/s42949-026-00438-6",
+    "type": "paper",
+    "year": 2026,
+    "date": null,
+    "authors": [
+      "Shuliang Ren、Zhou Huang 等"
+    ],
+    "doi": "10.1038/s42949-026-00438-6",
+    "status": "peer-reviewed",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "方法式 1–4、圖 1b、圖 2a 及個人移動／尺度限制。",
+    "dossierIds": [
+      "G03-011"
+    ],
+    "variants": [
+      {
+        "title": "Beyond inequality to inequity: rethinking spatial and population disparities in green cooling effects across China’s major cities",
+        "url": "https://doi.org/10.1038/s42949-026-00438-6",
+        "year": 2026,
+        "status": "peer-reviewed",
+        "verificationScope": "方法式 1–4、圖 1b、圖 2a 及個人移動／尺度限制。",
+        "dossierIds": [
+          "G03-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-011-I",
+    "title": "学术成果丨绿地一样多，降温服务就一样公平吗？",
+    "url": "https://3slab.pku.edu.cn/info/1028/3265.htm",
+    "type": "institution",
+    "year": 2026,
+    "date": null,
+    "authors": [
+      "北京大學時空感知實驗室"
+    ],
+    "doi": null,
+    "status": "official",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "研究團隊的校方成果說明及論文出版資訊。",
+    "dossierIds": [
+      "G03-011"
+    ],
+    "variants": [
+      {
+        "title": "学术成果丨绿地一样多，降温服务就一样公平吗？",
+        "url": "https://3slab.pku.edu.cn/info/1028/3265.htm",
+        "year": 2026,
+        "status": "official",
+        "verificationScope": "研究團隊的校方成果說明及論文出版資訊。",
+        "dossierIds": [
+          "G03-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-011-K",
+    "title": "Data and Code for Green Cooling Inequity in China’s Major Cities",
+    "url": "https://github.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/tree/875c4e782610ac51f55b8d2f14d4c7395212b573",
+    "type": "code",
+    "year": 2026,
+    "date": null,
+    "authors": [
+      "Shuliang Ren 等"
+    ],
+    "doi": null,
+    "status": "author-repository",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "固定 Git 提交的圖表程式與資料字典。README 說明公開內容由格網層級估計值開始。",
+    "dossierIds": [
+      "G03-011"
+    ],
+    "variants": [
+      {
+        "title": "Data and Code for Green Cooling Inequity in China’s Major Cities",
+        "url": "https://github.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/tree/875c4e782610ac51f55b8d2f14d4c7395212b573",
+        "year": 2026,
+        "status": "author-repository",
+        "verificationScope": "固定 Git 提交的圖表程式與資料字典。README 說明公開內容由格網層級估計值開始。",
+        "dossierIds": [
+          "G03-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-011-T",
+    "title": "Figure 1 city-level means: Coverage, Coefficient, Capacity",
+    "url": "https://raw.githubusercontent.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/875c4e782610ac51f55b8d2f14d4c7395212b573/data/01_fig1_city_summary/city_means.csv",
+    "type": "data",
+    "year": 2026,
+    "date": null,
+    "authors": [
+      "Shuliang Ren 等"
+    ],
+    "doi": null,
+    "status": "author-data",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "已讀取全部 29 列，核對三項跨城 CV 與摘要表精度，並保存 SHA-256。",
+    "dossierIds": [
+      "G03-011"
+    ],
+    "variants": [
+      {
+        "title": "Figure 1 city-level means: Coverage, Coefficient, Capacity",
+        "url": "https://raw.githubusercontent.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/875c4e782610ac51f55b8d2f14d4c7395212b573/data/01_fig1_city_summary/city_means.csv",
+        "year": 2026,
+        "status": "author-data",
+        "verificationScope": "已讀取全部 29 列，核對三項跨城 CV 與摘要表精度，並保存 SHA-256。",
+        "dossierIds": [
+          "G03-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-011-W",
+    "title": "Figure 2 WorldPop within-city spatial and population-weighted coefficients of variation",
+    "url": "https://raw.githubusercontent.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/875c4e782610ac51f55b8d2f14d4c7395212b573/data/02_fig2_cv/city_cv_results_worldpop.csv",
+    "type": "data",
+    "year": 2026,
+    "date": null,
+    "authors": [
+      "Shuliang Ren 等"
+    ],
+    "doi": null,
+    "status": "author-data",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "作者固定版本的 29 城內部格網等權與人口加權 CV。已自此表重算圖 2a 四項正文均值。",
+    "dossierIds": [
+      "G03-011"
+    ],
+    "variants": [
+      {
+        "title": "Figure 2 WorldPop within-city spatial and population-weighted coefficients of variation",
+        "url": "https://raw.githubusercontent.com/renshuliang-hh/Green-Cooling-Inequity-in-China-s-Major-Cities/875c4e782610ac51f55b8d2f14d4c7395212b573/data/02_fig2_cv/city_cv_results_worldpop.csv",
+        "year": 2026,
+        "status": "author-data",
+        "verificationScope": "作者固定版本的 29 城內部格網等權與人口加權 CV。已自此表重算圖 2a 四項正文均值。",
+        "dossierIds": [
+          "G03-011"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-012-P",
+    "title": "Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions",
+    "url": "https://arxiv.org/html/2502.17655v1",
+    "authors": [
+      "Hong Wang",
+      "Joshua Zahl"
+    ],
+    "year": 2025,
+    "date": "2025-02-24",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2502.17655",
+    "status": "原始研究預印本 v1",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "全文第 1 節，定理 1.1、1.2、1.9 以及式 (1.1)。",
+    "dossierIds": [
+      "G03-012"
+    ],
+    "variants": [
+      {
+        "title": "Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions",
+        "url": "https://arxiv.org/html/2502.17655v1",
+        "year": 2025,
+        "status": "原始研究預印本 v1",
+        "verificationScope": "全文第 1 節，定理 1.1、1.2、1.9 以及式 (1.1)。",
+        "dossierIds": [
+          "G03-012"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-012-S",
+    "title": "Sticky Kakeya sets and the sticky Kakeya conjecture",
+    "url": "https://arxiv.org/abs/2210.09581",
+    "authors": [
+      "Hong Wang",
+      "Joshua Zahl"
+    ],
+    "year": 2022,
+    "date": "2022-10-18",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2210.09581",
+    "status": "前作，初版 2022，修訂版 2025",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "摘要及版本史，核對黏著假設與三維特例。",
+    "dossierIds": [
+      "G03-012"
+    ],
+    "variants": [
+      {
+        "title": "Sticky Kakeya sets and the sticky Kakeya conjecture",
+        "url": "https://arxiv.org/abs/2210.09581",
+        "year": 2022,
+        "status": "前作，初版 2022，修訂版 2025",
+        "verificationScope": "摘要及版本史，核對黏著假設與三維特例。",
+        "dossierIds": [
+          "G03-012"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-012-F",
+    "title": "A streamlined proof of the Kakeya set conjecture in ℝ³",
+    "url": "https://arxiv.org/abs/2601.14411v2",
+    "authors": [
+      "Larry Guth",
+      "Hong Wang",
+      "Joshua Zahl"
+    ],
+    "year": 2026,
+    "date": "2026-10-11",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2601.14411",
+    "status": "v2，作者註明 Mathematika 已接受",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "摘要、三位作者與版本說明。",
+    "dossierIds": [
+      "G03-012"
+    ],
+    "variants": [
+      {
+        "title": "A streamlined proof of the Kakeya set conjecture in ℝ³",
+        "url": "https://arxiv.org/abs/2601.14411v2",
+        "year": 2026,
+        "status": "v2，作者註明 Mathematika 已接受",
+        "verificationScope": "摘要、三位作者與版本說明。",
+        "dossierIds": [
+          "G03-012"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-012-I",
+    "title": "Hong Wang Solves Kakeya Set Conjecture",
+    "url": "https://math.nyu.edu/dynamic/news/84/",
+    "authors": [
+      "NYU Courant Institute"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "機構公告",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對王虹、Joshua Zahl 與原稿發表當時的任教機構。",
+    "dossierIds": [
+      "G03-012"
+    ],
+    "variants": [
+      {
+        "title": "Hong Wang Solves Kakeya Set Conjecture",
+        "url": "https://math.nyu.edu/dynamic/news/84/",
+        "year": 2025,
+        "status": "機構公告",
+        "verificationScope": "核對王虹、Joshua Zahl 與原稿發表當時的任教機構。",
+        "dossierIds": [
+          "G03-012"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-012-M",
+    "title": "The Kakeya maximal conjecture in three dimensions",
+    "url": "https://github.com/openai/math/tree/main/preprints/The-Kakeya-maximal-conjecture-in-three-dimensions-September-23-2026",
+    "authors": [
+      "OpenAI"
+    ],
+    "year": 2026,
+    "date": "2026-09-23",
+    "type": "preprint",
+    "doi": null,
+    "status": "作者公布的後續預印本",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查閱摘要所聲稱的三維極大算子 L³ 估計與作者研究索引。此處未逐行驗證證明。",
+    "dossierIds": [
+      "G03-012"
+    ],
+    "variants": [
+      {
+        "title": "The Kakeya maximal conjecture in three dimensions",
+        "url": "https://github.com/openai/math/tree/main/preprints/The-Kakeya-maximal-conjecture-in-three-dimensions-September-23-2026",
+        "year": 2026,
+        "status": "作者公布的後續預印本",
+        "verificationScope": "查閱摘要所聲稱的三維極大算子 L³ 估計與作者研究索引。此處未逐行驗證證明。",
+        "dossierIds": [
+          "G03-012"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-013-P",
+    "title": "Global Carbon Budget 2026",
+    "url": "https://essd.copernicus.org/preprints/essd-2026-895/",
+    "authors": [
+      "Pierre Friedlingstein 等"
+    ],
+    "year": 2026,
+    "date": "2026-11-10",
+    "type": "preprint",
+    "doi": "10.5194/essd-2026-895",
+    "status": "ESSD 公開討論預印本",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查核摘要的歷史結果、2026 年預測、作者及隸屬。",
+    "dossierIds": [
+      "G03-013"
+    ],
+    "variants": [
+      {
+        "title": "Global Carbon Budget 2026",
+        "url": "https://essd.copernicus.org/preprints/essd-2026-895/",
+        "year": 2026,
+        "status": "ESSD 公開討論預印本",
+        "verificationScope": "查核摘要的歷史結果、2026 年預測、作者及隸屬。",
+        "dossierIds": [
+          "G03-013"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-013-D",
+    "title": "Global Carbon Budget 2026, v0.1",
+    "url": "https://meta.icos-cp.eu/objects/tGBR0_JV6zn3TGDzwaIEUNNn",
+    "authors": [
+      "Global Carbon Project"
+    ],
+    "year": 2026,
+    "date": "2026-11-10",
+    "type": "dataset",
+    "doi": "10.18160/GCP-2026",
+    "status": "官方資料集，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對 ICOS 中繼資料、下載檔雜湊、年度總表欄名與 67 筆歷史資料。",
+    "dossierIds": [
+      "G03-013"
+    ],
+    "variants": [
+      {
+        "title": "Global Carbon Budget 2026, v0.1",
+        "url": "https://meta.icos-cp.eu/objects/tGBR0_JV6zn3TGDzwaIEUNNn",
+        "year": 2026,
+        "status": "官方資料集，CC BY 4.0",
+        "verificationScope": "核對 ICOS 中繼資料、下載檔雜湊、年度總表欄名與 67 筆歷史資料。",
+        "dossierIds": [
+          "G03-013"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-013-I",
+    "title": "Trends in Atmospheric Carbon Dioxide — Global Annual Mean Growth Rate",
+    "url": "https://gml.noaa.gov/ccgg/trends/gl_gr.html",
+    "authors": [
+      "NOAA Global Monitoring Laboratory"
+    ],
+    "year": null,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "NOAA 觀測產品與方法頁",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核讀全球年成長率定義與估計說明。此頁可能更新，數值核算固定採 GCP 工作表。",
+    "dossierIds": [
+      "G03-013"
+    ],
+    "variants": [
+      {
+        "title": "Trends in Atmospheric Carbon Dioxide — Global Annual Mean Growth Rate",
+        "url": "https://gml.noaa.gov/ccgg/trends/gl_gr.html",
+        "year": null,
+        "status": "NOAA 觀測產品與方法頁",
+        "verificationScope": "核讀全球年成長率定義與估計說明。此頁可能更新，數值核算固定採 GCP 工作表。",
+        "dossierIds": [
+          "G03-013"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G03-013-V",
+    "title": "Global Carbon Budget 2025",
+    "url": "https://doi.org/10.5194/essd-18-3211-2026",
+    "authors": [
+      "Pierre Friedlingstein 等"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "paper",
+    "doi": "10.5194/essd-18-3211-2026",
+    "status": "前一年度預算，已同儕審查，2026 年刊行",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "對照前一版各項的系統邊界、方法與不確定度。",
+    "dossierIds": [
+      "G03-013"
+    ],
+    "variants": [
+      {
+        "title": "Global Carbon Budget 2025",
+        "url": "https://doi.org/10.5194/essd-18-3211-2026",
+        "year": 2026,
+        "status": "前一年度預算，已同儕審查，2026 年刊行",
+        "verificationScope": "對照前一版各項的系統邊界、方法與不確定度。",
+        "dossierIds": [
+          "G03-013"
+        ]
+      }
+    ]
+  },
+  {
     "id": "G02-001-P",
     "title": "Collinear Three-Photon Excitation of a Strongly Forbidden Optical Clock Transition",
     "url": "https://journals.aps.org/prx/abstract/10.1103/qk3v-46y8",

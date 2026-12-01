@@ -1,0 +1,40 @@
+[
+  {
+    "id": "G03",
+    "label": "第三輯",
+    "count": 13,
+    "filePrefix": "global-round3-",
+    "regions": [
+      "americas",
+      "europe",
+      "asia",
+      "laboratory"
+    ],
+    "description": "從冰層雷達、原子光鐘與重子衰變，讀到三維掛谷定理和全球碳預算。收錄九所指定大學，以及 NIST、CERN、NYU Courant／UBC 和 NOAA 參與的研究。"
+  },
+  {
+    "id": "G02",
+    "label": "第二輯",
+    "count": 12,
+    "filePrefix": "global-round2-",
+    "regions": [
+      "americas",
+      "europe",
+      "asia",
+      "laboratory"
+    ],
+    "description": "史丹佛、柏克萊、巴黎理工、TUM、LMU、東京、大阪、清華及北京大學各選一篇，另收勞倫斯柏克萊國家實驗室、CERN 與阿貢國家實驗室參與的合作研究。"
+  },
+  {
+    "id": "G01",
+    "label": "第一輯",
+    "count": 10,
+    "filePrefix": "global-frontier-",
+    "regions": [
+      "americas",
+      "europe",
+      "asia"
+    ],
+    "description": "九所大學的十個研究選題，涵蓋量子多體、湖面遙測與材料科學等領域。"
+  }
+]

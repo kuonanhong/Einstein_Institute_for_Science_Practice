@@ -34,16 +34,19 @@ test('New topic selections do not claim an unexecuted original reproduction',()=
   for(const d of ds){const a=data.sourceArchives.find(a=>a.dossierId===d.id);assert.ok(a);assert.ok(fs.existsSync(new URL('../sources/global-frontier/'+d.id+'/manifest.json',import.meta.url)));}
 });
 
-test('Second global collection adds new papers at all nine universities and three institutes',()=>{
-  const next=data.researchDossiers.filter(d=>d.collectionId==='G02');
-  const expected=['ni2026-021','ni2026-025','ni2026-093','ip-paris','ni2026-083','ni2026-105','ni2026-278','ni2026-016','ni2026-094','ni2026-008','ni2026-006','ni2026-238'];
+const editions={
+  G02:['ni2026-021','ni2026-025','ni2026-093','ip-paris','ni2026-083','ni2026-105','ni2026-278','ni2026-016','ni2026-094','ni2026-008','ni2026-006','ni2026-238'],
+  G03:['ni2026-021','ni2026-025','ni2026-335','ip-paris','ni2026-083','ni2026-105','ni2026-278','ni2026-016','ni2026-094','ni2026-008','ni2026-006','ni2026-097','ni2026-226']
+};
+for(const [id,expected] of Object.entries(editions))test(id+' covers the named institutions with new lead papers',()=>{
+  const next=data.researchDossiers.filter(d=>d.collectionId===id);
   assert.deepEqual(next.map(d=>d.institutionKey),expected);
-  assert.deepEqual(next.map(d=>d.id),expected.map((_,i)=>'G02-'+String(i+1).padStart(3,'0')));
+  assert.deepEqual(next.map(d=>d.id),expected.map((_,i)=>id+'-'+String(i+1).padStart(3,'0')));
   const paperKey=d=>{
     const paper=d.sources.find(s=>['paper','preprint'].includes(s.type));
     return (paper.doi||paper.url).toLowerCase().replace(/^https?:\/\/doi\.org\//,'');
   };
-  const prior=new Set(data.researchDossiers.filter(d=>d.collectionId!=='G02').map(paperKey));
+  const prior=new Set(data.researchDossiers.filter(d=>d.collectionId!==id).map(paperKey));
   assert.equal(new Set(next.map(paperKey)).size,next.length);
   for(const d of next){
     assert.ok(!prior.has(paperKey(d)),d.id+' duplicates an existing lead paper');

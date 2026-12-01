@@ -1,0 +1,15 @@
+{
+  "dossierId": "G03-008",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "notes": [
+    "正文的資料定位、論文方法與機構署名見本專題來源紀錄。"
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G03-008/check_gravity.py",
+      "sha256": "a18be992bcd81e68e609705e4e5eebc8430e54983df3cc34049accda8659ba77"
+    },
+    "summary": "以三座測站的實測高程、重力變化核算論文表 2，三個整數殘差均吻合。"
+  }
+}

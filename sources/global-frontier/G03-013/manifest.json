@@ -1,0 +1,23 @@
+{
+  "dossierId": "G03-013",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G03-013/Global_Carbon_Budget_2026_v0.1.xlsx",
+      "url": "https://meta.icos-cp.eu/objects/tGBR0_JV6zn3TGDzwaIEUNNn",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "sha256": "b46051d3f255eb39f74c60f3c1a20450d36795a34865bb2dfb90949c0bf3e4a2",
+      "description": "Global Carbon Project, Global Carbon Budget 2026 v0.1，doi:10.18160/GCP-2026。原始工作表完整保存，未修改。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G03-013/check_budget.py",
+      "sha256": "348cb31d2c2397c2956823b11d09f5bf45be56c735d6c2b743c8dfe176d2a2e3"
+    },
+    "summary": "本機重算 1959–2025 共 67 年收支差，與公布欄最大差 5.71×10⁻¹⁴ GtC/年。將資料與程式置於同一目錄，安裝 openpyxl 後執行 python3 check_budget.py。"
+  },
+  "notes": [
+    "資料及模式團隊的完整署名見工作表及 Friedlingstein 等人的 Global Carbon Budget 2026。資料授權 https://creativecommons.org/licenses/by/4.0/ 。"
+  ]
+}

@@ -1,0 +1,797 @@
+[
+  {
+    "id": "G03-001",
+    "collectionId": "G03",
+    "title": "史丹佛的冰層雷達模型如何區分晶體織構與定向融水？",
+    "titleEn": "When can aligned melt mimic ice-crystal fabric in polarimetric radar?",
+    "focusDisciplineId": "E02",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E02",
+      "P02",
+      "P03"
+    ],
+    "institutionKey": "ni2026-021",
+    "institutionName": "Stanford University",
+    "institutionIds": [
+      "ni2026-021"
+    ],
+    "institutionRelation": "第一作者 Annie H. Cheng 與合作者 Dustin M. Schroeder 署名史丹佛大學。論文列明作者單位，Schroeder 的史丹佛研究者頁面亦收錄同題成果。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-021",
+        "relation": "第一作者 Annie H. Cheng 與合作者 Dustin M. Schroeder 署名史丹佛大學。論文列明作者單位，Schroeder 的史丹佛研究者頁面亦收錄同題成果。",
+        "sourceIds": [
+          "G03-001-P",
+          "G03-001-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "status": "已核對作者公開原始碼，以 Python 重算圖 2 在無耗散近似下的主軸反射率範圍",
+    "summary": "冰晶優選方向會使兩種線偏振的雷達波累積不同相位。Cheng 等人從含水冰的混合理論預測，即使冰本身各向同性，一群方向一致的細長水體也能產生類似訊號。讀者可沿著一條因果鏈，把水體形狀、有效介電常數、反射強度和隨深度變化的相位連起來。",
+    "researchQuestion": "若融水量、形狀與冰晶方向皆未知，哪些偏振量測足以辨認造成雙折射的機制？",
+    "whyFrontier": "含水量的反演仰賴冰層電性模型。能模仿晶體訊號的另一種材料結構，會改變單靠極化雷達判讀冰流史與水文的可信區間。",
+    "prerequisites": [
+      "橢球的去極化場與介電混合理論",
+      "Fresnel 邊界條件、複折射率與 Jones 矩陣",
+      "相位纏繞和欠定逆問題"
+    ],
+    "formalism": {
+      "equation": "εⱼ = h + f d [(1+Nⱼ)εⱼ−Nⱼh]/(εⱼ+Nⱼd)",
+      "notation": [
+        "h 是乾冰的複相對介電常數，d=ε水−h，f 是液態水體積率。",
+        "Nⱼ 是沿橢球主軸 j 的無因次去極化因子，εⱼ 是該方向的有效介電常數。"
+      ],
+      "assumptions": [
+        "水體尺寸比波長小，且具有共同形狀與取向。",
+        "反射圖例採平面界面與垂直入射。"
+      ],
+      "interpretation": "同一體積率可以對應多個主軸折射率，使相位與反射強度同時依賴天線方位。"
+    },
+    "derivation": [
+      {
+        "title": "由橢球形狀選定主軸",
+        "equation": "Nₐ+Nᵦ+N𝒸=1",
+        "reason": "球形的三軸皆為 1/3，理想細針沿長軸趨於 0，另外兩軸各趨於 1/2。將形狀代入各軸的同一混合式，即可產生介電張量。",
+        "assumptions": "正文第 2 節與圖 1。各水體對齊且形狀相同。",
+        "sourceIds": [
+          "G03-001-P"
+        ]
+      },
+      {
+        "title": "解出有效介電常數的物理解",
+        "equation": "e² + [Nd−h−fd(1+N)]e − hNd(1−f) = 0",
+        "reason": "在式 (4) 同乘分母並移項，所得二次方程對每個主軸各解一次。從 f=0 的乾冰解起連續追蹤，可排除純由代數展開引入的根。 原始碼 mixing_models.wl 內，CP1 的代數式與論文式 (4) 相同；另有作者標為 Bruggeman 的 Ba1，分母為 (1−N)e+Nε水。兩式在 N=0 時一致。",
+        "assumptions": "第 2 節式 (4)。檢查回代原有理式的分母，使用與作者一致的耗散符號。",
+        "sourceIds": [
+          "G03-001-P",
+          "G03-001-C"
+        ]
+      },
+      {
+        "title": "將主軸介電常數帶到界面",
+        "equation": "rⱼ=(√h−√εⱼ)/(√h+√εⱼ)，Rⱼ=|rⱼ|²",
+        "reason": "沿界面法向入射時，兩個水平主軸各有不同的振幅反射係數。若以分貝畫功率，比值需取 10 log₁₀。",
+        "assumptions": "第 2.2 節式 (6)、第 3.1 節圖 2。平方根採被動介質分支，介質相對磁導率取 1。",
+        "sourceIds": [
+          "G03-001-P"
+        ]
+      },
+      {
+        "title": "把主軸基底旋轉到天線方向",
+        "equation": "r同=rₐ cos²φ+r𝒸 sin²φ，r交=(rₐ−r𝒸)sinφ cosφ",
+        "reason": "將入射場投影到兩個主軸，分別反射後再投影回收訊天線。同、交極化功率相加可得 |rₐ|²cos²φ+|r𝒸|²sin²φ。",
+        "assumptions": "圖 2 的 φ 是水平偏振與長軸的方位差。此式採正交理想天線，交極化符號依基底方向而定。",
+        "sourceIds": [
+          "G03-001-P"
+        ]
+      },
+      {
+        "title": "由雙程傳播導出相位週期",
+        "equation": "ΔΦ=2ωz Re(√εₐ−√ε𝒸)/c，Δz₂π=c/[2ν |Re(√εₐ−√ε𝒸)|]",
+        "reason": "兩偏振波數差乘上下行路徑 2z 便得相對相位。兩種微結構若給出相同折射率差，在均勻層內就有相同的相位斜率。",
+        "assumptions": "圖 4 的均勻層比較，忽略軸向隨深度旋轉及額外反射相位。 本式的 Δz 是雙程相位週期；正文式 (20) 的 L 採傳播長度慣例。",
+        "sourceIds": [
+          "G03-001-P",
+          "G03-001-F"
+        ]
+      },
+      {
+        "title": "檢查相位反演的可識別性",
+        "equation": "δΔn=(∂Δn/∂f)δf+(∂Δn/∂N)δN",
+        "reason": "以導讀的線性化檢驗圖 4。只量得單一相位斜率時，一個純量方程通常容許連續的形狀與含水量組合。加入不同方向的反射功率後可用雅可比矩陣的最小奇異值量化改善。",
+        "assumptions": "正文第 4 節的物理歧義。導數檢驗限於模型可微的區域。",
+        "sourceIds": [
+          "G03-001-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者圖 2 在 150 MHz、273.15 K 且 f=0.1 的模型中，理想長橢球隨偏振方位變化的反射率範圍約 16 dB，中等伸長的案例約 8 dB。",
+        "limits": "數值依圖中的形狀、方向分布與界面條件而定。",
+        "sourceIds": [
+          "G03-001-P"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "圖 4 以 ε=3.15±0.00177 的兩個晶體主值作基準。作者找到體積率 4.53×10⁻⁵ 的理想長橢球含水模型，可模擬該案例的雙折射相位特徵。",
+        "limits": "這是合成雷達觀測中的對應解。天然冰層的水量與織構仍須獨立觀測約束。",
+        "sourceIds": [
+          "G03-001-P"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "依圖 2 的純水端點 −3.35 dB 反推無耗散介電常數比，再取 f=0.1。以程式庫 Ba1 的方程重算理想、中等與球形的方位極差分別為 15.773、8.239、0 dB，四捨五入後與文中 16、8、0 dB 一致。",
+        "limits": "用正文式 (4)／程式庫 CP1，在相同近似下則得 14.939、7.867、0 dB。這項檢查能比較兩套方程對摘要數值的敏感度。缺少實際產圖呼叫與完整材料參數，無法由此判定作者產圖分支。",
+        "sourceIds": [
+          "G03-001-P",
+          "G03-001-C"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "先取 f=0 與 f=1 測試混合式端點及複根連續性。",
+      "逐角度保留複振幅，再轉換為同極化、交極化功率。",
+      "用獨立冰晶雷達研究對照場址假設、有效深度與觀測幾何。"
+    ],
+    "openQuestions": [
+      {
+        "question": "如何聯合地震波與不同方位雷達量測，辨別晶體方向性及定向融水對雙折射的相對貢獻？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "G03-001-P",
+          "G03-001-F"
+        ]
+      },
+      {
+        "question": "若水體方向呈有限寬度的分布，增加多少個偏振角和頻率能使含水量與形狀對應的兩個靈敏度方向可分辨？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G03-001-P",
+          "G03-001-C"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "用作者的兩個混合公式核對圖 2 的方位極差",
+      "inputs": "正文式 (4)、(6)、圖 2 的純水反射率 −3.35 dB、三種幾何與 f=0.1，另附 Zenodo 原始 Wolfram 函式庫。",
+      "steps": [
+        "執行 check_reflectivity.py。把乾冰介電常數歸一成 1，並假設兩介質均無耗散。",
+        "令 a=10^(−3.35/20)，以 ε水/ε冰=[(1+a)/(1−a)]² 得 27.55964。這一步以圖 2 的端點校準。",
+        "對應原始碼 CP1 與 Ba1，分別解有效介電常數，再由 Fresnel 振幅計算 θ=0 與 π/2 的功率極差。",
+        "依圖 2 取 Nₐ=0、0.15、1/3，搭配 N𝒸=(1−Nₐ)/2。逐列記錄未取整值，再比對作者四捨五入的極差。"
+      ],
+      "baseline": "球形混合物在各方位的反射功率相等。",
+      "diagnostics": [
+        "f=0 時同介質界面反射為零，對數軸須另外處理。",
+        "檢查方位角定義與複數平方根連續性。"
+      ],
+      "deliverables": [
+        "兩種方程、三種形狀的已執行極差數值。",
+        "CC BY 4.0 原始函式庫及校驗碼。"
+      ],
+      "compute": "本站 Python 3 標準函式庫即可核對兩個端點。作者存檔使用 Wolfram Language。",
+      "scope": "本站執行 Python 獨立重算兩種混合方程，並以 SHA-256 保存作者的三個函式庫。原存檔提供底層函式，這項檢查採無耗散近似與摘要端點，未執行作者的完整產圖工作流程。",
+      "expectedOutcome": "CP1 得 14.939、7.867、0 dB。Ba1 得 15.773、8.239、0 dB。兩組中的球形對方位都不敏感。"
+    },
+    "sources": [
+      {
+        "id": "G03-001-P",
+        "title": "Anisotropic Melt Inclusions as a Confounding Signal for Ice-Penetrating Radar Observations",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025GL120182",
+        "authors": [
+          "Annie H. Cheng",
+          "Dustin M. Schroeder 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1029/2025GL120182",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對署名、正文混合公式、反射圖 2、相干相位圖 4 及作者存檔聲明。"
+      },
+      {
+        "id": "G03-001-I",
+        "title": "Dustin Schroeder — Stanford Profiles",
+        "url": "https://profiles.stanford.edu/dustin-schroeder",
+        "authors": [
+          "Stanford University"
+        ],
+        "year": null,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對研究者的史丹佛隸屬與同題論文編目。"
+      },
+      {
+        "id": "G03-001-C",
+        "title": "Mixing models for \"Anisotropic melt inclusions as a confounding signal for ice-penetrating radar observations\" (Cheng et al., 2026)",
+        "url": "https://doi.org/10.5281/zenodo.18452673",
+        "authors": [
+          "Annie Cheng",
+          "Dustin Schroeder",
+          "Natalie Wolfenbarger",
+          "Riley Shaper",
+          "Cassandra Seltzer",
+          "Benjamin Hills"
+        ],
+        "year": 2026,
+        "date": "2026-02-02",
+        "type": "code",
+        "doi": "10.5281/zenodo.18452673",
+        "status": "author-archive",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "已查核 CC BY 4.0 與三個原始 Wolfram Language 檔案的存檔校驗和。逐式對照 mixing_models.wl 的 Ba1、CP1、EMcoef.wl 的 Fresnel 函式及 birefringence.wl 的雙程相位。"
+      },
+      {
+        "id": "G03-001-F",
+        "title": "Polarimetric radar reveals the spatial distribution of ice fabric at domes and divides in East Antarctica",
+        "url": "https://tc.copernicus.org/articles/16/1719/2022/",
+        "authors": [
+          "M. Reza Ershadi",
+          "Reinhard Drews 等"
+        ],
+        "year": 2022,
+        "date": "2022-05-06",
+        "type": "paper",
+        "doi": "10.5194/tc-16-1719-2022",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "對讀東南極冰穹和冰分水嶺的極化觀測與晶體織構反演。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G03-001-F",
+        "purpose": "先讀冰晶織構的野外反演方法，辨認待解釋的觀測量。"
+      },
+      {
+        "sourceId": "G03-001-P",
+        "purpose": "按式 (4)、式 (6)、圖 2、圖 4 檢查另一種微結構能解釋哪些訊號。"
+      },
+      {
+        "sourceId": "G03-001-C",
+        "purpose": "核對 mixing_models.wl 內 Ba1 與 CP1 的精確分母，再以本站程式比較圖 2 的極差。"
+      }
+    ],
+    "tags": [
+      "冰川雷達",
+      "介電各向異性",
+      "融水",
+      "冰晶織構"
+    ]
+  },
+  {
+    "id": "G03-002",
+    "collectionId": "G03",
+    "title": "柏克萊如何從北落師門兩個塵雲的位置，檢驗微行星碰撞假說？",
+    "titleEn": "Testing two dust-producing collisions in the Fomalhaut debris system",
+    "focusDisciplineId": "E06",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E06",
+      "E05",
+      "P03"
+    ],
+    "institutionKey": "ni2026-025",
+    "institutionName": "University of California, Berkeley (UC Berkeley)",
+    "institutionIds": [
+      "ni2026-025"
+    ],
+    "institutionRelation": "第一作者 Paul Kalas 與合作者 Thomas Esposito 署名加州大學柏克萊分校天文系。柏克萊的作者訪談與論文署名可交叉核對。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-025",
+        "relation": "第一作者 Paul Kalas 與合作者 Thomas Esposito 署名加州大學柏克萊分校天文系。柏克萊的作者訪談與論文署名可交叉核對。",
+        "sourceIds": [
+          "G03-002-P",
+          "G03-002-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "status": "已執行發現位置、可見角域與塵雲尺度的數值核對",
+    "summary": "哈伯 2023 年的影像在北落師門碎屑盤附近顯出一個新的緊緻光源 cs2，和 2004 年發現的 cs1 在天球上相距約 1.26 角秒。Kalas 等人將兩者解釋為微行星碰撞的塵埃。此案例把影像中可直接定位的現象、軌道共面假設，以及由散射面積回推膨脹速度的模型分成三項可檢驗推論。",
+    "researchQuestion": "兩次發現的方向是否比隨機碰撞預期更接近？使用不同觀測遮罩、投影幾何及訊號門檻，如何改變答案？",
+    "whyFrontier": "兩次事件就足以挑戰明亮碰撞塵雲極其罕見的預期，卻不足以獨立決定微行星群的碰撞率。漏檢、視野與塵雲可見壽命都進入觀測選擇函數。",
+    "prerequisites": [
+      "日冕儀、點擴散函數及殘留散斑",
+      "天球極座標、視差與傾斜圓環的投影",
+      "光學深度、有效散射截面與條件機率"
+    ],
+    "formalism": {
+      "equation": "s²=ρ₁²+ρ₂²−2ρ₁ρ₂ cos(PA₂−PA₁)，τ≈A/(πR²)",
+      "notation": [
+        "ρ 是相對恆星的角距，PA 為文中由北起算的位置角。s 是兩次發現位置在天球切平面上的角距。",
+        "A 是塵粒總幾何截面的估計量，R 為均勻投影雲半徑，τ 為平均光學深度。"
+      ],
+      "assumptions": [
+        "切平面尺度小，位置已相對同一恆星對齊。",
+        "以幾何截面近似消光，估計速度時採特定起始時刻。"
+      ],
+      "interpretation": "前式只需兩組已發表位置，後式額外仰賴塵粒模型，兩者的誤差來源不同。"
+    },
+    "derivation": [
+      {
+        "title": "從天球極座標重算兩次發現的間距",
+        "equation": "x=ρ sin(PA)，y=ρ cos(PA)，s=√[(Δx)²+(Δy)²]",
+        "reason": "將 cs1 的 12.58″、316.93° 與 cs2 的 12.76″、311.27° 投影到切平面，得 1.2640″。角距本身只差 0.18″，方位差是兩點實際分離的主要來源。",
+        "assumptions": "作者稿正文的發現位置及圖 1。使用不同曆元的恆星中心相對位置。",
+        "sourceIds": [
+          "G03-002-P",
+          "G03-002-A"
+        ]
+      },
+      {
+        "title": "區分天球投影與盤面距離",
+        "equation": "s投影[au]=s[arcsec] D[pc]，y盤=y短軸/cos i",
+        "reason": "乘以距離約 7.7 pc 可得約 9.7 au 的投影間距。先將座標旋轉至盤的長、短軸，再對短軸解除傾角壓縮，作者得到兩發現位置在共面模型中相距 23.4 au。",
+        "assumptions": "正文塵雲位置比較。後半步採用盤面傾角、方位及兩天體共面的假設。",
+        "sourceIds": [
+          "G03-002-A"
+        ]
+      },
+      {
+        "title": "以可觀測角域條件化鄰近機率",
+        "equation": "P(|Δλ|≤8.1° | 可見)=2×8.1°/162°=0.100",
+        "reason": "補充資料將可搜範圍換算成約 162° 盤面經度。以第一位置為中心計算落在相鄰經度內的比例，可以重得作者的幾何估計。",
+        "assumptions": "補充資料偵測範圍與聚集討論。假定可見角域內均勻，且角窗位於搜尋區內。此值隨選擇函數而變。",
+        "sourceIds": [
+          "G03-002-A"
+        ]
+      },
+      {
+        "title": "用散射截面估算光學深度轉折",
+        "equation": "τ≈A/(πR²)，Rτ≈√(A/π)",
+        "reason": "對 cs1 使用 A≈5×10²² cm²。將截面均攤到圓盤，取 τ=1 得半徑約 1.26×10⁶ km。若塵粒團集、效率依粒徑而變，轉折半徑也會不同。",
+        "assumptions": "作者稿塵雲膨脹討論。使用 cs1 文獻截面估值，未將其當成 cs2 的實測。",
+        "sourceIds": [
+          "G03-002-A"
+        ]
+      },
+      {
+        "title": "從轉折時間換算特徵膨脹速度",
+        "equation": "v≈Rτ/Δt≈4.997 m/s，Δt=8 yr",
+        "reason": "只要起始半徑遠小於末態半徑，等速膨脹即可由半徑除以時間估平均速度。把初始碰撞時間前移會降低這個估值。",
+        "assumptions": "正文採用約八年的時間例作尺度估計。實作取一年 365.25 天。",
+        "sourceIds": [
+          "G03-002-A"
+        ]
+      },
+      {
+        "title": "將後續微弱候選體的角位移轉成自行",
+        "equation": "μ候選≈0.110″/(357.7/365.25 yr)≈0.112″/yr",
+        "reason": "若 2024 年的微弱光源是同一目標，將位置差除以時差便能檢查它的移動量級。若訊號來自殘留噪聲，跨年軌跡推論就失去前提。",
+        "assumptions": "補充資料對 2024 年約 3σ 候選體及約 110 mas 位移的討論。位移與日期均有取位。",
+        "sourceIds": [
+          "G03-002-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "2023 年有四種資料處理流程在相近位置找回 cs2，訊噪比約 7–9。",
+        "limits": "這些流程處理同一批影像，系統誤差可能相關。2024 年較弱候選體的連結仍具條件性。",
+        "sourceIds": [
+          "G03-002-P",
+          "G03-002-A"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "公開座標給出 1.2640″ 的投影間距。按作者搜尋角域與均勻假設，可重算 0.100 的條件角窗比例。",
+        "limits": "兩數值描述不同幾何空間。後者無法直接轉成「兩次碰撞源於同一機制」的機率。",
+        "sourceIds": [
+          "G03-002-A"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "從正文擷取兩次發現的位置與曆元，保留原有的角秒和角度。",
+      "讀補充資料中四種獨立處理流程、遮罩與注入回收檢查的角色。",
+      "將純幾何量、對盤面取向敏感的量及塵粒散射模型的量分欄。"
+    ],
+    "openQuestions": [
+      {
+        "question": "後續 HST 或 JWST 觀測能否追蹤塵雲的運動、尺度及亮度演化，進一步檢驗碰撞解釋？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "G03-002-P",
+          "G03-002-I"
+        ]
+      },
+      {
+        "question": "若依方位、星距及亮度分層注入合成光源，以回收率取代均勻經度分布後，±8.1° 角窗的條件機率會怎麼改變？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G03-002-A",
+          "G03-002-D"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重算兩次發現位置、角域比例與條件膨脹速度",
+      "inputs": "作者正文與補充資料的兩組天球位置、可搜尋角域、cs1 截面估值及八年例。",
+      "steps": [
+        "下載本站 Python 程式 check_geometry.py。",
+        "用 Python 3 執行程式，檢查 cos 函數的輸入已由度換為弧度。",
+        "將 1.2640″ 取至小數二位核對發現位置的 1.26″。另記錄角域比例 0.100。",
+        "由 cm² 換到 km，再用儒略年換算 m/s，比對作者約 5 m/s 的估值。若要進一步重做影像分析，可到 MAST 按 HST proposal ID 17139 下載曝光檔。"
+      ],
+      "baseline": "正文發現位置間距約 1.26″，補充資料幾何比例約 10%。",
+      "diagnostics": [
+        "角位置與天球投影距離須區分。",
+        "速度估值隨採用的截面平方根成正比，隨膨脹期間成反比。"
+      ],
+      "deliverables": [
+        "程式輸出的投影間距及角域比例。",
+        "光學深度轉折半徑、速度與假設對照。"
+      ],
+      "compute": "Python 3 標準函式庫，離線可執行。",
+      "scope": "已實際重算論文幾何與模型數字。沒有從 HST 曝光檔重做日冕儀資料處理或獨立偵測 cs2。",
+      "expectedOutcome": "應得 1.2640″、0.100、1,261,566 km、4.997 m/s。"
+    },
+    "sources": [
+      {
+        "id": "G03-002-P",
+        "title": "A second planetesimal collision in the Fomalhaut system",
+        "url": "https://doi.org/10.1126/science.adu6266",
+        "authors": [
+          "Paul Kalas",
+          "Jason J. Wang",
+          "Maxwell A. Millar-Blanchaer",
+          "Thomas M. Esposito 等"
+        ],
+        "year": 2025,
+        "date": "2025-12-18",
+        "type": "paper",
+        "doi": "10.1126/science.adu6266",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "依 2025 年 12 月 18 日線上出版日期登錄，核對作者署名與兩個塵雲的解釋。"
+      },
+      {
+        "id": "G03-002-A",
+        "title": "A second planetesimal collision in the Fomalhaut system（作者全文與補充材料）",
+        "url": "https://arxiv.org/pdf/2512.15861v1",
+        "authors": [
+          "Paul Kalas",
+          "Jason J. Wang",
+          "Maxwell A. Millar-Blanchaer",
+          "Thomas M. Esposito 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2512.15861",
+        "status": "author-manuscript",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對兩次發現的天球座標、盤面角距、HST 計畫編號、2024 候選體與角域機率。"
+      },
+      {
+        "id": "G03-002-I",
+        "title": "Astronomers see fireworks from violent collisions around nearby star",
+        "url": "https://news.berkeley.edu/2025/12/18/astronomers-see-fireworks-from-violent-collisions-around-nearby-star/",
+        "authors": [
+          "University of California, Berkeley"
+        ],
+        "year": 2025,
+        "date": "2025-12-18",
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "柏克萊訪問研究團隊，核對機構角色及預定的後續觀測。"
+      },
+      {
+        "id": "G03-002-D",
+        "title": "MAST — Hubble Space Telescope archive, proposals 17139, 12576, 13037 and 13726",
+        "url": "https://mast.stsci.edu/search/ui/#/hst",
+        "authors": [
+          "Space Telescope Science Institute"
+        ],
+        "year": null,
+        "date": null,
+        "type": "data",
+        "doi": null,
+        "status": "official-archive",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "2023–2024 觀測可依計畫 17139 查詢。較早年度的計畫編號來自作者資料可用性段落。本次重算直接使用論文刊載的摘要量。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G03-002-P",
+        "purpose": "先辨識觀測發現、碰撞解釋與適用的曆元。"
+      },
+      {
+        "sourceId": "G03-002-A",
+        "purpose": "核對正文的兩組位置與補充資料的可見角域、2024 候選體。"
+      },
+      {
+        "sourceId": "G03-002-D",
+        "purpose": "用計畫編號追查 STIS 原始曝光與校準產品。"
+      }
+    ],
+    "tags": [
+      "哈伯太空望遠鏡",
+      "碎屑盤",
+      "北落師門",
+      "選擇函數"
+    ]
+  },
+  {
+    "id": "G03-003",
+    "collectionId": "G03",
+    "title": "NIST 如何用單顆鋁離子光鐘建立 5.5×10⁻¹⁹ 的系統不確定度預算？",
+    "titleEn": "Auditing the frequency-shift budget of a single aluminum-ion optical clock",
+    "focusDisciplineId": "X06",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X06",
+      "P05",
+      "M06"
+    ],
+    "institutionKey": "ni2026-335",
+    "institutionName": "National Institute of Standards and Technology (NIST)",
+    "institutionIds": [
+      "ni2026-335"
+    ],
+    "institutionRelation": "第一作者 Mason C. Marshall 與通訊作者 David B. Hume 署名美國國家標準暨技術研究院時間與頻率部門。合作團隊亦包括 JILA 與科羅拉多大學波德分校。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-335",
+        "relation": "第一作者 Mason C. Marshall 與通訊作者 David B. Hume 署名美國國家標準暨技術研究院時間與頻率部門。合作團隊亦包括 JILA 與科羅拉多大學波德分校。",
+        "sourceIds": [
+          "G03-003-P",
+          "G03-003-A",
+          "G03-003-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "status": "已執行表 I 的頻移加總、刊載精度區間及穩定度外推核對",
+    "summary": "以一顆鋁離子提供窄線寬鐘躍遷，再用同阱的鎂離子冷卻與讀出。Marshall 等人改善真空、離子阱與雷射穩定度之後，影響頻率的最大項與限制準確度的最大項來自不同機制。從逐項頻移走到最後的不確定度，需要追蹤校正量、相關性和表格取位。",
+    "researchQuestion": "如何從運動、磁場和光場的量測得到各分率頻移，並驗證刊載至有限位數的表 I 能支持多精確的總不確定度？",
+    "whyFrontier": "在 10⁻¹⁹ 的分率尺度，二階運動效應與局部射頻磁場的估計都進入誤差預算。這裡可以分別檢查對時鐘速率的物理修正，以及比較兩座鐘所需的平均時間。",
+    "prerequisites": [
+      "相對論時間膨脹與受困離子正常模",
+      "量子邏輯讀出、邊帶冷卻與 Zeeman 分裂",
+      "Allan 變異數與協方差傳播"
+    ],
+    "formalism": {
+      "equation": "y=(ν−ν₀)/ν₀=Σᵢ yᵢ，u²(y)=Σᵢⱼ Cov(yᵢ,yⱼ)",
+      "notation": [
+        "ν₀ 是理想無擾動鐘頻率，yᵢ 是表 I 慣例下各物理效應的帶符號分率頻移。",
+        "u 是標準不確定度。σᵧ(τ) 表示以 τ 為平均時間的 Allan 偏差。"
+      ],
+      "assumptions": [
+        "小頻移下採一階可加近似。",
+        "忽略共變異才可將標準不確定度直接平方和開根。"
+      ],
+      "interpretation": "總頻移決定補償的大小與方向，標準不確定度描述補償後殘留的不確定性。"
+    },
+    "derivation": [
+      {
+        "title": "由時間膨脹寫出運動頻移",
+        "equation": "dτ/dt=√(1−v²/c²)≈1−v²/(2c²)，y運動≈−⟨v²⟩/(2c²)",
+        "reason": "第二階的速度平均始終降低實驗室看到的躍遷頻率。將速度拆成慢速阱模與射頻微運動，可辨認表 I 的兩個動力學來源。",
+        "assumptions": "正文表 I、附錄 Secular motion 與 Excess micromotion。非相對論極限，平均跨越運動週期。",
+        "sourceIds": [
+          "G03-003-P",
+          "G03-003-A"
+        ]
+      },
+      {
+        "title": "以邊帶激發約束模態能量",
+        "equation": "R紅/藍≈n̄/(n̄+1)，n̄≈R/(1−R)",
+        "reason": "弱激發且呈熱分布時，紅邊帶強度按 n 加權，藍邊帶按 n+1 加權。藉各模佔據數、離子參與率與加熱率，可估鐘探測期間的平均動能。導讀公式說明測溫構想，作者另擬合完整邊帶資料。",
+        "assumptions": "作者稿附錄 I 與正文圖 2。簡式限於 Lamb–Dicke、弱激發及熱分布，近基態冷卻後需檢驗分布。",
+        "sourceIds": [
+          "G03-003-A"
+        ]
+      },
+      {
+        "title": "透過對稱鐘躍遷隔離磁頻移",
+        "equation": "(ν₊+ν₋)/2≈ν₀+C₂⟨B²⟩，(ν₊−ν₋)/2≈C₁⟨B⟩",
+        "reason": "交替探測對向磁子能階後取平均消去一階磁頻移。二階項保留，因此直流偏壓和射頻磁場的均方值仍須分別量測。",
+        "assumptions": "正文表 I 與附錄 II。兩次取樣之間磁場須夠穩定，C₁ 已包含所選躍遷的磁量子數。",
+        "sourceIds": [
+          "G03-003-P",
+          "G03-003-A"
+        ]
+      },
+      {
+        "title": "核對帶符號頻移總和",
+        "equation": "Σ yᵢ = −6502.84 × 10⁻¹⁹",
+        "reason": "直接使用表 I 的分項數字。二階直流 Zeeman 頻移主導總和，依表列精度取位後得到 −6502.8。若用於回推無擾動頻率，應補回被扣去的量。",
+        "assumptions": "表 I 使用分率單位 10⁻¹⁹。採原表號誌，所有只給上限的三列，其中心頻移列為 0。",
+        "sourceIds": [
+          "G03-003-P",
+          "G03-003-A"
+        ]
+      },
+      {
+        "title": "找出表列精度留下的不確定度範圍",
+        "equation": "u獨立=√(Σuᵢ²)，u相關²=u獨立²+2Σᵢ<ⱼCovᵢⱼ",
+        "reason": "八個明列不確定度的中心值給 5.5627；另三項只刊出小於 1。因此單取表面數字無法精確逆推出 5.5。讓各項在印刷取位半單位內變動並保留三個上限，便可檢驗相容範圍。",
+        "assumptions": "表 I，編輯重算的範圍採獨立、最近位取整，單位 10⁻¹⁹。範圍代表取位可能性，沒有信心水準的含義。",
+        "sourceIds": [
+          "G03-003-P",
+          "G03-003-A"
+        ]
+      },
+      {
+        "title": "把頻率穩定度換算成平均時間",
+        "equation": "σᵧ²(τ)=½⟨(ȳₖ₊₁−ȳₖ)²⟩，τ交會=(3.5×10⁻¹⁶/5.5×10⁻¹⁹)² s",
+        "reason": "圖 1(b) 顯示與鍶鐘比較的穩定度。僅就白頻率噪聲擬合式延伸，統計不穩定度達到所列系統不確定度需約 4.69 天。",
+        "assumptions": "圖 1(b) 的 1/√τ 區間。外推假定有效連續平均與相同噪聲律，未計停機、漂移及參考鐘限制。",
+        "sourceIds": [
+          "G03-003-P",
+          "G03-003-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "表 I 的有號頻移刊為 −6502.8×10⁻¹⁹，分項重算為 −6502.84×10⁻¹⁹。最大不確定度項是離子世俗運動，列為 3.8×10⁻¹⁹。",
+        "limits": "重算以表面精度為準。系統總不確定度 5.5×10⁻¹⁹ 是論文公布值，無法由刊出的有限位數唯一還原。",
+        "sourceIds": [
+          "G03-003-P",
+          "G03-003-A"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "作者用 1 秒探測脈衝實現 3.5×10⁻¹⁶/√(τ/s) 的分率頻率穩定度，並將 ²⁵Mg⁺ 用於 ²⁷Al⁺ 的協同冷卻及量子邏輯讀出。",
+        "limits": "穩定度描述不同平均時間下的統計起伏。把它外推成絕對準確度，還要評估表 I 的系統效應。",
+        "sourceIds": [
+          "G03-003-P",
+          "G03-003-A"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "對照表 I 將頻移數值與不確定度放入不同欄，標記只給上界的項目。",
+      "用運動模態與直流、交流磁場的量測追蹤主導項，記錄各項是否共用校準。",
+      "以白頻率噪聲斜率核對 Allan 圖，再與上一代鋁離子鐘的量測條件對照。"
+    ],
+    "openQuestions": [
+      {
+        "question": "作者提出以更穩定的雷射延長探測，或同時量測數顆鋁離子。走向 10⁻¹⁹ 時，低溫環境對運動、背景氣體及黑體輻射三項不確定度能有多大改善？",
+        "kind": "author-stated",
+        "sourceIds": [
+          "G03-003-P",
+          "G03-003-A"
+        ]
+      },
+      {
+        "question": "若冷卻光強隨時間變動，同時改變冷卻光 Stark 頻移與模態溫度，分時重複校準能給出多大的共變異界限？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G03-003-A"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "逐項核對表 I 的總頻移與取位影響",
+      "inputs": "期刊及作者稿表 I 的八項數值不確定度、三個小於 1 的上限，與圖 1(b) 的白頻率噪聲係數。",
+      "steps": [
+        "下載本站 check_budget.py，再用 Python 3 執行。",
+        "先用原號誌加總表 I 的頻移，與論文列出的 −6502.8 比較。",
+        "以各分項最末位的半單位估算印刷取位範圍，將三個僅有上限的項容許在 0 至 1 間變動。",
+        "在獨立近似下用平方和求得合成值區間，檢查與公布 5.5 取位區間是否相交，再計算白噪聲交會時間。"
+      ],
+      "baseline": "中心值重算為 −6502.84。八個明列標準不確定度直接平方和開根得 5.5627。",
+      "diagnostics": [
+        "頻移直接加總，不確定度以平方和處理。",
+        "零中心頻移和不確定度上限具有不同含義，原表的上限不能一律當成實測零。"
+      ],
+      "deliverables": [
+        "帶符號頻移和與刊載精度檢查。",
+        "取位容許區間、交會時間與假設清單。"
+      ],
+      "compute": "Python 3 標準函式庫，離線可執行。",
+      "scope": "已執行表 I 數值核對。沒有重取鐘頻時間序列、重做模態校準或獨立確認系統不確定度。",
+      "expectedOutcome": "取位與上限容許範圍約 5.4480 至 5.9365，與作者公布的 5.5 相容。白頻率噪聲外推約 4.687 天。"
+    },
+    "sources": [
+      {
+        "id": "G03-003-P",
+        "title": "High-Stability Single-Ion Clock with 5.5×10⁻¹⁹ Systematic Uncertainty",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/hb3c-dk28",
+        "authors": [
+          "Mason C. Marshall",
+          "Daniel A. Rodriguez Castillo",
+          "David B. Hume 等"
+        ],
+        "year": 2025,
+        "date": "2025-07-14",
+        "type": "paper",
+        "doi": "10.1103/hb3c-dk28",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對 PRL 135, 033201、發表日期、直接實驗量及表 I。"
+      },
+      {
+        "id": "G03-003-A",
+        "title": "High-Stability Single-Ion Clock with 5.5×10⁻¹⁹ Systematic Uncertainty（作者稿與補充推導）",
+        "url": "https://arxiv.org/html/2504.13071v1",
+        "authors": [
+          "Mason C. Marshall",
+          "David B. Hume 等"
+        ],
+        "year": 2025,
+        "date": "2025-04-17",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2504.13071",
+        "status": "author-manuscript",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對署名、圖 1–2、表 I 與附錄 I–V 的運動、磁場及光場校準。"
+      },
+      {
+        "id": "G03-003-I",
+        "title": "NIST Ion Clock Sets New Record for Most Accurate Clock in the World",
+        "url": "https://www.nist.gov/news-events/news/2025/07/nist-ion-clock-sets-new-record-most-accurate-clock-world",
+        "authors": [
+          "National Institute of Standards and Technology"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "official",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "由研究機構訪談核對鋁、鎂離子的角色、光纖參考與團隊分工。"
+      },
+      {
+        "id": "G03-003-B",
+        "title": "²⁷Al⁺ Quantum-Logic Clock with a Systematic Uncertainty below 10⁻¹⁸",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.123.033201",
+        "authors": [
+          "Samuel M. Brewer 等"
+        ],
+        "year": 2019,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1103/PhysRevLett.123.033201",
+        "status": "peer-reviewed",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "對照前一代鋁鐘的穩定度 1.2×10⁻¹⁵/√(τ/s)。該文另有勘誤，DOI 10.1103/PhysRevLett.131.059901。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G03-003-B",
+        "purpose": "先了解上一代鋁離子光鐘的穩定度與讀出架構。"
+      },
+      {
+        "sourceId": "G03-003-P",
+        "purpose": "對照圖 1(b) 的統計平均與表 I 的系統校正。"
+      },
+      {
+        "sourceId": "G03-003-A",
+        "purpose": "從補充資料跟進有最大不確定度的運動項以及交流磁場量測。"
+      }
+    ],
+    "tags": [
+      "光學原子鐘",
+      "鋁離子",
+      "頻率計量",
+      "不確定度預算"
+    ]
+  }
+]

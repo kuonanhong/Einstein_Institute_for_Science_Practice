@@ -1,0 +1,15 @@
+{
+  "dossierId": "G05-005",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G05-005/check_tail.py",
+      "sha256": "67dfacca0b0a94870143823e1149745781124886a61937c21f2093887b9b8ce6"
+    },
+    "summary": "重算圖 5 的三組理論斜率與分箱轉換。"
+  },
+  "notes": [
+    "原作與圖表保留於論文平台。此處提供獨立編寫的尺度律核算，未散布航班資料或運行 CM1。"
+  ]
+}

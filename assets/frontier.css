@@ -24,3 +24,8 @@
 .check-figure { margin: 1.25rem 0; }
 .check-figure img { display: block; max-width: 100%; height: auto; }
 .check-figure figcaption { margin-top: .5rem; line-height: 1.6; }
+.knowledge-detail{max-width:56rem;margin-inline:auto}
+.knowledge-detail section{margin:1.8rem 0;line-height:1.8;overflow-wrap:anywhere}
+.knowledge-detail section h2{font-size:1.3rem}
+.knowledge-detail li{margin-block:.6rem}
+.knowledge-detail summary{cursor:pointer;text-decoration:underline;text-underline-offset:.18em}

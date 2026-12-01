@@ -3203,13 +3203,39 @@
     "name": "Weizmann Institute of Science (WIS)",
     "country": "Israel",
     "batch": "B05",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G05-008"
+    ],
+    "disciplineIds": [
+      "E05"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G05-008",
+        "relation": "第一作者 E. A. Zimmerman、I. Irani、P. Chen 與 A. Gal-Yam 在論文列魏茲曼研究院。HST 的光譜、Swift 與地面測光由多個合作單位取得並交叉校準。",
+        "sources": [
+          {
+            "id": "G05-008-P",
+            "url": "https://www.nature.com/articles/s41586-024-07116-6",
+            "title": "The complex circumstellar environment of supernova 2023ixf"
+          },
+          {
+            "id": "G05-008-F",
+            "url": "https://arxiv.org/html/2310.10727v2",
+            "title": "Resolving the explosion of supernova 2023ixf in Messier 101 within its complex circumstellar environment"
+          },
+          {
+            "id": "G05-008-I",
+            "url": "https://weizmann.elsevierpure.com/en/publications/the-complex-circumstellar-environment-of-supernova-2023ixf/",
+            "title": "The complex circumstellar environment of supernova 2023ixf — Weizmann research output"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-104",
@@ -3320,13 +3346,34 @@
     "name": "RIKEN",
     "country": "Japan",
     "batch": "B05",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G05-003"
+    ],
+    "disciplineIds": [
+      "X06"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G05-003",
+        "relation": "五位作者皆列 RIKEN 先進光子研究中心時空工學研究團隊的隸屬。Koki Nishida、Ryoto Takeuchi、Shoichi Okaba 與 Hidetoshi Katori 亦列東京大學；Shigenori Tsuji 另列 JEOL。研究用移動光晶格輸送超冷 ⁸⁸Sr 原子，在一段固定空間啟用時鐘躍遷。",
+        "sources": [
+          {
+            "id": "G05-003-P",
+            "url": "https://doi.org/10.1038/s41467-026-76017-1",
+            "title": "Spatially defined Rabi spectroscopy for uninterrupted optical clock interrogation"
+          },
+          {
+            "id": "G05-003-I",
+            "url": "https://www.riken.jp/press/2026/20260807_1/index.html",
+            "title": "原子を流しながら「休まず時を測る」光格子時計へ"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-107",
@@ -3502,13 +3549,39 @@
     "name": "National Aeronautics and Space Administration (NASA)",
     "country": "United States of America (USA)",
     "batch": "B05",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G05-006"
+    ],
+    "disciplineIds": [
+      "E06"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G05-006",
+        "relation": "第一作者 A. J. Ryan 隸屬亞利桑那大學。NASA 的 NTRS 作者紀錄列 E. L. Berger、N. G. Lunning 隸屬 Johnson Space Center，J. P. Dworkin 與 D. P. Glavin 隸屬 Goddard Space Flight Center。樣本由 NASA OSIRIS-REx 任務帶回。",
+        "sources": [
+          {
+            "id": "G05-006-P",
+            "url": "https://doi.org/10.1038/s41467-026-68505-1",
+            "title": "Low thermal inertia of carbonaceous asteroid Bennu driven by cracks observed in returned samples"
+          },
+          {
+            "id": "G05-006-I",
+            "url": "https://ntrs.nasa.gov/citations/20250010685",
+            "title": "Low Thermal Inertia of Carbonaceous Asteroid Bennu Driven By Cracks Observed in Returned Samples — NASA Technical Reports Server"
+          },
+          {
+            "id": "G05-006-M",
+            "url": "https://science.nasa.gov/mission/osiris-rex/",
+            "title": "OSIRIS-REx mission"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-120",
@@ -4864,13 +4937,34 @@
     "name": "Brookhaven National Laboratory (BNL)",
     "country": "United States of America (USA)",
     "batch": "B09",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G05-002"
+    ],
+    "disciplineIds": [
+      "P08"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G05-002",
+        "relation": "量測在布魯克黑文國家實驗室 RHIC 的 STAR 偵測器進行，論文由國際 STAR 合作組共同署名。BNL 的機構報導另說明該所團隊參與量測與詮釋。",
+        "sources": [
+          {
+            "id": "G05-002-P",
+            "url": "https://doi.org/10.1038/s41586-025-09920-0",
+            "title": "Measuring spin correlation between quarks during QCD confinement"
+          },
+          {
+            "id": "G05-002-I",
+            "url": "https://www.bnl.gov/newsroom/news.php?a=122738",
+            "title": "Scientists Capture a Glimpse into the Quantum Vacuum"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-206",
@@ -5254,13 +5348,39 @@
     "name": "Oak Ridge National Laboratory (ORNL)",
     "country": "United States of America (USA)",
     "batch": "B10",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G05-009"
+    ],
+    "disciplineIds": [
+      "P07"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G05-009",
+        "relation": "第一作者在作者稿列橡樹嶺中子散射部。團隊以 ORNL 的散裂中子源測量低溫三角晶格磁體的動態散射。",
+        "sources": [
+          {
+            "id": "G05-009-P",
+            "url": "https://doi.org/10.1038/s41567-023-02259-1",
+            "title": "Proximate spin liquid and fractionalization in the triangular antiferromagnet KYbSe₂"
+          },
+          {
+            "id": "G05-009-F",
+            "url": "https://arxiv.org/pdf/2109.11527",
+            "title": "Witnessing quantum criticality and entanglement in the triangular antiferromagnet KYbSe₂"
+          },
+          {
+            "id": "G05-009-I",
+            "url": "https://impact.ornl.gov/en/publications/proximate-spin-liquid-and-fractionalization-in-the-triangular-ant/",
+            "title": "ORNL research output — Proximate spin liquid and fractionalization in the triangular antiferromagnet KYbSe₂"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-232",
@@ -5276,7 +5396,8 @@
       "D-C01",
       "D-E05",
       "D-L01",
-      "D-L04"
+      "D-L04",
+      "G05-007"
     ],
     "disciplineIds": [
       "C01",
@@ -5346,6 +5467,27 @@
             "id": "L04-I",
             "url": "https://www.sinica.edu.tw/en/news_content/55/2530",
             "title": "Discovery: Severe Warming Found in 17 Mountain Regions Worldwide"
+          }
+        ]
+      },
+      {
+        "dossierId": "G05-007",
+        "relation": "第一作者林雋恒同時列國立臺灣師範大學、中研院天文所與 TARA；李景輝及多位合作者亦列中研院天文所。量測由 ALMA 提供。",
+        "sources": [
+          {
+            "id": "G05-007-P",
+            "url": "https://doi.org/10.3847/2041-8213/ae2272",
+            "title": "The Rotation Dip in the Envelope–Disk Transition of HH 111: Evidence for Magnetic Braking"
+          },
+          {
+            "id": "G05-007-A",
+            "url": "https://arxiv.org/html/2511.15309v1",
+            "title": "The Rotation Dip in the Envelope-Disk Transition of HH 111: Evidence for Magnetic Braking"
+          },
+          {
+            "id": "G05-007-I",
+            "url": "https://press.asiaa.sinica.edu.tw/ASIAA_TAIWAN_News/260203",
+            "title": "ALMA Observes Magnetic Braking during Star Formation for the First Time"
           }
         ]
       }
@@ -6835,13 +6977,39 @@
     "name": "National Center for Atmospheric Research (NCAR)",
     "country": "United States of America (USA)",
     "batch": "B14",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G05-005"
+    ],
+    "disciplineIds": [
+      "E03"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G05-005",
+        "relation": "Kamal Kant Chandrakar、Hugh Morrison、Wojciech W. Grabowski 隸屬 NCAR 的中小尺度氣象實驗室，R. Paul Lawson 隸屬 SPEC。研究將飛機實測與有、無湍流碰併的模擬比較。",
+        "sources": [
+          {
+            "id": "G05-005-P",
+            "url": "https://doi.org/10.1073/pnas.2319664121",
+            "title": "Are turbulence effects on droplet collision–coalescence a key to understanding observed rain formation in clouds?"
+          },
+          {
+            "id": "G05-005-F",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11228503/",
+            "title": "Are turbulence effects on droplet collision–coalescence a key to understanding observed rain formation in clouds? — 作者全文"
+          },
+          {
+            "id": "G05-005-I",
+            "url": "https://news.ucar.edu/132969/raindrops-grow-turbulence-clouds",
+            "title": "Raindrops grow with turbulence in clouds"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-332",
@@ -8029,7 +8197,8 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
-      "D-E04"
+      "D-E04",
+      "G05-004"
     ],
     "disciplineIds": [
       "E04"
@@ -8048,6 +8217,22 @@
             "id": "E04-I",
             "url": "https://www.whoi.edu/press-room/news-release/no-amoc-decline/",
             "title": "New study finds that critical ocean current has not declined in the last 60 years"
+          }
+        ]
+      },
+      {
+        "dossierId": "G05-004",
+        "relation": "G. Koman 列 WHOI 與麻薩諸塞大學波士頓分校雙重隸屬，A. S. Bower、H. H. Furey 列 WHOI。作者在格陵蘭東南方的繫留陣列估計局部邊界流，並以跨洋觀測檢驗輸送量的定義。",
+        "sources": [
+          {
+            "id": "G05-004-P",
+            "url": "https://doi.org/10.1038/s41561-024-01555-6",
+            "title": "Observed decrease in Deep Western Boundary Current transport in subpolar North Atlantic"
+          },
+          {
+            "id": "G05-004-F",
+            "url": "https://www2.whoi.edu/site/bower-lab/wp-content/uploads/sites/12/2024/10/Koman_et_al_Nature_2024.pdf",
+            "title": "Observed decrease in Deep Western Boundary Current transport in subpolar North Atlantic — WHOI Bower Lab 全文"
           }
         ]
       }
@@ -8073,13 +8258,34 @@
     "name": "Perimeter Institute for Theoretical Physics (PI)",
     "country": "Canada",
     "batch": "B17",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G05-001"
+    ],
+    "disciplineIds": [
+      "E05"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G05-001",
+        "relation": "Avery Broderick 同時隸屬加拿大周界理論物理研究所及滑鐵盧大學。周界的機構報導記錄了滑鐵盧團隊在資料取得設備方面的工作。論文、跨洲觀測與影像管線屬整個 EHT 合作組。",
+        "sources": [
+          {
+            "id": "G05-001-P",
+            "url": "https://doi.org/10.1051/0004-6361/202347932",
+            "title": "The persistent shadow of the supermassive black hole of M 87. I. Observations, calibration, imaging, and analysis"
+          },
+          {
+            "id": "G05-001-I",
+            "url": "https://perimeterinstitute.ca/news/m87-one-year-later-proof-persistent-black-hole-shadow",
+            "title": "M87* One Year Later: Proof of a persistent black hole shadow"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-414",

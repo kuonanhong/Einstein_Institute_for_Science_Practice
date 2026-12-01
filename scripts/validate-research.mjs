@@ -119,6 +119,13 @@ export function validateGlobalDossier(d,disciplineIds,institutionIds){
   for(const l of d.institutionLinks)assert(d.institutionIds.includes(l.id)&&nonempty(l.relation)&&strings(l.sourceIds)&&l.sourceIds.every(id=>sources.has(id)),'Global affiliation lacks evidence');
   assert(d.sources.length>=4&&Array.isArray(d.derivation)&&d.derivation.length>=5,'Global research requires four sources and five derivation steps');
   for(const s of d.derivation)assert(nonempty(s.title)&&nonempty(s.equation)&&nonempty(s.reason)&&(nonempty(s.assumptions)||strings(s.assumptions))&&strings(s.sourceIds)&&s.sourceIds.every(id=>sources.has(id)),'Incomplete global derivation');
+  if(d.knowledgeCard||d.collectionId==='G05'){
+    const k=d.knowledgeCard;
+    assert(k&&['question','answer','boundary','recallQuestion','recallAnswer'].every(key=>nonempty(k[key])),'Incomplete knowledge card '+d.id);
+    assert(strings(k.reasoning)&&k.reasoning.length>=3,'Knowledge card reasoning missing '+d.id);
+    assert(strings(k.sourceIds)&&new Set(k.sourceIds).size===k.sourceIds.length&&k.sourceIds.every(id=>sources.has(id))&&
+      d.sources.some(s=>k.sourceIds.includes(s.id)&&['paper','preprint'].includes(s.type)),'Invalid knowledge card evidence '+d.id);
+  }
   return d;
 }
 export function validateSourceArchive(record,dossierIds){

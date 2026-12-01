@@ -1,0 +1,903 @@
+[
+  {
+    "id": "G05-007",
+    "collectionId": "G05",
+    "title": "每往內落一圈，原恆星周圍的氣體就必須轉得更快嗎？",
+    "titleEn": "A rotation dip across the HH 111 envelope–disk transition",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P01",
+      "P02"
+    ],
+    "institutionKey": "ni2026-232",
+    "institutionName": "中央研究院天文及天文物理研究所（ASIAA）與合作者",
+    "institutionIds": [
+      "ni2026-232"
+    ],
+    "institutionRelation": "第一作者林雋恒同時列國立臺灣師範大學、中研院天文所與 TARA；李景輝及多位合作者亦列中研院天文所。量測由 ALMA 提供。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-232",
+        "relation": "第一作者林雋恒同時列國立臺灣師範大學、中研院天文所與 TARA；李景輝及多位合作者亦列中研院天文所。量測由 ALMA 提供。",
+        "sourceIds": [
+          "G05-007-P",
+          "G05-007-A",
+          "G05-007-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "summary": "落向恆星的氣體若保有比角動量，旋轉速度應隨半徑縮小而上升。HH 111 的譜線模型卻在約 600 au 處出現轉速低谷。從觀測投影到角動量通量的幾個步驟，決定了磁制動解釋能走多遠。",
+    "researchQuestion": "如何用 C¹⁸O 線的空間與速度分布，分清自轉減慢、徑向落入變化及投影效應？",
+    "whyFrontier": "非理想磁流體模型預言磁力線堆積可傳遞轉矩。觀測到低谷的位置與幅度，可限制模型，即使光譜本身只量到速度。",
+    "prerequisites": [
+      "圓柱座標中的比角動量",
+      "克卜勒轉動與自由落體",
+      "譜線通道圖與位置—速度圖"
+    ],
+    "formalism": {
+      "equation": "j=Rvφ；在無外力矩時 vφ=j₀/R，在盤內 vK=(GM★/R)¹ᐟ²",
+      "notation": [
+        "R 是相對旋轉軸的圓柱半徑，vφ 是方位速度。",
+        "比角動量以 au km/s 表示。各條比較線在同一半徑取值。"
+      ],
+      "assumptions": [
+        "中平面近似軸對稱；外包層的 j₀、盤的中央質量及光譜系統速度要先固定。"
+      ],
+      "interpretation": "缺口的深度取決於選用哪條基準曲線。只給百分比，無法知道比較的是自由落體的徑向速度還是旋轉速度。"
+    },
+    "status": "已核算第 III–IV 節的角動量基準、缺口百分比及近似參數差異",
+    "derivation": [
+      {
+        "title": "先建立不失去角動量的比較曲線",
+        "equation": "Dj/Dt=0 ⇒ vφ=j₀/R",
+        "reason": "外部力矩可忽略時，同一流體元向內移動必然加快旋轉。用外包層的 j₀=1333 au km/s 外推至 600 au，得到 2.222 km/s。",
+        "assumptions": [
+          "比較線是外包層的外推，尚未擬合過渡層。"
+        ],
+        "sourceIds": [
+          "G05-007-A",
+          "G05-007-J"
+        ]
+      },
+      {
+        "title": "用能量預算分開旋轉與徑向運動",
+        "equation": "vᵣ²=2GM★/R−(j₀/R)²",
+        "reason": "對零總能量的彈道落入，單位質量的動能由徑向與方位兩項分攤。因此比較徑向速度時，加入角動量的彈道與純自由落下會給不同的參照值。",
+        "assumptions": [
+          "忽略熱壓、磁壓與自重，並要求根號內非負。"
+        ],
+        "sourceIds": [
+          "G05-007-A"
+        ]
+      },
+      {
+        "title": "將流速投影為可辨認的譜線訊號",
+        "equation": "vlos−vsys=sin i (vφ cosφ+vᵣ sinφ)",
+        "reason": "令 φ 從投影長軸量起，沿長軸的薄平面主要取樣方位項。包層有厚度，沿視線積分的發射與吸收使不同半徑混入同一通道，作者同時比較光譜、動差圖與位置—速度殘差。",
+        "assumptions": [
+          "此式忽略垂直速度，符號依近側及座標定義。模型需再納入束斑與輻射轉移。"
+        ],
+        "sourceIds": [
+          "G05-007-A"
+        ]
+      },
+      {
+        "title": "測試端點相接的平滑輪廓",
+        "equation": "j=j₀(R/Rₑ)ᵇ；b=ln(jd/j₀)/ln(Rd/Rₑ)",
+        "reason": "用 Rd=160 au、Rₑ=2000 au、jd≈530 與 j₀≈1333 得 b≈0.365。作者以近似參數列出約 0.38。兩端相接仍不能描述中間位置—速度圖的局部下降。",
+        "assumptions": [
+          "以上為印出的取整端點；這個差值沒有涵蓋參數擬合不確定度。"
+        ],
+        "sourceIds": [
+          "G05-007-A"
+        ]
+      },
+      {
+        "title": "在同一半徑測量缺口深度",
+        "equation": "f=vφ/(j₀/R)=0.1/(1333/600)=0.0450",
+        "reason": "以第 IV 節的近似極小速度求得剩餘 4.5%、下降 95.5%。式 (10) 對數高斯在中心給 f=1−Aφ；若採文中取整 Aφ≈0.9，會得到 0.222 km/s，與圖文近似值 0.1 有差距。",
+        "assumptions": [
+          "低谷的公開數字是近似讀值。兩個呈現不能用來宣稱精確到小數點後的同一參數解。"
+        ],
+        "sourceIds": [
+          "G05-007-A",
+          "G05-007-P"
+        ]
+      },
+      {
+        "title": "把運動學證據連到磁轉矩",
+        "equation": "ρ Dj/Dt ≈ (Bₚ·∇)(R Bφ)/μ₀",
+        "reason": "在軸對稱磁流體的角動量方程中，沿極向場的環向場張力可帶走角動量。模型還需再現較外側的落入減速；偏振與其他分子示蹤可對幾何和光深提供不同限制。",
+        "assumptions": [
+          "此簡式僅保留磁轉矩；穩態流、壓力、非軸對稱結構及其他物質流均可能影響推論。"
+        ],
+        "sourceIds": [
+          "G05-007-A",
+          "G05-007-J",
+          "G05-007-I"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "採正文的近似數字，600 au 處速度約為外包層守恆外推的 4.5%，與作者所述「約剩 5%」相符。",
+        "limits": "第 III.5 節式 (10) 的取整參數給約剩 10%。英文機構介紹寫作剩約 95%，與論文第四節的方向相反，本卡採論文並保留數值差異。",
+        "sourceIds": [
+          "G05-007-P",
+          "G05-007-A",
+          "G05-007-I"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "在外層，模型的徑向落入可降至純自由落體的約 60%，若以同時守恆角動量與能量的速度比較則約 70%。",
+        "limits": "這兩個數字比較徑向運動，不能套用於方位速度低谷。內部一角秒處仍有較大的位置—速度殘差。",
+        "sourceIds": [
+          "G05-007-P",
+          "G05-007-A"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "C¹⁸O J=2→1 譜線動力學",
+      "位置—速度圖前向建模",
+      "分段角動量模型與尺度核算"
+    ],
+    "openQuestions": [
+      {
+        "question": "若固定外包層比角動量，改用光深較低的示蹤分子重建赤道剖面，600 au 的低谷還剩多少？請將熱寬、束斑、傾角與低谷寬度一併估算。",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G05-007-A",
+          "G05-007-J"
+        ]
+      },
+      {
+        "question": "若以偏振幾何及獨立密度測量約束磁轉矩，能否區分中段的制動與內段可能較有效的雙極擴散？哪些磁場量仍須由模型補足？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G05-007-A",
+          "G05-007-I"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "核對 600 au 的分母與端點擬合指數",
+      "inputs": "check_rotation.py 內列出作者正文採用的 j₀、vφ 與近似半徑。",
+      "steps": [
+        "在相同半徑計算守恆速度。",
+        "以低谷讀值求剩餘量及其補數。",
+        "由兩端點的角動量比與半徑比反推 b。",
+        "另以式 (10) 的 Aφ≈0.9 計算，將其與低谷讀值並列。"
+      ],
+      "baseline": "第 III.3、III.5 與 IV 節及圖 4。",
+      "scope": "重算公開參數與單位；本次未重做 ALMA 可見度標定或整個譜線擬合。",
+      "compute": "Python 3 標準函式庫，已離線執行。",
+      "diagnostics": [
+        "不可把徑向速度的自由落體分母代入。",
+        "端點取整對 b 較敏感，保留算得值及原文近似值。"
+      ],
+      "deliverables": [
+        "Python 核算程式",
+        "守恆速度、百分比與兩種近似的比較"
+      ],
+      "expectedOutcome": "2.2217 km/s、剩餘 4.501%、下降 95.499%，近似 b=0.36517。"
+    },
+    "sources": [
+      {
+        "id": "G05-007-P",
+        "title": "The Rotation Dip in the Envelope–Disk Transition of HH 111: Evidence for Magnetic Braking",
+        "url": "https://doi.org/10.3847/2041-8213/ae2272",
+        "authors": [
+          "Jyun-Heng Lin",
+          "Chin-Fei Lee",
+          "Zhi-Yun Li 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "paper",
+        "doi": "10.3847/2041-8213/ae2272",
+        "status": "The Astrophysical Journal Letters，2025 年出版",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對出版紀錄、研究天體、譜線與結論。"
+      },
+      {
+        "id": "G05-007-A",
+        "title": "The Rotation Dip in the Envelope-Disk Transition of HH 111: Evidence for Magnetic Braking",
+        "url": "https://arxiv.org/html/2511.15309v1",
+        "authors": [
+          "Jyun-Heng Lin 等"
+        ],
+        "year": 2025,
+        "date": "2025-11-19",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2511.15309",
+        "status": "作者稿 v1",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "已核讀式 (4)–(12)、圖 3–4、III.3–5 與 IV 節的百分比及近似參數。"
+      },
+      {
+        "id": "G05-007-I",
+        "title": "ALMA Observes Magnetic Braking during Star Formation for the First Time",
+        "url": "https://press.asiaa.sinica.edu.tw/ASIAA_TAIWAN_News/260203",
+        "authors": [
+          "Academia Sinica Institute of Astronomy and Astrophysics"
+        ],
+        "year": 2026,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "中研院天文所研究介紹",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對研究歸屬及圖說；正文對 95% 的表述與原作者稿並列核查。"
+      },
+      {
+        "id": "G05-007-J",
+        "title": "Angular Momentum Loss in the Envelope–Disk Transition Region of the HH 111 Protostellar System: Evidence for Magnetic Braking?",
+        "url": "https://doi.org/10.3847/0004-637X/826/2/213",
+        "authors": [
+          "Chin-Fei Lee",
+          "Hsiang-Chih Hwang",
+          "Zhi-Yun Li"
+        ],
+        "year": 2016,
+        "date": null,
+        "type": "paper",
+        "doi": "10.3847/0004-637X/826/2/213",
+        "status": "同系統先前的 ALMA 研究",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "查對過渡層與角動量損失的既有觀測依據。"
+      }
+    ],
+    "tags": [
+      "磁制動",
+      "原恆星盤",
+      "角動量",
+      "ALMA"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G05-007-J",
+        "purpose": "看最早如何圈定盤與包層。"
+      },
+      {
+        "sourceId": "G05-007-A",
+        "purpose": "分別畫出徑向與方位參照線並重算低谷。"
+      },
+      {
+        "sourceId": "G05-007-I",
+        "purpose": "比較機構說明與圖 4 的百分比方向。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "HH 111 的原恆星包層在 600 au 處轉得很慢。報告中的「95%」是剩餘還是損失？",
+      "answer": "用同一半徑的外包層守恆預測作分母，轉速約剩 5%、下降約 95%。這項量測支持過渡區輸送角動量。",
+      "reasoning": [
+        "把外包層的 j₀≈1333 au km/s 除以 600 au，得到參照速度 2.22 km/s。",
+        "將正文低谷約 0.1 km/s 除以 2.22，得到 0.045，再求補數才是下降比例。",
+        "C¹⁸O 譜線約束的是速度結構。磁場需要提供足夠轉矩，偏振與其他譜線是後續獨立檢驗。"
+      ],
+      "boundary": "同文的取整模型參數給剩約 10%；兩者足以區分強烈減速與只減速 5%，尚不足以把低谷深度當成精確測量。",
+      "recallQuestion": "若同一物質在 600 au 仍保有 95% 的外包層角動量，預期方位速度約是多少？",
+      "recallAnswer": "0.95×(1333/600)≈2.11 km/s，遠高於報告的約 0.1 km/s。",
+      "sourceIds": [
+        "G05-007-P",
+        "G05-007-A",
+        "G05-007-I"
+      ]
+    }
+  },
+  {
+    "id": "G05-008",
+    "collectionId": "G05",
+    "title": "一顆正在升溫的超新星，為何暗示恆星外還包著緻密氣體？",
+    "titleEn": "Inferring optically thick circumstellar material around SN 2023ixf",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P03",
+      "P04"
+    ],
+    "institutionKey": "ni2026-103",
+    "institutionName": "魏茲曼科學研究院與 SN 2023ixf 觀測合作團隊",
+    "institutionIds": [
+      "ni2026-103"
+    ],
+    "institutionRelation": "第一作者 E. A. Zimmerman、I. Irani、P. Chen 與 A. Gal-Yam 在論文列魏茲曼研究院。HST 的光譜、Swift 與地面測光由多個合作單位取得並交叉校準。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-103",
+        "relation": "第一作者 E. A. Zimmerman、I. Irani、P. Chen 與 A. Gal-Yam 在論文列魏茲曼研究院。HST 的光譜、Swift 與地面測光由多個合作單位取得並交叉校準。",
+        "sourceIds": [
+          "G05-008-P",
+          "G05-008-F",
+          "G05-008-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "summary": "超新星初期在可見光變亮，既可能是高溫輻射峰值移入可見光，也可能是光球真的升溫。研究團隊用紫外光譜與測光重建總輻射光度，發現最初數天顏色溫度上升而擬合半徑近乎固定。",
+    "researchQuestion": "總光度、顏色溫度與光譜速度如何共同約束震波何時穿出星周介質？",
+    "whyFrontier": "只觀察可見光會錯過早期光譜能量分布的峰值。這個鄰近事件提供少見的時間取樣，也讓人能逐項檢查半徑、時間與質量的換算。",
+    "prerequisites": [
+      "輻射擴散與光深",
+      "黑體光度、顏色溫度與消光",
+      "流體能量通量與量綱分析"
+    ],
+    "formalism": {
+      "equation": "tbo≈Rbo/vs，Msh≈Lbo tbo/vs²",
+      "notation": [
+        "Rbo 是震波穿出區域的特徵半徑；vs 由早期光球速度近似。",
+        "Lbo 是穿出時的總輻射光度。時間用秒、速度用 cm/s 時，右式得到克。"
+      ],
+      "assumptions": [
+        "採與作者一致的球對稱量級近似及能量轉換係數。已作距離與消光校正，光球可用近似黑體描述。"
+      ],
+      "interpretation": "時間反映穿出區的動力學尺度，能量除以每克可提供的震波動能尺度，可估計參與發光的星周物質量級。"
+    },
+    "status": "已重算穿出時間、受衝擊質量、平均密度與特徵質量通量",
+    "derivation": [
+      {
+        "title": "先用兩側光譜把溫度與面積拆開",
+        "equation": "Fλ≈π Bλ(Tcol)(Rbb/D)² 10^(−0.4 Aλ)",
+        "reason": "距離 D 與消光 Aλ 已知時，光譜顏色主要約束溫度，幅度再決定面積。若只在高溫黑體的瑞利–金斯尾端，Bλ 與 T 幾乎線性，Rbb²T 會退化。紫外資料接近峰值，能打破部分退化。",
+        "assumptions": [
+          "連續譜近似稀釋黑體，需遮蔽或考慮譜線。Swift 早期飽和，作者用 HST 光譜與未飽和測光交叉檢查。"
+        ],
+        "sourceIds": [
+          "G05-008-P",
+          "G05-008-F"
+        ]
+      },
+      {
+        "title": "觀測升溫與總輻射功率",
+        "equation": "Lbol≈4πRbb²σ Tcol⁴",
+        "reason": "在最初數天，作者取得約 1.9×10¹⁴ cm 的近乎固定光球尺度，而溫度由約 13,000 K 升至約 32,000 K。逐時刻擬合得到的 L 與 T 不可與另一時刻半徑任意組合。",
+        "assumptions": [
+          "稀釋、非球對稱與消光的不確定度會改變 Rbb。"
+        ],
+        "sourceIds": [
+          "G05-008-P",
+          "G05-008-F"
+        ]
+      },
+      {
+        "title": "由光子與震波誰先抵達表面定位穿出",
+        "equation": "tdiff∼τΔr/c，tadv∼Δr/vs ⇒ τbo∼c/vs",
+        "reason": "光子隨機漫步超過氣層所需時間與層厚乘光深成正比。當擴散時間降至震波穿越時間，輻射可逸出。若星外還有高光深物質，這個位置會落在恆星表面之外。",
+        "assumptions": [
+          "採彌散近似與局部特徵厚度；稀薄處不能延用擴散式。"
+        ],
+        "sourceIds": [
+          "G05-008-P",
+          "G05-008-F"
+        ]
+      },
+      {
+        "title": "用半徑與速度交叉檢驗天數",
+        "equation": "tbo≈1.9×10¹⁴ cm/(8.0×10⁸ cm/s)=2.74884 d",
+        "reason": "8000 km/s 是從光譜估得的光球速度代理量。同一半徑單純除以光速僅約 0.073 日。兩個時間所對應的物理機制不同。",
+        "assumptions": [
+          "採與論文相同的特徵穿出時間模型。只傳播半徑誤差得 0.29 日，速度與幾何誤差另計。"
+        ],
+        "sourceIds": [
+          "G05-008-P",
+          "G05-008-F"
+        ]
+      },
+      {
+        "title": "從能量預算估算受衝擊氣體量",
+        "equation": "Msh≈Lbo tbo/vs²=7.28×10⁻³ M☉",
+        "reason": "將 3.9×10⁴³ erg/s 乘以穿出時間，再除以速度平方。這與作者報告的 (7.4±2)×10⁻³ M☉ 相容。光度與速度都有獨立的測量與模型誤差。",
+        "assumptions": [
+          "沿用作者量級係數，不把亮度轉換效率當成已獨立測得。"
+        ],
+        "sourceIds": [
+          "G05-008-P",
+          "G05-008-F"
+        ]
+      },
+      {
+        "title": "說明質量損失率用了哪一種密度",
+        "equation": "ρchar≈3Msh/(4πRbo³)，Ṁchar≈4πRbo²ρchar vw",
+        "reason": "由上述中央值取球平均密度約 5.04×10⁻¹³ g/cm³，代 30 km/s 得 0.01088 M☉/年。若假設從原點延伸的理想穩態 r⁻² 風，外緣局部密度僅為球平均的三分之一，故估計有幾何依賴。",
+        "assumptions": [
+          "vw 是外層星周氣體速度，必須與數千 km/s 的震波速度區分。"
+        ],
+        "sourceIds": [
+          "G05-008-F",
+          "G05-008-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "在作者採用的模型下，最初約三日明顯升溫與近定光球半徑支持震波從緻密星周物質穿出的解釋。",
+        "limits": "僅有光學增亮無法支持同樣推論，距離、消光、稀釋與線遮蔽進入光球解。",
+        "sourceIds": [
+          "G05-008-P",
+          "G05-008-F"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "從已公布近似輸入重新算得 2.74884 日、0.007278 M☉ 與 0.010880 M☉/年，與作者報告的 2.75 日、0.0074 M☉ 與 0.011 M☉/年相容。",
+        "limits": "最後一項使用特徵密度換算，並非從逐年風量獨立量出的時間序列。",
+        "sourceIds": [
+          "G05-008-F",
+          "G05-008-P"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "多波段光譜能量分布",
+      "光深與動力時間尺度比較",
+      "震波能量預算及球平均密度核算"
+    ],
+    "openQuestions": [
+      {
+        "question": "若改用隨時間變動的色溫修正因子及消光曲線，初期「半徑近定」與「溫度上升」各可承受多大的系統偏移？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G05-008-P",
+          "G05-008-F",
+          "G05-008-D"
+        ]
+      },
+      {
+        "question": "若氣體集中在薄殼或只有部分立體角被遮蔽，哪些遲期譜線或 X 射線時間演化能分別限制覆蓋率、局部密度與震波速度？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G05-008-P",
+          "G05-008-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "用公開的半徑、速度與峰值光度重算星周氣體尺度",
+      "inputs": "Python 3；check_breakout.py 內列作者採用的四個物理輸入。",
+      "steps": [
+        "將半徑、時間、速度統一為 cgs。",
+        "先算穿出日數，與半徑誤差對應的項並列。",
+        "由光度與時間算受衝擊質量，再由球平均算密度。",
+        "只在質量通量式使用 30 km/s 的慢風速度，與論文估值比較。"
+      ],
+      "baseline": "作者稿穿出模型段落的 2.75 日、7.4×10⁻³ M☉ 與 0.011 M☉/年。",
+      "scope": "核對發表物理量之間的換算；原始光譜、Swift 飽和修正與消光擬合未重做。",
+      "compute": "已在本機以 Python 標準函式庫執行。",
+      "diagnostics": [
+        "將 R/vs 與 R/c 都換算為日，檢查採用的速度和時間尺度。",
+        "區分球平均密度與穩態風外緣的局部密度。"
+      ],
+      "deliverables": [
+        "附所有常數與輸入的核算程式",
+        "穿出時間、質量及特徵密度的輸出"
+      ],
+      "expectedOutcome": "回報 2.74884 d、5.0373×10⁻¹³ g/cm³、0.0108798 M☉/年。"
+    },
+    "sources": [
+      {
+        "id": "G05-008-P",
+        "title": "The complex circumstellar environment of supernova 2023ixf",
+        "url": "https://www.nature.com/articles/s41586-024-07116-6",
+        "authors": [
+          "E. A. Zimmerman",
+          "I. Irani",
+          "P. Chen",
+          "A. Gal-Yam 等"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1038/s41586-024-07116-6",
+        "status": "Nature 627, 759–763",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對紫外—光學觀測、作者隸屬與星周氣體解釋。"
+      },
+      {
+        "id": "G05-008-F",
+        "title": "Resolving the explosion of supernova 2023ixf in Messier 101 within its complex circumstellar environment",
+        "url": "https://arxiv.org/html/2310.10727v2",
+        "authors": [
+          "E. A. Zimmerman 等"
+        ],
+        "year": 2024,
+        "date": "2024-03-27",
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2310.10727",
+        "status": "作者稿 v2",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "閱讀穿出段落、黑體擬合與光譜速度方法，核算 L、R 與 vs 導出的量。"
+      },
+      {
+        "id": "G05-008-I",
+        "title": "The complex circumstellar environment of supernova 2023ixf — Weizmann research output",
+        "url": "https://weizmann.elsevierpure.com/en/publications/the-complex-circumstellar-environment-of-supernova-2023ixf/",
+        "authors": [
+          "Weizmann Institute of Science"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "機構研究成果紀錄",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對作者團隊、機構參與與出版資訊。"
+      },
+      {
+        "id": "G05-008-D",
+        "title": "SN 2023ixf — WISeREP object 23278",
+        "url": "https://www.wiserep.org/object/23278",
+        "authors": [
+          "WISeREP"
+        ],
+        "year": null,
+        "date": null,
+        "type": "data",
+        "doi": null,
+        "status": "公開超新星物件與光譜資料入口",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "定位 SN 2023ixf 的觀測資料入口；本文未重算全部原始光譜。"
+      }
+    ],
+    "tags": [
+      "超新星",
+      "星周介質",
+      "輻射擴散",
+      "能量預算"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G05-008-D",
+        "purpose": "辨識事件與資料來源。"
+      },
+      {
+        "sourceId": "G05-008-F",
+        "purpose": "檢查如何將光球速度用於穿出模型。"
+      },
+      {
+        "sourceId": "G05-008-P",
+        "purpose": "對照出版結論與多波段證據。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "SN 2023ixf 的早期光學亮度上升，可以單獨證明震波在濃密星周氣體中穿出嗎？",
+      "answer": "關鍵觀測是紫外到可見光的顏色顯示升溫，且發光半徑初期近乎固定。光學波段本身也可能因發射峰從遠紫外移入而變亮。",
+      "reasoning": [
+        "光譜顏色先約束溫度，再由絕對通量約束發光面積。高溫時若缺少紫外，這兩個量容易彼此補償。",
+        "以 R≈1.9×10¹⁴ cm、vs≈8,000 km/s 算出 R/vs≈2.75 日，符合緻密星周介質使穿出延長的時間尺度。",
+        "峰值光度配合該時間，量級上需要約 0.0073 個太陽質量的氣體與震波交互作用。"
+      ],
+      "boundary": "球對稱、顏色溫度與光球速度代理量都會影響數值。對光度作全波段推估也依賴校準。",
+      "recallQuestion": "若其他輸入固定、真正震波速度比採用值大 20%，由 R/v 和 L(R/v)/v² 算得的質量如何變化？",
+      "recallAnswer": "時間乘 1/1.2，質量乘 1/1.2³≈0.579，約減少 42%。這說明速度的系統誤差會被放大。",
+      "sourceIds": [
+        "G05-008-P",
+        "G05-008-F"
+      ]
+    }
+  },
+  {
+    "id": "G05-009",
+    "collectionId": "G05",
+    "title": "兩個自旋配不成對，為什麼仍能證明四個自旋糾纏？",
+    "titleEn": "Multipartite entanglement witnessed by neutron spectra of KYbSe₂",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P05",
+      "P04"
+    ],
+    "institutionKey": "ni2026-231",
+    "institutionName": "美國橡樹嶺國家實驗室（ORNL）及合作者",
+    "institutionIds": [
+      "ni2026-231"
+    ],
+    "institutionRelation": "第一作者在作者稿列橡樹嶺中子散射部。團隊以 ORNL 的散裂中子源測量低溫三角晶格磁體的動態散射。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-231",
+        "relation": "第一作者在作者稿列橡樹嶺中子散射部。團隊以 ORNL 的散裂中子源測量低溫三角晶格磁體的動態散射。",
+        "sourceIds": [
+          "G05-009-P",
+          "G05-009-F",
+          "G05-009-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "summary": "在 0.3 K 的 KYbSe₂，逐對自旋的相關量不足以見證雙體糾纏，但整個晶格對特定動量的動態響應能見證至少四體糾纏。這兩個判準分別讀取約化態與集體漲落。",
+    "researchQuestion": "已知散射動量與能量轉移，如何將全晶格的線性響應換成可檢驗的糾纏深度下限？",
+    "whyFrontier": "在磁有序轉變附近，單靠寬廣激發連續譜難以排除多粒子散射。量化糾纏深度可提供另一個檢驗，並揭示絕對強度校準對結論的影響。",
+    "prerequisites": [
+      "自旋二分之一的約化密度矩陣",
+      "詳細平衡與波動耗散關係",
+      "線性響應與加權數值積分"
+    ],
+    "formalism": {
+      "equation": "nQFI=(3S²)⁻¹ ∫₀∞ tanh(E/2kBT)[1−exp(−E/kBT)]S(K,E)dE",
+      "notation": [
+        "E 為中子損失的能量，與 kBT 都採 meV。",
+        "S=1/2 為局域自旋，S(K,E) 是論文歸一化的正能量動態結構因子。"
+      ],
+      "assumptions": [
+        "用此單位與自旋分量規約的絕對強度。熱平衡且同一溫度測量。"
+      ],
+      "interpretation": "由 q=K 的集體觀測量建構見證量。若 nQFI>m，起碼有 m+1 體的糾纏深度；低於門檻時無法反推可分性。"
+    },
+    "status": "實跑出版者圖 4(b) 的三組數列，另與圖 4(c) 的積分結果逐溫度比較",
+    "derivation": [
+      {
+        "title": "選擇集體量所探測的波向量",
+        "equation": "H=J₁Σ⟨ij⟩ Si·Sj + J₂Σ⟨⟨ij⟩⟩ Si·Sj",
+        "reason": "反鐵磁三角形無法讓三條邊同時反平行。最近鄰經典最低能的自旋方向差 120°，晶格該關聯對應 K=(1/3,1/3,0)。在 K 附近加總有限動量窗的中子光譜可放大此集體模式。",
+        "assumptions": [
+          "此式是近似各向同性平面模型。實際樣品仍可能有層間交換。"
+        ],
+        "sourceIds": [
+          "G05-009-P",
+          "G05-009-F"
+        ]
+      },
+      {
+        "title": "先用逐對相關量算兩體判準",
+        "equation": "Cij=max(0,−2Gij−1/2)，Gij=⟨Si·Sj⟩",
+        "reason": "對 SU(2) 不變的兩個自旋二分之一，單態權重為 1/4−Gij，雙體 concurrence 在該權重大於 1/2 才非零。圖 4(a) 首個近鄰殼層 G≈−0.159，高於 −0.25 門檻。",
+        "assumptions": [
+          "判準使用旋轉不變的兩自旋態。各向異性系統需要取得更多分量。"
+        ],
+        "sourceIds": [
+          "G05-009-F",
+          "G05-009-D"
+        ]
+      },
+      {
+        "title": "由散射求耗散響應",
+        "equation": "χ″(K,E) ∝ [1−exp(−E/kBT)]S(K,E)",
+        "reason": "熱平衡的詳細平衡關係將能量損失與獲得的訊號連結。將兩側相減，可以從正能量的動態結構因子重建響應的反對稱部分。",
+        "assumptions": [
+          "絕對尺度與磁形狀因子需已處理；積分使用作者提供的歸一化光譜。"
+        ],
+        "sourceIds": [
+          "G05-009-F",
+          "G05-009-D"
+        ]
+      },
+      {
+        "title": "用溫度核選出能見證糾纏的漲落",
+        "equation": "w(E)=tanh(E/2kBT)[1−exp(−E/kBT)]",
+        "reason": "低能極限的權重按 (E/kBT)²/2 消失，高能端則趨近 1。若散射能量採 meV，要將溫度乘以 kB≈0.08617 meV/K 後再代入。",
+        "assumptions": [
+          "只處理正能量，不能再把詳細平衡的負能量訊號疊加一次。"
+        ],
+        "sourceIds": [
+          "G05-009-F",
+          "G05-009-D"
+        ]
+      },
+      {
+        "title": "逐溫度在公開能窗積分",
+        "equation": "nQFI≈(4/3)Σⱼ (Eⱼ₊₁−Eⱼ)(wⱼSⱼ+wⱼ₊₁Sⱼ₊₁)/2",
+        "reason": "從圖 4(b) 原始圖表檔取正能量格心，逐區間做梯形積分。0.3、1、2 K 分別得到 3.52902、1.39485、0.81567；比較對象是另一檔案 4(c) 的 3.44061、1.39471、0.81545。",
+        "assumptions": [
+          "格心積分僅涵蓋約 0.01 至 1.99 meV。0.3 K 的差額應保留，未重建作者的全部離散化與儀器處理。"
+        ],
+        "sourceIds": [
+          "G05-009-P",
+          "G05-009-F",
+          "G05-009-D"
+        ]
+      },
+      {
+        "title": "將連續數值轉為糾纏深度下限",
+        "equation": "nQFI>m ⇒ 深度 ≥ m+1",
+        "reason": "對 k-可產生的態，歸一化 Fisher 資訊有對應上界。0.3 K 的中央值超過 3，1 K 超過 1，2 K 低於 1，依次見證至少四體、至少兩體，以及此觀測量暫無非平凡下限。",
+        "assumptions": [
+          "系統誤差若改變絕對強度，門檻判讀也會變動。這是對特定集體量的充分條件。"
+        ],
+        "sourceIds": [
+          "G05-009-P",
+          "G05-009-F",
+          "G05-009-D"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "0.3 K 的圖表輸出為 nQFI=3.44061，圖 4(c) 所附誤差約 0.141。從圖 4(b) 另作有限窗積分得到 3.52902，相同的四體判讀對這兩種數值都成立。",
+        "limits": "差額約 0.088，未複製底層歸一化流程；圖表誤差與兩種積分之差不應當作相互獨立的統計試驗。",
+        "sourceIds": [
+          "G05-009-P",
+          "G05-009-F",
+          "G05-009-D"
+        ],
+        "evidenceLevel": "full-text"
+      },
+      {
+        "claim": "擬合的交換比 J₂/J₁≈0.047(7)，樣品在約 0.29 K 仍出現磁有序。動態散射與多體見證共同支持接近自旋液體區域的解讀。",
+        "limits": "糾纏深度、寬連續譜及交換比均無法各自識別基態的拓撲序。",
+        "sourceIds": [
+          "G05-009-P",
+          "G05-009-F",
+          "G05-009-I"
+        ],
+        "evidenceLevel": "full-text"
+      }
+    ],
+    "methods": [
+      "低溫非彈性中子散射",
+      "詳細平衡與 Fisher 資訊見證",
+      "按實測能量格心梯形積分"
+    ],
+    "openQuestions": [
+      {
+        "question": "若動量窗由 ±0.025 倒晶格單位逐步縮小，K 點峰的強度、背景及 Fisher 深度的可信下限會如何變化？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G05-009-F",
+          "G05-009-D",
+          "G05-009-R"
+        ]
+      },
+      {
+        "question": "能否在層間交換與平面 J₂ 的模型中，同時重現 0.29 K 的有序和有限頻率的激發連續譜？哪些動量點的測量最能區分兩種機制？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G05-009-P",
+          "G05-009-F",
+          "G05-009-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從三組公開散射光譜重建圖 4(c) 的糾纏見證量",
+      "inputs": "出版者圖 4 ZIP 的 Fig4(b)_0.3K、1K、2K 與 4(c) 數值，搭配本卡 Python 3 程式。",
+      "steps": [
+        "下載來源 D 的 ZIP，保留原檔。",
+        "執行 python3 check_fisher.py 圖表檔路徑，以 SHA-256 核對指定版本。",
+        "以正能量格心作梯形積分，逐一比較各溫度。",
+        "離線無 ZIP 時直接執行 python3 check_fisher.py，加總先前計算的四個分段積分。"
+      ],
+      "baseline": "作者圖 4(c) 的三筆中央值及 0.3 K 的四體門檻。",
+      "scope": "已從公開實測圖表數列獨立積分；預設離線模式核對分段總和。未從中子事件資料重做背景扣除與強度標定。",
+      "compute": "Python 3 標準函式庫。原檔模式及離線模式均已執行。",
+      "diagnostics": [
+        "符號與能量單位會改變溫度核。",
+        "0.3 K 差約 0.088，另外兩個溫度各差小於 0.001。"
+      ],
+      "deliverables": [
+        "可指定圖 4 原始 ZIP 的核算程式",
+        "逐溫度積分值與出版者數值差"
+      ],
+      "expectedOutcome": "0.3 K 與 1 K 分別跨過 3 與 1 的門檻，2 K 未跨過 1。"
+    },
+    "sources": [
+      {
+        "id": "G05-009-P",
+        "title": "Proximate spin liquid and fractionalization in the triangular antiferromagnet KYbSe₂",
+        "url": "https://doi.org/10.1038/s41567-023-02259-1",
+        "authors": [
+          "A. Scheie",
+          "E. A. Ghioldi",
+          "J. Xing 等"
+        ],
+        "year": 2023,
+        "date": "2023-11-06",
+        "type": "paper",
+        "doi": "10.1038/s41567-023-02259-1",
+        "status": "線上出版於 2023 年，Nature Physics 20（2024），74–81",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對作者、機構、來源資料索引與研究結論。"
+      },
+      {
+        "id": "G05-009-F",
+        "title": "Witnessing quantum criticality and entanglement in the triangular antiferromagnet KYbSe₂",
+        "url": "https://arxiv.org/pdf/2109.11527",
+        "authors": [
+          "A. O. Scheie 等"
+        ],
+        "year": 2021,
+        "date": null,
+        "type": "preprint",
+        "doi": "10.48550/arXiv.2109.11527",
+        "status": "2021 年首發的作者稿及補充方法",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核讀圖 4 與補充資料的動態響應、兩體見證及歸一化公式。"
+      },
+      {
+        "id": "G05-009-I",
+        "title": "ORNL research output — Proximate spin liquid and fractionalization in the triangular antiferromagnet KYbSe₂",
+        "url": "https://impact.ornl.gov/en/publications/proximate-spin-liquid-and-fractionalization-in-the-triangular-ant/",
+        "authors": [
+          "Oak Ridge National Laboratory"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "ORNL 機構正式出版紀錄",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對研究人員、合作及出版卷期。"
+      },
+      {
+        "id": "G05-009-D",
+        "title": "Source Data Fig. 4 — static correlations, energy spectra and normalized QFI",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41567-023-02259-1/MediaObjects/41567_2023_2259_MOESM6_ESM.zip",
+        "authors": [
+          "A. Scheie 等"
+        ],
+        "year": 2023,
+        "date": null,
+        "type": "data",
+        "doi": null,
+        "status": "期刊圖 4 的公開來源 ZIP",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "已下載核對雜湊，讀取 Fig4(a)、三個 (b) 檔及 (c)，用獨立梯形積分比較。"
+      },
+      {
+        "id": "G05-009-R",
+        "title": "KYbSe2 CNCS and ARCS B=0 scattering",
+        "url": "https://doi.org/10.14461/oncat.data.64bed7e0fd6850c0afce4da2/1995350",
+        "authors": [
+          "Daniel Pajerowski",
+          "Allen Scheie",
+          "Alan Tennant"
+        ],
+        "year": 2023,
+        "date": null,
+        "type": "data",
+        "doi": "10.14461/oncat.data.64bed7e0fd6850c0afce4da2/1995350",
+        "status": "公開資料典藏 DOI",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對歸檔標題與識別碼；本次數值運算取自出版者圖 4 數列。"
+      }
+    ],
+    "tags": [
+      "三角晶格",
+      "量子糾纏",
+      "中子散射",
+      "量子費雪資訊"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G05-009-F",
+        "purpose": "推導判準及熱核。"
+      },
+      {
+        "sourceId": "G05-009-D",
+        "purpose": "逐溫度重算積分。"
+      },
+      {
+        "sourceId": "G05-009-P",
+        "purpose": "將見證量與交換及相態的論據一起判讀。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "若每一對近鄰自旋的兩體糾纏都測不到，能否排除多體糾纏？",
+      "answer": "不能。KYbSe₂ 在 0.3 K 的近鄰自旋對沒有跨過雙體門檻，同溫度下的集體 Fisher 資訊卻見證至少四體糾纏。",
+      "reasoning": [
+        "逐對檢查的對象是把其他所有自旋取跡後的約化態。在旋轉對稱條件下，最近鄰的 G≈−0.159 未低於 −0.25。",
+        "K 點光譜測的是整個晶格的一個集體響應。以熱核加權後，圖 4(c) 的 nQFI≈3.441，跨越三可產生態的上界 3。",
+        "歸一化積分隨強度線性變化。中央值若整體降低超過約 12.8%，就會跌至四體門檻以下，這使絕對標定成為實驗的一部分。"
+      ],
+      "boundary": "這個充分判準提供糾纏深度的下限。要推斷特定糾纏拓撲，尚需獨立觀測。",
+      "recallQuestion": "若同一條 0.3 K 光譜的強度整體下調 15%，其中央值還能見證多少體？",
+      "recallAnswer": "0.85×3.44061≈2.925，超過 2，仍能見證至少三體。僅憑這個值已無法保證四體。",
+      "sourceIds": [
+        "G05-009-P",
+        "G05-009-F",
+        "G05-009-D"
+      ]
+    }
+  }
+]

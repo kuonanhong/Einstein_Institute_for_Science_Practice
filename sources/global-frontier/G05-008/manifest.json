@@ -1,0 +1,15 @@
+{
+  "dossierId": "G05-008",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G05-008/check_breakout.py",
+      "sha256": "c0fab2d37cd1887b5078cbc0186a819317e00c3d01e0624dc992211aa4572ee9"
+    },
+    "summary": "實跑公布輸入的量綱核算，穿出時間 2.74884 日、受衝擊氣體 0.007278 M☉。執行 python3 check_breakout.py。"
+  },
+  "notes": [
+    "程式採作者稿穿出模型的數值；沒有下載整批光譜。"
+  ]
+}

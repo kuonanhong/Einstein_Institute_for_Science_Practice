@@ -1,12 +1,16 @@
 # 愛因斯坦理科實踐學院 · 全球前沿研究與 GitHub 發布版
 
-Einstein Science Academy — Frontiers of Science · **4.4.0 / 2026-12-01**
+Einstein Science Academy — Frontiers of Science · **4.5.0 / 2026-12-01**
 
 以原始論文、核心推導、未解問題及可執行實作建立理學知識體系。網站、研究資料、實作紀錄與匯出文件由同一批來源建置。
 
+## 小郭知識卡與全球前沿第五輯
+
+新增九家機構的九篇研究，共 51 步推導、41 筆逐篇來源紀錄、18 個研究問題，以及十二張逐題知識卡。其中三張另從華威大學、馬普核物理研究所與 Gaia 的既有導讀整理。卡片有短答、推理、適用條件、自測、數值核對及原始來源，可在學院閱讀，亦可用小郭知識庫的 Markdown 格式下載。五輯合計 58 篇全球前沿導讀，全站 135 篇研究檔案。[閱讀小郭知識卡](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards) · [閱讀第五輯](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/global/G05) · [下載十二張卡](exports/xiaoguo-knowledge-cards.zip) · [逐篇來源 CSV](exports/global-G05-sources.csv)
+
 ## 全球前沿第四輯
 
-第四輯新增 14 篇博士級導讀、80 步推導、60 筆逐篇來源記錄與 28 個研究問題。其中 12 篇附已執行的數值核對程式。四輯累計 49 篇全球前沿導讀，全站共有 126 篇研究檔案。從華威大學的高維接吻數下界出發，可對讀巴黎理工的最佳運輸映射；在觀測篇，讀者可以從 ESA 公開的 599 筆有效 CCD 位置重估 Gaia BH3 的軌道，再對照黑洞合併訊號對事件視界面積的限制。[閱讀第四輯](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/global/G04) · [第四輯全文](exports/global-G04.md) · [逐篇來源 CSV](exports/global-G04-sources.csv)
+第四輯新增 14 篇博士級導讀、80 步推導、60 筆逐篇來源記錄與 28 個研究問題。其中 12 篇附已執行的數值核對程式。四輯累計 49 篇全球前沿導讀，第四輯發佈時全站共有 126 篇研究檔案。從華威大學的高維接吻數下界出發，可對讀巴黎理工的最佳運輸映射；在觀測篇，讀者可以從 ESA 公開的 599 筆有效 CCD 位置重估 Gaia BH3 的軌道，再對照黑洞合併訊號對事件視界面積的限制。[閱讀第四輯](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/global/G04) · [第四輯全文](exports/global-G04.md) · [逐篇來源 CSV](exports/global-G04-sources.csv)
 
 ## 全球前沿第三輯
 
@@ -91,7 +95,7 @@ npm run build
 | data/frontier-*.json | 原有 12 份延伸導讀 |
 | practices/modules/ | 40 個領域專屬縮小模型 |
 | reports/practice-results.json | 實際執行紀錄、參數、數值與驗收 |
-| exports/frontier-dossiers.md | 49 份全球精選、25 份機構專題、40 份學門專題及 12 份延伸導讀合輯 |
+| exports/frontier-dossiers.md | 58 份全球精選、25 份機構專題、40 份學門專題及 12 份延伸導讀合輯 |
 | exports/dossiers/ | 逐篇 Markdown，含推導與實作數值 |
 | exports/discipline-research-coverage.csv | 40 學門逐門覆蓋與實作狀態 |
 | exports/institution-research-ledger.json | 500 機構進度、作者隸屬及來源證據 |

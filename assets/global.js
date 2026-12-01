@@ -6,7 +6,7 @@
   const localLink=(path,label)=>`<a class="research-link" href="${e(path)}" download>${e(label)}</a>`;
   function archive(d){
     const a=material(d);if(!a)return '';
-    return `<section class="source-archive"><p class="research-kicker">LOCAL SOURCE MATERIALS</p><h3>本機來源與公開材料</h3><p>導讀與來源索引已保存。以下只收錄可再散布的指定公開材料；下載材料不代表完成原論文重現。</p>${a.files.length?`<ul>${a.files.map(f=>`<li>${localLink(f.path,f.path.split('/').pop())}<p>${e(f.description)} · ${e(f.license)}</p><details><summary>來源與 SHA-256</summary><p><a class="research-link" href="${e(C.safeUrl(f.url))}" target="_blank" rel="noopener noreferrer">官方來源</a></p><code class="source-hash">${e(f.sha256)}</code></details></li>`).join('')}</ul>`:'<p>本題保存原創導讀與來源索引；未打包外部原始資料或全文。</p>'}${a.exercise?`<h3>已執行的數值核對</h3><p>${e(a.exercise.summary)}</p><p>${localLink(a.exercise.script.path,'下載核對程式（Python）')}</p>${a.exercise.figure?`<figure class="check-figure"><a href="${e(a.exercise.figure.path)}"><img src="${e(a.exercise.figure.path)}" width="1080" height="780" loading="lazy" alt="${e(a.exercise.figure.alt)}"></a><figcaption>${e(a.exercise.figure.caption)}</figcaption></figure>`:''}`:''}${(a.notes||[]).map(n=>`<p class="research-small">${e(n)}</p>`).join('')}<div class="form-actions">${localLink('sources/global-frontier/'+d.id+'/manifest.json','本題材料清單 JSON')} ${localLink('exports/dossiers/'+d.id+'.md','完整研究導讀 Markdown')}</div></section>`;
+    return `<section class="source-archive"><p class="research-kicker">LOCAL SOURCE MATERIALS</p><h3>本機來源與公開材料</h3>${d.knowledgeCard?`<p><a class="research-link" href="#/cards/${e(d.id)}">用小郭知識卡複習本題</a></p>`:''}<p>導讀與來源索引已保存。以下只收錄可再散布的指定公開材料；下載材料不代表完成原論文重現。</p>${a.files.length?`<ul>${a.files.map(f=>`<li>${localLink(f.path,f.path.split('/').pop())}<p>${e(f.description)} · ${e(f.license)}</p><details><summary>來源與 SHA-256</summary><p><a class="research-link" href="${e(C.safeUrl(f.url))}" target="_blank" rel="noopener noreferrer">官方來源</a></p><code class="source-hash">${e(f.sha256)}</code></details></li>`).join('')}</ul>`:'<p>本題保存原創導讀與來源索引；未打包外部原始資料或全文。</p>'}${a.exercise?`<h3>已執行的數值核對</h3><p>${e(a.exercise.summary)}</p><p>${localLink(a.exercise.script.path,'下載核對程式（Python）')}</p>${a.exercise.figure?`<figure class="check-figure"><a href="${e(a.exercise.figure.path)}"><img src="${e(a.exercise.figure.path)}" width="1080" height="780" loading="lazy" alt="${e(a.exercise.figure.alt)}"></a><figcaption>${e(a.exercise.figure.caption)}</figcaption></figure>`:''}`:''}${(a.notes||[]).map(n=>`<p class="research-small">${e(n)}</p>`).join('')}<div class="form-actions">${localLink('sources/global-frontier/'+d.id+'/manifest.json','本題材料清單 JSON')} ${localLink('exports/dossiers/'+d.id+'.md','完整研究導讀 Markdown')}</div></section>`;
   }
   function editionLinks(except){
     return D.globalCollections.filter(c=>c.id!==except).map(c=>`<a class="button secondary" href="#/global/${e(c.id)}">瀏覽${e(c.label)}</a>`).join('');
@@ -15,7 +15,7 @@
     const latest=D.globalCollections[0];
     return `<section class="global-feature"><div><p class="research-kicker">全球前沿精選 · ${e(latest.label)}</p>
       <h2>博士級論文導讀與原始資料核對</h2>
-      <p>${e(latest.description)}</p><div class="form-actions"><a class="button" href="#/global/${e(latest.id)}">閱讀${e(latest.label)}</a>${editionLinks(latest.id)}</div></div>
+      <p>${e(latest.description)}</p><div class="form-actions"><a class="button" href="#/global/${e(latest.id)}">閱讀${e(latest.label)}</a><a class="button secondary" href="#/cards">讀小郭知識卡</a>${editionLinks(latest.id)}</div></div>
       <div class="global-feature-count"><strong>${latest.count}</strong><span>本次新增導讀</span></div></section>`;
   }
   function card(d){
@@ -38,5 +38,32 @@
       <div class="research-grid">${ds.map(card).join('')}</div>
       <div class="form-actions"><a class="button secondary" href="exports/global-frontier.md" download>各輯完整導讀</a><a class="button secondary" href="exports/global-source-materials.zip" download>公開材料與核對程式</a><a class="button secondary" href="sources/global-frontier/manifest.json" download>材料與雜湊清單</a></div>`;
   }
-  window.GlobalUI={homePanel,page,archive};
+  function cards(id){
+    const main=document.querySelector('#main');
+    const ds=D.researchDossiers.filter(d=>d.knowledgeCard).sort((a,b)=>
+      b.collectionId.localeCompare(a.collectionId)||a.id.localeCompare(b.id));
+    if(!id){
+      main.innerHTML=`<div class="research-lead"><h1>小郭知識卡</h1><p>每張卡從一個研究問題出發。試著先回答，再看推導、數值核對與適用條件。</p></div>
+        <div class="form-actions"><a class="button secondary" href="exports/xiaoguo-knowledge-cards.zip" download>下載全部 ${ds.length} 張知識卡</a></div>
+        <div class="research-grid">${ds.map(d=>`<article class="research-card"><div class="research-card-meta"><span>${e(d.institutionName)}</span><span>${e(d.id)}</span></div>
+          <h2><a href="#/cards/${e(d.id)}">${e(d.knowledgeCard.question)}</a></h2><p>${e(d.knowledgeCard.answer)}</p></article>`).join('')}</div>`;
+      return;
+    }
+    const d=ds.find(d=>d.id===id);
+    if(!d){main.innerHTML='<h1>找不到這張卡</h1><a href="#/cards">回到小郭知識卡</a>';return;}
+    const k=d.knowledgeCard;
+    const refs=k.sourceIds.map(id=>d.sources.find(s=>s.id===id));
+    main.innerHTML=`<article class="knowledge-detail"><a class="back" href="#/cards">回到小郭知識卡</a>
+      <header class="research-detail-header"><p class="research-kicker">${e(d.id)} · ${e(d.institutionName)}</p>
+      <h1>${e(k.question)}</h1><p>${e(k.answer)}</p></header>
+      <section><h2>研究證據</h2><p>${e(d.results[0].claim)}</p></section>
+      <section><h2>小郭逐步推理</h2><ol>${k.reasoning.map(step=>`<li>${e(step)}</li>`).join('')}</ol></section>
+      <section><h2>可以推到哪裡</h2><p>${e(k.boundary)}</p></section>
+      <section><h2>自己算一次</h2><p>${e(k.recallQuestion)}</p><details><summary>展開解答</summary><p>${e(k.recallAnswer)}</p></details></section>
+      <section><h2>數值核對</h2><p>${e(d.reproduction.tableCheck.summary)}</p>${localLink(d.reproduction.tableCheck.script.path,'下載核對程式')}</section>
+      <section><h2>來源與查閱範圍</h2><ul>${refs.map(s=>`<li><a class="research-link" href="${e(C.safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${e(s.title)}</a><p>${e(s.status)} · ${e(s.verificationScope)}</p></li>`).join('')}</ul></section>
+      <div class="form-actions"><a class="button" href="#/frontier/${e(d.id)}">閱讀完整推導與未解問題</a>${localLink('exports/xiaoguo-cards/'+ResearchCore.cardFilename(d),'下載本卡 Markdown')}</div></article>`;
+    document.title=k.question+' · 小郭知識卡';
+  }
+  window.GlobalUI={homePanel,page,archive,cards};
 })();

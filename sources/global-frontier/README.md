@@ -4,6 +4,78 @@
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；MIT／Apache 程式授權全文隨相應目錄保存。其他權利聲明以原來源為準。
 
+## G05-001 M87* 的亮區轉了三十度，怎樣仍能辨認同一尺度的環？
+
+The Event Horizon Telescope Collaboration. [The persistent shadow of the supermassive black hole of M 87. I. Observations, calibration, imaging, and analysis](https://doi.org/10.1051/0004-6361/202347932). 2024.
+
+The Event Horizon Telescope Collaboration. [First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole](https://doi.org/10.3847/2041-8213/ab0ec7). 2019.
+
+[材料清單與 SHA-256](G05-001/manifest.json)
+
+## G05-002 從質子的發射角，怎樣讀出奇異強子的自旋關聯？
+
+The STAR Collaboration. [Measuring spin correlation between quarks during QCD confinement](https://doi.org/10.1038/s41586-025-09920-0). 2026.
+
+The STAR Collaboration. [Measuring spin correlation between quarks during QCD confinement](https://arxiv.org/abs/2506.05499). 2025.
+
+[材料清單與 SHA-256](G05-002/manifest.json)
+
+## G05-003 原子持續流過探測區，如何從十二毫米的路程讀到赫茲級譜線？
+
+Koki Nishida, Ryoto Takeuchi, Shigenori Tsuji, Shoichi Okaba, Hidetoshi Katori. [Spatially defined Rabi spectroscopy for uninterrupted optical clock interrogation](https://doi.org/10.1038/s41467-026-76017-1). 2026.
+
+Koki Nishida 等. [Spatially defined Rabi spectroscopy for uninterrupted optical clock interrogation — full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13448705/). 2026.
+
+Masao Takamoto, Feng-Lei Hong, Ryoichi Higashi, Hidetoshi Katori. [An optical lattice clock](https://doi.org/10.1038/nature03541). 2005.
+
+[材料清單與 SHA-256](G05-003/manifest.json)
+
+## G05-004 同一片海，為何量出兩種減弱速率？格陵蘭外海的深層輸送
+
+G. Koman, A. S. Bower, N. P. Holliday, H. H. Furey, Y. Fu, T. C. Biló. [Observed decrease in Deep Western Boundary Current transport in subpolar North Atlantic](https://doi.org/10.1038/s41561-024-01555-6). 2024.
+
+Yao Fu 等. [Seasonality of the Meridional Overturning Circulation in the subpolar North Atlantic](https://doi.org/10.1038/s43247-023-00848-9). 2023.
+
+[材料清單與 SHA-256](G05-004/manifest.json)
+
+## G05-005 雲滴的尾端粒徑分布，能辨識湍流如何促成暖雨嗎？
+
+Kamal Kant Chandrakar, Hugh Morrison, Wojciech W. Grabowski, R. Paul Lawson. [Are turbulence effects on droplet collision–coalescence a key to understanding observed rain formation in clouds?](https://doi.org/10.1073/pnas.2319664121). 2024.
+
+[材料清單與 SHA-256](G05-005/manifest.json)
+
+## G05-006 有巨礫的貝努，為何仍呈低熱慣量？從返回樣本的熱波看裂隙
+
+A. J. Ryan 等. [Low thermal inertia of carbonaceous asteroid Bennu driven by cracks observed in returned samples](https://doi.org/10.1038/s41467-026-68505-1). 2026.
+
+[材料清單與 SHA-256](G05-006/manifest.json)
+
+## G05-007 每往內落一圈，原恆星周圍的氣體就必須轉得更快嗎？
+
+Jyun-Heng Lin, Chin-Fei Lee, Zhi-Yun Li 等. [The Rotation Dip in the Envelope–Disk Transition of HH 111: Evidence for Magnetic Braking](https://doi.org/10.3847/2041-8213/ae2272). 2025.
+
+Jyun-Heng Lin 等. [The Rotation Dip in the Envelope-Disk Transition of HH 111: Evidence for Magnetic Braking](https://arxiv.org/html/2511.15309v1). 2025.
+
+Chin-Fei Lee, Hsiang-Chih Hwang, Zhi-Yun Li. [Angular Momentum Loss in the Envelope–Disk Transition Region of the HH 111 Protostellar System: Evidence for Magnetic Braking?](https://doi.org/10.3847/0004-637X/826/2/213). 2016.
+
+[材料清單與 SHA-256](G05-007/manifest.json)
+
+## G05-008 一顆正在升溫的超新星，為何暗示恆星外還包著緻密氣體？
+
+E. A. Zimmerman, I. Irani, P. Chen, A. Gal-Yam 等. [The complex circumstellar environment of supernova 2023ixf](https://www.nature.com/articles/s41586-024-07116-6). 2024.
+
+E. A. Zimmerman 等. [Resolving the explosion of supernova 2023ixf in Messier 101 within its complex circumstellar environment](https://arxiv.org/html/2310.10727v2). 2024.
+
+[材料清單與 SHA-256](G05-008/manifest.json)
+
+## G05-009 兩個自旋配不成對，為什麼仍能證明四個自旋糾纏？
+
+A. Scheie, E. A. Ghioldi, J. Xing 等. [Proximate spin liquid and fractionalization in the triangular antiferromagnet KYbSe₂](https://doi.org/10.1038/s41567-023-02259-1). 2023.
+
+A. O. Scheie 等. [Witnessing quantum criticality and entanglement in the triangular antiferromagnet KYbSe₂](https://arxiv.org/pdf/2109.11527). 2021.
+
+[材料清單與 SHA-256](G05-009/manifest.json)
+
 ## G04-001 史丹佛｜十六個自旋能記住幾種圖案？用吸引域衡量光腔自旋玻璃的聯想記憶
 
 Brendan P. Marsh, David Atri Schuller, Yunpeng Ji, Henry S. Hunt, Surya Ganguli, Sarang Gopalakrishnan, Jonathan Keeling, Benjamin L. Lev. [High-capacity associative memory in a quantum-optical spin glass](https://doi.org/10.1126/science.aec3917). 2026.

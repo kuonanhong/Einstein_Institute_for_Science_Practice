@@ -1,0 +1,15 @@
+{
+  "dossierId": "G05-006",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G05-006/check_depth.py",
+      "sha256": "66b62b45177b742b159b4e5d09010b11076c280d8095bb0ccf14f4878843e417"
+    },
+    "summary": "以作者稿八筆擴散率與頻率獨立重算取樣深度，最大差 4.13 µm。"
+  },
+  "notes": [
+    "表號與取位均以 NASA NTRS 接受稿為準。程式內含核算所需數值及樣本與地點識別；完整論文與三維模型由原作者提供。"
+  ]
+}

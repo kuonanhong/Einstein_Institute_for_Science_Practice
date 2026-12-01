@@ -1,0 +1,23 @@
+{
+  "dossierId": "G05-001",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G05-001/L2V1_M87_2018_111_b1_hops_netcal_10s_StokesI.csv",
+      "url": "https://raw.githubusercontent.com/eventhorizontelescope/2024-D01-01/fda41da417419fd9b54505ea3fa70a8cf6fb60ec/csv/L2V1_M87_2018_111_b1_hops_netcal_10s_StokesI.csv",
+      "license": "Open Data Commons Public Domain Dedication and Licence (PDDL) v1.0",
+      "description": "EHT Collaboration，2018 年 4 月 21 日 b1 的 HOPS 校準 Stokes I 資料，CSV 未修改。",
+      "sha256": "a89d6efd29322c9ed1437bf3f8bd9f5083f7360b996b3062858a432b52826d9b"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G05-001/check_ring.py",
+      "sha256": "a9eb330cab32b49eca3f4b9ba1a571abb6905a0aaaa17f7710d3d7f34469d52d"
+    },
+    "summary": "單日實測最低箱位在 3.50–3.75 Gλ。43.3 微角秒薄環的第一個零點為 3.646456 Gλ。"
+  },
+  "notes": [
+    "資料釋出與授權說明 https://github.com/eventhorizontelescope/2024-D01-01/blob/fda41da417419fd9b54505ea3fa70a8cf6fb60ec/LICENSE.txt 。本站撰寫之 Python 核對程式不依賴作者腳本。"
+  ]
+}

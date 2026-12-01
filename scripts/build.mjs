@@ -19,6 +19,18 @@ write('exports/knowledge-index.json',JSON.stringify(data,null,2)+'\n');
 write('exports/frontier-dossiers.md','# 愛因斯坦理科實踐學院：博士級前沿研究導讀\n\n版本 '+data.version+' · '+data.updatedAt+'\n\n'+data.researchDossiers.map(d=>R.markdown(d,data.practiceResults,data.originalReproductions)).join('\n\n---\n\n'));
 write('exports/frontier-dossiers.json',JSON.stringify(data.researchDossiers,null,2)+'\n');
 const globalDossiers=data.researchDossiers.filter(d=>d.collectionId);
+const cardFiles=globalDossiers.filter(d=>d.knowledgeCard).map(d=>{
+  const name=R.cardFilename(d);
+  write('exports/xiaoguo-cards/'+name,R.knowledgeCardMarkdown(d));
+  return name;
+});
+execFileSync('python3',['-c',`import json, sys
+from pathlib import Path
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+with ZipFile('exports/xiaoguo-knowledge-cards.zip','w') as z:
+    for name in sorted(json.load(sys.stdin)):
+        z.writestr(ZipInfo(name), (Path('exports/xiaoguo-cards')/name).read_bytes(), compress_type=ZIP_DEFLATED)
+`],{cwd:root,input:JSON.stringify(cardFiles)});
 const anthology=ds=>ds.map(d=>R.markdown(d,data.practiceResults,data.originalReproductions)).join('\n\n---\n\n');
 for(const {id,label} of data.globalCollections){
   const dossiers=globalDossiers.filter(d=>d.collectionId===id);

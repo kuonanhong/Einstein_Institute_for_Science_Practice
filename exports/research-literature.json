@@ -6998,6 +6998,1250 @@
     ]
   },
   {
+    "id": "G05-001-P",
+    "type": "paper",
+    "title": "The persistent shadow of the supermassive black hole of M 87. I. Observations, calibration, imaging, and analysis",
+    "url": "https://doi.org/10.1051/0004-6361/202347932",
+    "authors": [
+      "The Event Horizon Telescope Collaboration"
+    ],
+    "year": 2024,
+    "date": null,
+    "doi": "10.1051/0004-6361/202347932",
+    "status": "Astronomy & Astrophysics 681, A79",
+    "verificationScope": "核對摘要、2018 年校準與幾何模型段落、環徑和亮區方位的跨年比較。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G05-001"
+    ],
+    "variants": [
+      {
+        "title": "The persistent shadow of the supermassive black hole of M 87. I. Observations, calibration, imaging, and analysis",
+        "url": "https://doi.org/10.1051/0004-6361/202347932",
+        "year": 2024,
+        "status": "Astronomy & Astrophysics 681, A79",
+        "verificationScope": "核對摘要、2018 年校準與幾何模型段落、環徑和亮區方位的跨年比較。",
+        "dossierIds": [
+          "G05-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-001-I",
+    "type": "institution",
+    "title": "M87* One Year Later: Proof of a persistent black hole shadow",
+    "url": "https://perimeterinstitute.ca/news/m87-one-year-later-proof-persistent-black-hole-shadow",
+    "authors": [
+      "Perimeter Institute"
+    ],
+    "year": 2024,
+    "date": null,
+    "doi": null,
+    "status": "周界研究所機構報導",
+    "verificationScope": "核對 Avery Broderick 的隸屬與滑鐵盧團隊參與觀測設備的說明。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G05-001"
+    ],
+    "variants": [
+      {
+        "title": "M87* One Year Later: Proof of a persistent black hole shadow",
+        "url": "https://perimeterinstitute.ca/news/m87-one-year-later-proof-persistent-black-hole-shadow",
+        "year": 2024,
+        "status": "周界研究所機構報導",
+        "verificationScope": "核對 Avery Broderick 的隸屬與滑鐵盧團隊參與觀測設備的說明。",
+        "dossierIds": [
+          "G05-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-001-D",
+    "type": "data",
+    "title": "2018 M87 EHT Results: Calibrated Data, 2024-D01-01",
+    "url": "https://github.com/eventhorizontelescope/2024-D01-01/tree/fda41da417419fd9b54505ea3fa70a8cf6fb60ec",
+    "authors": [
+      "The Event Horizon Telescope Collaboration"
+    ],
+    "year": 2024,
+    "date": null,
+    "doi": null,
+    "status": "EHT 固定 Git 資料版本",
+    "verificationScope": "下載 4 月 21 日 HOPS、b1、10 秒的 Stokes I 表並逐列核算，資料授權 ODC-PDDL。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G05-001"
+    ],
+    "variants": [
+      {
+        "title": "2018 M87 EHT Results: Calibrated Data, 2024-D01-01",
+        "url": "https://github.com/eventhorizontelescope/2024-D01-01/tree/fda41da417419fd9b54505ea3fa70a8cf6fb60ec",
+        "year": 2024,
+        "status": "EHT 固定 Git 資料版本",
+        "verificationScope": "下載 4 月 21 日 HOPS、b1、10 秒的 Stokes I 表並逐列核算，資料授權 ODC-PDDL。",
+        "dossierIds": [
+          "G05-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-001-F",
+    "type": "paper",
+    "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
+    "url": "https://doi.org/10.3847/2041-8213/ab0ec7",
+    "authors": [
+      "The Event Horizon Telescope Collaboration"
+    ],
+    "year": 2019,
+    "date": null,
+    "doi": "10.3847/2041-8213/ab0ec7",
+    "status": "Astrophysical Journal Letters 875, L1",
+    "verificationScope": "對讀 2017 年的環徑、能見度與輻射環解讀，作為跨年基準。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G05-001"
+    ],
+    "variants": [
+      {
+        "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
+        "url": "https://doi.org/10.3847/2041-8213/ab0ec7",
+        "year": 2019,
+        "status": "Astrophysical Journal Letters 875, L1",
+        "verificationScope": "對讀 2017 年的環徑、能見度與輻射環解讀，作為跨年基準。",
+        "dossierIds": [
+          "G05-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-002-P",
+    "type": "paper",
+    "title": "Measuring spin correlation between quarks during QCD confinement",
+    "url": "https://doi.org/10.1038/s41586-025-09920-0",
+    "authors": [
+      "The STAR Collaboration"
+    ],
+    "year": 2026,
+    "date": null,
+    "doi": "10.1038/s41586-025-09920-0",
+    "status": "Nature 650, 65–71",
+    "verificationScope": "核對摘要、配對分類、數據可用性與實驗歸屬。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G05-002"
+    ],
+    "variants": [
+      {
+        "title": "Measuring spin correlation between quarks during QCD confinement",
+        "url": "https://doi.org/10.1038/s41586-025-09920-0",
+        "year": 2026,
+        "status": "Nature 650, 65–71",
+        "verificationScope": "核對摘要、配對分類、數據可用性與實驗歸屬。",
+        "dossierIds": [
+          "G05-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-002-F",
+    "type": "preprint",
+    "title": "Measuring spin correlation between quarks during QCD confinement",
+    "url": "https://arxiv.org/abs/2506.05499",
+    "authors": [
+      "The STAR Collaboration"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": "10.48550/arXiv.2506.05499",
+    "status": "2025 年初稿，2026 年修訂 v2",
+    "verificationScope": "下載作者稿，核對式 (1)、圖 2、近程 P 的統計與系統誤差、事件混合及饋入處理。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G05-002"
+    ],
+    "variants": [
+      {
+        "title": "Measuring spin correlation between quarks during QCD confinement",
+        "url": "https://arxiv.org/abs/2506.05499",
+        "year": 2025,
+        "status": "2025 年初稿，2026 年修訂 v2",
+        "verificationScope": "下載作者稿，核對式 (1)、圖 2、近程 P 的統計與系統誤差、事件混合及饋入處理。",
+        "dossierIds": [
+          "G05-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-002-D",
+    "type": "data",
+    "title": "Figure 2 a) of Measuring spin correlation between quarks during QCD confinement",
+    "url": "https://doi.org/10.17182/hepdata.159491.v1/t1",
+    "authors": [
+      "The STAR Collaboration"
+    ],
+    "year": 2026,
+    "date": null,
+    "doi": "10.17182/hepdata.159491.v1/t1",
+    "status": "HEPData v1，短程配對圖表",
+    "verificationScope": "確認資料作者、圖名、固定版本與永久識別碼；本站程式採用論文發表的擬合結果。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G05-002"
+    ],
+    "variants": [
+      {
+        "title": "Figure 2 a) of Measuring spin correlation between quarks during QCD confinement",
+        "url": "https://doi.org/10.17182/hepdata.159491.v1/t1",
+        "year": 2026,
+        "status": "HEPData v1，短程配對圖表",
+        "verificationScope": "確認資料作者、圖名、固定版本與永久識別碼；本站程式採用論文發表的擬合結果。",
+        "dossierIds": [
+          "G05-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-002-I",
+    "type": "institution",
+    "title": "Scientists Capture a Glimpse into the Quantum Vacuum",
+    "url": "https://www.bnl.gov/newsroom/news.php?a=122738",
+    "authors": [
+      "Brookhaven National Laboratory"
+    ],
+    "year": 2026,
+    "date": null,
+    "doi": null,
+    "status": "布魯克黑文官方研究報導",
+    "verificationScope": "核對 RHIC、STAR 與研究機構的關係，對照合作組提出的物理解讀。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G05-002"
+    ],
+    "variants": [
+      {
+        "title": "Scientists Capture a Glimpse into the Quantum Vacuum",
+        "url": "https://www.bnl.gov/newsroom/news.php?a=122738",
+        "year": 2026,
+        "status": "布魯克黑文官方研究報導",
+        "verificationScope": "核對 RHIC、STAR 與研究機構的關係，對照合作組提出的物理解讀。",
+        "dossierIds": [
+          "G05-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-003-P",
+    "type": "paper",
+    "title": "Spatially defined Rabi spectroscopy for uninterrupted optical clock interrogation",
+    "url": "https://doi.org/10.1038/s41467-026-76017-1",
+    "authors": [
+      "Koki Nishida",
+      "Ryoto Takeuchi",
+      "Shigenori Tsuji",
+      "Shoichi Okaba",
+      "Hidetoshi Katori"
+    ],
+    "year": 2026,
+    "date": "2026-08-06",
+    "doi": "10.1038/s41467-026-76017-1",
+    "status": "Nature Communications 17, 7662",
+    "verificationScope": "查核實驗對象、幾何尺寸與出版狀態。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G05-003"
+    ],
+    "variants": [
+      {
+        "title": "Spatially defined Rabi spectroscopy for uninterrupted optical clock interrogation",
+        "url": "https://doi.org/10.1038/s41467-026-76017-1",
+        "year": 2026,
+        "status": "Nature Communications 17, 7662",
+        "verificationScope": "查核實驗對象、幾何尺寸與出版狀態。",
+        "dossierIds": [
+          "G05-003"
+        ]
+      },
+      {
+        "title": "Spatially defined Rabi spectroscopy for uninterrupted optical clock interrogation — full text",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13448705/",
+        "year": 2026,
+        "status": "正式原文全文鏡像",
+        "verificationScope": "核讀圖 2、3、5、表 1，特別是磁混合、輸送修正、中心偏差與未納入之效應。",
+        "dossierIds": [
+          "G05-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-003-D",
+    "type": "data",
+    "title": "Data for “Spatially defined Rabi spectroscopy for uninterrupted optical clock interrogation”",
+    "url": "https://doi.org/10.82337/1000014",
+    "authors": [
+      "Koki Nishida",
+      "Ryoto Takeuchi",
+      "Shigenori Tsuji",
+      "Shoichi Okaba",
+      "Hidetoshi Katori"
+    ],
+    "year": 2026,
+    "date": null,
+    "doi": "10.82337/1000014",
+    "status": "東京大學資料典藏",
+    "verificationScope": "核對資料 DOI 與論文資料聲明，可定位作者影像、處理後資料和分析程式。此卡核算使用刊載參數。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G05-003"
+    ],
+    "variants": [
+      {
+        "title": "Data for “Spatially defined Rabi spectroscopy for uninterrupted optical clock interrogation”",
+        "url": "https://doi.org/10.82337/1000014",
+        "year": 2026,
+        "status": "東京大學資料典藏",
+        "verificationScope": "核對資料 DOI 與論文資料聲明，可定位作者影像、處理後資料和分析程式。此卡核算使用刊載參數。",
+        "dossierIds": [
+          "G05-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-003-I",
+    "type": "institution",
+    "title": "原子を流しながら「休まず時を測る」光格子時計へ",
+    "url": "https://www.riken.jp/press/2026/20260807_1/index.html",
+    "authors": [
+      "理化學研究所"
+    ],
+    "year": 2026,
+    "date": "2026-08-07",
+    "doi": null,
+    "status": "理化學研究所研究公告",
+    "verificationScope": "核對機構團隊、供應原子的實驗範圍及光鐘開發用途。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G05-003"
+    ],
+    "variants": [
+      {
+        "title": "原子を流しながら「休まず時を測る」光格子時計へ",
+        "url": "https://www.riken.jp/press/2026/20260807_1/index.html",
+        "year": 2026,
+        "status": "理化學研究所研究公告",
+        "verificationScope": "核對機構團隊、供應原子的實驗範圍及光鐘開發用途。",
+        "dossierIds": [
+          "G05-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-003-H",
+    "type": "paper",
+    "title": "An optical lattice clock",
+    "url": "https://doi.org/10.1038/nature03541",
+    "authors": [
+      "Masao Takamoto",
+      "Feng-Lei Hong",
+      "Ryoichi Higashi",
+      "Hidetoshi Katori"
+    ],
+    "year": 2005,
+    "date": null,
+    "doi": "10.1038/nature03541",
+    "status": "Nature 435, 321–324",
+    "verificationScope": "對讀以光晶格束縛鍶原子的早期實驗，作為此次移動晶格的背景。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G05-003"
+    ],
+    "variants": [
+      {
+        "title": "An optical lattice clock",
+        "url": "https://doi.org/10.1038/nature03541",
+        "year": 2005,
+        "status": "Nature 435, 321–324",
+        "verificationScope": "對讀以光晶格束縛鍶原子的早期實驗，作為此次移動晶格的背景。",
+        "dossierIds": [
+          "G05-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-004-P",
+    "title": "Observed decrease in Deep Western Boundary Current transport in subpolar North Atlantic",
+    "url": "https://doi.org/10.1038/s41561-024-01555-6",
+    "authors": [
+      "G. Koman",
+      "A. S. Bower",
+      "N. P. Holliday",
+      "H. H. Furey",
+      "Y. Fu",
+      "T. C. Biló"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1038/s41561-024-01555-6",
+    "status": "Nature Geoscience 期刊論文",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對區域、觀測期間、26% 與水團定義。",
+    "dossierIds": [
+      "G05-004"
+    ],
+    "variants": [
+      {
+        "title": "Observed decrease in Deep Western Boundary Current transport in subpolar North Atlantic",
+        "url": "https://doi.org/10.1038/s41561-024-01555-6",
+        "year": 2024,
+        "status": "Nature Geoscience 期刊論文",
+        "verificationScope": "核對區域、觀測期間、26% 與水團定義。",
+        "dossierIds": [
+          "G05-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-004-F",
+    "title": "Observed decrease in Deep Western Boundary Current transport in subpolar North Atlantic — WHOI Bower Lab 全文",
+    "url": "https://www2.whoi.edu/site/bower-lab/wp-content/uploads/sites/12/2024/10/Koman_et_al_Nature_2024.pdf",
+    "authors": [
+      "G. Koman 等",
+      "WHOI Bower Lab"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "作者研究室典藏",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對首頁隸屬、圖 2 與圖 4、固定密度、數值、趨勢與資料程式說明。",
+    "dossierIds": [
+      "G05-004"
+    ],
+    "variants": [
+      {
+        "title": "Observed decrease in Deep Western Boundary Current transport in subpolar North Atlantic — WHOI Bower Lab 全文",
+        "url": "https://www2.whoi.edu/site/bower-lab/wp-content/uploads/sites/12/2024/10/Koman_et_al_Nature_2024.pdf",
+        "year": 2024,
+        "status": "作者研究室典藏",
+        "verificationScope": "核對首頁隸屬、圖 2 與圖 4、固定密度、數值、趨勢與資料程式說明。",
+        "dossierIds": [
+          "G05-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-004-D",
+    "title": "Meridional Overturning Circulation Observed by the Overturning in the Subpolar North Atlantic Program (OSNAP) Array from August 2014 to June 2020",
+    "url": "https://doi.org/10.35090/gatech/70342",
+    "authors": [
+      "Yao Fu 等",
+      "OSNAP"
+    ],
+    "year": 2023,
+    "date": null,
+    "type": "data",
+    "doi": "10.35090/gatech/70342",
+    "status": "Georgia Tech 資料版本，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "讀取 2023 年版 Streamfunction NetCDF 的 TIME、LEVEL、T_EAST 欄位，逐筆轉出 71 筆衍生資料。",
+    "dossierIds": [
+      "G05-004"
+    ],
+    "variants": [
+      {
+        "title": "Meridional Overturning Circulation Observed by the Overturning in the Subpolar North Atlantic Program (OSNAP) Array from August 2014 to June 2020",
+        "url": "https://doi.org/10.35090/gatech/70342",
+        "year": 2023,
+        "status": "Georgia Tech 資料版本，CC BY 4.0",
+        "verificationScope": "讀取 2023 年版 Streamfunction NetCDF 的 TIME、LEVEL、T_EAST 欄位，逐筆轉出 71 筆衍生資料。",
+        "dossierIds": [
+          "G05-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-004-O",
+    "title": "OSNAP observational data access",
+    "url": "https://www.o-snap.org/data-access/",
+    "authors": [
+      "OSNAP"
+    ],
+    "year": null,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "觀測計畫入口",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對陣列與資料集提供單位，核讀使用及歸屬說明。",
+    "dossierIds": [
+      "G05-004"
+    ],
+    "variants": [
+      {
+        "title": "OSNAP observational data access",
+        "url": "https://www.o-snap.org/data-access/",
+        "year": null,
+        "status": "觀測計畫入口",
+        "verificationScope": "核對陣列與資料集提供單位，核讀使用及歸屬說明。",
+        "dossierIds": [
+          "G05-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-004-S",
+    "title": "Seasonality of the Meridional Overturning Circulation in the subpolar North Atlantic",
+    "url": "https://doi.org/10.1038/s43247-023-00848-9",
+    "authors": [
+      "Yao Fu 等"
+    ],
+    "year": 2023,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1038/s43247-023-00848-9",
+    "status": "Communications Earth & Environment 研究論文",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對同階段跨洋資料之季節分析與 OSNAP 分段。",
+    "dossierIds": [
+      "G05-004"
+    ],
+    "variants": [
+      {
+        "title": "Seasonality of the Meridional Overturning Circulation in the subpolar North Atlantic",
+        "url": "https://doi.org/10.1038/s43247-023-00848-9",
+        "year": 2023,
+        "status": "Communications Earth & Environment 研究論文",
+        "verificationScope": "核對同階段跨洋資料之季節分析與 OSNAP 分段。",
+        "dossierIds": [
+          "G05-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-005-P",
+    "title": "Are turbulence effects on droplet collision–coalescence a key to understanding observed rain formation in clouds?",
+    "url": "https://doi.org/10.1073/pnas.2319664121",
+    "authors": [
+      "Kamal Kant Chandrakar",
+      "Hugh Morrison",
+      "Wojciech W. Grabowski",
+      "R. Paul Lawson"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1073/pnas.2319664121",
+    "status": "PNAS 原始研究",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查核模型、機載實測與作者隸屬。",
+    "dossierIds": [
+      "G05-005"
+    ],
+    "variants": [
+      {
+        "title": "Are turbulence effects on droplet collision–coalescence a key to understanding observed rain formation in clouds?",
+        "url": "https://doi.org/10.1073/pnas.2319664121",
+        "year": 2024,
+        "status": "PNAS 原始研究",
+        "verificationScope": "查核模型、機載實測與作者隸屬。",
+        "dossierIds": [
+          "G05-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-005-F",
+    "title": "Are turbulence effects on droplet collision–coalescence a key to understanding observed rain formation in clouds? — 作者全文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11228503/",
+    "authors": [
+      "Chandrakar 等"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "作者期刊全文，PubMed Central",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核讀圖 5、圖 6、碰併理論與資料可得性段落。",
+    "dossierIds": [
+      "G05-005"
+    ],
+    "variants": [
+      {
+        "title": "Are turbulence effects on droplet collision–coalescence a key to understanding observed rain formation in clouds? — 作者全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11228503/",
+        "year": 2024,
+        "status": "作者期刊全文，PubMed Central",
+        "verificationScope": "核讀圖 5、圖 6、碰併理論與資料可得性段落。",
+        "dossierIds": [
+          "G05-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-005-I",
+    "title": "Raindrops grow with turbulence in clouds",
+    "url": "https://news.ucar.edu/132969/raindrops-grow-turbulence-clouds",
+    "authors": [
+      "UCAR / NSF NCAR"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "研究機構發布",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "交叉核對合作者、暖雨模擬及研究問題。",
+    "dossierIds": [
+      "G05-005"
+    ],
+    "variants": [
+      {
+        "title": "Raindrops grow with turbulence in clouds",
+        "url": "https://news.ucar.edu/132969/raindrops-grow-turbulence-clouds",
+        "year": 2024,
+        "status": "研究機構發布",
+        "verificationScope": "交叉核對合作者、暖雨模擬及研究問題。",
+        "dossierIds": [
+          "G05-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-005-D",
+    "title": "Cloud, Aerosol, and Monsoon Processes Philippines Experiment (CAMP²Ex) — field data archive",
+    "url": "https://www-air.larc.nasa.gov/cgi-bin/ArcView/camp2ex",
+    "authors": [
+      "NASA Airborne Science"
+    ],
+    "year": null,
+    "date": null,
+    "type": "data",
+    "doi": null,
+    "status": "NASA 航空實驗資料入口",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查核論文指定的機載實測資料來源。",
+    "dossierIds": [
+      "G05-005"
+    ],
+    "variants": [
+      {
+        "title": "Cloud, Aerosol, and Monsoon Processes Philippines Experiment (CAMP²Ex) — field data archive",
+        "url": "https://www-air.larc.nasa.gov/cgi-bin/ArcView/camp2ex",
+        "year": null,
+        "status": "NASA 航空實驗資料入口",
+        "verificationScope": "查核論文指定的機載實測資料來源。",
+        "dossierIds": [
+          "G05-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-005-C",
+    "title": "The CM1 numerical model",
+    "url": "https://www2.mmm.ucar.edu/people/bryan/cm1/",
+    "authors": [
+      "George H. Bryan",
+      "NCAR"
+    ],
+    "year": null,
+    "date": null,
+    "type": "code",
+    "doi": null,
+    "status": "模型作者公開軟體入口",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查核一般版 CM1 下載位置，與論文需索取的修改程式及設定檔區分。",
+    "dossierIds": [
+      "G05-005"
+    ],
+    "variants": [
+      {
+        "title": "The CM1 numerical model",
+        "url": "https://www2.mmm.ucar.edu/people/bryan/cm1/",
+        "year": null,
+        "status": "模型作者公開軟體入口",
+        "verificationScope": "查核一般版 CM1 下載位置，與論文需索取的修改程式及設定檔區分。",
+        "dossierIds": [
+          "G05-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-006-P",
+    "title": "Low thermal inertia of carbonaceous asteroid Bennu driven by cracks observed in returned samples",
+    "url": "https://doi.org/10.1038/s41467-026-68505-1",
+    "authors": [
+      "A. J. Ryan 等"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1038/s41467-026-68505-1",
+    "status": "Nature Communications 正式期刊版",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對標題、年度、任務、裂縫與熱慣量的研究結論。",
+    "dossierIds": [
+      "G05-006"
+    ],
+    "variants": [
+      {
+        "title": "Low thermal inertia of carbonaceous asteroid Bennu driven by cracks observed in returned samples",
+        "url": "https://doi.org/10.1038/s41467-026-68505-1",
+        "year": 2026,
+        "status": "Nature Communications 正式期刊版",
+        "verificationScope": "核對標題、年度、任務、裂縫與熱慣量的研究結論。",
+        "dossierIds": [
+          "G05-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-006-I",
+    "title": "Low Thermal Inertia of Carbonaceous Asteroid Bennu Driven By Cracks Observed in Returned Samples — NASA Technical Reports Server",
+    "url": "https://ntrs.nasa.gov/citations/20250010685",
+    "authors": [
+      "A. J. Ryan 等",
+      "NASA"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "NASA 典藏之接受稿，2025 年公開",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對作者機構、接受稿版本及可下載方法全文。",
+    "dossierIds": [
+      "G05-006"
+    ],
+    "variants": [
+      {
+        "title": "Low Thermal Inertia of Carbonaceous Asteroid Bennu Driven By Cracks Observed in Returned Samples — NASA Technical Reports Server",
+        "url": "https://ntrs.nasa.gov/citations/20250010685",
+        "year": 2025,
+        "status": "NASA 典藏之接受稿，2025 年公開",
+        "verificationScope": "核對作者機構、接受稿版本及可下載方法全文。",
+        "dossierIds": [
+          "G05-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-006-F",
+    "title": "Ryan et al. — NASA archived accepted manuscript, Methods and Extended Data Table 1",
+    "url": "https://ntrs.nasa.gov/api/citations/20250010685/downloads/Ryan%20et%20al_OREXThermalProperties.pdf",
+    "authors": [
+      "A. J. Ryan 等"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "作者接受稿全文",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "讀取鎖相熱成像的頻率、平均熱擴散率及取樣深度，核對裂網模型尺度。表號採 NASA 典藏稿。",
+    "dossierIds": [
+      "G05-006"
+    ],
+    "variants": [
+      {
+        "title": "Ryan et al. — NASA archived accepted manuscript, Methods and Extended Data Table 1",
+        "url": "https://ntrs.nasa.gov/api/citations/20250010685/downloads/Ryan%20et%20al_OREXThermalProperties.pdf",
+        "year": 2025,
+        "status": "作者接受稿全文",
+        "verificationScope": "讀取鎖相熱成像的頻率、平均熱擴散率及取樣深度，核對裂網模型尺度。表號採 NASA 典藏稿。",
+        "dossierIds": [
+          "G05-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-006-D",
+    "title": "3d models and crack networks in support of the manuscript entitled Low thermal inertia of carbonaceous asteroid Bennu driven by cracks observed in returned samples",
+    "url": "https://doi.org/10.6084/m9.figshare.30276397",
+    "authors": [
+      "Andrew Ryan"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "data",
+    "doi": "10.6084/m9.figshare.30276397",
+    "status": "作者公開 Figshare 資料，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "檢查作者、日期、分割裂網與立體模型檔、授權。",
+    "dossierIds": [
+      "G05-006"
+    ],
+    "variants": [
+      {
+        "title": "3d models and crack networks in support of the manuscript entitled Low thermal inertia of carbonaceous asteroid Bennu driven by cracks observed in returned samples",
+        "url": "https://doi.org/10.6084/m9.figshare.30276397",
+        "year": 2026,
+        "status": "作者公開 Figshare 資料，CC BY 4.0",
+        "verificationScope": "檢查作者、日期、分割裂網與立體模型檔、授權。",
+        "dossierIds": [
+          "G05-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-006-M",
+    "title": "OSIRIS-REx mission",
+    "url": "https://science.nasa.gov/mission/osiris-rex/",
+    "authors": [
+      "NASA"
+    ],
+    "year": null,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "任務官方資料",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對小行星、任務觀測與返回樣本的關係。",
+    "dossierIds": [
+      "G05-006"
+    ],
+    "variants": [
+      {
+        "title": "OSIRIS-REx mission",
+        "url": "https://science.nasa.gov/mission/osiris-rex/",
+        "year": null,
+        "status": "任務官方資料",
+        "verificationScope": "核對小行星、任務觀測與返回樣本的關係。",
+        "dossierIds": [
+          "G05-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-007-P",
+    "title": "The Rotation Dip in the Envelope–Disk Transition of HH 111: Evidence for Magnetic Braking",
+    "url": "https://doi.org/10.3847/2041-8213/ae2272",
+    "authors": [
+      "Jyun-Heng Lin",
+      "Chin-Fei Lee",
+      "Zhi-Yun Li 等"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "paper",
+    "doi": "10.3847/2041-8213/ae2272",
+    "status": "The Astrophysical Journal Letters，2025 年出版",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對出版紀錄、研究天體、譜線與結論。",
+    "dossierIds": [
+      "G05-007"
+    ],
+    "variants": [
+      {
+        "title": "The Rotation Dip in the Envelope–Disk Transition of HH 111: Evidence for Magnetic Braking",
+        "url": "https://doi.org/10.3847/2041-8213/ae2272",
+        "year": 2025,
+        "status": "The Astrophysical Journal Letters，2025 年出版",
+        "verificationScope": "核對出版紀錄、研究天體、譜線與結論。",
+        "dossierIds": [
+          "G05-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-007-A",
+    "title": "The Rotation Dip in the Envelope-Disk Transition of HH 111: Evidence for Magnetic Braking",
+    "url": "https://arxiv.org/html/2511.15309v1",
+    "authors": [
+      "Jyun-Heng Lin 等"
+    ],
+    "year": 2025,
+    "date": "2025-11-19",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2511.15309",
+    "status": "作者稿 v1",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "已核讀式 (4)–(12)、圖 3–4、III.3–5 與 IV 節的百分比及近似參數。",
+    "dossierIds": [
+      "G05-007"
+    ],
+    "variants": [
+      {
+        "title": "The Rotation Dip in the Envelope-Disk Transition of HH 111: Evidence for Magnetic Braking",
+        "url": "https://arxiv.org/html/2511.15309v1",
+        "year": 2025,
+        "status": "作者稿 v1",
+        "verificationScope": "已核讀式 (4)–(12)、圖 3–4、III.3–5 與 IV 節的百分比及近似參數。",
+        "dossierIds": [
+          "G05-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-007-I",
+    "title": "ALMA Observes Magnetic Braking during Star Formation for the First Time",
+    "url": "https://press.asiaa.sinica.edu.tw/ASIAA_TAIWAN_News/260203",
+    "authors": [
+      "Academia Sinica Institute of Astronomy and Astrophysics"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "中研院天文所研究介紹",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對研究歸屬及圖說；正文對 95% 的表述與原作者稿並列核查。",
+    "dossierIds": [
+      "G05-007"
+    ],
+    "variants": [
+      {
+        "title": "ALMA Observes Magnetic Braking during Star Formation for the First Time",
+        "url": "https://press.asiaa.sinica.edu.tw/ASIAA_TAIWAN_News/260203",
+        "year": 2026,
+        "status": "中研院天文所研究介紹",
+        "verificationScope": "核對研究歸屬及圖說；正文對 95% 的表述與原作者稿並列核查。",
+        "dossierIds": [
+          "G05-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-007-J",
+    "title": "Angular Momentum Loss in the Envelope–Disk Transition Region of the HH 111 Protostellar System: Evidence for Magnetic Braking?",
+    "url": "https://doi.org/10.3847/0004-637X/826/2/213",
+    "authors": [
+      "Chin-Fei Lee",
+      "Hsiang-Chih Hwang",
+      "Zhi-Yun Li"
+    ],
+    "year": 2016,
+    "date": null,
+    "type": "paper",
+    "doi": "10.3847/0004-637X/826/2/213",
+    "status": "同系統先前的 ALMA 研究",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查對過渡層與角動量損失的既有觀測依據。",
+    "dossierIds": [
+      "G05-007"
+    ],
+    "variants": [
+      {
+        "title": "Angular Momentum Loss in the Envelope–Disk Transition Region of the HH 111 Protostellar System: Evidence for Magnetic Braking?",
+        "url": "https://doi.org/10.3847/0004-637X/826/2/213",
+        "year": 2016,
+        "status": "同系統先前的 ALMA 研究",
+        "verificationScope": "查對過渡層與角動量損失的既有觀測依據。",
+        "dossierIds": [
+          "G05-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-008-P",
+    "title": "The complex circumstellar environment of supernova 2023ixf",
+    "url": "https://www.nature.com/articles/s41586-024-07116-6",
+    "authors": [
+      "E. A. Zimmerman",
+      "I. Irani",
+      "P. Chen",
+      "A. Gal-Yam 等"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1038/s41586-024-07116-6",
+    "status": "Nature 627, 759–763",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對紫外—光學觀測、作者隸屬與星周氣體解釋。",
+    "dossierIds": [
+      "G05-008"
+    ],
+    "variants": [
+      {
+        "title": "The complex circumstellar environment of supernova 2023ixf",
+        "url": "https://www.nature.com/articles/s41586-024-07116-6",
+        "year": 2024,
+        "status": "Nature 627, 759–763",
+        "verificationScope": "核對紫外—光學觀測、作者隸屬與星周氣體解釋。",
+        "dossierIds": [
+          "G05-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-008-F",
+    "title": "Resolving the explosion of supernova 2023ixf in Messier 101 within its complex circumstellar environment",
+    "url": "https://arxiv.org/html/2310.10727v2",
+    "authors": [
+      "E. A. Zimmerman 等"
+    ],
+    "year": 2024,
+    "date": "2024-03-27",
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2310.10727",
+    "status": "作者稿 v2",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "閱讀穿出段落、黑體擬合與光譜速度方法，核算 L、R 與 vs 導出的量。",
+    "dossierIds": [
+      "G05-008"
+    ],
+    "variants": [
+      {
+        "title": "Resolving the explosion of supernova 2023ixf in Messier 101 within its complex circumstellar environment",
+        "url": "https://arxiv.org/html/2310.10727v2",
+        "year": 2024,
+        "status": "作者稿 v2",
+        "verificationScope": "閱讀穿出段落、黑體擬合與光譜速度方法，核算 L、R 與 vs 導出的量。",
+        "dossierIds": [
+          "G05-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-008-I",
+    "title": "The complex circumstellar environment of supernova 2023ixf — Weizmann research output",
+    "url": "https://weizmann.elsevierpure.com/en/publications/the-complex-circumstellar-environment-of-supernova-2023ixf/",
+    "authors": [
+      "Weizmann Institute of Science"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "機構研究成果紀錄",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對作者團隊、機構參與與出版資訊。",
+    "dossierIds": [
+      "G05-008"
+    ],
+    "variants": [
+      {
+        "title": "The complex circumstellar environment of supernova 2023ixf — Weizmann research output",
+        "url": "https://weizmann.elsevierpure.com/en/publications/the-complex-circumstellar-environment-of-supernova-2023ixf/",
+        "year": 2024,
+        "status": "機構研究成果紀錄",
+        "verificationScope": "核對作者團隊、機構參與與出版資訊。",
+        "dossierIds": [
+          "G05-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-008-D",
+    "title": "SN 2023ixf — WISeREP object 23278",
+    "url": "https://www.wiserep.org/object/23278",
+    "authors": [
+      "WISeREP"
+    ],
+    "year": null,
+    "date": null,
+    "type": "data",
+    "doi": null,
+    "status": "公開超新星物件與光譜資料入口",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "定位 SN 2023ixf 的觀測資料入口；本文未重算全部原始光譜。",
+    "dossierIds": [
+      "G05-008"
+    ],
+    "variants": [
+      {
+        "title": "SN 2023ixf — WISeREP object 23278",
+        "url": "https://www.wiserep.org/object/23278",
+        "year": null,
+        "status": "公開超新星物件與光譜資料入口",
+        "verificationScope": "定位 SN 2023ixf 的觀測資料入口；本文未重算全部原始光譜。",
+        "dossierIds": [
+          "G05-008"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-009-P",
+    "title": "Proximate spin liquid and fractionalization in the triangular antiferromagnet KYbSe₂",
+    "url": "https://doi.org/10.1038/s41567-023-02259-1",
+    "authors": [
+      "A. Scheie",
+      "E. A. Ghioldi",
+      "J. Xing 等"
+    ],
+    "year": 2023,
+    "date": "2023-11-06",
+    "type": "paper",
+    "doi": "10.1038/s41567-023-02259-1",
+    "status": "線上出版於 2023 年，Nature Physics 20（2024），74–81",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對作者、機構、來源資料索引與研究結論。",
+    "dossierIds": [
+      "G05-009"
+    ],
+    "variants": [
+      {
+        "title": "Proximate spin liquid and fractionalization in the triangular antiferromagnet KYbSe₂",
+        "url": "https://doi.org/10.1038/s41567-023-02259-1",
+        "year": 2023,
+        "status": "線上出版於 2023 年，Nature Physics 20（2024），74–81",
+        "verificationScope": "核對作者、機構、來源資料索引與研究結論。",
+        "dossierIds": [
+          "G05-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-009-F",
+    "title": "Witnessing quantum criticality and entanglement in the triangular antiferromagnet KYbSe₂",
+    "url": "https://arxiv.org/pdf/2109.11527",
+    "authors": [
+      "A. O. Scheie 等"
+    ],
+    "year": 2021,
+    "date": null,
+    "type": "preprint",
+    "doi": "10.48550/arXiv.2109.11527",
+    "status": "2021 年首發的作者稿及補充方法",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核讀圖 4 與補充資料的動態響應、兩體見證及歸一化公式。",
+    "dossierIds": [
+      "G05-009"
+    ],
+    "variants": [
+      {
+        "title": "Witnessing quantum criticality and entanglement in the triangular antiferromagnet KYbSe₂",
+        "url": "https://arxiv.org/pdf/2109.11527",
+        "year": 2021,
+        "status": "2021 年首發的作者稿及補充方法",
+        "verificationScope": "核讀圖 4 與補充資料的動態響應、兩體見證及歸一化公式。",
+        "dossierIds": [
+          "G05-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-009-I",
+    "title": "ORNL research output — Proximate spin liquid and fractionalization in the triangular antiferromagnet KYbSe₂",
+    "url": "https://impact.ornl.gov/en/publications/proximate-spin-liquid-and-fractionalization-in-the-triangular-ant/",
+    "authors": [
+      "Oak Ridge National Laboratory"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "ORNL 機構正式出版紀錄",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對研究人員、合作及出版卷期。",
+    "dossierIds": [
+      "G05-009"
+    ],
+    "variants": [
+      {
+        "title": "ORNL research output — Proximate spin liquid and fractionalization in the triangular antiferromagnet KYbSe₂",
+        "url": "https://impact.ornl.gov/en/publications/proximate-spin-liquid-and-fractionalization-in-the-triangular-ant/",
+        "year": 2024,
+        "status": "ORNL 機構正式出版紀錄",
+        "verificationScope": "核對研究人員、合作及出版卷期。",
+        "dossierIds": [
+          "G05-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-009-D",
+    "title": "Source Data Fig. 4 — static correlations, energy spectra and normalized QFI",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41567-023-02259-1/MediaObjects/41567_2023_2259_MOESM6_ESM.zip",
+    "authors": [
+      "A. Scheie 等"
+    ],
+    "year": 2023,
+    "date": null,
+    "type": "data",
+    "doi": null,
+    "status": "期刊圖 4 的公開來源 ZIP",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "已下載核對雜湊，讀取 Fig4(a)、三個 (b) 檔及 (c)，用獨立梯形積分比較。",
+    "dossierIds": [
+      "G05-009"
+    ],
+    "variants": [
+      {
+        "title": "Source Data Fig. 4 — static correlations, energy spectra and normalized QFI",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41567-023-02259-1/MediaObjects/41567_2023_2259_MOESM6_ESM.zip",
+        "year": 2023,
+        "status": "期刊圖 4 的公開來源 ZIP",
+        "verificationScope": "已下載核對雜湊，讀取 Fig4(a)、三個 (b) 檔及 (c)，用獨立梯形積分比較。",
+        "dossierIds": [
+          "G05-009"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G05-009-R",
+    "title": "KYbSe2 CNCS and ARCS B=0 scattering",
+    "url": "https://doi.org/10.14461/oncat.data.64bed7e0fd6850c0afce4da2/1995350",
+    "authors": [
+      "Daniel Pajerowski",
+      "Allen Scheie",
+      "Alan Tennant"
+    ],
+    "year": 2023,
+    "date": null,
+    "type": "data",
+    "doi": "10.14461/oncat.data.64bed7e0fd6850c0afce4da2/1995350",
+    "status": "公開資料典藏 DOI",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對歸檔標題與識別碼；本次數值運算取自出版者圖 4 數列。",
+    "dossierIds": [
+      "G05-009"
+    ],
+    "variants": [
+      {
+        "title": "KYbSe2 CNCS and ARCS B=0 scattering",
+        "url": "https://doi.org/10.14461/oncat.data.64bed7e0fd6850c0afce4da2/1995350",
+        "year": 2023,
+        "status": "公開資料典藏 DOI",
+        "verificationScope": "核對歸檔標題與識別碼；本次數值運算取自出版者圖 4 數列。",
+        "dossierIds": [
+          "G05-009"
+        ]
+      }
+    ]
+  },
+  {
     "id": "G04-001-P",
     "type": "paper",
     "title": "High-capacity associative memory in a quantum-optical spin glass",

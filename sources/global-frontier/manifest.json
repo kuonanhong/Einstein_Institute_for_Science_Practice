@@ -3,6 +3,167 @@
   "checkedOn": "2026-12-01",
   "records": [
     {
+      "dossierId": "G05-001",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G05-001/L2V1_M87_2018_111_b1_hops_netcal_10s_StokesI.csv",
+          "url": "https://raw.githubusercontent.com/eventhorizontelescope/2024-D01-01/fda41da417419fd9b54505ea3fa70a8cf6fb60ec/csv/L2V1_M87_2018_111_b1_hops_netcal_10s_StokesI.csv",
+          "license": "Open Data Commons Public Domain Dedication and Licence (PDDL) v1.0",
+          "description": "EHT Collaboration，2018 年 4 月 21 日 b1 的 HOPS 校準 Stokes I 資料，CSV 未修改。",
+          "sha256": "a89d6efd29322c9ed1437bf3f8bd9f5083f7360b996b3062858a432b52826d9b"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G05-001/check_ring.py",
+          "sha256": "a9eb330cab32b49eca3f4b9ba1a571abb6905a0aaaa17f7710d3d7f34469d52d"
+        },
+        "summary": "單日實測最低箱位在 3.50–3.75 Gλ。43.3 微角秒薄環的第一個零點為 3.646456 Gλ。"
+      },
+      "notes": [
+        "資料釋出與授權說明 https://github.com/eventhorizontelescope/2024-D01-01/blob/fda41da417419fd9b54505ea3fa70a8cf6fb60ec/LICENSE.txt 。本站撰寫之 Python 核對程式不依賴作者腳本。"
+      ]
+    },
+    {
+      "dossierId": "G05-002",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G05-002/check_spin.py",
+          "sha256": "7268831578ddfbca7ebc30c336b0ab203b24d1bdc02f6b1fc743433da577e2b5"
+        },
+        "summary": "以兩個公布誤差重算短程 P 的高斯顯著度為 4.37832σ，並核對衰變角度分布的斜率符號。"
+      },
+      "notes": [
+        "輸入為作者稿式 (1) 與已刊短程結果，Python 腳本由本站撰寫。"
+      ]
+    },
+    {
+      "dossierId": "G05-003",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G05-003/check_rabi.py",
+          "sha256": "58787dd6fd7606cedf43af76a2449eaa9338088a9b1f9a8651fbddd60d75cf89"
+        },
+        "summary": "由空間尺度與速度重算 0.750 s 及 1.181191 Hz 的 Fourier 寬度，並核對表 1 的非都卜勒頻移總和。"
+      },
+      "notes": [
+        "原始螢光影像及作者分析程式另見 DOI 10.82337/1000014，本站腳本只以已刊數值重算。"
+      ]
+    },
+    {
+      "dossierId": "G05-004",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G05-004/OSNAP_Streamfunction_201408_202006_2023.nc",
+          "sha256": "f95ba6e554a6bb3d8ddee2a92cafa82007b57123b771ae1207c463795a4bd793",
+          "url": "https://repository.gatech.edu/server/api/core/bitstreams/5edf4cba-a28f-40a6-a4da-24d7436a42ab/content",
+          "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+          "description": "OSNAP 計畫及所有參與國家計畫所採集並開放的原始流函數。資料發布者 M. Susan Lozier、Yao Fu，貢獻者詳見原檔，原檔未修改。"
+        },
+        {
+          "path": "sources/global-frontier/G05-004/east-monthly.csv",
+          "sha256": "2eedb7c24e7ac22b65917148b86a6973f75286613ac91d3148993600d99398f5",
+          "url": "https://repository.gatech.edu/server/api/core/bitstreams/5edf4cba-a28f-40a6-a4da-24d7436a42ab/content",
+          "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+          "description": "由本站從同一份 OSNAP 原檔提取並轉換為 CSV；日期、峰值密度、峰值輸送、固定密度輸送各一欄。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G05-004/check_overturning.py",
+          "sha256": "8811ed4312afc93850579fddabe92b5f1dc613625d69094113c42e11182ef0fb"
+        },
+        "summary": "使用 71 筆公開月資料重作圖 4 可變密度趨勢並比較固定密度支線。"
+      },
+      "notes": [
+        "資料引註：Fu 等、OSNAP 與各參與國家計畫，https://doi.org/10.35090/gatech/70342 。授權條款 https://creativecommons.org/licenses/by/4.0/ 。",
+        "作者的原始繫留分析程式依文中說明需索取。本站提供自行撰寫的重算程式。"
+      ]
+    },
+    {
+      "dossierId": "G05-005",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G05-005/check_tail.py",
+          "sha256": "67dfacca0b0a94870143823e1149745781124886a61937c21f2093887b9b8ce6"
+        },
+        "summary": "重算圖 5 的三組理論斜率與分箱轉換。"
+      },
+      "notes": [
+        "原作與圖表保留於論文平台。此處提供獨立編寫的尺度律核算，未散布航班資料或運行 CM1。"
+      ]
+    },
+    {
+      "dossierId": "G05-006",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G05-006/check_depth.py",
+          "sha256": "66b62b45177b742b159b4e5d09010b11076c280d8095bb0ccf14f4878843e417"
+        },
+        "summary": "以作者稿八筆擴散率與頻率獨立重算取樣深度，最大差 4.13 µm。"
+      },
+      "notes": [
+        "表號與取位均以 NASA NTRS 接受稿為準。程式內含核算所需數值及樣本與地點識別；完整論文與三維模型由原作者提供。"
+      ]
+    },
+    {
+      "dossierId": "G05-007",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G05-007/check_rotation.py",
+          "sha256": "d25abfa1a10c75c4b2281dd22cbb34501a95960a650776739e2120698269abd0"
+        },
+        "summary": "已用 Python 3 核算角動量守恆基準、缺口百分比與端點指數。執行 python3 check_rotation.py。"
+      },
+      "notes": [
+        "輸入均為作者報告的近似模型數字，程式獨立撰寫。"
+      ]
+    },
+    {
+      "dossierId": "G05-008",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G05-008/check_breakout.py",
+          "sha256": "c0fab2d37cd1887b5078cbc0186a819317e00c3d01e0624dc992211aa4572ee9"
+        },
+        "summary": "實跑公布輸入的量綱核算，穿出時間 2.74884 日、受衝擊氣體 0.007278 M☉。執行 python3 check_breakout.py。"
+      },
+      "notes": [
+        "程式採作者稿穿出模型的數值；沒有下載整批光譜。"
+      ]
+    },
+    {
+      "dossierId": "G05-009",
+      "checkedOn": "2026-12-01",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G05-009/check_fisher.py",
+          "sha256": "bd6abe9cfae8fc7387a65af2552a7f92b177d18c1810cb6d43bc503a66f07551"
+        },
+        "summary": "原檔模式已實跑出版者圖 4(b) 的三條數列。無參數模式離線加總四段已計算積分。完整執行方法見研究實作。"
+      },
+      "notes": [
+        "圖 4 ZIP 的 SHA-256 為 ea1b114082cfe1b8084ddd37d327e3fb9f782e44afc59417f5d66e78b0fee0d6。原始分發由期刊來源 D 提供。",
+        "圖 4(c) 的三個中央值及本次積分差額隨程式輸出。",
+        "保留 0.3 K 的積分差異，未重建散射事件處理或論文的全部模型擬合。"
+      ]
+    },
+    {
       "dossierId": "G04-001",
       "checkedOn": "2026-12-01",
       "files": [],

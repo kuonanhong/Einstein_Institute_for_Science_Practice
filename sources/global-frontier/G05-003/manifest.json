@@ -1,0 +1,15 @@
+{
+  "dossierId": "G05-003",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G05-003/check_rabi.py",
+      "sha256": "58787dd6fd7606cedf43af76a2449eaa9338088a9b1f9a8651fbddd60d75cf89"
+    },
+    "summary": "由空間尺度與速度重算 0.750 s 及 1.181191 Hz 的 Fourier 寬度，並核對表 1 的非都卜勒頻移總和。"
+  },
+  "notes": [
+    "原始螢光影像及作者分析程式另見 DOI 10.82337/1000014，本站腳本只以已刊數值重算。"
+  ]
+}

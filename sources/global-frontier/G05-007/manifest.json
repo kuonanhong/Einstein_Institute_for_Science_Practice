@@ -1,0 +1,15 @@
+{
+  "dossierId": "G05-007",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G05-007/check_rotation.py",
+      "sha256": "d25abfa1a10c75c4b2281dd22cbb34501a95960a650776739e2120698269abd0"
+    },
+    "summary": "已用 Python 3 核算角動量守恆基準、缺口百分比與端點指數。執行 python3 check_rotation.py。"
+  },
+  "notes": [
+    "輸入均為作者報告的近似模型數字，程式獨立撰寫。"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "dossierId": "G05-002",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G05-002/check_spin.py",
+      "sha256": "7268831578ddfbca7ebc30c336b0ab203b24d1bdc02f6b1fc743433da577e2b5"
+    },
+    "summary": "以兩個公布誤差重算短程 P 的高斯顯著度為 4.37832σ，並核對衰變角度分布的斜率符號。"
+  },
+  "notes": [
+    "輸入為作者稿式 (1) 與已刊短程結果，Python 腳本由本站撰寫。"
+  ]
+}

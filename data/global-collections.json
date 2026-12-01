@@ -1,5 +1,17 @@
 [
   {
+    "id": "G05",
+    "label": "第五輯",
+    "count": 9,
+    "filePrefix": "global-round5-",
+    "regions": [
+      "physics",
+      "earth",
+      "matter"
+    ],
+    "description": "從 M87* 的黑洞亮環、海洋與大氣觀測，到三角晶格中的自旋糾纏。沿九家研究機構的九篇論文，重算一個可核對的量，再用小郭知識卡檢驗自己的理解。"
+  },
+  {
     "id": "G04",
     "label": "第四輯",
     "count": 14,

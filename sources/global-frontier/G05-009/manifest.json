@@ -1,0 +1,17 @@
+{
+  "dossierId": "G05-009",
+  "checkedOn": "2026-12-01",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G05-009/check_fisher.py",
+      "sha256": "bd6abe9cfae8fc7387a65af2552a7f92b177d18c1810cb6d43bc503a66f07551"
+    },
+    "summary": "原檔模式已實跑出版者圖 4(b) 的三條數列。無參數模式離線加總四段已計算積分。完整執行方法見研究實作。"
+  },
+  "notes": [
+    "圖 4 ZIP 的 SHA-256 為 ea1b114082cfe1b8084ddd37d327e3fb9f782e44afc59417f5d66e78b0fee0d6。原始分發由期刊來源 D 提供。",
+    "圖 4(c) 的三個中央值及本次積分差額隨程式輸出。",
+    "保留 0.3 K 的積分差異，未重建散射事件處理或論文的全部模型擬合。"
+  ]
+}

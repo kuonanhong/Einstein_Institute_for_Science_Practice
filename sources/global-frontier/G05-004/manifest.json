@@ -1,0 +1,31 @@
+{
+  "dossierId": "G05-004",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G05-004/OSNAP_Streamfunction_201408_202006_2023.nc",
+      "sha256": "f95ba6e554a6bb3d8ddee2a92cafa82007b57123b771ae1207c463795a4bd793",
+      "url": "https://repository.gatech.edu/server/api/core/bitstreams/5edf4cba-a28f-40a6-a4da-24d7436a42ab/content",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "description": "OSNAP 計畫及所有參與國家計畫所採集並開放的原始流函數。資料發布者 M. Susan Lozier、Yao Fu，貢獻者詳見原檔，原檔未修改。"
+    },
+    {
+      "path": "sources/global-frontier/G05-004/east-monthly.csv",
+      "sha256": "2eedb7c24e7ac22b65917148b86a6973f75286613ac91d3148993600d99398f5",
+      "url": "https://repository.gatech.edu/server/api/core/bitstreams/5edf4cba-a28f-40a6-a4da-24d7436a42ab/content",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "description": "由本站從同一份 OSNAP 原檔提取並轉換為 CSV；日期、峰值密度、峰值輸送、固定密度輸送各一欄。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G05-004/check_overturning.py",
+      "sha256": "8811ed4312afc93850579fddabe92b5f1dc613625d69094113c42e11182ef0fb"
+    },
+    "summary": "使用 71 筆公開月資料重作圖 4 可變密度趨勢並比較固定密度支線。"
+  },
+  "notes": [
+    "資料引註：Fu 等、OSNAP 與各參與國家計畫，https://doi.org/10.35090/gatech/70342 。授權條款 https://creativecommons.org/licenses/by/4.0/ 。",
+    "作者的原始繫留分析程式依文中說明需索取。本站提供自行撰寫的重算程式。"
+  ]
+}

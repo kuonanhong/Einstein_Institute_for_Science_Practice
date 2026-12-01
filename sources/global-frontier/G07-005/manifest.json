@@ -1,0 +1,24 @@
+{
+  "dossierId": "G07-005",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G07-005/Storz_Loopholefree_Nature_2023.zip",
+      "sha256": "2d39d1b6898480d3de0134e2d55ac3faee87af32c8db5bc6fdf6fa6997296909",
+      "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/88466bab-6aba-46e8-bd18-9a62c2c45ea5/content",
+      "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "description": "Simon Storz 與合作者，ETH 典藏原樣壓縮檔，包括逐輪主實驗與另兩張圖之資料。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G07-005/check_bell.py",
+      "sha256": "556698e3941c572cde3d0203946672d02dae33a08e7ee76757404c876ebd44a5"
+    },
+    "summary": "以 Python 3 標準庫從原始 ZIP 重算 1,048,576 筆。S=2.074724469、SE=0.003339334、796,228 勝。"
+  },
+  "notes": [
+    "Storz 等，2023-07-26 ETH 典藏，DOI 10.3929/ethz-b-000624026。原始 ZIP 未修改，MD5 aa308b354b78d4ba4d8ef5a5457dae1a，授權 CC BY 4.0。",
+    "主實驗檔 ETH_repo_upload/main_dataset_all_events.txt 依時間排序，每行依序是 Alice 設定、Alice 輸出、Bob 設定、Bob 輸出。"
+  ]
+}

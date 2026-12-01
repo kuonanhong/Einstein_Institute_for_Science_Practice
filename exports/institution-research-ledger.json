@@ -1427,11 +1427,13 @@
     "dossierIds": [
       "D-P01",
       "B01-022",
+      "G07-005",
       "G04-007"
     ],
     "disciplineIds": [
       "P01",
       "X02",
+      "P05",
       "E06"
     ],
     "evidence": [
@@ -1464,6 +1466,22 @@
             "id": "B01-022-A",
             "url": "https://arxiv.org/html/2405.19101v2",
             "title": "Poseidon: Efficient Foundation Models for PDEs"
+          }
+        ]
+      },
+      {
+        "dossierId": "G07-005",
+        "relation": "Simon Storz、Andreas Wallraff 等在 ETH Zurich 物理系使用低溫微波連線與超導量子位元進行實驗。",
+        "sources": [
+          {
+            "id": "G07-005-P",
+            "url": "https://www.nature.com/articles/s41586-023-05885-0",
+            "title": "Loophole-free Bell inequality violation with superconducting circuits"
+          },
+          {
+            "id": "G07-005-I",
+            "url": "https://ethz.ch/en/news-and-events/eth-news/news/2023/05/entangled-quantum-circuits.html",
+            "title": "Entangled quantum circuits"
           }
         ]
       },
@@ -1798,13 +1816,34 @@
     "name": "University of Oxford",
     "country": "United Kingdom (UK)",
     "batch": "B02",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G07-004"
+    ],
+    "disciplineIds": [
+      "E04"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G07-004",
+        "relation": "Thomas Monahan、Tianning Tang、Stephen Roberts 與 Thomas A. A. Adcock 均列牛津大學工程科學系。Monahan 等人將 SWOT 水面剖面與遠端地震站時間序列連結，並公開分析筆記本。",
+        "sources": [
+          {
+            "id": "G07-004-P",
+            "url": "https://doi.org/10.1038/s41467-025-59851-7",
+            "title": "Observations of the seiche that shook the world"
+          },
+          {
+            "id": "G07-004-I",
+            "url": "https://eng.ox.ac.uk/news/first-direct-observation-of-the-trapped-waves-that-shook-the-world",
+            "title": "First direct observation of the trapped waves that shook the world"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-030",
@@ -1945,13 +1984,39 @@
     "name": "University of California, San Diego (UC San Diego)",
     "country": "United States of America (USA)",
     "batch": "B02",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G07-007"
+    ],
+    "disciplineIds": [
+      "M08"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G07-007",
+        "relation": "作者稿與 CanaDAM 報告均署名 UC San Diego。",
+        "sources": [
+          {
+            "id": "G07-007-F",
+            "url": "https://arxiv.org/html/2410.03625v2",
+            "title": "Lower Bounds for Book Ramsey Numbers"
+          },
+          {
+            "id": "G07-007-I",
+            "url": "https://mathweb.ucsd.edu/~wjwesley/publications.html",
+            "title": "William J. Wesley — Publications"
+          },
+          {
+            "id": "G07-007-T",
+            "url": "https://cs.curtisbright.com/talks/cam/Canadam_talk.pdf",
+            "title": "Computational bounds for book Ramsey numbers"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-039",
@@ -2410,13 +2475,34 @@
     "name": "University of Wisconsin-Madison (UW-Madison)",
     "country": "United States of America (USA)",
     "batch": "B03",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G07-002"
+    ],
+    "disciplineIds": [
+      "P08"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G07-002",
+        "relation": "CMS 發表此集體署名研究。論文作者名單在威斯康辛大學麥迪遜分校列出 K. Black、T. Bose、S. Dasu、M. Herndon 等成員。公開來源支持其共同作者身分，分析由整個合作組署名。",
+        "sources": [
+          {
+            "id": "G07-002-P",
+            "url": "https://doi.org/10.1007/JHEP01(2026)047",
+            "title": "Measurement of the inclusive W and Z boson production cross sections and their ratios in proton-proton collisions at √s = 13.6 TeV"
+          },
+          {
+            "id": "G07-002-I",
+            "url": "https://cms-results.web.cern.ch/cms-results/public-results/publications/SMP-22-017/",
+            "title": "CMS-SMP-22-017: public analysis results and figures"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-064",
@@ -2601,13 +2687,34 @@
     "name": "Swiss Federal Institute of Technology Lausanne (EPFL)",
     "country": "Switzerland",
     "batch": "B03",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G07-006"
+    ],
+    "disciplineIds": [
+      "P03"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G07-006",
+        "relation": "Guanhao Huang、Alberto Beccari、Nils Johan Engelsen、Tobias Kippenberg 在 EPFL 參與此研究，四人亦署名發布原始量測與分析筆記本。",
+        "sources": [
+          {
+            "id": "G07-006-P",
+            "url": "https://www.nature.com/articles/s41586-023-06997-3",
+            "title": "Room-temperature quantum optomechanics using an ultralow noise cavity"
+          },
+          {
+            "id": "G07-006-I",
+            "url": "https://news.epfl.ch/news/a-quantum-leap-at-room-temperature/",
+            "title": "A “quantum leap” at room temperature"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-075",
@@ -4136,13 +4243,34 @@
     "name": "University of Zurich (UZH)",
     "country": "Switzerland",
     "batch": "B06",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G07-003"
+    ],
+    "disciplineIds": [
+      "E03"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G07-003",
+        "relation": "設於蘇黎世大學的世界冰川監測服務（WGMS）統籌本研究。該校地理系 Michael Zemp 主導研究，Inés Dussaillant、Samuel U. Nussbaumer 等參與資料整合，全球觀測由多國團隊提供。",
+        "sources": [
+          {
+            "id": "G07-003-P",
+            "url": "https://doi.org/10.1038/s41586-024-08545-z",
+            "title": "Community estimate of global glacier mass changes from 2000 to 2023"
+          },
+          {
+            "id": "G07-003-I",
+            "url": "https://news.uzh.ch/en/articles/media/2025/Glacier-loss.html",
+            "title": "Melting Glaciers Increase Loss of Freshwater Resources and Rise Global Sea Levels"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-147",
@@ -4362,13 +4490,34 @@
     "name": "University of Geneva (UNIGE)",
     "country": "Switzerland",
     "batch": "B07",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G07-001"
+    ],
+    "disciplineIds": [
+      "E06"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G07-001",
+        "relation": "研究由加那利群島天體物理研究所 J. I. González Hernández 領銜。共同作者 F. Pepe、C. Lovis 和 X. Dumusque 的署名單位為日內瓦大學天文系日內瓦天文臺。",
+        "sources": [
+          {
+            "id": "G07-001-P",
+            "url": "https://doi.org/10.1051/0004-6361/202451311",
+            "title": "A sub-Earth-mass planet orbiting Barnard’s star"
+          },
+          {
+            "id": "G07-001-I",
+            "url": "https://www.eso.org/public/news/eso2414/",
+            "title": "Scientists discover planet orbiting closest single star to our Sun"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-162",

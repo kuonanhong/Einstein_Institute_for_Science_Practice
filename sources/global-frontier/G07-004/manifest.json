@@ -1,0 +1,23 @@
+{
+  "dossierId": "G07-004",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G07-004/figure3_observations.csv",
+      "sha256": "ccb1d4c3e96f83831db716ee4b070d95b5a994d6c6b7381cf4bf72cf0d3e9db3",
+      "url": "https://doi.org/10.1038/s41467-025-59851-7",
+      "license": "Monahan et al. (2025)，CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。",
+      "description": "本院從 Monahan、Tang、Roberts、Adcock 的原論文圖 3C–J 轉錄數字並新增英文欄名。包含四次過境的已正規化地動、擬合坡度、誤差及 R²。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G07-004/seiche_height.py",
+      "sha256": "0c3a86383b0bc5c1a6d5610c244e53b57a4b90e02a85083f80c1761c5035c2ec"
+    },
+    "summary": "由圖 3 觀測摘要核算兩次單事件最大坡度；另以發表的間接坡度及寬度核對 7.9 m。"
+  },
+  "notes": [
+    "資料表保留圖上顯示的小數位數。完整作者程式與資料見 https://doi.org/10.5281/zenodo.15166491 。"
+  ]
+}

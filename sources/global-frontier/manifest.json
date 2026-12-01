@@ -3,6 +3,208 @@
   "checkedOn": "2026-12-01",
   "records": [
     {
+      "dossierId": "G07-001",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G07-001/period_profile.csv",
+          "sha256": "06503b21d1082e0b2c7e37480635eb722ff8c53491835e3cfe068d6b40052f00",
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A%2BA/690/A79/table5&-out.all&-out.max=unlimited",
+          "license": "本站由 CDS/VizieR 觀測自行計算的導出數值；J. I. González Hernández 等，DOI 10.26093/cds/vizier.36900079。",
+          "description": "取自 5001 點的加權平方殘差與振幅曲線，封存每 0.001 日及最低點附近的細網格，單位列於欄名。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G07-001/check_barnard.py",
+          "sha256": "e84855aacd50a6c3cbe0b2490c870f466de900394edacbfd332b62db6a120b39"
+        },
+        "summary": "從 149 筆速度重算局部週期 3.15298 日，從原文振幅重算 0.37481 個地球質量。"
+      },
+      "notes": [
+        "原表的 DataCite 權利紀錄指向 CDS 使用條款；封裝自算曲線，原表由連結重新取得。",
+        "來源機構為 CDS/VizieR，表選 J/A+A/690/A79/table5。預設模式用離線曲線，--rv-table 從原始速度重新計算。",
+        "149 列輸入固定使用日期、速度、誤差與儀器時期排序後的 SHA-256 ecec441210628df2ae3e9373b0ab9b13d043f527340389709bd5cc77e394aa78，程式會在重新下載後核對。"
+      ]
+    },
+    {
+      "dossierId": "G07-002",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G07-002/hepdata_fig5a_v1.json",
+          "sha256": "46bf29310806374d66208037a29448e6d38750e90fc8a908696dcf4c18ab0ce3",
+          "url": "https://www.hepdata.net/record/data/157226/1744544/1",
+          "license": "CC0 1.0 Universal；表內 table_license，https://creativecommons.org/publicdomain/zero/1.0/",
+          "description": "CMS Collaboration，HEPData v1 表 13，原始 JSON；包含規一化測量値與計入及排除亮度的誤差。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G07-002/check_wz.py",
+          "sha256": "ee1d9a77d5f6d4ff9b6c3b339b7b6299338394a8d39082d539394272b40f386e"
+        },
+        "summary": "由表 7、8 重算 W⁺/W⁻ 總比 1.34787；從 HEPData 圖 5a 反推 1.347%–1.444% 的亮度誤差。"
+      },
+      "notes": [
+        "HEPData DOI 10.17182/hepdata.157226.v1/t13。使用 table_license 標明的 CC0。",
+        "Python 程式由本站撰寫；接受度數值採論文表 7，未重新執行生成層理論積分。"
+      ]
+    },
+    {
+      "dossierId": "G07-003",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G07-003/0_global.csv",
+          "sha256": "934305339417e01c818c97171a4c7158328137660e9605396d1114e50b9d5e5f",
+          "url": "https://wgms.ch/downloads/GlaMBIE_Data_DOI_10.5904_wgms-glambie-2024-07.zip",
+          "license": "WGMS 開放存取，要求正確引用資料來源（https://wgms.ch/data_glambie/）。",
+          "description": "The GlaMBIE Team (2024), Glacier Mass Balance Intercomparison Exercise (GlaMBIE) Dataset 1.0.0, World Glacier Monitoring Service, Zurich, Switzerland. DOI 10.5904/wgms-glambie-2024-07。原檔 glambie_results_20240716/calendar_years/0_global.csv，未改動。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G07-003/glacier_budget.py",
+          "sha256": "3f74c4d5c0bd3c2dd9c1f61931cbf638a296ddef3b2bab3ee06d9ee1f54b7d6e"
+        },
+        "summary": "24 個年值重現年均 −273 Gt、速率增加 36%、海平面 18.05 mm 與主文累積誤差 387 Gt。"
+      },
+      "notes": [
+        "版本 2024-07-16，原始資料包包含各區與方法別序列，此處保存全球公曆年檔。"
+      ]
+    },
+    {
+      "dossierId": "G07-004",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G07-004/figure3_observations.csv",
+          "sha256": "ccb1d4c3e96f83831db716ee4b070d95b5a994d6c6b7381cf4bf72cf0d3e9db3",
+          "url": "https://doi.org/10.1038/s41467-025-59851-7",
+          "license": "Monahan et al. (2025)，CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。",
+          "description": "本院從 Monahan、Tang、Roberts、Adcock 的原論文圖 3C–J 轉錄數字並新增英文欄名。包含四次過境的已正規化地動、擬合坡度、誤差及 R²。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G07-004/seiche_height.py",
+          "sha256": "0c3a86383b0bc5c1a6d5610c244e53b57a4b90e02a85083f80c1761c5035c2ec"
+        },
+        "summary": "由圖 3 觀測摘要核算兩次單事件最大坡度；另以發表的間接坡度及寬度核對 7.9 m。"
+      },
+      "notes": [
+        "資料表保留圖上顯示的小數位數。完整作者程式與資料見 https://doi.org/10.5281/zenodo.15166491 。"
+      ]
+    },
+    {
+      "dossierId": "G07-005",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G07-005/Storz_Loopholefree_Nature_2023.zip",
+          "sha256": "2d39d1b6898480d3de0134e2d55ac3faee87af32c8db5bc6fdf6fa6997296909",
+          "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/88466bab-6aba-46e8-bd18-9a62c2c45ea5/content",
+          "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+          "description": "Simon Storz 與合作者，ETH 典藏原樣壓縮檔，包括逐輪主實驗與另兩張圖之資料。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G07-005/check_bell.py",
+          "sha256": "556698e3941c572cde3d0203946672d02dae33a08e7ee76757404c876ebd44a5"
+        },
+        "summary": "以 Python 3 標準庫從原始 ZIP 重算 1,048,576 筆。S=2.074724469、SE=0.003339334、796,228 勝。"
+      },
+      "notes": [
+        "Storz 等，2023-07-26 ETH 典藏，DOI 10.3929/ethz-b-000624026。原始 ZIP 未修改，MD5 aa308b354b78d4ba4d8ef5a5457dae1a，授權 CC BY 4.0。",
+        "主實驗檔 ETH_repo_upload/main_dataset_all_events.txt 依時間排序，每行依序是 Alice 設定、Alice 輸出、Bob 設定、Bob 輸出。"
+      ]
+    },
+    {
+      "dossierId": "G07-006",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G07-006/ringdown.txt",
+          "sha256": "a644efe5b29782d95d919f49f6eb5fd2d4a1cb1877775b09bc68735f79487dd2",
+          "url": "https://zenodo.org/records/10040032/files/zenodo.zip?download=1",
+          "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+          "description": "Huang 等，Fig1/mechanical ring down.txt，2023-03-01 的自由衰減軌跡；本機改檔名，位元組未變。"
+        },
+        {
+          "path": "sources/global-frontier/G07-006/1270mV.txt",
+          "sha256": "6c63ec2e617cc85f93b8e3d646d52d6ca1ded98e94f5b2c1972049d78403abe4",
+          "url": "https://zenodo.org/records/10040032/files/zenodo.zip?download=1",
+          "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+          "description": "Huang 等，Fig3/data/1270mV.txt，所選設定之訊號功率譜。"
+        },
+        {
+          "path": "sources/global-frontier/G07-006/1270mV_SN.txt",
+          "sha256": "6e06dcbfa36840ff3af95930a71af2383bd6e0eb6c5eb67df5a8d097a42fc19c",
+          "url": "https://zenodo.org/records/10040032/files/zenodo.zip?download=1",
+          "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+          "description": "Huang 等，Fig3/data/1270mV_SN.txt，同一設定的散粒噪聲參考譜。"
+        },
+        {
+          "path": "sources/global-frontier/G07-006/Detector_gain3.txt",
+          "sha256": "8264a9899982415918f6832f1d5bc49748a64bad7c641063eaccfe80aee641b8",
+          "url": "https://zenodo.org/records/10040032/files/zenodo.zip?download=1",
+          "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+          "description": "Huang 等，Fig3/data/Detector_gain3.txt，探測器背景功率譜。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G07-006/check_ringdown.py",
+          "sha256": "65e6a342e3bfd6650ffcffea981d50e68c0dd66a83ded4cd24f0d21b787de887"
+        },
+        "summary": "由三條頻譜的 215 個頻點重算 22.190331%（1.089664 dB）壓縮；由 6,867 個振幅點另得 Q=1.91647×10⁸，表列與圖 1d 標值之差。"
+      },
+      "notes": [
+        "Guanhao Huang、Alberto Beccari、Nils Johan Engelsen、Tobias Kippenberg，Zenodo v1，DOI 10.5281/zenodo.10040032，CC BY 4.0。原始 ZIP MD5 fba499534de5e7a73c6c2c1336dc7cf0。",
+        "四檔均自 ZIP 原樣節錄；完整 Fig3 的 35 個角度設定與 3 個頻帶用於識別此點。原始程式位於 Fig3/sqz.ipynb 與 Fig1/ringdown.ipynb。",
+        "核算以衰減檔標頭 drive_osc_freq 作模態頻率，以 t<200 s 的對數振幅斜率作獨立估值；原筆記本圖註直接填入 1.82，未在該筆記本由斜率換算 Q。"
+      ]
+    },
+    {
+      "dossierId": "G07-007",
+      "checkedOn": "2026-12-01",
+      "files": [
+        {
+          "path": "sources/global-frontier/G07-007/book-2-8.txt",
+          "sha256": "486a1c8c5b68bf2b951bcb8922a181e9b27275edec3324c8defd95384128b822",
+          "url": "https://arxiv.org/html/2410.03625v2#A1.I1.i1",
+          "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+          "description": "William J. Wesley，附錄 A 的 (B₂,B8) 矩陣。逐列移除原括號、空白及逗號，保留頂點次序及所有矩陣值。"
+        },
+        {
+          "path": "sources/global-frontier/G07-007/book-2-9.txt",
+          "sha256": "8ed18447e4055ca0ed8e7d62e9a56d927849aa0cb2bb257060d286302d3a4c32",
+          "url": "https://arxiv.org/html/2410.03625v2#A1.I1.i2",
+          "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+          "description": "William J. Wesley，附錄 A 的 (B₂,B9) 矩陣。逐列移除原括號、空白及逗號，保留頂點次序及所有矩陣值。"
+        },
+        {
+          "path": "sources/global-frontier/G07-007/book-2-10.txt",
+          "sha256": "bcdd23406a5c51bdea8ea695a7a0e040eefeaa667ee4191c6dd17e3b49a5b46b",
+          "url": "https://arxiv.org/html/2410.03625v2#A1.I1.i3",
+          "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+          "description": "William J. Wesley，附錄 A 的 (B₂,B10) 矩陣。逐列移除原括號、空白及逗號，保留頂點次序及所有矩陣值。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G07-007/check_books.py",
+          "sha256": "c1a459f5864d05e5075eae44232c6887d53aec51f6ae6a62f03f4753fac8b37e"
+        },
+        "summary": "由三個原文矩陣重得下界 21、22、25。20 頂點圖含 20 個紅三角形，每條紅邊至多一頁，新增一點的合法延伸數為 0。"
+      },
+      "notes": [
+        "矩陣由 William J. Wesley 依 CC BY 4.0 發布。此處轉成每列連續位元的純文字，驗算程式由本學院獨立撰寫。"
+      ]
+    },
+    {
       "dossierId": "G06-001",
       "checkedOn": "2026-12-01",
       "files": [],

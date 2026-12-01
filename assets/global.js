@@ -52,6 +52,7 @@
     const d=ds.find(d=>d.id===id);
     if(!d){main.innerHTML='<h1>找不到這張卡</h1><a href="#/cards">回到小郭知識卡</a>';return;}
     const k=d.knowledgeCard;
+    const inputs=material(d)?.files||[];
     const refs=k.sourceIds.map(id=>d.sources.find(s=>s.id===id));
     main.innerHTML=`<article class="knowledge-detail"><a class="back" href="#/cards">回到小郭知識卡</a>
       <header class="research-detail-header"><p class="research-kicker">${e(d.id)} · ${e(d.institutionName)}</p>
@@ -60,7 +61,7 @@
       <section><h2>小郭逐步推理</h2><ol>${k.reasoning.map(step=>`<li>${e(step)}</li>`).join('')}</ol></section>
       <section><h2>可以推到哪裡</h2><p>${e(k.boundary)}</p></section>
       <section><h2>自己算一次</h2><p>${e(k.recallQuestion)}</p><details><summary>展開解答</summary><p>${e(k.recallAnswer)}</p></details></section>
-      <section><h2>數值核對</h2><p>${e(d.reproduction.tableCheck.summary)}</p>${localLink(d.reproduction.tableCheck.script.path,'下載核對程式')}</section>
+      <section><h2>數值核對</h2><p>${e(d.reproduction.tableCheck.summary)}</p>${localLink(d.reproduction.tableCheck.script.path,'下載核對程式')}${inputs.length?`<details><summary>下載本題資料（${inputs.length} 份）</summary><ul>${inputs.map(f=>`<li>${localLink(f.path,f.path.split('/').pop())}<p>${e(f.description)} · ${e(f.license)}</p></li>`).join('')}</ul></details>`:''}</section>
       <section><h2>來源與查閱範圍</h2><ul>${refs.map(s=>`<li><a class="research-link" href="${e(C.safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${e(s.title)}</a><p>${e(s.status)} · ${e(s.verificationScope)}</p></li>`).join('')}</ul></section>
       <div class="form-actions"><a class="button" href="#/frontier/${e(d.id)}">閱讀完整推導與未解問題</a>${localLink('exports/xiaoguo-cards/'+ResearchCore.cardFilename(d),'下載本卡 Markdown')}</div></article>`;
     document.title=k.question+' · 小郭知識卡';

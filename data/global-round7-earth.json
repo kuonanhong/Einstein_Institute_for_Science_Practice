@@ -1,0 +1,598 @@
+[
+  {
+    "id": "G07-003",
+    "collectionId": "G07",
+    "title": "點測與衛星看見不同的冰，如何估出全球冰川一年少了多少？",
+    "titleEn": "Community estimate of global glacier mass changes from 2000 to 2023",
+    "focusDisciplineId": "E03",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E03",
+      "E04",
+      "E02"
+    ],
+    "institutionKey": "ni2026-146",
+    "institutionName": "蘇黎世大學與 GlaMBIE 國際研究團隊",
+    "institutionIds": [
+      "ni2026-146"
+    ],
+    "institutionRelation": "設於蘇黎世大學的世界冰川監測服務（WGMS）統籌本研究。該校地理系 Michael Zemp 主導研究，Inés Dussaillant、Samuel U. Nussbaumer 等參與資料整合，全球觀測由多國團隊提供。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-146",
+        "relation": "設於蘇黎世大學的世界冰川監測服務（WGMS）統籌本研究。該校地理系 Michael Zemp 主導研究，Inés Dussaillant、Samuel U. Nussbaumer 等參與資料整合，全球觀測由多國團隊提供。",
+        "sourceIds": [
+          "G07-003-P",
+          "G07-003-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "summary": "GlaMBIE 彙整 35 個團隊對 19 個冰川區的 233 份估計，把冰樁觀測、重複地形測繪、高度計與重力衛星的時空尺度對齊。利用公開的 24 年全球序列，可以重建質量損失如何轉為海平面貢獻，也能檢查兩個十二年期的差異。",
+    "researchQuestion": "冰樁有密集時間紀錄，數值高程模型有廣域的多年變動。怎樣組合兩者，又不讓少數容易抵達的冰川決定全球趨勢？",
+    "whyFrontier": "冰川對海平面的貢獻是多區域的質量總和。方法差異可能來自空間取樣、冰體動力或密度假設，這些差異直接影響用觀測校準世紀尺度預測的方式。",
+    "prerequisites": [
+      "冰川質量平衡與水當量",
+      "測高、重力反演與足跡覆蓋",
+      "協方差矩陣與誤差傳播"
+    ],
+    "formalism": {
+      "equation": "M = ΣₜΣᵣ ΔMᵣₜ，H = −M/362.5，g = L₂/L₁ − 1",
+      "notation": [
+        "ΔMᵣₜ 是區域 r 在第 t 個公曆年的有號質量改變（Gt）。L₁、L₂ 為兩個十二年期的正值年均流失量。",
+        "H 是全球海洋平均的毫米水當量，362.5 Gt 的水鋪在 3.625 億平方公里海面上約厚 1 mm。"
+      ],
+      "assumptions": [
+        "將區域與年份對準相同邊界。海平面換算採論文的全球海洋面積。"
+      ],
+      "interpretation": "冰川質量減少使 H 增加。變化率比值回答流失速度如何改變，與初始存冰有多少是不同的問題。"
+    },
+    "status": "已離線重算公開逐年資料的兩期平均、相對增幅、累積量、海平面當量及整段誤差平方和。",
+    "methods": [
+      "結合冰樁年際異常與廣域測繪長期趨勢",
+      "依觀測途徑檢查區域間的系統差",
+      "按公曆年合計全球質量並傳播誤差"
+    ],
+    "tags": [
+      "冰川質量平衡",
+      "海平面",
+      "水當量",
+      "衛星測高",
+      "重力衛星"
+    ],
+    "derivation": [
+      {
+        "title": "分別估計年際起伏與多年平均",
+        "equation": "bₜ ≈ (sₜ − s̄) + b̄_DEM",
+        "reason": "冰樁序列 sₜ 可辨每年增減，取中心化後的異常並以地形差分取得的平均改變率校準，可保留時間結構。這個簡式說明同一方法組合中的資訊分工。",
+        "assumptions": [
+          "示意式適用於已對齊的共同期間。實際流程還處理不同觀測起訖、缺年與區域代表性。"
+        ],
+        "sourceIds": [
+          "G07-003-P",
+          "G07-003-C"
+        ]
+      },
+      {
+        "title": "把單位面積變化放回冰川面積",
+        "equation": "ΔMᵣₜ [Gt] = 10⁻³ × bᵣₜ [m w.e.] × Aᵣₜ [km²]",
+        "reason": "一公尺水當量是一平方公尺上一千公斤的水。面積乘上比質量變化才能把每一區換成可加總的質量，面積不同的區域對全球總量影響不同。",
+        "assumptions": [
+          "b 與 A 都要對應該區該時間。以 DEM 高程差估算 b 還要處理體積轉質量的密度。"
+        ],
+        "sourceIds": [
+          "G07-003-P",
+          "G07-003-D"
+        ]
+      },
+      {
+        "title": "對公曆年積分",
+        "equation": "M₂₄ = Σₜ ΔMₜ = −6542.4706 Gt；M₂₄/24 = −272.6029 Gt/年",
+        "reason": "作者已將區域估計整合為全球年度表。從 2000–2001 邊界讀到 2023–2024 邊界，每個公曆年恰計一次，重建主文中的總量與年均。",
+        "assumptions": [
+          "以全球 combined_gt 欄按年求和，區域水文年需先轉到公曆年才能另行加總。"
+        ],
+        "sourceIds": [
+          "G07-003-P",
+          "G07-003-D"
+        ]
+      },
+      {
+        "title": "以相等時間窗口比較流失速度",
+        "equation": "g = (314.4812/230.7247 − 1) × 100% = 36.3015%",
+        "reason": "把負號的質量改變轉成正值流失量，再分別取 2000–2011 和 2012–2023 的算術平均。所得分母是早期每年的流失量。",
+        "assumptions": [
+          "兩個窗口各含十二個完整公曆年，均以 Gt/年表示。"
+        ],
+        "sourceIds": [
+          "G07-003-P",
+          "G07-003-D"
+        ]
+      },
+      {
+        "title": "把冰體質量折算為海平面高度",
+        "equation": "H = −M₂₄/362.5 = 18.0482 mm",
+        "reason": "全海洋表面升高 1 mm 約需 362.5 Gt 的水。取負號把陸地冰體流失轉為正的海平面貢獻，得到表 1 的 18.05 mm。",
+        "assumptions": [
+          "代表全球平均當量，地方海岸的相對海平面還受垂直地動、海流及重力場變化影響。"
+        ],
+        "sourceIds": [
+          "G07-003-P",
+          "G07-003-D"
+        ]
+      },
+      {
+        "title": "檢驗跨年度誤差的加總方式",
+        "equation": "Var(M₂₄) = Σₜ σₜ² + 2Σᵢ<ⱼ Cov(ΔMᵢ,ΔMⱼ)",
+        "reason": "將年度 combined_gt_errors 平方加總再開根號得到 387.0162 Gt，除以 24 得 16.1257 Gt/年，與主文兩個誤差值在列印精度一致。共同的密度換算若有偏差，會影響年際協方差。",
+        "assumptions": [
+          "此數值核對設定跨年協方差項為零，年度表本身無法獨立估出這些項。"
+        ],
+        "sourceIds": [
+          "G07-003-P",
+          "G07-003-D",
+          "G07-003-C"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "從 24 個已整合年值重算，總改變為 −6542.4706 Gt，年均 −272.6029 Gt。總量換算 18.0482 mm，與論文表 1 的 18.05 mm 一致。",
+        "limits": "資料涵蓋全球冰川，兩大冰蓋本體另計；全球當量並非各地潮位站會量到的相同升幅。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G07-003-P",
+          "G07-003-D"
+        ]
+      },
+      {
+        "claim": "前後兩期年平均分別為 −230.7247 與 −314.4812 Gt，流失速率增加 36.3015%。作者公布 36 ± 10%。",
+        "limits": "實作核算增幅點估計，並對全期累積與均值驗收平方和誤差。兩期間增幅的不確定度需要獨立傳播。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G07-003-P",
+          "G07-003-D",
+          "G07-003-I"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若按冰川高程帶與是否終止於海洋做空間留一驗證，冰樁年際異常在哪些區域仍足以代表整個區域？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G07-003-P",
+          "G07-003-C"
+        ]
+      },
+      {
+        "question": "跨任務共享 DEM、冰川邊界或密度模型，會使哪些年度誤差同向？若估計這些協方差，兩個十二年期差異的區間會如何變化？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G07-003-P",
+          "G07-003-D",
+          "G07-003-C"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G07-003-P",
+        "title": "Community estimate of global glacier mass changes from 2000 to 2023",
+        "url": "https://doi.org/10.1038/s41586-024-08545-z",
+        "authors": [
+          "The GlaMBIE Team"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1038/s41586-024-08545-z",
+        "status": "Nature 原始研究，639 卷 382–388 頁",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對 233 份估計、19 區、兩期損失率、表 1 的全球海平面量及方法。"
+      },
+      {
+        "id": "G07-003-D",
+        "title": "Glacier Mass Balance Intercomparison Exercise (GlaMBIE) Dataset 1.0.0",
+        "url": "https://wgms.ch/data_glambie/",
+        "authors": [
+          "The GlaMBIE Team",
+          "World Glacier Monitoring Service"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "data",
+        "doi": "10.5904/wgms-glambie-2024-07",
+        "status": "WGMS 版本化輸入與整合結果",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "下載 2024-07-16 版本，讀取全球公曆年資料、欄位及附引用的開放存取條款。"
+      },
+      {
+        "id": "G07-003-C",
+        "title": "Glacier Mass Balance Intercomparison Exercise (GlaMBIE) code v1.0.118",
+        "url": "https://zenodo.org/records/14186227",
+        "authors": [
+          "Livia Jakob",
+          "Sophie Dubber",
+          "Tristan Goss",
+          "Alex Horton",
+          "Inés Dussaillant",
+          "Samuel Nussbaumer",
+          "Noel Gourmelen",
+          "Michael Zemp"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "code",
+        "doi": "10.5281/zenodo.14186227",
+        "status": "團隊封存的整合軟體版本",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對論文引用的程式版本、程式庫及作者所屬單位。"
+      },
+      {
+        "id": "G07-003-I",
+        "title": "Melting Glaciers Increase Loss of Freshwater Resources and Rise Global Sea Levels",
+        "url": "https://news.uzh.ch/en/articles/media/2025/Glacier-loss.html",
+        "authors": [
+          "University of Zurich"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "蘇黎世大學研究團隊說明",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對 WGMS 統籌、Michael Zemp 領導及兩個十二年期的定義。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G07-003-P",
+        "purpose": "先分辨圖 1 的累積量與表 1 的年均量，查方法中四種觀測的取樣差異。"
+      },
+      {
+        "sourceId": "G07-003-D",
+        "purpose": "打開全球公曆年檔，逐列核對時間邊界、負號及誤差欄位。"
+      },
+      {
+        "sourceId": "G07-003-C",
+        "purpose": "沿封存版本閱讀時域對齊與區域合併步驟，追溯年度結果之前的處理。"
+      }
+    ],
+    "reproduction": {
+      "title": "從 24 個公曆年的全球冰川餘額重算論文表 1",
+      "inputs": "同目錄下的 0_global.csv 與 glacier_budget.py。CSV 為 WGMS 原封存內檔案。",
+      "steps": [
+        "執行 python3 glacier_budget.py。",
+        "檢查區域、年份排序、24 個連續的一年區間。",
+        "加總 combined_gt，拆成兩組各十二年，再算流失速率增幅。",
+        "對照總量、年均、海平面當量，並將年度誤差平方和與主文對齊。"
+      ],
+      "baseline": "主文全期 −6542 ± 387 Gt，年均 −273 ± 16 Gt，增幅 36%，表 1 全球海平面當量 18.05 mm。",
+      "compute": "已執行 Python 3 標準庫程式，資料和程式可離線使用。",
+      "scope": "由已整合的全球年表重現統計，未由個別衛星軌道、冰樁原測或 233 個區域估計重建全球年表。",
+      "diagnostics": [
+        "時段及區域唯一性、累積與變化率的方向。",
+        "針對表 1 與主文的出版精度檢查，誤差加總另列假設。"
+      ],
+      "deliverables": [
+        "WGMS 原格式全球年度 CSV。",
+        "可重跑的水當量、誤差與時段比較程式。"
+      ],
+      "expectedOutcome": "−6542.4706 Gt、−272.6029 Gt/年、36.3015%、18.0482 mm，累積平方和誤差 387.0162 Gt。"
+    },
+    "knowledgeCard": {
+      "question": "「全球冰川流失加快 36%」的分母究竟是什麼？怎樣用觀測帳本驗算？",
+      "answer": "分母是 2000–2011 年平均每年的流失量 230.72 Gt。2012–2023 年平均為 314.48 Gt，多出約 83.76 Gt/年，相當於前期速率的 36.30%。",
+      "reasoning": [
+        "冰樁反覆量同一地點，適合捕捉好年壞年的波動。廣域地形差分可約束整區多年趨勢。先區分兩者的代表尺度，再把質量估計放在相同的時間與空間邊界。",
+        "逐年對齊後把 24 筆全球公曆年資料相加，得冰川少了 6542.47 Gt。分成前後兩半比較的是每年流失的快慢；若要知道存冰百分比，還要另找初始庫存。",
+        "把總流失量除以每毫米海平面的 362.5 Gt，得到 18.05 mm。這是全球累積水量的另一種單位，一個沿岸站點的潮位還包含當地的海洋與地殼運動。"
+      ],
+      "boundary": "適用於本文定義的全球冰川與 2000–2023 年。兩大冰蓋本體另有觀測序列；前後期均值也無法決定未來每年的流失率。",
+      "recallQuestion": "若早期年均損失是 100 Gt，晚期是 140 Gt，且兩期各十二年，速率增幅和這 24 年的累積損失各是多少？",
+      "recallAnswer": "速率增幅為 (140−100)/100 = 40%。累積流失量為 12×100 + 12×140 = 2880 Gt。得到存冰的減少百分比，還需要初始冰量。",
+      "sourceIds": [
+        "G07-003-P",
+        "G07-003-D",
+        "G07-003-C",
+        "G07-003-I"
+      ]
+    }
+  },
+  {
+    "id": "G07-004",
+    "collectionId": "G07",
+    "title": "地球振動九天，衛星四次過境如何辨認峽灣駐波？",
+    "titleEn": "Observations of the seiche that shook the world",
+    "focusDisciplineId": "E04",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E04",
+      "E02"
+    ],
+    "institutionKey": "ni2026-029",
+    "institutionName": "牛津大學工程科學系",
+    "institutionIds": [
+      "ni2026-029"
+    ],
+    "institutionRelation": "Thomas Monahan、Tianning Tang、Stephen Roberts 與 Thomas A. A. Adcock 均列牛津大學工程科學系。Monahan 等人將 SWOT 水面剖面與遠端地震站時間序列連結，並公開分析筆記本。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-029",
+        "relation": "Thomas Monahan、Tianning Tang、Stephen Roberts 與 Thomas A. A. Adcock 均列牛津大學工程科學系。Monahan 等人將 SWOT 水面剖面與遠端地震站時間序列連結，並公開分析筆記本。",
+        "sourceIds": [
+          "G07-004-P",
+          "G07-004-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-01",
+    "summary": "2023 年格陵蘭 Dickson 峽灣崩塌後，全球地震站記下持續九天的窄頻訊號。牛津團隊用 SWOT 取得橫切峽灣的瞬時水面，在相隔數天的過境資料中檢驗波面是否隨地震訊號換向，並估算最初駐波的跨岸高度。",
+    "researchQuestion": "衛星兩次過境之間已經振盪了數千次。如何分辨單次測得的水面坡度，是接近最大振幅，還是恰巧拍到近乎平坦的相位？",
+    "whyFrontier": "一個感測器給出空間形狀，另一個給出連續相位。把兩套觀測接起來，需要同時評估波在地球內的傳播延遲、衛星空間取樣與估計量的病態條件。",
+    "prerequisites": [
+      "線性淺水波與封閉盆地駐波",
+      "瑞利波相速度與源站傳播時差",
+      "貝氏線性迴歸與參數不確定度"
+    ],
+    "formalism": {
+      "equation": "s(t) ≈ S × z(t+τ)，Ŝ = s/z，Δη ≈ W × Ŝ",
+      "notation": [
+        "s 是 SWOT 過境時刻的跨岸坡度（m/km），z 是補償傳播時差後、相對於事件初期峰值的有號地面垂直位移，無單位。",
+        "S 表示事件最大跨岸坡度，τ 表示源到站的傳播時間，W 是選用的代表峽灣寬度。"
+      ],
+      "assumptions": [
+        "主要訊號來自同一個橫向模態，且從源到測站的傳遞在比較時穩定。"
+      ],
+      "interpretation": "從已知相位的快照可估初始坡度。當地震訊號接近零，微小時間差或水面雜訊都會放大成很大的反演誤差。"
+    },
+    "status": "已從期刊圖 3 的觀測摘要數值離線重算兩次坡度估計，並核對已發表的坡度與寬度換算。",
+    "methods": [
+      "對 SWOT 像素水面橫剖面做貝氏直線迴歸",
+      "以 II.ALE 地震波形及傳播延遲估相位與相對大小",
+      "檢驗潮汐解釋，並和崩塌事件的地球物理模型交叉比對"
+    ],
+    "tags": [
+      "峽灣駐波",
+      "SWOT",
+      "瑞利波",
+      "逆問題",
+      "海面高度",
+      "時間取樣"
+    ],
+    "derivation": [
+      {
+        "title": "把觀測頻率與駐波模型接起來",
+        "equation": "T = 1/f = 1/(0.01088 s⁻¹) ≈ 91.9 s",
+        "reason": "最簡單的封閉等深水槽中，兩岸是反向升降的腹點，中線是節點。其基本橫向模態可寫成 η(x,t) ∝ cos(πx/W) cos(ωt)，全寬平均會互相抵消。",
+        "assumptions": [
+          "理想等深水槽僅解釋空間訊號的方向與平均抵消。真實水深、岸線及耗散影響週期與坡度。"
+        ],
+        "sourceIds": [
+          "G07-004-P",
+          "G07-004-M"
+        ]
+      },
+      {
+        "title": "保留衛星剖面的方向",
+        "equation": "hᵢ = a + s·xᵢ + εᵢ",
+        "reason": "在固定的 X₁→X₂ 橫剖面上，以公尺記錄水高 h、公里記錄橫向距離 x。截距可吸收共同水位偏移，斜率 s 保留兩岸高低方向；沿剖面有結構的誤差仍會傳到斜率。",
+        "assumptions": [
+          "使用作者選定的像素範圍、地球物理修正與貝氏線性模型。"
+        ],
+        "sourceIds": [
+          "G07-004-P",
+          "G07-004-D"
+        ]
+      },
+      {
+        "title": "對齊源時刻與到站時刻",
+        "equation": "t站 = t源 + τ，z = Z(t站)/Zₘₐₓ",
+        "reason": "圖 3 在 II.ALE 使用 10–13 mHz 的垂直位移。把衛星的源時刻移到預期到站時刻，再取有號的相對位移，日期不同的快照才可互相比較。",
+        "assumptions": [
+          "τ 取決於源位置與地球結構；時間差 δt 在此頻段造成的相位差為 2πfδt。"
+        ],
+        "sourceIds": [
+          "G07-004-P",
+          "G07-004-D"
+        ]
+      },
+      {
+        "title": "由同一事件內的快照訂出最大坡度",
+        "equation": "Ŝ₉ = 0.31/0.169 = 1.8343；Ŝ₁₀ = (−0.76)/(−0.553) = 1.3743 m/km",
+        "reason": "9 月 17 日斜率與地面位移同為正值，10 月 12 日兩者同為負值。將當時的坡度除以該事件的相對位移，可在比例模型下估各事件的最大坡度。",
+        "assumptions": [
+          "分別採作者選取的兩次過境，使用圖 3 列印精度。兩次對應不同事件，需各用各的正規化。"
+        ],
+        "sourceIds": [
+          "G07-004-P",
+          "G07-004-D"
+        ]
+      },
+      {
+        "title": "檢查接近節點時的不穩定",
+        "equation": "若 z 固定，σ(Ŝ) = σ(s)/|z|；∂Ŝ/∂z = −s/z²",
+        "reason": "9 月 17 日條件誤差為 0.10/0.169 = 0.592 m/km。9 月 21 日 z 僅 0.002，反演極受相位誤差影響。9 月 18 日的剖面迴歸 R² 僅 0.05，作者亦未將其用於定量振幅。",
+        "assumptions": [
+          "這個傳播式固定 z，未含地震波路徑、時間誤差與正規化的不確定性。"
+        ],
+        "sourceIds": [
+          "G07-004-P",
+          "G07-004-D"
+        ]
+      },
+      {
+        "title": "從跨岸坡度換算初始水面高差",
+        "equation": "Δη = W·S，2.88 km × 2.74 m/km = 7.8912 m",
+        "reason": "論文另利用兩次事件的相對地震量級，報告 9 月的間接最大坡度 2.74 ± 0.26 m/km。乘上選用的平均峽灣寬度，得到文中 7.9 m 的初始駐波尺度。",
+        "assumptions": [
+          "採原文的坡度和寬度。這是兩岸間的水面高差，單岸相對平衡面的振幅與最初海嘯爬高另有定義。"
+        ],
+        "sourceIds": [
+          "G07-004-P",
+          "G07-004-M"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "圖 3 的九月直接估計為 1.83 ± 0.59 m/km，十月為 1.37 ± 0.13 m/km。衛星快照的坡向與經傳播校正的垂直地動大致相符。",
+        "limits": "九月後兩次過境的剖面或相位約束較差。圖 3 數值只提供已完成迴歸的斜率和正規化地動。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G07-004-P",
+          "G07-004-D"
+        ]
+      },
+      {
+        "claim": "論文另報九月間接坡度 2.74 ± 0.26 m/km，以寬 2.88 km 得 7.9 m。程式驗收這一步的幾何換算。",
+        "limits": "原文 PDF 第 1 頁前言稱十月訊號約為九月一半，第 4 頁 Discussion 首段亦稱十月較小；第 5 頁圖 3 後談 II.ALE 的段落卻稱十月約為九月兩倍（3 與 1.5 μm）。此處保留作者報告的坡度，跨事件倍率的方向與大小仍需重核兩站波形。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G07-004-P",
+          "G07-004-M"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若以每次地震振幅正規化的原始波形、儀器響應與同站同期校準分別重算，兩次事件的最大水平力之比是多少？哪部分誤差會沿用到 7.9 m？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G07-004-P",
+          "G07-004-D",
+          "G07-004-M"
+        ]
+      },
+      {
+        "question": "若在峽灣兩岸各放置能解析 92 秒週期的壓力計，可否分離基本與高階橫向模態，並測試 SWOT 單一剖面何時會把局部坡面當作整體傾斜？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G07-004-P",
+          "G07-004-M"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G07-004-P",
+        "title": "Observations of the seiche that shook the world",
+        "url": "https://doi.org/10.1038/s41467-025-59851-7",
+        "authors": [
+          "Thomas Monahan",
+          "Tianning Tang",
+          "Stephen Roberts",
+          "Thomas A. A. Adcock"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1038/s41467-025-59851-7",
+        "status": "Nature Communications 16，4777，CC BY 4.0",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對圖 3C–J 的正規化位移與剖面坡度，以及 PDF 第 1 頁前言、第 4 頁 Discussion 首段與第 5 頁圖 3 後關於相對地震振幅的敘述。"
+      },
+      {
+        "id": "G07-004-D",
+        "title": "Observations of the seiche that shook the world (replication materials)",
+        "url": "https://zenodo.org/records/15166491",
+        "authors": [
+          "Thomas Monahan"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "data",
+        "doi": "10.5281/zenodo.15166491",
+        "status": "作者封存的 SWOT 與地震處理資料、程式筆記本 v1",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "查閱 seismic_attribution.ipynb 的圖 3 波形對時、相對訊號、剖面迴歸與資料篩選程式。"
+      },
+      {
+        "id": "G07-004-I",
+        "title": "First direct observation of the trapped waves that shook the world",
+        "url": "https://eng.ox.ac.uk/news/first-direct-observation-of-the-trapped-waves-that-shook-the-world",
+        "authors": [
+          "University of Oxford, Department of Engineering Science"
+        ],
+        "year": 2025,
+        "date": null,
+        "type": "institution",
+        "doi": null,
+        "status": "牛津大學工程科學系研究說明",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對作者所屬研究單位，以及團隊如何使用衛星水面影像驗證峽灣振盪。"
+      },
+      {
+        "id": "G07-004-M",
+        "title": "A rockslide-generated tsunami in a Greenland fjord rang Earth for 9 days",
+        "url": "https://doi.org/10.1126/science.adm9247",
+        "authors": [
+          "Kristian Svennevig 等"
+        ],
+        "year": 2024,
+        "date": null,
+        "type": "paper",
+        "doi": "10.1126/science.adm9247",
+        "status": "Science 多團隊地球物理觀測與模擬",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對 2023 年九天窄頻訊號、初始崩塌及以橫向力重現地震訊號的前作。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G07-004-M",
+        "purpose": "先看原始地震紀錄與橫向力模型怎樣限制訊號的起源。"
+      },
+      {
+        "sourceId": "G07-004-P",
+        "purpose": "把圖 3C–F 的有號地動對到 G–J 的同日坡度，再比較兩種九月估計。"
+      },
+      {
+        "sourceId": "G07-004-D",
+        "purpose": "對照 seismic_attribution.ipynb 中到站延遲與各事件的正規化方式。"
+      }
+    ],
+    "reproduction": {
+      "title": "從圖 3 的四筆已發表觀測摘要核對兩次單事件反演",
+      "inputs": "同目錄的 figure3_observations.csv 與 seiche_height.py。CSV 依圖 3 數值轉錄。",
+      "steps": [
+        "執行 python3 seiche_height.py。",
+        "檢查四次過境日期及圖 3 各欄單位。",
+        "依原文取 9 月 17 日和 10 月 12 日，各以當日的坡度除以當日相對地動，誤差欄按地動絕對值換算。",
+        "另外用論文間接坡度 2.74 m/km 乘上 2.88 km，並與報告的一位小數精度比對。"
+      ],
+      "baseline": "兩次單事件最大坡度分別為 1.83 ± 0.59 與 1.37 ± 0.13 m/km。間接估算對應跨岸高差 7.9 m。",
+      "compute": "已實跑 Python 3 標準庫程式。四筆圖上觀測摘要在本機，可離線重算。",
+      "scope": "從已發表剖面估值與正規化地動核算。全流程還需要 SWOT 像素雲、原始地震波形、儀器校正與貝氏迴歸；本實作亦未重估兩次事件的相對力。",
+      "diagnostics": [
+        "驗證有號量相除的方向、兩次條件誤差及論文的捨入精度。",
+        "列出另外兩次過境的 R²，演示為何對近零相對地動直接相除會失穩。"
+      ],
+      "deliverables": [
+        "CC BY 4.0 圖 3 數字的 CSV 轉錄及來源標註。",
+        "可重算兩次坡度與間接高差的獨立程式。"
+      ],
+      "expectedOutcome": "九月 1.8343 ± 0.5917、十月 1.3743 ± 0.1266 m/km。已報坡度換得 7.8912 m。"
+    },
+    "knowledgeCard": {
+      "question": "衛星只拍到某一瞬間傾斜的水面，怎麼估算格陵蘭峽灣駐波原本有多高？",
+      "answer": "先把過境時刻對準地震站接到同一波動的時刻，再用當下的相對地動把水面坡度換回峰值。圖 3 能驗算兩次單事件坡度；文中的 7.9 m 還用到跨事件校準及代表峽灣寬度。",
+      "reasoning": [
+        "封閉峽灣的基本橫向駐波使兩岸交替升降。取整片峽灣的平均可能得到幾乎靜止的結果，橫剖面的有號坡度卻能保留振動方向。",
+        "9 月 17 日的觀測是 0.31 m/km，相對地動為 0.169；相除得 1.83 m/km。若快照落在接近平坦的一刻，相對地動也接近零，時差或量測誤差都會被放大。",
+        "10 月 12 日同樣換算得 1.37 m/km。作者再利用兩次事件的相對地震量級，給出九月另一個坡度 2.74 m/km。乘上 2.88 km 得到跨岸高差 7.89 m，這一步依賴跨事件校準。"
+      ],
+      "boundary": "衛星量到的是過境時的水面剖面。初始駐波高度是反演值；原文對兩事件強弱有相反敘述，需回到原波形核驗間接換算採用的倍率。",
+      "recallQuestion": "若兩張快照的坡度誤差同為 0.10 m/km，一張的相對地動是 0.5，另一張是 0.05，哪一張推得的最大坡度較精確？",
+      "recallAnswer": "只考慮坡度誤差時，兩次估計的不確定度分別是 0.20 與 2.0 m/km。相對地動 0.5 的快照較精確，時間及傳播模型的不確定度還要另計。",
+      "sourceIds": [
+        "G07-004-P",
+        "G07-004-D",
+        "G07-004-M"
+      ]
+    }
+  }
+]

@@ -6998,6 +6998,1005 @@
     ]
   },
   {
+    "id": "G07-001-P",
+    "type": "paper",
+    "title": "A sub-Earth-mass planet orbiting Barnard’s star",
+    "url": "https://doi.org/10.1051/0004-6361/202451311",
+    "authors": [
+      "J. I. González Hernández",
+      "A. Suárez Mascareño",
+      "A. M. Silva",
+      "ESPRESSO 研究團隊"
+    ],
+    "year": 2024,
+    "date": null,
+    "doi": "10.1051/0004-6361/202451311",
+    "status": "Astronomy & Astrophysics 690, A79",
+    "verificationScope": "查對主星質量、單行星軌道解、活動模型與作者署名。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G07-001"
+    ],
+    "variants": [
+      {
+        "title": "A sub-Earth-mass planet orbiting Barnard’s star",
+        "url": "https://doi.org/10.1051/0004-6361/202451311",
+        "year": 2024,
+        "status": "Astronomy & Astrophysics 690, A79",
+        "verificationScope": "查對主星質量、單行星軌道解、活動模型與作者署名。",
+        "dossierIds": [
+          "G07-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-001-D",
+    "type": "dataset",
+    "title": "Barnard’s star radial velocity curves: ESPRESSO template-matching velocities and FWHM",
+    "url": "https://doi.org/10.26093/cds/vizier.36900079",
+    "authors": [
+      "J. I. González Hernández 等",
+      "CDS/VizieR"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": "10.26093/cds/vizier.36900079",
+    "status": "CDS/VizieR J/A+A/690/A79，table5，2025 年編目",
+    "verificationScope": "下載 149 筆，核對 BJD、RV、e_RV、Subset、FWHM 及計量單位。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G07-001"
+    ],
+    "variants": [
+      {
+        "title": "Barnard’s star radial velocity curves: ESPRESSO template-matching velocities and FWHM",
+        "url": "https://doi.org/10.26093/cds/vizier.36900079",
+        "year": 2025,
+        "status": "CDS/VizieR J/A+A/690/A79，table5，2025 年編目",
+        "verificationScope": "下載 149 筆，核對 BJD、RV、e_RV、Subset、FWHM 及計量單位。",
+        "dossierIds": [
+          "G07-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-001-I",
+    "type": "institution",
+    "title": "Scientists discover planet orbiting closest single star to our Sun",
+    "url": "https://www.eso.org/public/news/eso2414/",
+    "authors": [
+      "European Southern Observatory"
+    ],
+    "year": 2024,
+    "date": null,
+    "doi": null,
+    "status": "ESO 官方研究發布 eso2414",
+    "verificationScope": "核對計畫領銜機構、日內瓦共同作者及採用的光譜儀。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G07-001"
+    ],
+    "variants": [
+      {
+        "title": "Scientists discover planet orbiting closest single star to our Sun",
+        "url": "https://www.eso.org/public/news/eso2414/",
+        "year": 2024,
+        "status": "ESO 官方研究發布 eso2414",
+        "verificationScope": "核對計畫領銜機構、日內瓦共同作者及採用的光譜儀。",
+        "dossierIds": [
+          "G07-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-001-F",
+    "type": "paper",
+    "title": "Four Sub-Earth Planets Orbiting Barnard’s Star from MAROON-X and ESPRESSO",
+    "url": "https://arxiv.org/abs/2503.08095",
+    "authors": [
+      "Ritvik Basant",
+      "Rafael Luque",
+      "Jacob L. Bean 等"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": "10.3847/2041-8213/adb8d5",
+    "status": "The Astrophysical Journal Letters 982, L1；連至作者全文",
+    "verificationScope": "核對 MAROON-X 的 112 筆獨立速度，以及 b、c、d 與第四顆行星所需的不同資料組合。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G07-001"
+    ],
+    "variants": [
+      {
+        "title": "Four Sub-Earth Planets Orbiting Barnard’s Star from MAROON-X and ESPRESSO",
+        "url": "https://arxiv.org/abs/2503.08095",
+        "year": 2025,
+        "status": "The Astrophysical Journal Letters 982, L1；連至作者全文",
+        "verificationScope": "核對 MAROON-X 的 112 筆獨立速度，以及 b、c、d 與第四顆行星所需的不同資料組合。",
+        "dossierIds": [
+          "G07-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-001-C",
+    "type": "code",
+    "title": "s-BART: A semi-Bayesian implementation of template matching for precise radial velocities",
+    "url": "https://github.com/iastro-pt/sBART",
+    "authors": [
+      "Instituto de Astrofísica e Ciências do Espaço",
+      "s-BART 開發者"
+    ],
+    "year": null,
+    "date": null,
+    "doi": null,
+    "status": "原論文引註的公開光譜模板配對程式",
+    "verificationScope": "查核作者取得模板配對徑向速度所用的公開軟體；本站重算從輸出速度表開始。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G07-001"
+    ],
+    "variants": [
+      {
+        "title": "s-BART: A semi-Bayesian implementation of template matching for precise radial velocities",
+        "url": "https://github.com/iastro-pt/sBART",
+        "year": null,
+        "status": "原論文引註的公開光譜模板配對程式",
+        "verificationScope": "查核作者取得模板配對徑向速度所用的公開軟體；本站重算從輸出速度表開始。",
+        "dossierIds": [
+          "G07-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-002-P",
+    "type": "paper",
+    "title": "Measurement of the inclusive W and Z boson production cross sections and their ratios in proton-proton collisions at √s = 13.6 TeV",
+    "url": "https://doi.org/10.1007/JHEP01(2026)047",
+    "authors": [
+      "CMS Collaboration"
+    ],
+    "year": 2026,
+    "date": null,
+    "doi": "10.1007/JHEP01(2026)047",
+    "status": "Journal of High Energy Physics 01 (2026) 047；預印本 arXiv:2503.09742",
+    "verificationScope": "交叉核對表 7、8、方程式 2–4、亮度誤差及 Wisconsin–Madison 共同作者。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G07-002"
+    ],
+    "variants": [
+      {
+        "title": "Measurement of the inclusive W and Z boson production cross sections and their ratios in proton-proton collisions at √s = 13.6 TeV",
+        "url": "https://doi.org/10.1007/JHEP01(2026)047",
+        "year": 2026,
+        "status": "Journal of High Energy Physics 01 (2026) 047；預印本 arXiv:2503.09742",
+        "verificationScope": "交叉核對表 7、8、方程式 2–4、亮度誤差及 Wisconsin–Madison 共同作者。",
+        "dossierIds": [
+          "G07-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-002-I",
+    "type": "institution",
+    "title": "CMS-SMP-22-017: public analysis results and figures",
+    "url": "https://cms-results.web.cern.ch/cms-results/public-results/publications/SMP-22-017/",
+    "authors": [
+      "CMS Collaboration",
+      "CERN"
+    ],
+    "year": 2026,
+    "date": null,
+    "doi": null,
+    "status": "CMS 官方分析頁，SMP-22-017",
+    "verificationScope": "核對出版識別碼、正式期刊、圖表與 HEPData 連結。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G07-002"
+    ],
+    "variants": [
+      {
+        "title": "CMS-SMP-22-017: public analysis results and figures",
+        "url": "https://cms-results.web.cern.ch/cms-results/public-results/publications/SMP-22-017/",
+        "year": 2026,
+        "status": "CMS 官方分析頁，SMP-22-017",
+        "verificationScope": "核對出版識別碼、正式期刊、圖表與 HEPData 連結。",
+        "dossierIds": [
+          "G07-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-002-D",
+    "type": "dataset",
+    "title": "HEPData for CMS SMP-22-017, Figure 5a: fiducial cross sections normalized to the measurement",
+    "url": "https://doi.org/10.17182/hepdata.157226.v1/t13",
+    "authors": [
+      "CMS Collaboration"
+    ],
+    "year": 2026,
+    "date": null,
+    "doi": "10.17182/hepdata.157226.v1/t13",
+    "status": "HEPData 157226，第 1 版，表 13，CC0",
+    "verificationScope": "讀取 fig5a 機讀表中四種通道的量測誤差（計入及排除亮度）；核對 table_license。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G07-002"
+    ],
+    "variants": [
+      {
+        "title": "HEPData for CMS SMP-22-017, Figure 5a: fiducial cross sections normalized to the measurement",
+        "url": "https://doi.org/10.17182/hepdata.157226.v1/t13",
+        "year": 2026,
+        "status": "HEPData 157226，第 1 版，表 13，CC0",
+        "verificationScope": "讀取 fig5a 機讀表中四種通道的量測誤差（計入及排除亮度）；核對 table_license。",
+        "dossierIds": [
+          "G07-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-002-T",
+    "type": "paper",
+    "title": "DYTurbo: fast predictions for Drell–Yan processes",
+    "url": "https://doi.org/10.1140/epjc/s10052-020-7757-5",
+    "authors": [
+      "Stefano Camarda",
+      "Maarten Boonekamp",
+      "Giuseppe Bozzi 等"
+    ],
+    "year": 2020,
+    "date": null,
+    "doi": "10.1140/epjc/s10052-020-7757-5",
+    "status": "European Physical Journal C 80, 251",
+    "verificationScope": "確認固定階數與低橫向動量重求和的角色，以及對 Drell–Yan 產率作數值積分的方法。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G07-002"
+    ],
+    "variants": [
+      {
+        "title": "DYTurbo: fast predictions for Drell–Yan processes",
+        "url": "https://doi.org/10.1140/epjc/s10052-020-7757-5",
+        "year": 2020,
+        "status": "European Physical Journal C 80, 251",
+        "verificationScope": "確認固定階數與低橫向動量重求和的角色，以及對 Drell–Yan 產率作數值積分的方法。",
+        "dossierIds": [
+          "G07-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-002-C",
+    "type": "code",
+    "title": "DYTurbo: fast predictions of Drell–Yan processes with transverse-momentum resummation",
+    "url": "https://github.com/stefano-camarda/DYTurbo",
+    "authors": [
+      "Stefano Camarda",
+      "DYTurbo 開發者"
+    ],
+    "year": null,
+    "date": null,
+    "doi": null,
+    "status": "作者公開程式庫；CMS 報告採用 1.3.2",
+    "verificationScope": "核對公開數值積分程式與作者所用方法的關係。本實作用論文提供的接受度。",
+    "verifiedOn": "2026-12-01",
+    "dossierIds": [
+      "G07-002"
+    ],
+    "variants": [
+      {
+        "title": "DYTurbo: fast predictions of Drell–Yan processes with transverse-momentum resummation",
+        "url": "https://github.com/stefano-camarda/DYTurbo",
+        "year": null,
+        "status": "作者公開程式庫；CMS 報告採用 1.3.2",
+        "verificationScope": "核對公開數值積分程式與作者所用方法的關係。本實作用論文提供的接受度。",
+        "dossierIds": [
+          "G07-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-003-P",
+    "title": "Community estimate of global glacier mass changes from 2000 to 2023",
+    "url": "https://doi.org/10.1038/s41586-024-08545-z",
+    "authors": [
+      "The GlaMBIE Team"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1038/s41586-024-08545-z",
+    "status": "Nature 原始研究，639 卷 382–388 頁",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對 233 份估計、19 區、兩期損失率、表 1 的全球海平面量及方法。",
+    "dossierIds": [
+      "G07-003"
+    ],
+    "variants": [
+      {
+        "title": "Community estimate of global glacier mass changes from 2000 to 2023",
+        "url": "https://doi.org/10.1038/s41586-024-08545-z",
+        "year": 2025,
+        "status": "Nature 原始研究，639 卷 382–388 頁",
+        "verificationScope": "核對 233 份估計、19 區、兩期損失率、表 1 的全球海平面量及方法。",
+        "dossierIds": [
+          "G07-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-003-D",
+    "title": "Glacier Mass Balance Intercomparison Exercise (GlaMBIE) Dataset 1.0.0",
+    "url": "https://wgms.ch/data_glambie/",
+    "authors": [
+      "The GlaMBIE Team",
+      "World Glacier Monitoring Service"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "data",
+    "doi": "10.5904/wgms-glambie-2024-07",
+    "status": "WGMS 版本化輸入與整合結果",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "下載 2024-07-16 版本，讀取全球公曆年資料、欄位及附引用的開放存取條款。",
+    "dossierIds": [
+      "G07-003"
+    ],
+    "variants": [
+      {
+        "title": "Glacier Mass Balance Intercomparison Exercise (GlaMBIE) Dataset 1.0.0",
+        "url": "https://wgms.ch/data_glambie/",
+        "year": 2024,
+        "status": "WGMS 版本化輸入與整合結果",
+        "verificationScope": "下載 2024-07-16 版本，讀取全球公曆年資料、欄位及附引用的開放存取條款。",
+        "dossierIds": [
+          "G07-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-003-C",
+    "title": "Glacier Mass Balance Intercomparison Exercise (GlaMBIE) code v1.0.118",
+    "url": "https://zenodo.org/records/14186227",
+    "authors": [
+      "Livia Jakob",
+      "Sophie Dubber",
+      "Tristan Goss",
+      "Alex Horton",
+      "Inés Dussaillant",
+      "Samuel Nussbaumer",
+      "Noel Gourmelen",
+      "Michael Zemp"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "code",
+    "doi": "10.5281/zenodo.14186227",
+    "status": "團隊封存的整合軟體版本",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對論文引用的程式版本、程式庫及作者所屬單位。",
+    "dossierIds": [
+      "G07-003"
+    ],
+    "variants": [
+      {
+        "title": "Glacier Mass Balance Intercomparison Exercise (GlaMBIE) code v1.0.118",
+        "url": "https://zenodo.org/records/14186227",
+        "year": 2024,
+        "status": "團隊封存的整合軟體版本",
+        "verificationScope": "核對論文引用的程式版本、程式庫及作者所屬單位。",
+        "dossierIds": [
+          "G07-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-003-I",
+    "title": "Melting Glaciers Increase Loss of Freshwater Resources and Rise Global Sea Levels",
+    "url": "https://news.uzh.ch/en/articles/media/2025/Glacier-loss.html",
+    "authors": [
+      "University of Zurich"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "蘇黎世大學研究團隊說明",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對 WGMS 統籌、Michael Zemp 領導及兩個十二年期的定義。",
+    "dossierIds": [
+      "G07-003"
+    ],
+    "variants": [
+      {
+        "title": "Melting Glaciers Increase Loss of Freshwater Resources and Rise Global Sea Levels",
+        "url": "https://news.uzh.ch/en/articles/media/2025/Glacier-loss.html",
+        "year": 2025,
+        "status": "蘇黎世大學研究團隊說明",
+        "verificationScope": "核對 WGMS 統籌、Michael Zemp 領導及兩個十二年期的定義。",
+        "dossierIds": [
+          "G07-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-004-P",
+    "title": "Observations of the seiche that shook the world",
+    "url": "https://doi.org/10.1038/s41467-025-59851-7",
+    "authors": [
+      "Thomas Monahan",
+      "Tianning Tang",
+      "Stephen Roberts",
+      "Thomas A. A. Adcock"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1038/s41467-025-59851-7",
+    "status": "Nature Communications 16，4777，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對圖 3C–J 的正規化位移與剖面坡度，以及 PDF 第 1 頁前言、第 4 頁 Discussion 首段與第 5 頁圖 3 後關於相對地震振幅的敘述。",
+    "dossierIds": [
+      "G07-004"
+    ],
+    "variants": [
+      {
+        "title": "Observations of the seiche that shook the world",
+        "url": "https://doi.org/10.1038/s41467-025-59851-7",
+        "year": 2025,
+        "status": "Nature Communications 16，4777，CC BY 4.0",
+        "verificationScope": "核對圖 3C–J 的正規化位移與剖面坡度，以及 PDF 第 1 頁前言、第 4 頁 Discussion 首段與第 5 頁圖 3 後關於相對地震振幅的敘述。",
+        "dossierIds": [
+          "G07-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-004-D",
+    "title": "Observations of the seiche that shook the world (replication materials)",
+    "url": "https://zenodo.org/records/15166491",
+    "authors": [
+      "Thomas Monahan"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "data",
+    "doi": "10.5281/zenodo.15166491",
+    "status": "作者封存的 SWOT 與地震處理資料、程式筆記本 v1",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查閱 seismic_attribution.ipynb 的圖 3 波形對時、相對訊號、剖面迴歸與資料篩選程式。",
+    "dossierIds": [
+      "G07-004"
+    ],
+    "variants": [
+      {
+        "title": "Observations of the seiche that shook the world (replication materials)",
+        "url": "https://zenodo.org/records/15166491",
+        "year": 2025,
+        "status": "作者封存的 SWOT 與地震處理資料、程式筆記本 v1",
+        "verificationScope": "查閱 seismic_attribution.ipynb 的圖 3 波形對時、相對訊號、剖面迴歸與資料篩選程式。",
+        "dossierIds": [
+          "G07-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-004-I",
+    "title": "First direct observation of the trapped waves that shook the world",
+    "url": "https://eng.ox.ac.uk/news/first-direct-observation-of-the-trapped-waves-that-shook-the-world",
+    "authors": [
+      "University of Oxford, Department of Engineering Science"
+    ],
+    "year": 2025,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "牛津大學工程科學系研究說明",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對作者所屬研究單位，以及團隊如何使用衛星水面影像驗證峽灣振盪。",
+    "dossierIds": [
+      "G07-004"
+    ],
+    "variants": [
+      {
+        "title": "First direct observation of the trapped waves that shook the world",
+        "url": "https://eng.ox.ac.uk/news/first-direct-observation-of-the-trapped-waves-that-shook-the-world",
+        "year": 2025,
+        "status": "牛津大學工程科學系研究說明",
+        "verificationScope": "核對作者所屬研究單位，以及團隊如何使用衛星水面影像驗證峽灣振盪。",
+        "dossierIds": [
+          "G07-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-004-M",
+    "title": "A rockslide-generated tsunami in a Greenland fjord rang Earth for 9 days",
+    "url": "https://doi.org/10.1126/science.adm9247",
+    "authors": [
+      "Kristian Svennevig 等"
+    ],
+    "year": 2024,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1126/science.adm9247",
+    "status": "Science 多團隊地球物理觀測與模擬",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對 2023 年九天窄頻訊號、初始崩塌及以橫向力重現地震訊號的前作。",
+    "dossierIds": [
+      "G07-004"
+    ],
+    "variants": [
+      {
+        "title": "A rockslide-generated tsunami in a Greenland fjord rang Earth for 9 days",
+        "url": "https://doi.org/10.1126/science.adm9247",
+        "year": 2024,
+        "status": "Science 多團隊地球物理觀測與模擬",
+        "verificationScope": "核對 2023 年九天窄頻訊號、初始崩塌及以橫向力重現地震訊號的前作。",
+        "dossierIds": [
+          "G07-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-005-P",
+    "type": "paper",
+    "title": "Loophole-free Bell inequality violation with superconducting circuits",
+    "url": "https://www.nature.com/articles/s41586-023-05885-0",
+    "authors": [
+      "Simon Storz",
+      "Josua Schär",
+      "Anatoly Kulikov",
+      "Andreas Wallraff 等"
+    ],
+    "year": 2023,
+    "date": "2023-05-10",
+    "doi": "10.1038/s41586-023-05885-0",
+    "status": "Nature 617, 265–270",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對主實驗、基底的符號慣例、讀出事件定義、統計量與尾端檢定。",
+    "dossierIds": [
+      "G07-005"
+    ],
+    "variants": [
+      {
+        "title": "Loophole-free Bell inequality violation with superconducting circuits",
+        "url": "https://www.nature.com/articles/s41586-023-05885-0",
+        "year": 2023,
+        "status": "Nature 617, 265–270",
+        "verificationScope": "核對主實驗、基底的符號慣例、讀出事件定義、統計量與尾端檢定。",
+        "dossierIds": [
+          "G07-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-005-D",
+    "type": "dataset",
+    "title": "Loophole-free Bell inequality violation with superconducting circuits — experimental data",
+    "url": "https://doi.org/10.3929/ethz-b-000624026",
+    "authors": [
+      "Simon Storz"
+    ],
+    "year": 2023,
+    "date": "2023-07-26",
+    "doi": "10.3929/ethz-b-000624026",
+    "status": "ETH Research Collection，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對 ETH API 的授權與原始 ZIP 雜湊，由所有事件重新計數。",
+    "dossierIds": [
+      "G07-005"
+    ],
+    "variants": [
+      {
+        "title": "Loophole-free Bell inequality violation with superconducting circuits — experimental data",
+        "url": "https://doi.org/10.3929/ethz-b-000624026",
+        "year": 2023,
+        "status": "ETH Research Collection，CC BY 4.0",
+        "verificationScope": "核對 ETH API 的授權與原始 ZIP 雜湊，由所有事件重新計數。",
+        "dossierIds": [
+          "G07-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-005-I",
+    "type": "institution",
+    "title": "Entangled quantum circuits",
+    "url": "https://ethz.ch/en/news-and-events/eth-news/news/2023/05/entangled-quantum-circuits.html",
+    "authors": [
+      "Felix Würsten",
+      "ETH Zurich"
+    ],
+    "year": 2023,
+    "date": "2023-05-10",
+    "doi": null,
+    "status": "ETH Zurich 機構報導",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "確認 ETH 團隊、兩端超導電路與 30 公尺低溫連線。",
+    "dossierIds": [
+      "G07-005"
+    ],
+    "variants": [
+      {
+        "title": "Entangled quantum circuits",
+        "url": "https://ethz.ch/en/news-and-events/eth-news/news/2023/05/entangled-quantum-circuits.html",
+        "year": 2023,
+        "status": "ETH Zurich 機構報導",
+        "verificationScope": "確認 ETH 團隊、兩端超導電路與 30 公尺低溫連線。",
+        "dossierIds": [
+          "G07-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-005-T",
+    "type": "paper",
+    "title": "Proposed Experiment to Test Local Hidden-Variable Theories",
+    "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.23.880",
+    "authors": [
+      "John F. Clauser",
+      "Michael A. Horne",
+      "Abner Shimony",
+      "Richard A. Holt"
+    ],
+    "year": 1969,
+    "date": "1969-10-13",
+    "doi": "10.1103/PhysRevLett.23.880",
+    "status": "Physical Review Letters 23, 880",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "CHSH 原始提案，用於對照二選一測量與局域相關的界限。",
+    "dossierIds": [
+      "G07-005"
+    ],
+    "variants": [
+      {
+        "title": "Proposed Experiment to Test Local Hidden-Variable Theories",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.23.880",
+        "year": 1969,
+        "status": "Physical Review Letters 23, 880",
+        "verificationScope": "CHSH 原始提案，用於對照二選一測量與局域相關的界限。",
+        "dossierIds": [
+          "G07-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-005-J",
+    "type": "paper",
+    "title": "Experimental randomness amplification",
+    "url": "https://www.nature.com/articles/s41586-026-10521-8",
+    "authors": [
+      "Anatoly Kulikov",
+      "Simon Storz",
+      "Josua D. Schär 等"
+    ],
+    "year": 2026,
+    "date": "2026-05-27",
+    "doi": "10.1038/s41586-026-10521-8",
+    "status": "Nature 653, 1033–1038",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "團隊後續實驗，確認有偏亂數模型、超導貝爾試驗及隨機性提取三者的關係。",
+    "dossierIds": [
+      "G07-005"
+    ],
+    "variants": [
+      {
+        "title": "Experimental randomness amplification",
+        "url": "https://www.nature.com/articles/s41586-026-10521-8",
+        "year": 2026,
+        "status": "Nature 653, 1033–1038",
+        "verificationScope": "團隊後續實驗，確認有偏亂數模型、超導貝爾試驗及隨機性提取三者的關係。",
+        "dossierIds": [
+          "G07-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-006-P",
+    "type": "paper",
+    "title": "Room-temperature quantum optomechanics using an ultralow noise cavity",
+    "url": "https://www.nature.com/articles/s41586-023-06997-3",
+    "authors": [
+      "Guanhao Huang",
+      "Alberto Beccari",
+      "Nils Johan Engelsen",
+      "Tobias J. Kippenberg"
+    ],
+    "year": 2024,
+    "date": "2024-02-14",
+    "doi": "10.1038/s41586-023-06997-3",
+    "status": "Nature 626, 512–516",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對圖 1d 與 3d、熱浴占據、噪聲校準、光場量測及機構隸屬。",
+    "dossierIds": [
+      "G07-006"
+    ],
+    "variants": [
+      {
+        "title": "Room-temperature quantum optomechanics using an ultralow noise cavity",
+        "url": "https://www.nature.com/articles/s41586-023-06997-3",
+        "year": 2024,
+        "status": "Nature 626, 512–516",
+        "verificationScope": "核對圖 1d 與 3d、熱浴占據、噪聲校準、光場量測及機構隸屬。",
+        "dossierIds": [
+          "G07-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-006-D",
+    "type": "dataset",
+    "title": "Data set for “Room-temperature quantum optomechanics using an ultra-low noise cavity”",
+    "url": "https://zenodo.org/records/10040032",
+    "authors": [
+      "Guanhao Huang",
+      "Alberto Beccari",
+      "Nils Johan Engelsen",
+      "Tobias Kippenberg"
+    ],
+    "year": 2024,
+    "date": "2024-01-09",
+    "doi": "10.5281/zenodo.10040032",
+    "status": "Zenodo v1，CC BY 4.0，含原始資料與處理程式",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "已核對整包 MD5、圖 1 與圖 3 筆記本、原始譜窗及頻率標頭。",
+    "dossierIds": [
+      "G07-006"
+    ],
+    "variants": [
+      {
+        "title": "Data set for “Room-temperature quantum optomechanics using an ultra-low noise cavity”",
+        "url": "https://zenodo.org/records/10040032",
+        "year": 2024,
+        "status": "Zenodo v1，CC BY 4.0，含原始資料與處理程式",
+        "verificationScope": "已核對整包 MD5、圖 1 與圖 3 筆記本、原始譜窗及頻率標頭。",
+        "dossierIds": [
+          "G07-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-006-I",
+    "type": "institution",
+    "title": "A “quantum leap” at room temperature",
+    "url": "https://news.epfl.ch/news/a-quantum-leap-at-room-temperature/",
+    "authors": [
+      "EPFL"
+    ],
+    "year": 2024,
+    "date": "2024-02-14",
+    "doi": null,
+    "status": "EPFL 機構報導",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對薄膜與聲子晶體反射鏡、作者實驗室與室溫實驗背景。",
+    "dossierIds": [
+      "G07-006"
+    ],
+    "variants": [
+      {
+        "title": "A “quantum leap” at room temperature",
+        "url": "https://news.epfl.ch/news/a-quantum-leap-at-room-temperature/",
+        "year": 2024,
+        "status": "EPFL 機構報導",
+        "verificationScope": "核對薄膜與聲子晶體反射鏡、作者實驗室與室溫實驗背景。",
+        "dossierIds": [
+          "G07-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-006-J",
+    "type": "paper",
+    "title": "Motional Sideband Asymmetry of a Solid-State Mechanical Resonator at Room Temperature",
+    "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.073602",
+    "authors": [
+      "Yi Xia",
+      "Guanhao Huang",
+      "Alberto Beccari 等"
+    ],
+    "year": 2025,
+    "date": "2025-02-20",
+    "doi": "10.1103/PhysRevLett.134.073602",
+    "status": "Physical Review Letters 134, 073602",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "EPFL 後續研究，以雙同調偵測觀察運動旁帶不對稱。作為延伸研究問題的出處。",
+    "dossierIds": [
+      "G07-006"
+    ],
+    "variants": [
+      {
+        "title": "Motional Sideband Asymmetry of a Solid-State Mechanical Resonator at Room Temperature",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.073602",
+        "year": 2025,
+        "status": "Physical Review Letters 134, 073602",
+        "verificationScope": "EPFL 後續研究，以雙同調偵測觀察運動旁帶不對稱。作為延伸研究問題的出處。",
+        "dossierIds": [
+          "G07-006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-007-P",
+    "type": "paper",
+    "title": "Lower bounds for book Ramsey numbers",
+    "url": "https://doi.org/10.1016/j.disc.2025.114913",
+    "authors": [
+      "William J. Wesley"
+    ],
+    "year": 2026,
+    "date": null,
+    "doi": "10.1016/j.disc.2025.114913",
+    "status": "Discrete Mathematics 349(5), 114913，2026 年 5 月卷期",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對定理三表一的數值、書圖定義與定理四的同構類計數。",
+    "dossierIds": [
+      "G07-007"
+    ],
+    "variants": [
+      {
+        "title": "Lower bounds for book Ramsey numbers",
+        "url": "https://doi.org/10.1016/j.disc.2025.114913",
+        "year": 2026,
+        "status": "Discrete Mathematics 349(5), 114913，2026 年 5 月卷期",
+        "verificationScope": "核對定理三表一的數值、書圖定義與定理四的同構類計數。",
+        "dossierIds": [
+          "G07-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-007-F",
+    "type": "preprint",
+    "title": "Lower Bounds for Book Ramsey Numbers",
+    "url": "https://arxiv.org/html/2410.03625v2",
+    "authors": [
+      "William J. Wesley"
+    ],
+    "year": 2025,
+    "date": "2025-09-04",
+    "doi": "10.48550/arXiv.2410.03625",
+    "status": "arXiv 作者稿 v2，CC BY 4.0",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "查閱附錄 A 並擷取全部三個顯式鄰接矩陣，核對構造及上下界的區分。",
+    "dossierIds": [
+      "G07-007"
+    ],
+    "variants": [
+      {
+        "title": "Lower Bounds for Book Ramsey Numbers",
+        "url": "https://arxiv.org/html/2410.03625v2",
+        "year": 2025,
+        "status": "arXiv 作者稿 v2，CC BY 4.0",
+        "verificationScope": "查閱附錄 A 並擷取全部三個顯式鄰接矩陣，核對構造及上下界的區分。",
+        "dossierIds": [
+          "G07-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-007-C",
+    "type": "code",
+    "title": "Ramsey constructions",
+    "url": "https://github.com/wjwesley/Ramsey-constructions",
+    "authors": [
+      "William J. Wesley"
+    ],
+    "year": 2026,
+    "date": "2026-11-27",
+    "doi": null,
+    "status": "作者研究程式庫及建構資料，日期為 README 所標更新日",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對 README 的圖編碼規則，以及 BookCriticalGraphs 與 BookCNFs+IPs 目錄。",
+    "dossierIds": [
+      "G07-007"
+    ],
+    "variants": [
+      {
+        "title": "Ramsey constructions",
+        "url": "https://github.com/wjwesley/Ramsey-constructions",
+        "year": 2026,
+        "status": "作者研究程式庫及建構資料，日期為 README 所標更新日",
+        "verificationScope": "核對 README 的圖編碼規則，以及 BookCriticalGraphs 與 BookCNFs+IPs 目錄。",
+        "dossierIds": [
+          "G07-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-007-I",
+    "type": "institution",
+    "title": "William J. Wesley — Publications",
+    "url": "https://mathweb.ucsd.edu/~wjwesley/publications.html",
+    "authors": [
+      "William J. Wesley"
+    ],
+    "year": null,
+    "date": null,
+    "doi": null,
+    "status": "UC San Diego 作者著作目錄",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對作者及研究題目。該頁列為投稿中，正式出版狀態依期刊。",
+    "dossierIds": [
+      "G07-007"
+    ],
+    "variants": [
+      {
+        "title": "William J. Wesley — Publications",
+        "url": "https://mathweb.ucsd.edu/~wjwesley/publications.html",
+        "year": null,
+        "status": "UC San Diego 作者著作目錄",
+        "verificationScope": "核對作者及研究題目。該頁列為投稿中，正式出版狀態依期刊。",
+        "dossierIds": [
+          "G07-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G07-007-T",
+    "type": "presentation",
+    "title": "Computational bounds for book Ramsey numbers",
+    "url": "https://cs.curtisbright.com/talks/cam/Canadam_talk.pdf",
+    "authors": [
+      "William J. Wesley"
+    ],
+    "year": 2025,
+    "date": "2025-05-20",
+    "doi": null,
+    "status": "CanaDAM 作者報告",
+    "verifiedOn": "2026-12-01",
+    "verificationScope": "核對簡報署名、書圖 Ramsey 數定義及上下界搜尋方式。",
+    "dossierIds": [
+      "G07-007"
+    ],
+    "variants": [
+      {
+        "title": "Computational bounds for book Ramsey numbers",
+        "url": "https://cs.curtisbright.com/talks/cam/Canadam_talk.pdf",
+        "year": 2025,
+        "status": "CanaDAM 作者報告",
+        "verificationScope": "核對簡報署名、書圖 Ramsey 數定義及上下界搜尋方式。",
+        "dossierIds": [
+          "G07-007"
+        ]
+      }
+    ]
+  },
+  {
     "id": "G06-001-P",
     "type": "paper",
     "title": "Euclid: A complete Einstein ring in NGC 6505",

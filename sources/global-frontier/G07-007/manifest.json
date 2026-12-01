@@ -1,0 +1,37 @@
+{
+  "dossierId": "G07-007",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G07-007/book-2-8.txt",
+      "sha256": "486a1c8c5b68bf2b951bcb8922a181e9b27275edec3324c8defd95384128b822",
+      "url": "https://arxiv.org/html/2410.03625v2#A1.I1.i1",
+      "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+      "description": "William J. Wesley，附錄 A 的 (B₂,B8) 矩陣。逐列移除原括號、空白及逗號，保留頂點次序及所有矩陣值。"
+    },
+    {
+      "path": "sources/global-frontier/G07-007/book-2-9.txt",
+      "sha256": "8ed18447e4055ca0ed8e7d62e9a56d927849aa0cb2bb257060d286302d3a4c32",
+      "url": "https://arxiv.org/html/2410.03625v2#A1.I1.i2",
+      "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+      "description": "William J. Wesley，附錄 A 的 (B₂,B9) 矩陣。逐列移除原括號、空白及逗號，保留頂點次序及所有矩陣值。"
+    },
+    {
+      "path": "sources/global-frontier/G07-007/book-2-10.txt",
+      "sha256": "bcdd23406a5c51bdea8ea695a7a0e040eefeaa667ee4191c6dd17e3b49a5b46b",
+      "url": "https://arxiv.org/html/2410.03625v2#A1.I1.i3",
+      "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+      "description": "William J. Wesley，附錄 A 的 (B₂,B10) 矩陣。逐列移除原括號、空白及逗號，保留頂點次序及所有矩陣值。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G07-007/check_books.py",
+      "sha256": "c1a459f5864d05e5075eae44232c6887d53aec51f6ae6a62f03f4753fac8b37e"
+    },
+    "summary": "由三個原文矩陣重得下界 21、22、25。20 頂點圖含 20 個紅三角形，每條紅邊至多一頁，新增一點的合法延伸數為 0。"
+  },
+  "notes": [
+    "矩陣由 William J. Wesley 依 CC BY 4.0 發布。此處轉成每列連續位元的純文字，驗算程式由本學院獨立撰寫。"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "dossierId": "G07-001",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G07-001/period_profile.csv",
+      "sha256": "06503b21d1082e0b2c7e37480635eb722ff8c53491835e3cfe068d6b40052f00",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A%2BA/690/A79/table5&-out.all&-out.max=unlimited",
+      "license": "本站由 CDS/VizieR 觀測自行計算的導出數值；J. I. González Hernández 等，DOI 10.26093/cds/vizier.36900079。",
+      "description": "取自 5001 點的加權平方殘差與振幅曲線，封存每 0.001 日及最低點附近的細網格，單位列於欄名。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G07-001/check_barnard.py",
+      "sha256": "e84855aacd50a6c3cbe0b2490c870f466de900394edacbfd332b62db6a120b39"
+    },
+    "summary": "從 149 筆速度重算局部週期 3.15298 日，從原文振幅重算 0.37481 個地球質量。"
+  },
+  "notes": [
+    "原表的 DataCite 權利紀錄指向 CDS 使用條款；封裝自算曲線，原表由連結重新取得。",
+    "來源機構為 CDS/VizieR，表選 J/A+A/690/A79/table5。預設模式用離線曲線，--rv-table 從原始速度重新計算。",
+    "149 列輸入固定使用日期、速度、誤差與儀器時期排序後的 SHA-256 ecec441210628df2ae3e9373b0ab9b13d043f527340389709bd5cc77e394aa78，程式會在重新下載後核對。"
+  ]
+}

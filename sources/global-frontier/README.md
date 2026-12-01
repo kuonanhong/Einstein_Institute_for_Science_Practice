@@ -4,6 +4,62 @@
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；MIT／Apache 程式授權全文隨相應目錄保存。其他權利聲明以原來源為準。
 
+## G07-001 巴納德星的三日訊號：從恆星速度推回行星最低質量
+
+J. I. González Hernández, A. Suárez Mascareño, A. M. Silva, ESPRESSO 研究團隊. [A sub-Earth-mass planet orbiting Barnard’s star](https://doi.org/10.1051/0004-6361/202451311). 2024.
+
+Ritvik Basant, Rafael Luque, Jacob L. Bean 等. [Four Sub-Earth Planets Orbiting Barnard’s Star from MAROON-X and ESPRESSO](https://arxiv.org/abs/2503.08095). 2025.
+
+[材料清單與 SHA-256](G07-001/manifest.json)
+
+## G07-002 大型強子對撞機的 W 與 Z 截面：相除之後，哪些誤差消失？
+
+CMS Collaboration. [Measurement of the inclusive W and Z boson production cross sections and their ratios in proton-proton collisions at √s = 13.6 TeV](https://doi.org/10.1007/JHEP01(2026)047). 2026.
+
+Stefano Camarda, Maarten Boonekamp, Giuseppe Bozzi 等. [DYTurbo: fast predictions for Drell–Yan processes](https://doi.org/10.1140/epjc/s10052-020-7757-5). 2020.
+
+[材料清單與 SHA-256](G07-002/manifest.json)
+
+## G07-003 點測與衛星看見不同的冰，如何估出全球冰川一年少了多少？
+
+The GlaMBIE Team. [Community estimate of global glacier mass changes from 2000 to 2023](https://doi.org/10.1038/s41586-024-08545-z). 2025.
+
+[材料清單與 SHA-256](G07-003/manifest.json)
+
+## G07-004 地球振動九天，衛星四次過境如何辨認峽灣駐波？
+
+Thomas Monahan, Tianning Tang, Stephen Roberts, Thomas A. A. Adcock. [Observations of the seiche that shook the world](https://doi.org/10.1038/s41467-025-59851-7). 2025.
+
+Kristian Svennevig 等. [A rockslide-generated tsunami in a Greenland fjord rang Earth for 9 days](https://doi.org/10.1126/science.adm9247). 2024.
+
+[材料清單與 SHA-256](G07-004/manifest.json)
+
+## G07-005 相隔 30 公尺的超導電路，如何以百萬次測量檢驗局域性？
+
+Simon Storz, Josua Schär, Anatoly Kulikov, Andreas Wallraff 等. [Loophole-free Bell inequality violation with superconducting circuits](https://www.nature.com/articles/s41586-023-05885-0). 2023.
+
+John F. Clauser, Michael A. Horne, Abner Shimony, Richard A. Holt. [Proposed Experiment to Test Local Hidden-Variable Theories](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.23.880). 1969.
+
+Anatoly Kulikov, Simon Storz, Josua D. Schär 等. [Experimental randomness amplification](https://www.nature.com/articles/s41586-026-10521-8). 2026.
+
+[材料清單與 SHA-256](G07-005/manifest.json)
+
+## G07-006 室溫振動的薄膜，如何讓一束光的噪聲低於散粒噪聲？
+
+Guanhao Huang, Alberto Beccari, Nils Johan Engelsen, Tobias J. Kippenberg. [Room-temperature quantum optomechanics using an ultralow noise cavity](https://www.nature.com/articles/s41586-023-06997-3). 2024.
+
+Yi Xia, Guanhao Huang, Alberto Beccari 等. [Motional Sideband Asymmetry of a Solid-State Mechanical Resonator at Room Temperature](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.073602). 2025.
+
+[材料清單與 SHA-256](G07-006/manifest.json)
+
+## G07-007 二十個紅三角形，為什麼沒有一本兩頁的紅書？
+
+William J. Wesley. [Lower bounds for book Ramsey numbers](https://doi.org/10.1016/j.disc.2025.114913). 2026.
+
+William J. Wesley. [Lower Bounds for Book Ramsey Numbers](https://arxiv.org/html/2410.03625v2). 2025.
+
+[材料清單與 SHA-256](G07-007/manifest.json)
+
 ## G06-001 NGC 6505 的愛因斯坦環能秤出多少暗物質？
 
 C. M. O’Riordan, L. J. Oldham, Euclid Collaboration. [Euclid: A complete Einstein ring in NGC 6505](https://doi.org/10.1051/0004-6361/202453014). 2025.

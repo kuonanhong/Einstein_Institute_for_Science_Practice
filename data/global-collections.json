@@ -1,5 +1,18 @@
 [
   {
+    "id": "G07",
+    "label": "第七輯",
+    "count": 7,
+    "filePrefix": "global-round7-",
+    "regions": [
+      "physics",
+      "earth",
+      "matter",
+      "mathematics"
+    ],
+    "description": "用恆星速度找行星、用衛星坡度估峽灣的波高，再用百萬輪量子量測檢查貝爾不等式。七張小郭知識卡附原始來源、數值核對與自測。"
+  },
+  {
     "id": "G06",
     "label": "第六輯",
     "count": 7,

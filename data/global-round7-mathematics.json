@@ -1,0 +1,313 @@
+[
+  {
+    "id": "G07-007",
+    "collectionId": "G07",
+    "title": "二十個紅三角形，為什麼沒有一本兩頁的紅書？",
+    "titleEn": "Verifying explicit critical colourings for book Ramsey numbers",
+    "focusDisciplineId": "M08",
+    "group": "數學",
+    "disciplineIds": [
+      "M08",
+      "M02"
+    ],
+    "institutionKey": "ni2026-038",
+    "institutionIds": [
+      "ni2026-038"
+    ],
+    "institutionName": "加州大學聖地牙哥分校（UC San Diego）",
+    "institutionRelation": "William J. Wesley 以 UC San Diego 作者身分發表書圖的 Ramsey 數研究，並公開臨界圖及求解器輸入。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-038",
+        "relation": "作者稿與 CanaDAM 報告均署名 UC San Diego。",
+        "sourceIds": [
+          "G07-007-F",
+          "G07-007-I",
+          "G07-007-T"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-01",
+    "level": "博士／研究",
+    "status": "已逐邊驗證三個下界，並完整檢查第一張圖加入一個頂點的所有延伸。",
+    "summary": "書圖由共用同一條邊的三角形構成。Wesley 公開了三個能同時避開紅書與藍書的染色。逐條邊數共同鄰居，可以用很小的計算驗證三個存在性證明，再追問把下界變成等號還缺什麼。",
+    "researchQuestion": "如何從圖的鄰接矩陣驗證 R(B₂,B₈)≥21，並判斷這個染色是否能再加一個頂點？",
+    "whyFrontier": "Ramsey 數的精確值需要兼顧存在與必然。作者把 SAT 搜尋、對稱性與可攜的圖證書結合，讓找到例子與檢查例子成為兩個可獨立查核的數學步驟。",
+    "prerequisites": [
+      "無向圖的鄰接矩陣與補圖",
+      "子圖、同構及頂點重標記",
+      "存在量詞、全稱量詞與反例"
+    ],
+    "formalism": {
+      "equation": "cᵣ(u,v)=(A²)ᵤᵥ，cᵦ(u,v)=[(J−I−A)²]ᵤᵥ",
+      "notation": [
+        "A 是紅邊的 0–1 鄰接矩陣，J 是全一矩陣，I 是單位矩陣。",
+        "Bₛ 由 s 個共用一條書脊邊的三角形組成，c 是同色共同鄰居數。"
+      ],
+      "assumptions": [
+        "完全圖的每條無向邊恰有紅藍一色，無自環。書圖按一般子圖嵌入，容許書頁之間另有邊。"
+      ],
+      "interpretation": "固定書脊之後，每個同色共同鄰居正好對應一頁。在全部同色邊中取最大值，便得到染色中最大的同色書。"
+    },
+    "derivation": [
+      {
+        "title": "固定書脊，將嵌入改寫為共同鄰居",
+        "equation": "cᵣ(u,v)=Σw Aᵤw Awᵥ",
+        "reason": "一個頂點 w 能成為紅頁，恰在 uw、vw 都是紅邊時成立。若 uv 本身為藍色，這個紅共同鄰居數不能當作紅書的頁數。",
+        "assumptions": [
+          "u≠v 且紅書須先選紅邊。"
+        ],
+        "sourceIds": [
+          "G07-007-P",
+          "G07-007-F"
+        ]
+      },
+      {
+        "title": "對藍邊做容斥",
+        "equation": "cᵦ(u,v)=N−2−dᵣ(u)−dᵣ(v)+cᵣ(u,v)",
+        "reason": "在其餘 N−2 個頂點中，扣除連著任一紅邊的頂點。兩端都連紅邊的頂點被扣兩次，需加回一次。",
+        "assumptions": [
+          "公式限於 uv 為藍邊，故兩個紅鄰居集合均不含 u、v。"
+        ],
+        "sourceIds": [
+          "G07-007-F"
+        ]
+      },
+      {
+        "title": "掃過二十頂點圖的所有書脊",
+        "equation": "max cᵣ=1，max cᵦ=7，C(20,2)=190",
+        "reason": "公開矩陣指定 75 條紅邊與 115 條藍邊。逐邊掃描顯示沒有紅邊能作兩頁書脊，也沒有藍邊能作八頁書脊，因此 20 頂點仍可避開兩者。",
+        "assumptions": [
+          "取附錄 A 第一張顯式矩陣，1 表示紅邊。"
+        ],
+        "sourceIds": [
+          "G07-007-P",
+          "G07-007-F"
+        ]
+      },
+      {
+        "title": "用三角形總數交叉核對",
+        "equation": "3Tmono=Σe c色(e)；2[C(N,3)−Tmono]=Σv dᵣ(v)dᵦ(v)",
+        "reason": "每個單色三角形在三條邊各被數一次。每個混色三角形恰有兩個頂點同時接到一紅一藍，因此右側每次數到它兩次。20 頂點圖得到 20 個紅三角形、260 個藍三角形。",
+        "assumptions": [
+          "共同鄰居與度數各自從同一張圖獨立計數。"
+        ],
+        "sourceIds": [
+          "G07-007-F",
+          "G07-007-P"
+        ]
+      },
+      {
+        "title": "檢查能否加上第二十一個頂點",
+        "equation": "舊書脊已達上限 ⇒ 新點不能以同色連到它的兩端",
+        "reason": "新頂點共有 20 條待染色的邊。遞迴嘗試兩色，一旦使舊書脊多出禁用的一頁，就排除整支。到達葉節點時，再逐條檢查所有以新點為端點的書脊。這張圖有零種合格延伸。",
+        "assumptions": [
+          "保留舊圖所有邊的顏色，至多檢查 2²⁰ 種選擇，剪枝只丟棄已違反條件的選擇。"
+        ],
+        "sourceIds": [
+          "G07-007-F",
+          "G07-007-T"
+        ]
+      },
+      {
+        "title": "釐清上界依賴的全體分類",
+        "equation": "若所有 20 點可行圖同構，且其延伸數為零，則 R(B₂,B₈)≤21",
+        "reason": "假如有 21 點可行圖，刪去任一點便得到 20 點可行圖。作者對 20 點的同構類分類只有一類，它就必須是已檢查圖的一種延伸，產生矛盾。結合存在的 20 點圖，得到 21。",
+        "assumptions": [
+          "此步使用原文的完整分類；本站只重跑單張圖的延伸測試。"
+        ],
+        "sourceIds": [
+          "G07-007-P",
+          "G07-007-F",
+          "G07-007-C"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "附錄三個圖在 20、21、24 個頂點上的紅書都至多一頁，藍書分別至多 7、8、9 頁。因而 R(B₂,B₈)、R(B₂,B₉)、R(B₂,B₁₀) 的下界依序為 21、22、25。",
+        "limits": "有限證書各證明存在一種染色。原文表一另外給出三個精確值。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G07-007-P",
+          "G07-007-F"
+        ]
+      },
+      {
+        "claim": "二十頂點的證書含 20 個紅三角形，但任兩個紅三角形不能共邊。為此圖加入一個頂點的所有合法染色數為零。",
+        "limits": "本次加入一點的完整搜尋僅針對這一張圖。其他 20 點圖均屬同一同構類，引用作者定理四。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G07-007-P",
+          "G07-007-F"
+        ]
+      }
+    ],
+    "methods": [
+      "將附錄 A 的三個矩陣轉為 0–1 文字檔，保存原頂點順序。",
+      "對每條邊掃描其餘頂點，並以紅藍度數雙重計數查核。",
+      "新頂點逐邊染色，利用達到頁數上限的書脊剪枝。"
+    ],
+    "openQuestions": [
+      {
+        "question": "對 21 點 (B₂,B₉) 的 72 個臨界同構類，哪些度序列或達到上限的書脊分布最能預測延伸搜尋的成本？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G07-007-P",
+          "G07-007-C"
+        ]
+      },
+      {
+        "question": "能否以小型、可獨立檢查的約束子集證明每個臨界類都不可延伸，並比較證書長度與完整 SAT 枚舉？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G07-007-P",
+          "G07-007-F",
+          "G07-007-C"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從作者三張鄰接矩陣逐邊驗證書圖",
+      "inputs": "作者稿 v2 附錄 A 的三個顯式矩陣，依序為 20×20、21×21 與 24×24。",
+      "steps": [
+        "取得本頁三個矩陣與 check_books.py，放在同一資料夾。",
+        "執行 python3 check_books.py。程式先檢查尺寸、二元值、對稱及零對角線。",
+        "對 190、210、276 條候選書脊求各色最大頁數，並用度數恆等式核對三角形總數。",
+        "對第一個圖逐邊加入新頂點，檢查滿頁書脊與所有新增書脊，將延伸數與零比較。"
+      ],
+      "baseline": "原文定理三表一、定理四與附錄 A 所列三個構造。",
+      "compute": "Python 3 標準函式庫，可離線執行。",
+      "scope": "重算三個下界與一張圖的不可延伸性。完整同構類分類及通用上界引用原文。",
+      "diagnostics": [
+        "對藍邊排除兩端點，防止把對角線的零當藍色自環。",
+        "以顏色內三角形頁數總和除三，再和度數雙重計數核對。"
+      ],
+      "deliverables": [
+        "三個帶有作者、授權和 SHA-256 的矩陣",
+        "離線程式與每例的最大頁數、三角形數、Ramsey 下界"
+      ],
+      "expectedOutcome": "最大紅／藍頁數依序為 1／7、1／8、1／9，第一個證書的合法單點延伸數為 0。"
+    },
+    "sources": [
+      {
+        "id": "G07-007-P",
+        "type": "paper",
+        "title": "Lower bounds for book Ramsey numbers",
+        "url": "https://doi.org/10.1016/j.disc.2025.114913",
+        "authors": [
+          "William J. Wesley"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.1016/j.disc.2025.114913",
+        "status": "Discrete Mathematics 349(5), 114913，2026 年 5 月卷期",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對定理三表一的數值、書圖定義與定理四的同構類計數。"
+      },
+      {
+        "id": "G07-007-F",
+        "type": "preprint",
+        "title": "Lower Bounds for Book Ramsey Numbers",
+        "url": "https://arxiv.org/html/2410.03625v2",
+        "authors": [
+          "William J. Wesley"
+        ],
+        "year": 2025,
+        "date": "2025-09-04",
+        "doi": "10.48550/arXiv.2410.03625",
+        "status": "arXiv 作者稿 v2，CC BY 4.0",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "查閱附錄 A 並擷取全部三個顯式鄰接矩陣，核對構造及上下界的區分。"
+      },
+      {
+        "id": "G07-007-C",
+        "type": "code",
+        "title": "Ramsey constructions",
+        "url": "https://github.com/wjwesley/Ramsey-constructions",
+        "authors": [
+          "William J. Wesley"
+        ],
+        "year": 2026,
+        "date": "2026-11-27",
+        "doi": null,
+        "status": "作者研究程式庫及建構資料，日期為 README 所標更新日",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對 README 的圖編碼規則，以及 BookCriticalGraphs 與 BookCNFs+IPs 目錄。"
+      },
+      {
+        "id": "G07-007-I",
+        "type": "institution",
+        "title": "William J. Wesley — Publications",
+        "url": "https://mathweb.ucsd.edu/~wjwesley/publications.html",
+        "authors": [
+          "William J. Wesley"
+        ],
+        "year": null,
+        "date": null,
+        "doi": null,
+        "status": "UC San Diego 作者著作目錄",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對作者及研究題目。該頁列為投稿中，正式出版狀態依期刊。"
+      },
+      {
+        "id": "G07-007-T",
+        "type": "presentation",
+        "title": "Computational bounds for book Ramsey numbers",
+        "url": "https://cs.curtisbright.com/talks/cam/Canadam_talk.pdf",
+        "authors": [
+          "William J. Wesley"
+        ],
+        "year": 2025,
+        "date": "2025-05-20",
+        "doi": null,
+        "status": "CanaDAM 作者報告",
+        "verifiedOn": "2026-12-01",
+        "verificationScope": "核對簡報署名、書圖 Ramsey 數定義及上下界搜尋方式。"
+      }
+    ],
+    "tags": [
+      "書圖",
+      "Ramsey 數",
+      "圖論",
+      "組合數學",
+      "共同鄰居",
+      "拉姆齊數"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G07-007-T",
+        "purpose": "先看兩色染邊與書脊的定義。"
+      },
+      {
+        "sourceId": "G07-007-F",
+        "purpose": "在附錄 A 找到三個矩陣，逐邊核對。"
+      },
+      {
+        "sourceId": "G07-007-P",
+        "purpose": "對照定理三與四，檢查每個精確值額外用到的依據。"
+      },
+      {
+        "sourceId": "G07-007-C",
+        "purpose": "比較矩陣與 graph6 表示，追查臨界圖及完整枚舉。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "一張圖有二十個紅三角形，為什麼仍能避開兩頁的紅書？這對 Ramsey 數有什麼用？",
+      "answer": "兩頁的紅書要求兩個紅三角形共用同一條紅邊。加州大學聖地牙哥分校 Wesley 公開的 20 頂點圖中，20 個紅三角形都不共邊，而且任一藍邊至多承載七頁，所以 R(B₂,B₈) 至少是 21。",
+      "reasoning": [
+        "選定一條紅邊 uv，每個同時以紅邊連到 u、v 的頂點才算一頁。三角形的總數只記錄全圖有多少頁，還需知道這些頁分配在哪些書脊。",
+        "實際檢查矩陣的 190 條邊。75 條紅邊中最多一頁。115 條藍邊中最多七頁，因此沒出現禁用的兩種書。",
+        "加上一個新點後，已滿頁的舊書脊不能再長出一頁。程式逐一檢查可能延伸，結果為零。要將這個結論推到所有 21 點圖，還要用到原文對全部 20 點可行圖的同構分類。"
+      ],
+      "boundary": "三張矩陣各自證明一個下界。第一張的延伸數已獨立重算，20 頂點可行圖只有一個同構類則引用作者的枚舉。",
+      "recallQuestion": "如果只知道另一個 21 頂點圖可以避開紅兩頁書與藍九頁書，可以斷言 R(B₂,B₉) 的哪一側？",
+      "recallAnswer": "可以斷言 R(B₂,B₉)≥22。要得到等號，還需要排除全部 22 點染色。作者另列出 72 種互不同構的 21 點臨界圖。",
+      "sourceIds": [
+        "G07-007-P",
+        "G07-007-F",
+        "G07-007-C"
+      ]
+    }
+  }
+]

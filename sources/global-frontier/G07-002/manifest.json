@@ -1,0 +1,24 @@
+{
+  "dossierId": "G07-002",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G07-002/hepdata_fig5a_v1.json",
+      "sha256": "46bf29310806374d66208037a29448e6d38750e90fc8a908696dcf4c18ab0ce3",
+      "url": "https://www.hepdata.net/record/data/157226/1744544/1",
+      "license": "CC0 1.0 Universal；表內 table_license，https://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "CMS Collaboration，HEPData v1 表 13，原始 JSON；包含規一化測量値與計入及排除亮度的誤差。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G07-002/check_wz.py",
+      "sha256": "ee1d9a77d5f6d4ff9b6c3b339b7b6299338394a8d39082d539394272b40f386e"
+    },
+    "summary": "由表 7、8 重算 W⁺/W⁻ 總比 1.34787；從 HEPData 圖 5a 反推 1.347%–1.444% 的亮度誤差。"
+  },
+  "notes": [
+    "HEPData DOI 10.17182/hepdata.157226.v1/t13。使用 table_license 標明的 CC0。",
+    "Python 程式由本站撰寫；接受度數值採論文表 7，未重新執行生成層理論積分。"
+  ]
+}

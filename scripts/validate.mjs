@@ -33,7 +33,7 @@ export function validate() {
   const template=read('research-template');
   if(template.isTemplate!==true)fail('Research template must be marked as a template');
   const research=loadResearch(disciplines,institutions);
-  return {schemaVersion:5,version:'4.6.0',updatedAt:'2026-12-01',title:'愛因斯坦理科實踐學院',lineAccount:'@530pgchc',disciplines,institutions,resources,rankingSources,...research};
+  return {schemaVersion:5,version:'4.7.0',updatedAt:'2026-12-01',title:'愛因斯坦理科實踐學院',lineAccount:'@530pgchc',disciplines,institutions,resources,rankingSources,...research};
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
   const data=validate();

@@ -1,8 +1,12 @@
 # 愛因斯坦理科實踐學院 · 全球前沿研究與 GitHub 發布版
 
-Einstein Science Academy — Frontiers of Science · **4.6.0 / 2026-12-01**
+Einstein Science Academy — Frontiers of Science · **4.7.0 / 2026-12-01**
 
 以原始論文、核心推導、未解問題及可執行實作建立理學知識體系。網站、研究資料、實作紀錄與匯出文件由同一批來源建置。
+
+## 小郭知識卡與全球前沿第七輯
+
+本輯新增七篇博士級導讀與七張小郭研究卡，附 42 步推導、32 筆逐篇來源記錄及 14 個未解或延伸問題。日內瓦大學的巴納德星篇用 149 筆恆星速度量測核對行星週期。蘇黎世大學參與的 GlaMBIE 研究對照兩個十二年間的冰川損失。蘇黎世聯邦理工學院篇從 1,048,576 輪雙端量子量測重建貝爾統計量。其餘四篇追到 CMS 的截面比、牛津團隊的峽灣駐波、洛桑聯邦理工學院的光學壓縮與加州大學聖地牙哥分校的書圖 Ramsey 數。七輯合計 72 篇全球前沿導讀，全站共有 149 篇研究檔案、26 張小郭研究卡。[閱讀第七輯](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/global/G07) · [小郭研究知識卡](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards) · [逐篇來源 CSV](exports/global-G07-sources.csv) · [下載全部研究卡](exports/xiaoguo-knowledge-cards.zip)
 
 ## 小郭知識卡與全球前沿第六輯
 
@@ -99,7 +103,7 @@ npm run build
 | data/frontier-*.json | 原有 12 份延伸導讀 |
 | practices/modules/ | 40 個領域專屬縮小模型 |
 | reports/practice-results.json | 實際執行紀錄、參數、數值與驗收 |
-| exports/frontier-dossiers.md | 65 份全球精選、25 份機構專題、40 份學門專題及 12 份延伸導讀合輯 |
+| exports/frontier-dossiers.md | 72 份全球精選、25 份機構專題、40 份學門專題及 12 份延伸導讀合輯 |
 | exports/dossiers/ | 逐篇 Markdown，含推導與實作數值 |
 | exports/discipline-research-coverage.csv | 40 學門逐門覆蓋與實作狀態 |
 | exports/institution-research-ledger.json | 500 機構進度、作者隸屬及來源證據 |

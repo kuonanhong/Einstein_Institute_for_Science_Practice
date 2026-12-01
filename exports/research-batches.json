@@ -40,7 +40,7 @@
     "rankFrom": 26,
     "rankTo": 50,
     "total": 25,
-    "linked": 4,
+    "linked": 6,
     "scopedProfiles": 0,
     "fullyReviewed": 0,
     "institutionIds": [
@@ -76,7 +76,7 @@
     "rankFrom": 51,
     "rankTo": 75,
     "total": 25,
-    "linked": 4,
+    "linked": 6,
     "scopedProfiles": 0,
     "fullyReviewed": 0,
     "institutionIds": [
@@ -184,7 +184,7 @@
     "rankFrom": 126,
     "rankTo": 150,
     "total": 25,
-    "linked": 4,
+    "linked": 5,
     "scopedProfiles": 0,
     "fullyReviewed": 0,
     "institutionIds": [
@@ -220,7 +220,7 @@
     "rankFrom": 151,
     "rankTo": 175,
     "total": 25,
-    "linked": 3,
+    "linked": 4,
     "scopedProfiles": 0,
     "fullyReviewed": 0,
     "institutionIds": [

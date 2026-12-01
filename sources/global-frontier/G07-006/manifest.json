@@ -1,0 +1,46 @@
+{
+  "dossierId": "G07-006",
+  "checkedOn": "2026-12-01",
+  "files": [
+    {
+      "path": "sources/global-frontier/G07-006/ringdown.txt",
+      "sha256": "a644efe5b29782d95d919f49f6eb5fd2d4a1cb1877775b09bc68735f79487dd2",
+      "url": "https://zenodo.org/records/10040032/files/zenodo.zip?download=1",
+      "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "description": "Huang 等，Fig1/mechanical ring down.txt，2023-03-01 的自由衰減軌跡；本機改檔名，位元組未變。"
+    },
+    {
+      "path": "sources/global-frontier/G07-006/1270mV.txt",
+      "sha256": "6c63ec2e617cc85f93b8e3d646d52d6ca1ded98e94f5b2c1972049d78403abe4",
+      "url": "https://zenodo.org/records/10040032/files/zenodo.zip?download=1",
+      "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "description": "Huang 等，Fig3/data/1270mV.txt，所選設定之訊號功率譜。"
+    },
+    {
+      "path": "sources/global-frontier/G07-006/1270mV_SN.txt",
+      "sha256": "6e06dcbfa36840ff3af95930a71af2383bd6e0eb6c5eb67df5a8d097a42fc19c",
+      "url": "https://zenodo.org/records/10040032/files/zenodo.zip?download=1",
+      "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "description": "Huang 等，Fig3/data/1270mV_SN.txt，同一設定的散粒噪聲參考譜。"
+    },
+    {
+      "path": "sources/global-frontier/G07-006/Detector_gain3.txt",
+      "sha256": "8264a9899982415918f6832f1d5bc49748a64bad7c641063eaccfe80aee641b8",
+      "url": "https://zenodo.org/records/10040032/files/zenodo.zip?download=1",
+      "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "description": "Huang 等，Fig3/data/Detector_gain3.txt，探測器背景功率譜。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G07-006/check_ringdown.py",
+      "sha256": "65e6a342e3bfd6650ffcffea981d50e68c0dd66a83ded4cd24f0d21b787de887"
+    },
+    "summary": "由三條頻譜的 215 個頻點重算 22.190331%（1.089664 dB）壓縮；由 6,867 個振幅點另得 Q=1.91647×10⁸，表列與圖 1d 標值之差。"
+  },
+  "notes": [
+    "Guanhao Huang、Alberto Beccari、Nils Johan Engelsen、Tobias Kippenberg，Zenodo v1，DOI 10.5281/zenodo.10040032，CC BY 4.0。原始 ZIP MD5 fba499534de5e7a73c6c2c1336dc7cf0。",
+    "四檔均自 ZIP 原樣節錄；完整 Fig3 的 35 個角度設定與 3 個頻帶用於識別此點。原始程式位於 Fig3/sqz.ipynb 與 Fig1/ringdown.ipynb。",
+    "核算以衰減檔標頭 drive_osc_freq 作模態頻率，以 t<200 s 的對數振幅斜率作獨立估值；原筆記本圖註直接填入 1.82，未在該筆記本由斜率換算 Q。"
+  ]
+}

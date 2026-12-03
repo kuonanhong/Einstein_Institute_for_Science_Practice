@@ -1,0 +1,322 @@
+[
+  {
+    "id": "G08-004",
+    "collectionId": "G08",
+    "title": "同樣四十顆鄰球、同樣多的接觸邊，如何證明四種五維排列彼此不同？",
+    "titleEn": "Antipodal pairs and orthogonal symmetries in four five-dimensional kissing configurations",
+    "focusDisciplineId": "M04",
+    "group": "數學",
+    "disciplineIds": [
+      "M04",
+      "M02",
+      "M08"
+    ],
+    "institutionKey": "ni2026-019",
+    "institutionIds": [
+      "ni2026-019"
+    ],
+    "institutionName": "麻省理工學院數學系與微軟新英格蘭研究院",
+    "institutionRelation": "期刊列兩位作者 Henry Cohn、Isaac Rajagopal 均隸屬 MIT 數學系，Cohn 亦列 Microsoft Research New England。作者在 MIT 典藏公開座標與驗證程式。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-019",
+        "relation": "期刊作者隸屬與 MIT 典藏的作者名單交叉核對。",
+        "sourceIds": [
+          "G08-004-P",
+          "G08-004-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-03",
+    "level": "博士／研究",
+    "status": "已從作者規則重建四組座標，與 MIT 原檔逐組比對，獨立重算完整內積分布及四個對稱群的階。",
+    "summary": "同樣能圍住一顆球的排列，幾何形狀可以不同。Cohn 與 Rajagopal 將既有排列沿斜切面分層，替換整層而保留最小夾角，得到第四種 40 點構形。只要數出穿過球心的點對，就能證明它和另三種都不全等。",
+    "researchQuestion": "五維空間中，鄰球數與鄰球之間的接觸總數相同，怎樣找到剛好足以區分這四個球面碼的幾何量？",
+    "whyFrontier": "極值幾何同時關心「最多容納多少」與「哪些排列能容納這麼多」。構造能推翻關於排列種類的猜想，即使已知的可達點數絲毫未變。",
+    "prerequisites": [
+      "歐氏內積、正交映射與超平面反射",
+      "球面碼、根系及夾角限制",
+      "有限群作用、軌道與點對不變量"
+    ],
+    "formalism": {
+      "equation": "‖u‖=‖v‖=1；‖u−v‖²=2−2⟨u,v⟩；⟨u,v⟩≤1/2",
+      "notation": [
+        "u、v 是兩顆外球中心相對中央球心的單位方向。",
+        "原文座標 x 的長度是 √2，u=x/√2。實作儲存整數 X=10x，故 ⟨u,v⟩=X·Y/200。"
+      ],
+      "assumptions": [
+        "所有球半徑同為 1，外球均與中央球相切，外球間內部互不重疊。"
+      ],
+      "interpretation": "外球中心是 2u、2v，距離至少 2 等價於方向夾角至少 60°。內積等於 1/2 的點對對應兩顆外球也彼此接觸。"
+    },
+    "derivation": [
+      {
+        "title": "以根系給出第一個 40 點構形",
+        "equation": "|D₅ 的根|=4×C(5,2)=40",
+        "reason": "從五軸選兩個位置放入 ±1，其餘為零，使平方範數固定為 2。不同向量的內積最多是 1。除以 √2 後，最小夾角至少為 60°。",
+        "assumptions": [
+          "同一支向量只算一次，兩個非零位置各有兩種符號。"
+        ],
+        "sourceIds": [
+          "G08-004-P",
+          "G08-004-F"
+        ]
+      },
+      {
+        "title": "替換頂層的八個點",
+        "equation": "x₅=1 的新層為 (±1/2,±1/2,±1/2,±1/2,1)",
+        "reason": "前四個座標只取負號數為奇數的八組。保留第五座標為 0、−1 的兩層即可形成 L₅。新點的平方範數仍是 2，跨新舊兩層的角距要另外檢查。",
+        "assumptions": [
+          "使用作者選定的奇負號與頂層方向。任意更換八點並無同樣保證。"
+        ],
+        "sourceIds": [
+          "G08-004-P",
+          "G08-004-F"
+        ]
+      },
+      {
+        "title": "沿斜超平面反射另一層",
+        "equation": "H(x)=x−(2s/5)(1,1,1,1,1)，s=Σxᵢ",
+        "reason": "D₅ 與 L₅ 依 s 分成 10、20、10 點。把 s=+2 的整層移除，換上 s=−2 層的鏡像，各座標加 4/5，分別得到 Q₅、R₅。反射是等距映射，因此新層內距離直接保留。",
+        "assumptions": [
+          "只有一層被替換，所以新層與保留各層間的距離仍需驗算。"
+        ],
+        "sourceIds": [
+          "G08-004-P",
+          "G08-004-F",
+          "G08-004-D"
+        ]
+      },
+      {
+        "title": "用整數列舉所有跨層與同層點對",
+        "equation": "X·X=200，max(X·Y)=100，C(40,2)=780",
+        "reason": "各座標乘十後全為整數。對每一組的 780 對取內積，最大值恰為 100，恰好取到 100 的有 240 對。每組都通過外球互不重疊的檢查。",
+        "assumptions": [
+          "只遍歷不同點的無序對，不把 x=y 的對角線列入最大值。"
+        ],
+        "sourceIds": [
+          "G08-004-P",
+          "G08-004-D",
+          "G08-004-I"
+        ]
+      },
+      {
+        "title": "用穿過中心的點對辨認構形",
+        "equation": "X·Y=−200 ⇔ X=−Y",
+        "reason": "全等變換須對應中央球，對方向向量便是正交映射，必然保留對蹠關係。D₅、L₅、Q₅、R₅ 的無序對蹠對數依序為 20、12、10、6，彼此不同。",
+        "assumptions": [
+          "數的是點對。R₅ 有 12 個點有對蹠點，組成 6 對。"
+        ],
+        "sourceIds": [
+          "G08-004-P",
+          "G08-004-F",
+          "G08-004-D"
+        ]
+      },
+      {
+        "title": "從可行的基底像計算全部對稱",
+        "equation": "OᵀO=I；⟨Obᵢ,Obⱼ⟩=⟨bᵢ,bⱼ⟩",
+        "reason": "選出五個線性獨立的點，枚舉保留基底 Gram 矩陣的有序像。再把全體點對基底的五個內積組成簽名，檢查像基底的簽名集合完全相同。基底張成全空間時，這兩關足以判定該映射是整組排列的對稱。",
+        "assumptions": [
+          "候選像取自同一構形，計入反射；同一有序基底像對應唯一正交變換。"
+        ],
+        "sourceIds": [
+          "G08-004-P",
+          "G08-004-D"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "四組各 40 點，對每組的 780 個無序點對驗證所有角距。各組都恰有 240 對外球相切，對蹠對數卻為 20、12、10、6。全部九種內積的重數與期刊表一相符。",
+        "limits": "這證明至少存在四種互不全等的可行排列，也給出五維接吻數至少 40。證明 41 顆不可能需要對所有可能排列給出上界。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G08-004-P",
+          "G08-004-F",
+          "G08-004-D"
+        ]
+      },
+      {
+        "claim": "由點集獨立枚舉出的正交對稱群階依序為 3840、384、240、48，與原文第 2 節一致。R₅ 的對稱群階是 D₅ 的 1/80。",
+        "limits": "對稱群階是有限 40 點構形的性質。本次沒有驗證無窮填充的密度或週期分類。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G08-004-P",
+          "G08-004-D"
+        ]
+      }
+    ],
+    "methods": [
+      "從兩次不同的分層與替換規則獨立重建 160 個標記座標。",
+      "以精確有理數對讀作者的四份座標檔，並在整數刻度下完整列舉內積。",
+      "用精確消去選取基底，對基底的候選像做深度優先搜尋。"
+    ],
+    "openQuestions": [
+      {
+        "question": "作者在猜想 3.1 問，以 Q₅ 或 R₅ 為中央截面的六維接吻構形，能否達到 72 點？可先研究既有深洞分層為何無法達標。",
+        "kind": "author-stated",
+        "sourceIds": [
+          "G08-004-P",
+          "G08-004-F"
+        ]
+      },
+      {
+        "question": "若只保存 240 條外球接觸邊，能否單從這個抽象圖恢復四個構形各自的對蹠關係？如何檢查只保接觸的置換是否也保留全部距離？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G08-004-P",
+          "G08-004-D"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "精確重建四個 40 點構形及其對稱群",
+      "inputs": "本頁整數座標表及核對程式。MIT 原始座標使用未放大的有理數，每個向量一列。",
+      "steps": [
+        "將 coordinates.csv 與 check_kissing.py 放在同一資料夾。",
+        "執行 python3 check_kissing.py。程式從分層規則產生點集，再與隨附表逐組比較。",
+        "核對各組平方範數、780 個無序內積的分布、240 對外球接觸及對蹠數。",
+        "以選定的五個獨立向量搜尋基底像，逐一核對整個點集的對稱。",
+        "若要直接對讀作者原檔，下載 D5.txt、L5.txt、Q5.txt、R5.txt 到同一個資料夾，再以 --author-dir 指定該資料夾。"
+      ],
+      "baseline": "期刊定理 2.1、表一及第 2 節對稱群階，作者稿的表編號為 2.1。",
+      "compute": "Python 3 標準函式庫，只使用整數與 fractions.Fraction。",
+      "scope": "實際比對四個 MIT 原始座標檔，重算五維內積分布與對稱群階。六維延伸及九維構造只在問題脈絡中討論。",
+      "diagnostics": [
+        "正規化除數是 200。若誤除以 100，接觸內積會錯成 1。",
+        "每組檢查所有重數總和為 780，並區分對蹠點與對蹠點對。"
+      ],
+      "deliverables": [
+        "160 筆整數座標與四個構形標籤",
+        "可獨立計算群階並覆核作者座標的標準庫程式"
+      ],
+      "expectedOutcome": "四組的外球接觸數都為 240。對蹠對數與群階分別是 (20,3840)、(12,384)、(10,240)、(6,48)。"
+    },
+    "sources": [
+      {
+        "id": "G08-004-P",
+        "type": "paper",
+        "title": "Variations on Five-Dimensional Sphere Packings",
+        "url": "https://doi.org/10.1007/s00454-026-00841-x",
+        "authors": [
+          "Henry Cohn",
+          "Isaac Rajagopal"
+        ],
+        "year": 2026,
+        "date": "2026-07-04",
+        "doi": "10.1007/s00454-026-00841-x",
+        "status": "Discrete & Computational Geometry 76, 1660–1678",
+        "verifiedOn": "2026-12-03",
+        "verificationScope": "查讀作者隸屬、第 2 節的構形、反射式、定理 2.1、表一及第 3 節猜想。"
+      },
+      {
+        "id": "G08-004-F",
+        "type": "preprint",
+        "title": "Variations on five-dimensional sphere packings",
+        "url": "https://arxiv.org/html/2412.00937v3",
+        "authors": [
+          "Henry Cohn",
+          "Isaac Rajagopal"
+        ],
+        "year": 2026,
+        "date": "2026-03-04",
+        "doi": "10.48550/arXiv.2412.00937",
+        "status": "arXiv v3 作者稿",
+        "verifiedOn": "2026-12-03",
+        "verificationScope": "對讀表 2.1 的九欄完整重數與第 2 節分層構造，對照第 3 節延伸條件。"
+      },
+      {
+        "id": "G08-004-I",
+        "type": "institution",
+        "title": "Data for “Variations on five-dimensional sphere packings”",
+        "url": "https://hdl.handle.net/1721.1/157699",
+        "authors": [
+          "Henry Cohn",
+          "Isaac Rajagopal"
+        ],
+        "year": 2024,
+        "date": "2024-12-01",
+        "doi": null,
+        "status": "MIT Open Scholarship 資料典藏",
+        "verifiedOn": "2026-12-03",
+        "verificationScope": "核對典藏作者、發行日、固定識別碼及說明文件的座標與程式清單。"
+      },
+      {
+        "id": "G08-004-D",
+        "type": "code",
+        "title": "verify.jl — author verification of the kissing configurations",
+        "url": "https://dspace.mit.edu/bitstreams/f16936c7-70cb-46cf-8767-647495a01c15/download",
+        "authors": [
+          "Henry Cohn",
+          "Isaac Rajagopal"
+        ],
+        "year": 2024,
+        "date": "2024-12-01",
+        "doi": null,
+        "status": "MIT 典藏所附作者 Julia 程式",
+        "verifiedOn": "2026-12-03",
+        "verificationScope": "查讀有理數解析、範數與內積界、兩兩重數。本站使用獨立撰寫的 Python 交叉計算。"
+      },
+      {
+        "id": "G08-004-Q",
+        "type": "preprint",
+        "title": "A note on five dimensional kissing arrangements",
+        "url": "https://arxiv.org/abs/2301.08272",
+        "authors": [
+          "Ferenc Szöllősi"
+        ],
+        "year": 2023,
+        "date": "2023-01-19",
+        "doi": "10.48550/arXiv.2301.08272",
+        "status": "Q₅ 原始發現報告",
+        "verifiedOn": "2026-12-03",
+        "verificationScope": "核對摘要所述的 40 球構形與已有排列分類的關係。"
+      }
+    ],
+    "tags": [
+      "五維接吻數",
+      "球面碼",
+      "對蹠點",
+      "球堆積",
+      "正交對稱群",
+      "Gram 矩陣"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G08-004-Q",
+        "purpose": "先理解為何相同點數仍可構成新發現。"
+      },
+      {
+        "sourceId": "G08-004-P",
+        "purpose": "從 D₅ 沿兩種超平面分層到 R₅，讀定理 2.1。"
+      },
+      {
+        "sourceId": "G08-004-I",
+        "purpose": "取得四個原始座標檔，核對對蹠對數。"
+      },
+      {
+        "sourceId": "G08-004-D",
+        "purpose": "對照作者如何列出精確的內積分布。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "五維裡，四種排列都有 40 顆球碰到中心，外球也都有 240 對相切。怎麼證明它們長得不一樣？",
+      "answer": "數中心兩側成一直線的外球對。四種排列各有 20、12、10、6 對。旋轉或鏡射都讓這樣的球對繼續相對，因此這四個數字已足夠把四種構形區分開。",
+      "reasoning": [
+        "把中央球心設為原點，外球球心的方向記為單位向量。兩個方向內積等於 1/2 時，兩顆外球剛好相切。內積等於 −1 時，它們位於中心正對的兩側。這兩個條件數的是不同關係。",
+        "從四份作者座標各枚舉 40×39/2=780 對。內積為 1/2 的都恰有 240 對，內積為 −1 的卻依序是 20、12、10、6 對。",
+        "新構形 R₅ 把斜切面一側換成另一側的鏡像。新層本身的形狀完整保留；它和保留層之間的相對位置改變了。檢查全部 780 個角距，才知道改完的球仍不會互相穿入。"
+      ],
+      "boundary": "已驗證的是四種構形都可行且兩兩不全等。40 是可達的球數；這組有限座標並未排除 41 顆，也未窮盡所有 40 顆的排列。",
+      "recallQuestion": "若 R₅ 有 12 顆外球在正對面也有一顆，在內積分布的 −1 欄應填多少？若兩個構形該欄相同，又能推出什麼？",
+      "recallAnswer": "填 6。每一對各含兩顆球。這一欄相同只表示通過一項必要條件，仍可比較其他角距重數或驗證可否由同一個正交映射逐點對應。",
+      "sourceIds": [
+        "G08-004-P",
+        "G08-004-I",
+        "G08-004-F",
+        "G08-004-D"
+      ]
+    }
+  }
+]

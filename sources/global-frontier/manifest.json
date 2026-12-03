@@ -1,7 +1,123 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-01",
+  "checkedOn": "2026-12-03",
   "records": [
+    {
+      "dossierId": "G08-001",
+      "checkedOn": "2026-12-03",
+      "files": [
+        {
+          "path": "sources/global-frontier/G08-001/Fig1a_raw_data.csv",
+          "sha256": "b921c88da1b35a20e039d115891823de6d49ba40e2efdd0c2a1b25a474d90f4f",
+          "url": "https://zenodo.org/api/records/13385020/files/Fig1a_raw_data.csv/content",
+          "license": "Creative Commons Attribution 4.0 International（https://creativecommons.org/licenses/by/4.0/）",
+          "description": "Elsa Ducrot，Zenodo 13385020，圖 1a；12.8 μm 的 1,425 筆未分箱、已去趨勢光度資料。逐位元保留。"
+        },
+        {
+          "path": "sources/global-frontier/G08-001/Fig1b_raw_data.csv",
+          "sha256": "7203507f2d3e82fe5e332146187cdc97d3cc78e6a7a9cf4c090d7764bdd1aedc",
+          "url": "https://zenodo.org/api/records/13385020/files/Fig1b_raw_data.csv/content",
+          "license": "Creative Commons Attribution 4.0 International（https://creativecommons.org/licenses/by/4.0/）",
+          "description": "Elsa Ducrot，Zenodo 13385020，圖 1b；15 μm 的 1,813 筆未分箱、已去趨勢光度資料。逐位元保留。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G08-001/check_eclipse.py",
+          "sha256": "962d3aa5d1dfedd1c5ce54b6bd953597ebbe1d6cdb26fd0b55948f539db7f592"
+        },
+        "summary": "重得 861±99 ppm 與 2.2291 μJy。對 3,238 筆去趨勢光度重擬合，12.8 與 15 μm 深度分別為 452.40、860.67 ppm，較十次觀測的聯合解高 0.40、85.67 ppm。"
+      },
+      "notes": [
+        "作者檔名中的 raw_data 指圖 1 的未分箱點。輸入已由研究團隊移除儀器趨勢並換算相位。",
+        "本程式為學院獨立實作。梯形回歸的條件標準誤只反映輸入點誤差，不包含去趨勢與食形參數的不確定度。"
+      ]
+    },
+    {
+      "dossierId": "G08-002",
+      "checkedOn": "2026-12-03",
+      "files": [
+        {
+          "path": "sources/global-frontier/G08-002/figure6.jpg",
+          "sha256": "1a04da0a1dfdbc72a7dc463864113e0191d140aa2c072f6a75db736a0f1cb42a",
+          "url": "https://doi.org/10.1785/0220250365",
+          "license": "Hsu、Wang、Tung、Lin、Tang、Huang、Chen、Shyu（2026），CC BY 2.0，https://creativecommons.org/licenses/by/2.0/ 。",
+          "description": "作者期刊論文第 7 頁圖 6。由 PDF 原尺寸抽出 JPEG，保留原像素與四個分圖（3100×3765）。完整引文與原始 DOI 見本卡。"
+        },
+        {
+          "path": "sources/global-frontier/G08-002/figure6-centres.csv",
+          "sha256": "d167d80239ef8e8f3dd508ace259e70616dc473d4ee6c52661b823a913366da1",
+          "url": "https://doi.org/10.1785/0220250365",
+          "license": "Hsu、Wang、Tung、Lin、Tang、Huang、Chen、Shyu（2026），CC BY 2.0，https://creativecommons.org/licenses/by/2.0/ 。",
+          "description": "本院從圖 6a–c 五次測期數位化圓點位置和誤差棒半長，另加測期序號與分組。全圖左上角為像素原點，誤差棒遇邊界截斷時以可見端到圓心距離記錄。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G08-002/check_ory2.py",
+          "sha256": "e1e47efc24be4f08f1080e925e291c32b45b77306abd70afc166562351418018"
+        },
+        "summary": "重擬合原圖五次測期，三分量階躍分別為東 +9.054、北 −12.284、上 +52.663 cm。程式另核對共軛斷層的總震矩。"
+      },
+      "notes": [
+        "作者公開論文列表 https://sites.google.com/view/hsinhuahuang/publications 。期刊 PDF 首頁載明 CC BY，出版者在 Crossref 登錄的最終版授權為 CC BY 2.0。",
+        "圖中黑色圓點和誤差棒為擬合輸入，紅色擬合線未參與位置讀取。此 CSV 為圖面數位化衍生資料。圖面坐標與格線校準常數均保留以供複核。"
+      ]
+    },
+    {
+      "dossierId": "G08-003",
+      "checkedOn": "2026-12-03",
+      "files": [
+        {
+          "path": "sources/global-frontier/G08-003/transport_summary.json",
+          "sha256": "f9a8d86663efb4d8f981c3bc9ea251d7337c5ee61ae739953d3f7b16f62dc612",
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-024-02011-x/MediaObjects/41563_2024_2011_MOESM3_ESM.xlsx",
+          "license": "本學院的數值計算摘要。原圖表依論文所附 CC BY-NC-ND 4.0 條款，由出版者提供原檔。",
+          "description": "依 Lin 等圖 1b 的十筆 x=1.0 實測值計算 T 及 ln(σT)，圖 1g 單位換算為 S/m。原圖一工作簿 SHA-256 為 0248e6dff8668714533f6c20144b0a4d0830b1df9210c746e9a865b50da20c21。"
+        },
+        {
+          "path": "sources/global-frontier/G08-003/cycle_summary.json",
+          "sha256": "58408791615b746cdcaf3aab1f4afbc0be38c907ec1e9a53537e29591dbf4a84",
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-024-02011-x/MediaObjects/41563_2024_2011_MOESM5_ESM.xlsx",
+          "license": "本學院的數值計算摘要。原圖表依論文所附 CC BY-NC-ND 4.0 條款，由出版者提供原檔。",
+          "description": "Lin 等圖 3g 的首末圈放電比容量轉為 C/g，另計總圈數和 700 筆效率的百分值加總。原圖三工作簿 SHA-256 為 01f343ed738fc21964378a1912d56145b014bf51e87ab2c9fb3247c88625148a。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G08-003/check_sodium.py",
+          "sha256": "c29b0043c904d9c4b6387def72104062b2befcccef4311f86e73d98b4206d15a"
+        },
+        "summary": "已以原工作簿及離線摘要各執行一次。室溫含鉭／含鉿電導率比 3.93052，含鉿材料 10 個溫度點重擬 0.36711 eV（原文 0.36 eV），含鉿電池 700 圈剩 78.1558%。"
+      },
+      "notes": [
+        "原始作者資料與圖表來自 Xiaoting Lin 等，DOI 10.1038/s41563-024-02011-x。此處提供本學院的計算摘要與獨立程式。作者的 XLSX 連回出版社。",
+        "欲檢查全部逐圈資料，提供圖一及圖三原工作簿作為 --workbooks 的兩個參數。"
+      ]
+    },
+    {
+      "dossierId": "G08-004",
+      "checkedOn": "2026-12-03",
+      "files": [
+        {
+          "path": "sources/global-frontier/G08-004/coordinates.csv",
+          "sha256": "1e1f1f4617ee381dde1c6aad9875adbb42af95f0bc585f681e5eb8d0185336a7",
+          "url": "https://doi.org/10.1007/s00454-026-00841-x",
+          "license": "依期刊原文 CC BY 4.0 改編（https://creativecommons.org/licenses/by/4.0/）。",
+          "description": "依 Henry Cohn、Isaac Rajagopal 第 2 節規則重新生成，五個座標放大十倍並排序，另與 MIT 典藏四份原檔逐點比對。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G08-004/check_kissing.py",
+          "sha256": "2ff7d57df40d3a0e3e104603d228c03282cb1332ae4de9b9637c8e54aae39d3d"
+        },
+        "summary": "逐一比對四組作者座標，每組掃描 780 對。相切的外球均為 240 對，對蹠對依序為 20、12、10、6 對，正交對稱群階為 3840、384、240、48。"
+      },
+      "notes": [
+        "原始資料與 Julia 程式可於 https://hdl.handle.net/1721.1/157699 取得。下載的 MIT 原始四檔已對照典藏 MD5，以 --author-dir 比對得到四個點集完全相同。附表為構造導出的十倍整數座標。"
+      ]
+    },
     {
       "dossierId": "G07-001",
       "checkedOn": "2026-12-01",

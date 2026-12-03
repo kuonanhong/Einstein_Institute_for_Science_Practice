@@ -4,6 +4,44 @@
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；MIT／Apache 程式授權全文隨相應目錄保存。其他權利聲明以原來源為準。
 
+## G08-001 TRAPPIST-1 b 的日面亮溫約 500 K，怎樣檢驗它是否有大氣？
+
+Thomas P. Greene, Taylor J. Bell, Elsa Ducrot, Achrène Dyrek, Pierre-Olivier Lagage, Jonathan J. Fortney. [Thermal emission from the Earth-sized exoplanet TRAPPIST-1 b using JWST](https://doi.org/10.1038/s41586-023-05951-7). 2023.
+
+Elsa Ducrot, Pierre-Olivier Lagage, Michiel Min 等. [Combined analysis of the 12.8 and 15 μm JWST/MIRI eclipse observations of TRAPPIST-1 b](https://doi.org/10.1038/s41550-024-02428-z). 2025.
+
+Michaël Gillon, Elsa Ducrot, Taylor J. Bell 等. [No thick atmosphere around TRAPPIST-1 b and c from JWST thermal phase curves](https://doi.org/10.1038/s41550-026-02806-9). 2026.
+
+Eric Agol, Caroline Dorn, Simon L. Grimm 等. [Refining the Transit-timing and Photometric Analysis of TRAPPIST-1: Masses, Radii, Densities, Dynamics, and Ephemerides](https://doi.org/10.3847/PSJ/abd022). 2021.
+
+[材料清單與 SHA-256](G08-001/manifest.json)
+
+## G08-002 花蓮外海五次測量，怎麼推得地震讓海床抬升約 53 公分？
+
+Ya-Ju Hsu, Yu Wang, Hsin Tung, Yunung Nina Lin, Chi-Hsien Tang, Hsin-Hua Huang, Horng-Yue Chen, J. Bruce H. Shyu. [Complex Rupture of the 2024 Mw 7.3 Hualien Earthquake from Onshore and Seafloor Geodesy and Its Tectonic Implications](https://doi.org/10.1785/0220250365). 2026.
+
+Horng-Yue Chen, Ya-Ju Hsu, Ryoya Ikuta, Hsin Tung, Chi-Hsien Tang, Chin-Shang Ku, Hsuan-Han Su, Pei-Ru Jian, Masataka Ando, Toshiaki Tsujii. [Strain Partitioning in the Southern Ryukyu Margin Revealed by Seafloor Geodetic and Seismological Observations](https://doi.org/10.1029/2022GL098218). 2022.
+
+Yoshimitsu Okada. [Surface deformation due to shear and tensile faults in a half-space](https://doi.org/10.1785/BSSA0750041135). 1985.
+
+[材料清單與 SHA-256](G08-002/manifest.json)
+
+## G08-003 導電快近四倍，為什麼全固態鈉電池反而衰退得更快？
+
+Xiaoting Lin, Shumin Zhang, Menghao Yang, Biwei Xiao, Yang Zhao, Jing Luo, Jiamin Fu, Changhong Wang, Xiaona Li, Weihan Li, Feipeng Yang, Hui Duan, Jianwen Liang, Bolin Fu, Hamidreza Abdolvand, Jinghua Guo, Graham King, Xueliang Sun. [A family of dual-anion-based sodium superionic conductors for all-solid-state sodium-ion batteries](https://doi.org/10.1038/s41563-024-02011-x). 2025.
+
+[材料清單與 SHA-256](G08-003/manifest.json)
+
+## G08-004 同樣四十顆鄰球、同樣多的接觸邊，如何證明四種五維排列彼此不同？
+
+Henry Cohn, Isaac Rajagopal. [Variations on Five-Dimensional Sphere Packings](https://doi.org/10.1007/s00454-026-00841-x). 2026.
+
+Henry Cohn, Isaac Rajagopal. [Variations on five-dimensional sphere packings](https://arxiv.org/html/2412.00937v3). 2026.
+
+Ferenc Szöllősi. [A note on five dimensional kissing arrangements](https://arxiv.org/abs/2301.08272). 2023.
+
+[材料清單與 SHA-256](G08-004/manifest.json)
+
 ## G07-001 巴納德星的三日訊號：從恆星速度推回行星最低質量
 
 J. I. González Hernández, A. Suárez Mascareño, A. M. Silva, ESPRESSO 研究團隊. [A sub-Earth-mass planet orbiting Barnard’s star](https://doi.org/10.1051/0004-6361/202451311). 2024.

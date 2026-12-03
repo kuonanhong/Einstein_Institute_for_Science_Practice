@@ -1094,7 +1094,8 @@
       "D-C06",
       "D-L05",
       "D-X02",
-      "B01-019"
+      "B01-019",
+      "G08-004"
     ],
     "disciplineIds": [
       "M08",
@@ -1104,7 +1105,8 @@
       "C06",
       "L05",
       "X02",
-      "P04"
+      "P04",
+      "M04"
     ],
     "evidence": [
       {
@@ -1232,6 +1234,22 @@
             "id": "B01-019-I",
             "url": "https://news.mit.edu/2024/scientists-use-generative-ai-complex-questions-physics-0516",
             "title": "Scientists use generative AI to answer complex questions in physics"
+          }
+        ]
+      },
+      {
+        "dossierId": "G08-004",
+        "relation": "期刊作者隸屬與 MIT 典藏的作者名單交叉核對。",
+        "sources": [
+          {
+            "id": "G08-004-P",
+            "url": "https://doi.org/10.1007/s00454-026-00841-x",
+            "title": "Variations on Five-Dimensional Sphere Packings"
+          },
+          {
+            "id": "G08-004-I",
+            "url": "https://hdl.handle.net/1721.1/157699",
+            "title": "Data for “Variations on five-dimensional sphere packings”"
           }
         ]
       }
@@ -2771,13 +2789,29 @@
     "name": "Tohoku University",
     "country": "Japan",
     "batch": "B04",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G08-002"
+    ],
+    "disciplineIds": [
+      "E02"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G08-002",
+        "relation": "Chi-Hsien Tang 於原文署名日本東北大學災害科學國際研究所。",
+        "sources": [
+          {
+            "id": "G08-002-P",
+            "url": "https://doi.org/10.1785/0220250365",
+            "title": "Complex Rupture of the 2024 Mw 7.3 Hualien Earthquake from Onshore and Seafloor Geodesy and Its Tectonic Implications"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-078",
@@ -3114,14 +3148,32 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G08-003",
       "G02-002",
       "G02-003"
     ],
     "disciplineIds": [
+      "C05",
       "P07",
       "E05"
     ],
     "evidence": [
+      {
+        "dossierId": "G08-003",
+        "relation": "研究使用 Advanced Light Source 取得鈉與氧 K 邊吸收光譜，作者 Yang 與 Guo 署名該設施。",
+        "sources": [
+          {
+            "id": "G08-003-P",
+            "url": "https://doi.org/10.1038/s41563-024-02011-x",
+            "title": "A family of dual-anion-based sodium superionic conductors for all-solid-state sodium-ion batteries"
+          },
+          {
+            "id": "G08-003-L",
+            "url": "https://als.lbl.gov/beamlines/8-0-1/",
+            "title": "Advanced Light Source — Beamline 8.0.1"
+          }
+        ]
+      },
       {
         "dossierId": "G02-002",
         "relation": "作者稿首頁隸屬 3 為 Lawrence Berkeley National Laboratory Materials Sciences Division，該部亦發表團隊研究紀要。",
@@ -3739,12 +3791,29 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G08-001",
       "G05-006"
     ],
     "disciplineIds": [
       "E06"
     ],
     "evidence": [
+      {
+        "dossierId": "G08-001",
+        "relation": "Greene 的作者署名與論文收錄單位均是 NASA Ames Research Center。",
+        "sources": [
+          {
+            "id": "G08-001-P",
+            "url": "https://doi.org/10.1038/s41586-023-05951-7",
+            "title": "Thermal emission from the Earth-sized exoplanet TRAPPIST-1 b using JWST"
+          },
+          {
+            "id": "G08-001-I",
+            "url": "https://ntrs.nasa.gov/citations/20230004235",
+            "title": "Thermal Emission from the Earth-sized Exoplanet TRAPPIST-1 b using JWST — NASA Technical Reports Server"
+          }
+        ]
+      },
       {
         "dossierId": "G05-006",
         "relation": "第一作者 A. J. Ryan 隸屬亞利桑那大學。NASA 的 NTRS 作者紀錄列 E. L. Berger、N. G. Lunning 隸屬 Johnson Space Center，J. P. Dworkin 與 D. P. Glavin 隸屬 Goddard Space Flight Center。樣本由 NASA OSIRIS-REx 任務帶回。",
@@ -4432,13 +4501,29 @@
     "name": "National Taiwan University (NTU)",
     "country": "Taiwan",
     "batch": "B07",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G08-002"
+    ],
+    "disciplineIds": [
+      "E02"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G08-002",
+        "relation": "Yu Wang、Hsin-Hua Huang、J. Bruce H. Shyu 於原文署名國立臺灣大學地質科學系。",
+        "sources": [
+          {
+            "id": "G08-002-P",
+            "url": "https://doi.org/10.1785/0220250365",
+            "title": "Complex Rupture of the 2024 Mw 7.3 Hualien Earthquake from Onshore and Seafloor Geodesy and Its Tectonic Implications"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-159",
@@ -5645,13 +5730,15 @@
       "D-E05",
       "D-L01",
       "D-L04",
+      "G08-002",
       "G05-007"
     ],
     "disciplineIds": [
       "C01",
       "E05",
       "L01",
-      "L04"
+      "L04",
+      "E02"
     ],
     "evidence": [
       {
@@ -5715,6 +5802,22 @@
             "id": "L04-I",
             "url": "https://www.sinica.edu.tw/en/news_content/55/2530",
             "title": "Discovery: Severe Warming Found in 17 Mountain Regions Worldwide"
+          }
+        ]
+      },
+      {
+        "dossierId": "G08-002",
+        "relation": "中央研究院地球科學研究所是通訊作者許雅儒以及 Hsin Tung、Yunung Nina Lin、Hsin-Hua Huang、Horng-Yue Chen 的論文署名單位。",
+        "sources": [
+          {
+            "id": "G08-002-P",
+            "url": "https://doi.org/10.1785/0220250365",
+            "title": "Complex Rupture of the 2024 Mw 7.3 Hualien Earthquake from Onshore and Seafloor Geodesy and Its Tectonic Implications"
+          },
+          {
+            "id": "G08-002-I",
+            "url": "https://www.earth.sinica.edu.tw/en/member/detail/61",
+            "title": "Hsu, Ya-Ju | Institute of Earth Sciences, Academia Sinica"
           }
         ]
       },
@@ -8486,13 +8589,34 @@
     "name": "Western University (UWO)",
     "country": "Canada",
     "batch": "B17",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G08-003"
+    ],
+    "disciplineIds": [
+      "C05"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G08-003",
+        "relation": "通訊作者 Xueliang Sun 與第一作者 Xiaoting Lin 署名該校機械與材料工程系，校方亦收錄本文。",
+        "sources": [
+          {
+            "id": "G08-003-P",
+            "url": "https://doi.org/10.1038/s41563-024-02011-x",
+            "title": "A family of dual-anion-based sodium superionic conductors for all-solid-state sodium-ion batteries"
+          },
+          {
+            "id": "G08-003-I",
+            "url": "https://www.eng.uwo.ca/mies/Publications/2025/index.html",
+            "title": "Western University — 2025 publications"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-411",

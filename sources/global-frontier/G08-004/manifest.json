@@ -1,0 +1,23 @@
+{
+  "dossierId": "G08-004",
+  "checkedOn": "2026-12-03",
+  "files": [
+    {
+      "path": "sources/global-frontier/G08-004/coordinates.csv",
+      "sha256": "1e1f1f4617ee381dde1c6aad9875adbb42af95f0bc585f681e5eb8d0185336a7",
+      "url": "https://doi.org/10.1007/s00454-026-00841-x",
+      "license": "依期刊原文 CC BY 4.0 改編（https://creativecommons.org/licenses/by/4.0/）。",
+      "description": "依 Henry Cohn、Isaac Rajagopal 第 2 節規則重新生成，五個座標放大十倍並排序，另與 MIT 典藏四份原檔逐點比對。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G08-004/check_kissing.py",
+      "sha256": "2ff7d57df40d3a0e3e104603d228c03282cb1332ae4de9b9637c8e54aae39d3d"
+    },
+    "summary": "逐一比對四組作者座標，每組掃描 780 對。相切的外球均為 240 對，對蹠對依序為 20、12、10、6 對，正交對稱群階為 3840、384、240、48。"
+  },
+  "notes": [
+    "原始資料與 Julia 程式可於 https://hdl.handle.net/1721.1/157699 取得。下載的 MIT 原始四檔已對照典藏 MD5，以 --author-dir 比對得到四個點集完全相同。附表為構造導出的十倍整數座標。"
+  ]
+}

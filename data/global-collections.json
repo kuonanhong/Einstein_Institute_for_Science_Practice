@@ -1,5 +1,18 @@
 [
   {
+    "id": "G08",
+    "label": "第八輯",
+    "count": 4,
+    "filePrefix": "global-round8-",
+    "regions": [
+      "astro",
+      "earth",
+      "materials",
+      "math"
+    ],
+    "description": "從 TRAPPIST-1 b 的紅外光、花蓮地震的海底位移、固態鈉電池的容量曲線，到五維空間的球排列。每題都從一個能實際重算的數字出發。"
+  },
+  {
     "id": "G07",
     "label": "第七輯",
     "count": 7,

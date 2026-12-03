@@ -1,0 +1,31 @@
+{
+  "dossierId": "G08-001",
+  "checkedOn": "2026-12-03",
+  "files": [
+    {
+      "path": "sources/global-frontier/G08-001/Fig1a_raw_data.csv",
+      "sha256": "b921c88da1b35a20e039d115891823de6d49ba40e2efdd0c2a1b25a474d90f4f",
+      "url": "https://zenodo.org/api/records/13385020/files/Fig1a_raw_data.csv/content",
+      "license": "Creative Commons Attribution 4.0 International（https://creativecommons.org/licenses/by/4.0/）",
+      "description": "Elsa Ducrot，Zenodo 13385020，圖 1a；12.8 μm 的 1,425 筆未分箱、已去趨勢光度資料。逐位元保留。"
+    },
+    {
+      "path": "sources/global-frontier/G08-001/Fig1b_raw_data.csv",
+      "sha256": "7203507f2d3e82fe5e332146187cdc97d3cc78e6a7a9cf4c090d7764bdd1aedc",
+      "url": "https://zenodo.org/api/records/13385020/files/Fig1b_raw_data.csv/content",
+      "license": "Creative Commons Attribution 4.0 International（https://creativecommons.org/licenses/by/4.0/）",
+      "description": "Elsa Ducrot，Zenodo 13385020，圖 1b；15 μm 的 1,813 筆未分箱、已去趨勢光度資料。逐位元保留。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G08-001/check_eclipse.py",
+      "sha256": "962d3aa5d1dfedd1c5ce54b6bd953597ebbe1d6cdb26fd0b55948f539db7f592"
+    },
+    "summary": "重得 861±99 ppm 與 2.2291 μJy。對 3,238 筆去趨勢光度重擬合，12.8 與 15 μm 深度分別為 452.40、860.67 ppm，較十次觀測的聯合解高 0.40、85.67 ppm。"
+  },
+  "notes": [
+    "作者檔名中的 raw_data 指圖 1 的未分箱點。輸入已由研究團隊移除儀器趨勢並換算相位。",
+    "本程式為學院獨立實作。梯形回歸的條件標準誤只反映輸入點誤差，不包含去趨勢與食形參數的不確定度。"
+  ]
+}

@@ -1,8 +1,12 @@
 # 愛因斯坦理科實踐學院 · 全球前沿研究與 GitHub 發布版
 
-Einstein Science Academy — Frontiers of Science · **4.7.0 / 2026-12-01**
+Einstein Science Academy — Frontiers of Science · **4.8.0 / 2026-12-03**
 
 以原始論文、核心推導、未解問題及可執行實作建立理學知識體系。網站、研究資料、實作紀錄與匯出文件由同一批來源建置。
+
+## 小郭知識卡與全球前沿第八輯
+
+四篇研究分別追問一顆行星被遮住時少了多少光、海底測站在花蓮地震後上升多少、哪一種鈉固態電解質有完整長循環資料，以及四種五維球排列有什麼可證明的差異。四張研究卡共收錄 25 步推導、23 筆逐篇來源紀錄、8 個未解或延伸問題，每篇都附可重跑的程式。八輯累計 76 篇全球前沿導讀，全站共有 153 篇研究檔案與 30 張小郭研究卡。[閱讀第八輯](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/global/G08) · [小郭研究卡](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards) · [逐篇來源](exports/global-G08-sources.csv) · [下載研究卡](exports/xiaoguo-knowledge-cards.zip)
 
 ## 小郭知識卡與全球前沿第七輯
 
@@ -103,7 +107,7 @@ npm run build
 | data/frontier-*.json | 原有 12 份延伸導讀 |
 | practices/modules/ | 40 個領域專屬縮小模型 |
 | reports/practice-results.json | 實際執行紀錄、參數、數值與驗收 |
-| exports/frontier-dossiers.md | 72 份全球精選、25 份機構專題、40 份學門專題及 12 份延伸導讀合輯 |
+| exports/frontier-dossiers.md | 76 份全球精選、25 份機構專題、40 份學門專題及 12 份延伸導讀合輯 |
 | exports/dossiers/ | 逐篇 Markdown，含推導與實作數值 |
 | exports/discipline-research-coverage.csv | 40 學門逐門覆蓋與實作狀態 |
 | exports/institution-research-ledger.json | 500 機構進度、作者隸屬及來源證據 |

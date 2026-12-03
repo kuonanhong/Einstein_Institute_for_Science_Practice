@@ -1,0 +1,382 @@
+[
+  {
+    "id": "G08-003",
+    "collectionId": "G08",
+    "focusDisciplineId": "C05",
+    "group": "化學",
+    "disciplineIds": [
+      "C05",
+      "C03",
+      "P07"
+    ],
+    "institutionKey": "ni2026-410",
+    "institutionIds": [
+      "ni2026-410",
+      "ni2026-093"
+    ],
+    "institutionName": "加拿大西安大略大學（Western University）與勞倫斯柏克萊國家實驗室",
+    "institutionRelation": "西安大略大學的 Xiaoting Lin 設計並執行實驗，Xueliang Sun 督導研究。勞倫斯柏克萊國家實驗室 Advanced Light Source 的 Feipeng Yang、Jinghua Guo 參與同步輻射量測及分析。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-410",
+        "relation": "通訊作者 Xueliang Sun 與第一作者 Xiaoting Lin 署名該校機械與材料工程系，校方亦收錄本文。",
+        "sourceIds": [
+          "G08-003-P",
+          "G08-003-I"
+        ]
+      },
+      {
+        "id": "ni2026-093",
+        "relation": "研究使用 Advanced Light Source 取得鈉與氧 K 邊吸收光譜，作者 Yang 與 Guo 署名該設施。",
+        "sourceIds": [
+          "G08-003-P",
+          "G08-003-L"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-03",
+    "title": "導電快近四倍，為什麼全固態鈉電池反而衰退得更快？",
+    "titleEn": "Bulk conduction and capacity retention in amorphous sodium oxychloride electrolytes",
+    "summary": "三種非晶氯氧化物在室溫都能傳導鈉離子。含鉭材料導電最快，含鉿材料組成的電池卻展現較好的循環表現。沿著阻抗、溫度序列及逐圈容量，可以定位材料尺度上的證據何時需要電極界面的資訊補足。",
+    "researchQuestion": "如何從同一研究分別估計鈉離子穿過電解質的難易、工作電池每圈的電荷收支，以及經多圈後還能放出多少電量？",
+    "whyFrontier": "非晶結構缺少可直接讀取的週期晶格。結合局部結構光譜、原子模擬與整顆電池測試，才能檢驗一種材料能否同時提供低阻力的離子通道與長時間穩定的接觸面。",
+    "prerequisites": [
+      "複阻抗、電導率與幾何歸一化",
+      "熱活化輸運與自然對數回歸",
+      "恆電流比容量、庫侖效率與容量保持率"
+    ],
+    "formalism": {
+      "equation": "σ=L/(RA)，ln(σT)=ln σ₀−Eₐ/(kᴮT)，rₙ=Q放,n/Q放,1",
+      "notation": [
+        "L 為電解質厚度，A 為截面積，R 為穿過電解質的等效電阻。",
+        "T 以 K 表示，Eₐ 的單位為 eV，kᴮ=8.617333262145×10⁻⁵ eV/K。",
+        "Q放,n 為第 n 圈每克活性正極的放電容量，rₙ 無因次。"
+      ],
+      "assumptions": [
+        "在所選溫區採單一有效活化能。跨材料比較體相電導率時須先校正厚度與面積。"
+      ],
+      "interpretation": "電導率描述電解質內的傳輸，容量還取決於接觸面、可逆反應與充放電電壓上下限。"
+    },
+    "status": "已讀取作者圖 1b、1g、3g 的公開工作表並重算導電率比、活化能與 700 圈容量保持率。",
+    "derivation": [
+      {
+        "title": "把阻抗換回材料參數",
+        "equation": "R=L/(σA)，ΔV體相=IL/(σA)",
+        "reason": "相同電流通過相同幾何的均勻電解質，體相電壓損耗與電導率成反比。阻擋電極的低頻極化也會產生阻抗，故應先分清作者指派給電解質的有效電阻。",
+        "assumptions": [
+          "單一等效傳輸厚度，截面積與電流密度可定義。圖表工作簿給出已處理的電導率。"
+        ],
+        "sourceIds": [
+          "G08-003-P",
+          "G08-003-D"
+        ]
+      },
+      {
+        "title": "比較室溫下的三種陽離子骨架",
+        "equation": "σTa/σHf=2.049142091/0.521341=3.93052",
+        "reason": "圖 1g 的工作表單位為 S/cm。換成 mS/cm 後，含鋯、含鉿、含鉭分別為 0.42463、0.52134、2.04914。同樣尺寸下，含鉭材料的體相電阻約是含鉿的四分之一。",
+        "assumptions": [
+          "使用作者所列 25 °C 壓片結果，只改變單位。"
+        ],
+        "sourceIds": [
+          "G08-003-D",
+          "G08-003-P"
+        ]
+      },
+      {
+        "title": "從遷移與熱擴散得到迴歸的縱軸",
+        "equation": "σ≈nq²D/(kᴮT)，D=D₀ exp[−Eₐ/(kᴮT)]",
+        "reason": "在有效載子數與擴散前因子近似固定時，把兩式相乘整理為 σT=σ₀ exp[−Eₐ/(kᴮT)]。這說明為什麼作者的方法使用 ln(σT)；遷移相依性與載子濃度變化都會改變表觀斜率。",
+        "assumptions": [
+          "將集體相關效應及其溫度依賴吸收到有效前因子的近似內。"
+        ],
+        "sourceIds": [
+          "G08-003-P",
+          "G08-003-D"
+        ]
+      },
+      {
+        "title": "用十個溫度點重算表觀能障",
+        "equation": "x=1000/T，y=ln(σT)，Eₐ=−1000 kᴮ Cov(x,y)/Var(x)",
+        "reason": "擷取圖 1b A、D 欄內 10 個量測點，約為 258 至 348 K，排除另列的擬合線。等權直線回歸得 0.36711 eV，比作者所述 0.36 eV 高 0.00711 eV；若改擬 ln σ，會降至 0.34138 eV。",
+        "assumptions": [
+          "自然對數，電導率以 S/cm、T 以 K 代入。作者擬合的完整權重與原始阻抗點未重建。"
+        ],
+        "sourceIds": [
+          "G08-003-D",
+          "G08-003-P"
+        ]
+      },
+      {
+        "title": "把每圈效率與跨圈保持率放進兩個比值",
+        "equation": "ηₙ=Q放,n/Q充,n；r₇₀₀=Q放,700/Q放,1",
+        "reason": "圖 3g 共有 700 筆，首圈放出 111.7 mAh/g，末圈放出 87.3 mAh/g，因此保持率為 78.1558%。逐圈庫侖效率欄的算術平均則有 99.9639%。兩者分母不同，即使後期充放電容量一起減少，每一圈的效率仍可接近一。",
+        "assumptions": [
+          "同一顆室溫含鉿電解質電池，0.2 C；作者定義 1 C = 120 mA/g。分子分母均取相同正極活性物質質量歸一化。"
+        ],
+        "sourceIds": [
+          "G08-003-B",
+          "G08-003-P"
+        ]
+      },
+      {
+        "title": "辨識受限於電極界面的工作區域",
+        "equation": "V放≈V平衡−I(R體相+R界面)−η傳質",
+        "reason": "較低的體相電阻只縮小串聯損耗的一項。在給定電壓截止點下，副反應、界面阻抗增加或活性物質失聯，都可能使較早到達截止電壓。作者還用同步輻射光譜與結構模擬分析局部氧配位。",
+        "assumptions": [
+          "電壓式為對各種損耗的分解。要分開估計每一項，仍需獨立的界面或電極觀測。"
+        ],
+        "sourceIds": [
+          "G08-003-P",
+          "G08-003-B",
+          "G08-003-L"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "含鉭 NTOC 的室溫電導率是含鉿 NHOC 的 3.93052 倍。作者報告以含鉿材料組成的電池在第 700 圈仍有 78% 放電容量，本次從首末圈得到 78.1558%。",
+        "limits": "電導率取自獨立壓片。700 圈資料僅對應含鉿電池的室溫 0.2 C 測試。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G08-003-P",
+          "G08-003-D",
+          "G08-003-B"
+        ]
+      },
+      {
+        "claim": "含鉿樣本按作者方法式做無權重回歸，十個溫度點得表觀活化能 0.36711 eV。若忽略縱軸的 T，結果為 0.34138 eV。",
+        "limits": "兩次回歸共用相同資料。與正文 0.36 eV 的差異保留，斜率也不能單獨指定某一次微觀跳躍的能障。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G08-003-P",
+          "G08-003-D"
+        ]
+      },
+      {
+        "claim": "原文將橋氧連接金屬多面體、非橋氧與較開放結構的關聯，列為促進傳輸的可能途徑。作者並報告含鉭電池在 0.2 C 下至第 400 圈容量僅剩 43%。",
+        "limits": "含鉭循環百分比取自正文對補充圖 33 的解釋，此次未重算。不同循環數與電壓窗需要分列，無法由三個室溫電導率定量分攤容量衰退原因。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G08-003-P",
+          "G08-003-L"
+        ]
+      }
+    ],
+    "methods": [
+      "以官方圖表工作簿的 SHA-256 固定數據版本，讀取圖 1b 量測欄，避開已擬合的曲線欄。",
+      "由圖 1g 的三筆室溫導電率做單位換算與比值，再以兩種縱軸做回歸比較。",
+      "核對圖 3g 的圈數連續性、首末圈放電容量，以及全部 700 筆已列庫侖效率的算術平均。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若把三種材料做成相同厚度、相同面密度的電池，再於相同荷電狀態追蹤阻抗，體相與界面的電阻演化各能解釋多少截止容量損失？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G08-003-P",
+          "G08-003-D",
+          "G08-003-B"
+        ]
+      },
+      {
+        "question": "控制壓片密度及 NaCl 雜相比例後，能否用 Na 核磁共振的獨立擴散時間尺度與溫度依賴，辨識橋氧附近的局部躍遷是否主導長程輸運？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G08-003-P",
+          "G08-003-D",
+          "G08-003-L"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從兩份圖表工作簿比較電導、活化能與保持率",
+      "inputs": "Lin 等的 Source Data Fig. 1、Source Data Fig. 3。本站附上可離線使用的傳輸與循環數值摘要。",
+      "steps": [
+        "將 check_sodium.py、transport_summary.json、cycle_summary.json 放在同一資料夾。",
+        "執行 python3 check_sodium.py，分別檢查室溫比值、兩種迴歸及跨圈保持率。",
+        "若要從作者表格重跑，下載本題兩個數據來源，執行 python3 check_sodium.py --workbooks 圖一.xlsx 圖三.xlsx。",
+        "程式先驗兩份原表雜湊，再讀取 Figure 1b、1g、3g，逐項比對摘要並輸出結果。"
+      ],
+      "baseline": "圖 1g、圖 3g 及正文報告之 NHOC 0.52 mS/cm、NTOC 2.0 mS/cm、含鉿電池 700 圈後保有 78%。",
+      "compute": "僅需 Python 3 標準函式庫。",
+      "scope": "重算兩個工作表檔內的指定數值。輸入從已求得的電導率與循環容量起算，未重新擬合原始阻抗頻譜或執行原子動力學。",
+      "diagnostics": [
+        "要求 10 個不同溫度，避免把作者的擬合線當作額外觀測。",
+        "讀原表時核對圈數 1 至 700 完整連續，效率欄單位為百分數。"
+      ],
+      "deliverables": [
+        "可離線執行的 Python 與兩份獨立計算摘要",
+        "與原文保持率及表觀活化能的比較數值"
+      ],
+      "expectedOutcome": "室溫含鉭／含鉿比 3.93052，含鉿 700 圈保持率 78.1558%，ln(σT) 回歸得 0.36711 eV。"
+    },
+    "sources": [
+      {
+        "id": "G08-003-P",
+        "type": "paper",
+        "title": "A family of dual-anion-based sodium superionic conductors for all-solid-state sodium-ion batteries",
+        "url": "https://doi.org/10.1038/s41563-024-02011-x",
+        "authors": [
+          "Xiaoting Lin",
+          "Shumin Zhang",
+          "Menghao Yang",
+          "Biwei Xiao",
+          "Yang Zhao",
+          "Jing Luo",
+          "Jiamin Fu",
+          "Changhong Wang",
+          "Xiaona Li",
+          "Weihan Li",
+          "Feipeng Yang",
+          "Hui Duan",
+          "Jianwen Liang",
+          "Bolin Fu",
+          "Hamidreza Abdolvand",
+          "Jinghua Guo",
+          "Graham King",
+          "Xueliang Sun"
+        ],
+        "year": 2025,
+        "date": "2024-10-01",
+        "doi": "10.1038/s41563-024-02011-x",
+        "status": "Nature Materials 24, 83–91（2025 年卷期，2024-10-01 線上發表）",
+        "verifiedOn": "2026-12-03",
+        "verificationScope": "核對圖 1–3、導電率及同步輻射方法、作者分工、不同電解質的材料與電池結果。"
+      },
+      {
+        "id": "G08-003-D",
+        "type": "dataset",
+        "title": "Source Data Fig. 1 — synthesis and conductivity",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-024-02011-x/MediaObjects/41563_2024_2011_MOESM3_ESM.xlsx",
+        "authors": [
+          "Xiaoting Lin",
+          "Shumin Zhang",
+          "Menghao Yang",
+          "Biwei Xiao",
+          "Yang Zhao",
+          "Jing Luo",
+          "Jiamin Fu",
+          "Changhong Wang",
+          "Xiaona Li",
+          "Weihan Li",
+          "Feipeng Yang",
+          "Hui Duan",
+          "Jianwen Liang",
+          "Bolin Fu",
+          "Hamidreza Abdolvand",
+          "Jinghua Guo",
+          "Graham King",
+          "Xueliang Sun"
+        ],
+        "year": 2024,
+        "date": "2024-10-01",
+        "doi": null,
+        "status": "作者隨論文公開之原始繪圖工作簿",
+        "verifiedOn": "2026-12-03",
+        "verificationScope": "直接讀取 Figure 1b 的溫度、x=1.0 的電導率以及 Figure 1g 的三種室溫數據；檢查擬合欄與量測欄。"
+      },
+      {
+        "id": "G08-003-B",
+        "type": "dataset",
+        "title": "Source Data Fig. 3 — cell electrochemistry",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-024-02011-x/MediaObjects/41563_2024_2011_MOESM5_ESM.xlsx",
+        "authors": [
+          "Xiaoting Lin",
+          "Shumin Zhang",
+          "Menghao Yang",
+          "Biwei Xiao",
+          "Yang Zhao",
+          "Jing Luo",
+          "Jiamin Fu",
+          "Changhong Wang",
+          "Xiaona Li",
+          "Weihan Li",
+          "Feipeng Yang",
+          "Hui Duan",
+          "Jianwen Liang",
+          "Bolin Fu",
+          "Hamidreza Abdolvand",
+          "Jinghua Guo",
+          "Graham King",
+          "Xueliang Sun"
+        ],
+        "year": 2024,
+        "date": "2024-10-01",
+        "doi": null,
+        "status": "作者隨論文公開之原始繪圖工作簿",
+        "verifiedOn": "2026-12-03",
+        "verificationScope": "讀取 Figure 3g 全部 700 筆圈號、充放電比容量與已列效率。"
+      },
+      {
+        "id": "G08-003-I",
+        "type": "institution",
+        "title": "Western University — 2025 publications",
+        "url": "https://www.eng.uwo.ca/mies/Publications/2025/index.html",
+        "authors": [
+          "Western University"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": null,
+        "status": "西安大略大學工程學院著作目錄",
+        "verifiedOn": "2026-12-03",
+        "verificationScope": "核對研究題名、團隊與發表卷期。"
+      },
+      {
+        "id": "G08-003-L",
+        "type": "institution",
+        "title": "Advanced Light Source — Beamline 8.0.1",
+        "url": "https://als.lbl.gov/beamlines/8-0-1/",
+        "authors": [
+          "Lawrence Berkeley National Laboratory, Advanced Light Source"
+        ],
+        "year": null,
+        "date": null,
+        "doi": null,
+        "status": "勞倫斯柏克萊國家實驗室官方光束線資料",
+        "verifiedOn": "2026-12-03",
+        "verificationScope": "核對軟 X 光吸收光譜設施與 Jinghua Guo 的光束線關係。論文方法另列本研究使用的兩條線站。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G08-003-P",
+        "purpose": "先比對正文明列的三種材料與各自電池測試條件。"
+      },
+      {
+        "sourceId": "G08-003-D",
+        "purpose": "讀圖 1b 的 A、D 欄及圖 1g，辨識量測與擬合的差異。"
+      },
+      {
+        "sourceId": "G08-003-B",
+        "purpose": "按圈號讀圖 3g，分別找出保持率和效率的分母。"
+      }
+    ],
+    "tags": [
+      "固態鈉電池",
+      "氯氧化物",
+      "離子電導率",
+      "容量保持率",
+      "活化能",
+      "庫侖效率"
+    ],
+    "knowledgeCard": {
+      "question": "含鉭的固態鈉電解質導電快近四倍，為什麼 700 圈仍保有 78% 容量的卻是含鉿電池？",
+      "answer": "室溫壓片電導率決定鈉離子穿越電解質時的歐姆損耗。整顆電池能放出多少容量，還取決於電極界面、可逆反應與截止電壓。要評估耐久度，得比較同一顆電池前後兩次的放電量。",
+      "reasoning": [
+        "先讀材料名稱與單位。含鉭 NTOC 在 25 °C 為 2.04914 mS/cm，含鉿 NHOC 為 0.52134 mS/cm。相同厚度、截面的條件下，含鉭的體相電阻約為含鉿的 25.4%。",
+        "再讀長循環資料的分母。圖 3g 測的是含鉿電池，首圈放出 111.7 mAh/g，第 700 圈放出 87.3 mAh/g。兩者相除得 78.16%，符合原文取整後的 78%。",
+        "最後把每圈帳目分開算。這 700 圈的已列庫侖效率平均為 99.9639%。即使愈來愈少活性材料參與，每圈充入、放出的量仍可能相近，所以單圈效率很高仍能伴隨跨圈容量下降。"
+      ],
+      "boundary": "這些數值對應本研究的材料與 0.2 C 室溫循環。要指認衰退主因，仍需在相同電壓窗、荷電狀態與電極設計下比較界面演化。",
+      "recallQuestion": "若起初充入 100、放出 98 mAh/g，後來充入 80、放出 79.2 mAh/g，後一次的庫侖效率及相對首圈的容量保持率各是多少？",
+      "recallAnswer": "後一次的庫侖效率為 79.2/80 = 99%，相對首圈的放電容量保持率為 79.2/98 ≈ 80.8%。",
+      "sourceIds": [
+        "G08-003-P",
+        "G08-003-D",
+        "G08-003-B"
+      ]
+    }
+  }
+]

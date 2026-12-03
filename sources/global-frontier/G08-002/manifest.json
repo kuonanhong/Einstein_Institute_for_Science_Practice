@@ -1,0 +1,31 @@
+{
+  "dossierId": "G08-002",
+  "checkedOn": "2026-12-03",
+  "files": [
+    {
+      "path": "sources/global-frontier/G08-002/figure6.jpg",
+      "sha256": "1a04da0a1dfdbc72a7dc463864113e0191d140aa2c072f6a75db736a0f1cb42a",
+      "url": "https://doi.org/10.1785/0220250365",
+      "license": "Hsu、Wang、Tung、Lin、Tang、Huang、Chen、Shyu（2026），CC BY 2.0，https://creativecommons.org/licenses/by/2.0/ 。",
+      "description": "作者期刊論文第 7 頁圖 6。由 PDF 原尺寸抽出 JPEG，保留原像素與四個分圖（3100×3765）。完整引文與原始 DOI 見本卡。"
+    },
+    {
+      "path": "sources/global-frontier/G08-002/figure6-centres.csv",
+      "sha256": "d167d80239ef8e8f3dd508ace259e70616dc473d4ee6c52661b823a913366da1",
+      "url": "https://doi.org/10.1785/0220250365",
+      "license": "Hsu、Wang、Tung、Lin、Tang、Huang、Chen、Shyu（2026），CC BY 2.0，https://creativecommons.org/licenses/by/2.0/ 。",
+      "description": "本院從圖 6a–c 五次測期數位化圓點位置和誤差棒半長，另加測期序號與分組。全圖左上角為像素原點，誤差棒遇邊界截斷時以可見端到圓心距離記錄。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G08-002/check_ory2.py",
+      "sha256": "e1e47efc24be4f08f1080e925e291c32b45b77306abd70afc166562351418018"
+    },
+    "summary": "重擬合原圖五次測期，三分量階躍分別為東 +9.054、北 −12.284、上 +52.663 cm。程式另核對共軛斷層的總震矩。"
+  },
+  "notes": [
+    "作者公開論文列表 https://sites.google.com/view/hsinhuahuang/publications 。期刊 PDF 首頁載明 CC BY，出版者在 Crossref 登錄的最終版授權為 CC BY 2.0。",
+    "圖中黑色圓點和誤差棒為擬合輸入，紅色擬合線未參與位置讀取。此 CSV 為圖面數位化衍生資料。圖面坐標與格線校準常數均保留以供複核。"
+  ]
+}

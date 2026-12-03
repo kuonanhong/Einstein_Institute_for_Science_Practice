@@ -6998,6 +6998,785 @@
     ]
   },
   {
+    "id": "G08-001-P",
+    "type": "paper",
+    "title": "Thermal emission from the Earth-sized exoplanet TRAPPIST-1 b using JWST",
+    "url": "https://doi.org/10.1038/s41586-023-05951-7",
+    "authors": [
+      "Thomas P. Greene",
+      "Taylor J. Bell",
+      "Elsa Ducrot",
+      "Achrène Dyrek",
+      "Pierre-Olivier Lagage",
+      "Jonathan J. Fortney"
+    ],
+    "year": 2023,
+    "date": "2023-03-27",
+    "doi": "10.1038/s41586-023-05951-7",
+    "status": "Nature 618, 39–42",
+    "verificationScope": "對讀 NASA 保存的接受稿與期刊書目，核對五次觀測、兩套聯合擬合、誤差預算、恆星通量及亮溫換算。",
+    "verifiedOn": "2026-12-03",
+    "dossierIds": [
+      "G08-001"
+    ],
+    "variants": [
+      {
+        "title": "Thermal emission from the Earth-sized exoplanet TRAPPIST-1 b using JWST",
+        "url": "https://doi.org/10.1038/s41586-023-05951-7",
+        "year": 2023,
+        "status": "Nature 618, 39–42",
+        "verificationScope": "對讀 NASA 保存的接受稿與期刊書目，核對五次觀測、兩套聯合擬合、誤差預算、恆星通量及亮溫換算。",
+        "dossierIds": [
+          "G08-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-001-I",
+    "type": "institution",
+    "title": "Thermal Emission from the Earth-sized Exoplanet TRAPPIST-1 b using JWST — NASA Technical Reports Server",
+    "url": "https://ntrs.nasa.gov/citations/20230004235",
+    "authors": [
+      "NASA Ames Research Center"
+    ],
+    "year": 2023,
+    "date": "2023-03-30",
+    "doi": null,
+    "status": "NASA NTRS 20230004235，附接受稿全文",
+    "verificationScope": "核對作者隸屬、NASA 中心與期刊。接受稿方法中的 899、823、91、38 ppm 為本站核算輸入。",
+    "verifiedOn": "2026-12-03",
+    "dossierIds": [
+      "G08-001"
+    ],
+    "variants": [
+      {
+        "title": "Thermal Emission from the Earth-sized Exoplanet TRAPPIST-1 b using JWST — NASA Technical Reports Server",
+        "url": "https://ntrs.nasa.gov/citations/20230004235",
+        "year": 2023,
+        "status": "NASA NTRS 20230004235，附接受稿全文",
+        "verificationScope": "核對作者隸屬、NASA 中心與期刊。接受稿方法中的 899、823、91、38 ppm 為本站核算輸入。",
+        "dossierIds": [
+          "G08-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-001-F",
+    "type": "paper",
+    "title": "Combined analysis of the 12.8 and 15 μm JWST/MIRI eclipse observations of TRAPPIST-1 b",
+    "url": "https://doi.org/10.1038/s41550-024-02428-z",
+    "authors": [
+      "Elsa Ducrot",
+      "Pierre-Olivier Lagage",
+      "Michiel Min 等"
+    ],
+    "year": 2025,
+    "date": "2024-12-16",
+    "doi": "10.1038/s41550-024-02428-z",
+    "status": "Nature Astronomy 9, 358–369（2024 年 12 月線上發表）",
+    "verificationScope": "核對圖 1、不同資料處理與十次觀測的共同擬合、兩種表面與大氣解釋。",
+    "verifiedOn": "2026-12-03",
+    "dossierIds": [
+      "G08-001"
+    ],
+    "variants": [
+      {
+        "title": "Combined analysis of the 12.8 and 15 μm JWST/MIRI eclipse observations of TRAPPIST-1 b",
+        "url": "https://doi.org/10.1038/s41550-024-02428-z",
+        "year": 2025,
+        "status": "Nature Astronomy 9, 358–369（2024 年 12 月線上發表）",
+        "verificationScope": "核對圖 1、不同資料處理與十次觀測的共同擬合、兩種表面與大氣解釋。",
+        "dossierIds": [
+          "G08-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-001-D",
+    "type": "dataset",
+    "title": "Products of “Combined analysis of the 12.8 and 15 μm JWST/MIRI eclipse observations of TRAPPIST-1 b”",
+    "url": "https://zenodo.org/records/13385020",
+    "authors": [
+      "Elsa Ducrot"
+    ],
+    "year": 2024,
+    "date": null,
+    "doi": "10.5281/zenodo.13385020",
+    "status": "Zenodo 13385020，CC BY 4.0",
+    "verificationScope": "下載圖 1a、1b 的未分箱光變，逐檔比對 Zenodo MD5，保留作者的 phase、relative_flux 與 err_relative_flux。",
+    "verifiedOn": "2026-12-03",
+    "dossierIds": [
+      "G08-001"
+    ],
+    "variants": [
+      {
+        "title": "Products of “Combined analysis of the 12.8 and 15 μm JWST/MIRI eclipse observations of TRAPPIST-1 b”",
+        "url": "https://zenodo.org/records/13385020",
+        "year": 2024,
+        "status": "Zenodo 13385020，CC BY 4.0",
+        "verificationScope": "下載圖 1a、1b 的未分箱光變，逐檔比對 Zenodo MD5，保留作者的 phase、relative_flux 與 err_relative_flux。",
+        "dossierIds": [
+          "G08-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-001-L",
+    "type": "paper",
+    "title": "No thick atmosphere around TRAPPIST-1 b and c from JWST thermal phase curves",
+    "url": "https://doi.org/10.1038/s41550-026-02806-9",
+    "authors": [
+      "Michaël Gillon",
+      "Elsa Ducrot",
+      "Taylor J. Bell 等"
+    ],
+    "year": 2026,
+    "date": null,
+    "doi": "10.1038/s41550-026-02806-9",
+    "status": "Nature Astronomy 10, 674–694",
+    "verificationScope": "核對 15 μm 的日面亮溫、夜面訊號與峰值相位，並讀取大氣模式對熱輸運與氣膠高度的依賴。",
+    "verifiedOn": "2026-12-03",
+    "dossierIds": [
+      "G08-001"
+    ],
+    "variants": [
+      {
+        "title": "No thick atmosphere around TRAPPIST-1 b and c from JWST thermal phase curves",
+        "url": "https://doi.org/10.1038/s41550-026-02806-9",
+        "year": 2026,
+        "status": "Nature Astronomy 10, 674–694",
+        "verificationScope": "核對 15 μm 的日面亮溫、夜面訊號與峰值相位，並讀取大氣模式對熱輸運與氣膠高度的依賴。",
+        "dossierIds": [
+          "G08-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-001-A",
+    "type": "paper",
+    "title": "Refining the Transit-timing and Photometric Analysis of TRAPPIST-1: Masses, Radii, Densities, Dynamics, and Ephemerides",
+    "url": "https://doi.org/10.3847/PSJ/abd022",
+    "authors": [
+      "Eric Agol",
+      "Caroline Dorn",
+      "Simon L. Grimm 等"
+    ],
+    "year": 2021,
+    "date": null,
+    "doi": "10.3847/PSJ/abd022",
+    "status": "The Planetary Science Journal 2, 1",
+    "verificationScope": "取 b 的食總長 36.06 分鐘、進入時長 2.889 分鐘、近似週期及半徑 7.119×10⁶ m，作為獨立食形與立體角計算輸入。",
+    "verifiedOn": "2026-12-03",
+    "dossierIds": [
+      "G08-001"
+    ],
+    "variants": [
+      {
+        "title": "Refining the Transit-timing and Photometric Analysis of TRAPPIST-1: Masses, Radii, Densities, Dynamics, and Ephemerides",
+        "url": "https://doi.org/10.3847/PSJ/abd022",
+        "year": 2021,
+        "status": "The Planetary Science Journal 2, 1",
+        "verificationScope": "取 b 的食總長 36.06 分鐘、進入時長 2.889 分鐘、近似週期及半徑 7.119×10⁶ m，作為獨立食形與立體角計算輸入。",
+        "dossierIds": [
+          "G08-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-001-M",
+    "type": "institution",
+    "title": "TRAPPIST-1 b — exo.MAST",
+    "url": "https://exo.mast.stsci.edu/exomast_planet.html?planet=TRAPPIST-1b",
+    "authors": [
+      "Space Telescope Science Institute"
+    ],
+    "year": null,
+    "date": null,
+    "doi": null,
+    "status": "STScI 系外行星觀測檔案",
+    "verificationScope": "核對系統距離 12.43 pc 與觀測目標。",
+    "verifiedOn": "2026-12-03",
+    "dossierIds": [
+      "G08-001"
+    ],
+    "variants": [
+      {
+        "title": "TRAPPIST-1 b — exo.MAST",
+        "url": "https://exo.mast.stsci.edu/exomast_planet.html?planet=TRAPPIST-1b",
+        "year": null,
+        "status": "STScI 系外行星觀測檔案",
+        "verificationScope": "核對系統距離 12.43 pc 與觀測目標。",
+        "dossierIds": [
+          "G08-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-001-C",
+    "type": "code",
+    "title": "Eureka!: An End-to-End Pipeline for JWST Time-Series Observations",
+    "url": "https://joss.theoj.org/papers/10.21105/joss.04503",
+    "authors": [
+      "Taylor J. Bell",
+      "Eva-Maria Ahrer",
+      "Jonathan Brande 等"
+    ],
+    "year": 2022,
+    "date": null,
+    "doi": "10.21105/joss.04503",
+    "status": "Journal of Open Source Software 7(79), 4503，附公開程式",
+    "verificationScope": "確認上游 MIRI 光度萃取與時序分析流程。本站從作者已去趨勢的光變開始。",
+    "verifiedOn": "2026-12-03",
+    "dossierIds": [
+      "G08-001"
+    ],
+    "variants": [
+      {
+        "title": "Eureka!: An End-to-End Pipeline for JWST Time-Series Observations",
+        "url": "https://joss.theoj.org/papers/10.21105/joss.04503",
+        "year": 2022,
+        "status": "Journal of Open Source Software 7(79), 4503，附公開程式",
+        "verificationScope": "確認上游 MIRI 光度萃取與時序分析流程。本站從作者已去趨勢的光變開始。",
+        "dossierIds": [
+          "G08-001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-002-P",
+    "title": "Complex Rupture of the 2024 Mw 7.3 Hualien Earthquake from Onshore and Seafloor Geodesy and Its Tectonic Implications",
+    "url": "https://doi.org/10.1785/0220250365",
+    "authors": [
+      "Ya-Ju Hsu",
+      "Yu Wang",
+      "Hsin Tung",
+      "Yunung Nina Lin",
+      "Chi-Hsien Tang",
+      "Hsin-Hua Huang",
+      "Horng-Yue Chen",
+      "J. Bruce H. Shyu"
+    ],
+    "year": 2026,
+    "date": "2026-07-02",
+    "type": "paper",
+    "doi": "10.1785/0220250365",
+    "status": "Seismological Research Letters 原始論文，2026 年 7 月 2 日線上發表",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "閱讀論文全文，核對首頁署名、第 6–9 頁的海底測期、圖 6、權重設定、模型殘差與震矩。",
+    "dossierIds": [
+      "G08-002"
+    ],
+    "variants": [
+      {
+        "title": "Complex Rupture of the 2024 Mw 7.3 Hualien Earthquake from Onshore and Seafloor Geodesy and Its Tectonic Implications",
+        "url": "https://doi.org/10.1785/0220250365",
+        "year": 2026,
+        "status": "Seismological Research Letters 原始論文，2026 年 7 月 2 日線上發表",
+        "verificationScope": "閱讀論文全文，核對首頁署名、第 6–9 頁的海底測期、圖 6、權重設定、模型殘差與震矩。",
+        "dossierIds": [
+          "G08-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-002-E",
+    "title": "Seafloor deformation in Taiwan revealed by GNSS-acoustic measurements",
+    "url": "https://meetingorganizer.copernicus.org/EGU26/EGU26-2883.html",
+    "authors": [
+      "Ya-Ju Hsu",
+      "Hsin Tung",
+      "Chi-Hsien Tang",
+      "Horng-Yue Chen",
+      "Ryoya Ikuta",
+      "Motoyuki Kido"
+    ],
+    "year": 2026,
+    "date": null,
+    "type": "conference",
+    "doi": "10.5194/egusphere-egu26-2883",
+    "status": "EGU 2026 作者會議摘要 EGU26-2883",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "查核相同團隊在會議報告的 ORY2 位置、三分量位移與不確定度，與期刊原文相符。",
+    "dossierIds": [
+      "G08-002"
+    ],
+    "variants": [
+      {
+        "title": "Seafloor deformation in Taiwan revealed by GNSS-acoustic measurements",
+        "url": "https://meetingorganizer.copernicus.org/EGU26/EGU26-2883.html",
+        "year": 2026,
+        "status": "EGU 2026 作者會議摘要 EGU26-2883",
+        "verificationScope": "查核相同團隊在會議報告的 ORY2 位置、三分量位移與不確定度，與期刊原文相符。",
+        "dossierIds": [
+          "G08-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-002-M",
+    "title": "Strain Partitioning in the Southern Ryukyu Margin Revealed by Seafloor Geodetic and Seismological Observations",
+    "url": "https://doi.org/10.1029/2022GL098218",
+    "authors": [
+      "Horng-Yue Chen",
+      "Ya-Ju Hsu",
+      "Ryoya Ikuta",
+      "Hsin Tung",
+      "Chi-Hsien Tang",
+      "Chin-Shang Ku",
+      "Hsuan-Han Su",
+      "Pei-Ru Jian",
+      "Masataka Ando",
+      "Toshiaki Tsujii"
+    ],
+    "year": 2022,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1029/2022GL098218",
+    "status": "Geophysical Research Letters 49，e2022GL098218",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "作者 2026 年論文所引 GNSS-A 前作，核對船上衛星定位結合海底基樁聲學測距的方法。",
+    "dossierIds": [
+      "G08-002"
+    ],
+    "variants": [
+      {
+        "title": "Strain Partitioning in the Southern Ryukyu Margin Revealed by Seafloor Geodetic and Seismological Observations",
+        "url": "https://doi.org/10.1029/2022GL098218",
+        "year": 2022,
+        "status": "Geophysical Research Letters 49，e2022GL098218",
+        "verificationScope": "作者 2026 年論文所引 GNSS-A 前作，核對船上衛星定位結合海底基樁聲學測距的方法。",
+        "dossierIds": [
+          "G08-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-002-O",
+    "title": "Surface deformation due to shear and tensile faults in a half-space",
+    "url": "https://doi.org/10.1785/BSSA0750041135",
+    "authors": [
+      "Yoshimitsu Okada"
+    ],
+    "year": 1985,
+    "date": null,
+    "type": "paper",
+    "doi": "10.1785/BSSA0750041135",
+    "status": "Bulletin of the Seismological Society of America 75，1135–1154",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "查核均勻彈性半空間中點源及矩形斷層的地表位移解析解，作為 2026 年論文的前向模型依據。",
+    "dossierIds": [
+      "G08-002"
+    ],
+    "variants": [
+      {
+        "title": "Surface deformation due to shear and tensile faults in a half-space",
+        "url": "https://doi.org/10.1785/BSSA0750041135",
+        "year": 1985,
+        "status": "Bulletin of the Seismological Society of America 75，1135–1154",
+        "verificationScope": "查核均勻彈性半空間中點源及矩形斷層的地表位移解析解，作為 2026 年論文的前向模型依據。",
+        "dossierIds": [
+          "G08-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-002-I",
+    "title": "Hsu, Ya-Ju | Institute of Earth Sciences, Academia Sinica",
+    "url": "https://www.earth.sinica.edu.tw/en/member/detail/61",
+    "authors": [
+      "Institute of Earth Sciences, Academia Sinica"
+    ],
+    "year": null,
+    "date": null,
+    "type": "institution",
+    "doi": null,
+    "status": "中央研究院地球科學研究所許雅儒研究員資料",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "核對研究員署名、所屬單位與地震週期形變、測地學研究方向。",
+    "dossierIds": [
+      "G08-002"
+    ],
+    "variants": [
+      {
+        "title": "Hsu, Ya-Ju | Institute of Earth Sciences, Academia Sinica",
+        "url": "https://www.earth.sinica.edu.tw/en/member/detail/61",
+        "year": null,
+        "status": "中央研究院地球科學研究所許雅儒研究員資料",
+        "verificationScope": "核對研究員署名、所屬單位與地震週期形變、測地學研究方向。",
+        "dossierIds": [
+          "G08-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-003-P",
+    "type": "paper",
+    "title": "A family of dual-anion-based sodium superionic conductors for all-solid-state sodium-ion batteries",
+    "url": "https://doi.org/10.1038/s41563-024-02011-x",
+    "authors": [
+      "Xiaoting Lin",
+      "Shumin Zhang",
+      "Menghao Yang",
+      "Biwei Xiao",
+      "Yang Zhao",
+      "Jing Luo",
+      "Jiamin Fu",
+      "Changhong Wang",
+      "Xiaona Li",
+      "Weihan Li",
+      "Feipeng Yang",
+      "Hui Duan",
+      "Jianwen Liang",
+      "Bolin Fu",
+      "Hamidreza Abdolvand",
+      "Jinghua Guo",
+      "Graham King",
+      "Xueliang Sun"
+    ],
+    "year": 2025,
+    "date": "2024-10-01",
+    "doi": "10.1038/s41563-024-02011-x",
+    "status": "Nature Materials 24, 83–91（2025 年卷期，2024-10-01 線上發表）",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "核對圖 1–3、導電率及同步輻射方法、作者分工、不同電解質的材料與電池結果。",
+    "dossierIds": [
+      "G08-003"
+    ],
+    "variants": [
+      {
+        "title": "A family of dual-anion-based sodium superionic conductors for all-solid-state sodium-ion batteries",
+        "url": "https://doi.org/10.1038/s41563-024-02011-x",
+        "year": 2025,
+        "status": "Nature Materials 24, 83–91（2025 年卷期，2024-10-01 線上發表）",
+        "verificationScope": "核對圖 1–3、導電率及同步輻射方法、作者分工、不同電解質的材料與電池結果。",
+        "dossierIds": [
+          "G08-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-003-D",
+    "type": "dataset",
+    "title": "Source Data Fig. 1 — synthesis and conductivity",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-024-02011-x/MediaObjects/41563_2024_2011_MOESM3_ESM.xlsx",
+    "authors": [
+      "Xiaoting Lin",
+      "Shumin Zhang",
+      "Menghao Yang",
+      "Biwei Xiao",
+      "Yang Zhao",
+      "Jing Luo",
+      "Jiamin Fu",
+      "Changhong Wang",
+      "Xiaona Li",
+      "Weihan Li",
+      "Feipeng Yang",
+      "Hui Duan",
+      "Jianwen Liang",
+      "Bolin Fu",
+      "Hamidreza Abdolvand",
+      "Jinghua Guo",
+      "Graham King",
+      "Xueliang Sun"
+    ],
+    "year": 2024,
+    "date": "2024-10-01",
+    "doi": null,
+    "status": "作者隨論文公開之原始繪圖工作簿",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "直接讀取 Figure 1b 的溫度、x=1.0 的電導率以及 Figure 1g 的三種室溫數據；檢查擬合欄與量測欄。",
+    "dossierIds": [
+      "G08-003"
+    ],
+    "variants": [
+      {
+        "title": "Source Data Fig. 1 — synthesis and conductivity",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-024-02011-x/MediaObjects/41563_2024_2011_MOESM3_ESM.xlsx",
+        "year": 2024,
+        "status": "作者隨論文公開之原始繪圖工作簿",
+        "verificationScope": "直接讀取 Figure 1b 的溫度、x=1.0 的電導率以及 Figure 1g 的三種室溫數據；檢查擬合欄與量測欄。",
+        "dossierIds": [
+          "G08-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-003-B",
+    "type": "dataset",
+    "title": "Source Data Fig. 3 — cell electrochemistry",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-024-02011-x/MediaObjects/41563_2024_2011_MOESM5_ESM.xlsx",
+    "authors": [
+      "Xiaoting Lin",
+      "Shumin Zhang",
+      "Menghao Yang",
+      "Biwei Xiao",
+      "Yang Zhao",
+      "Jing Luo",
+      "Jiamin Fu",
+      "Changhong Wang",
+      "Xiaona Li",
+      "Weihan Li",
+      "Feipeng Yang",
+      "Hui Duan",
+      "Jianwen Liang",
+      "Bolin Fu",
+      "Hamidreza Abdolvand",
+      "Jinghua Guo",
+      "Graham King",
+      "Xueliang Sun"
+    ],
+    "year": 2024,
+    "date": "2024-10-01",
+    "doi": null,
+    "status": "作者隨論文公開之原始繪圖工作簿",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "讀取 Figure 3g 全部 700 筆圈號、充放電比容量與已列效率。",
+    "dossierIds": [
+      "G08-003"
+    ],
+    "variants": [
+      {
+        "title": "Source Data Fig. 3 — cell electrochemistry",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-024-02011-x/MediaObjects/41563_2024_2011_MOESM5_ESM.xlsx",
+        "year": 2024,
+        "status": "作者隨論文公開之原始繪圖工作簿",
+        "verificationScope": "讀取 Figure 3g 全部 700 筆圈號、充放電比容量與已列效率。",
+        "dossierIds": [
+          "G08-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-003-I",
+    "type": "institution",
+    "title": "Western University — 2025 publications",
+    "url": "https://www.eng.uwo.ca/mies/Publications/2025/index.html",
+    "authors": [
+      "Western University"
+    ],
+    "year": 2025,
+    "date": null,
+    "doi": null,
+    "status": "西安大略大學工程學院著作目錄",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "核對研究題名、團隊與發表卷期。",
+    "dossierIds": [
+      "G08-003"
+    ],
+    "variants": [
+      {
+        "title": "Western University — 2025 publications",
+        "url": "https://www.eng.uwo.ca/mies/Publications/2025/index.html",
+        "year": 2025,
+        "status": "西安大略大學工程學院著作目錄",
+        "verificationScope": "核對研究題名、團隊與發表卷期。",
+        "dossierIds": [
+          "G08-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-003-L",
+    "type": "institution",
+    "title": "Advanced Light Source — Beamline 8.0.1",
+    "url": "https://als.lbl.gov/beamlines/8-0-1/",
+    "authors": [
+      "Lawrence Berkeley National Laboratory, Advanced Light Source"
+    ],
+    "year": null,
+    "date": null,
+    "doi": null,
+    "status": "勞倫斯柏克萊國家實驗室官方光束線資料",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "核對軟 X 光吸收光譜設施與 Jinghua Guo 的光束線關係。論文方法另列本研究使用的兩條線站。",
+    "dossierIds": [
+      "G08-003"
+    ],
+    "variants": [
+      {
+        "title": "Advanced Light Source — Beamline 8.0.1",
+        "url": "https://als.lbl.gov/beamlines/8-0-1/",
+        "year": null,
+        "status": "勞倫斯柏克萊國家實驗室官方光束線資料",
+        "verificationScope": "核對軟 X 光吸收光譜設施與 Jinghua Guo 的光束線關係。論文方法另列本研究使用的兩條線站。",
+        "dossierIds": [
+          "G08-003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-004-P",
+    "type": "paper",
+    "title": "Variations on Five-Dimensional Sphere Packings",
+    "url": "https://doi.org/10.1007/s00454-026-00841-x",
+    "authors": [
+      "Henry Cohn",
+      "Isaac Rajagopal"
+    ],
+    "year": 2026,
+    "date": "2026-07-04",
+    "doi": "10.1007/s00454-026-00841-x",
+    "status": "Discrete & Computational Geometry 76, 1660–1678",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "查讀作者隸屬、第 2 節的構形、反射式、定理 2.1、表一及第 3 節猜想。",
+    "dossierIds": [
+      "G08-004"
+    ],
+    "variants": [
+      {
+        "title": "Variations on Five-Dimensional Sphere Packings",
+        "url": "https://doi.org/10.1007/s00454-026-00841-x",
+        "year": 2026,
+        "status": "Discrete & Computational Geometry 76, 1660–1678",
+        "verificationScope": "查讀作者隸屬、第 2 節的構形、反射式、定理 2.1、表一及第 3 節猜想。",
+        "dossierIds": [
+          "G08-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-004-F",
+    "type": "preprint",
+    "title": "Variations on five-dimensional sphere packings",
+    "url": "https://arxiv.org/html/2412.00937v3",
+    "authors": [
+      "Henry Cohn",
+      "Isaac Rajagopal"
+    ],
+    "year": 2026,
+    "date": "2026-03-04",
+    "doi": "10.48550/arXiv.2412.00937",
+    "status": "arXiv v3 作者稿",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "對讀表 2.1 的九欄完整重數與第 2 節分層構造，對照第 3 節延伸條件。",
+    "dossierIds": [
+      "G08-004"
+    ],
+    "variants": [
+      {
+        "title": "Variations on five-dimensional sphere packings",
+        "url": "https://arxiv.org/html/2412.00937v3",
+        "year": 2026,
+        "status": "arXiv v3 作者稿",
+        "verificationScope": "對讀表 2.1 的九欄完整重數與第 2 節分層構造，對照第 3 節延伸條件。",
+        "dossierIds": [
+          "G08-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-004-I",
+    "type": "institution",
+    "title": "Data for “Variations on five-dimensional sphere packings”",
+    "url": "https://hdl.handle.net/1721.1/157699",
+    "authors": [
+      "Henry Cohn",
+      "Isaac Rajagopal"
+    ],
+    "year": 2024,
+    "date": "2024-12-01",
+    "doi": null,
+    "status": "MIT Open Scholarship 資料典藏",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "核對典藏作者、發行日、固定識別碼及說明文件的座標與程式清單。",
+    "dossierIds": [
+      "G08-004"
+    ],
+    "variants": [
+      {
+        "title": "Data for “Variations on five-dimensional sphere packings”",
+        "url": "https://hdl.handle.net/1721.1/157699",
+        "year": 2024,
+        "status": "MIT Open Scholarship 資料典藏",
+        "verificationScope": "核對典藏作者、發行日、固定識別碼及說明文件的座標與程式清單。",
+        "dossierIds": [
+          "G08-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-004-D",
+    "type": "code",
+    "title": "verify.jl — author verification of the kissing configurations",
+    "url": "https://dspace.mit.edu/bitstreams/f16936c7-70cb-46cf-8767-647495a01c15/download",
+    "authors": [
+      "Henry Cohn",
+      "Isaac Rajagopal"
+    ],
+    "year": 2024,
+    "date": "2024-12-01",
+    "doi": null,
+    "status": "MIT 典藏所附作者 Julia 程式",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "查讀有理數解析、範數與內積界、兩兩重數。本站使用獨立撰寫的 Python 交叉計算。",
+    "dossierIds": [
+      "G08-004"
+    ],
+    "variants": [
+      {
+        "title": "verify.jl — author verification of the kissing configurations",
+        "url": "https://dspace.mit.edu/bitstreams/f16936c7-70cb-46cf-8767-647495a01c15/download",
+        "year": 2024,
+        "status": "MIT 典藏所附作者 Julia 程式",
+        "verificationScope": "查讀有理數解析、範數與內積界、兩兩重數。本站使用獨立撰寫的 Python 交叉計算。",
+        "dossierIds": [
+          "G08-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08-004-Q",
+    "type": "preprint",
+    "title": "A note on five dimensional kissing arrangements",
+    "url": "https://arxiv.org/abs/2301.08272",
+    "authors": [
+      "Ferenc Szöllősi"
+    ],
+    "year": 2023,
+    "date": "2023-01-19",
+    "doi": "10.48550/arXiv.2301.08272",
+    "status": "Q₅ 原始發現報告",
+    "verifiedOn": "2026-12-03",
+    "verificationScope": "核對摘要所述的 40 球構形與已有排列分類的關係。",
+    "dossierIds": [
+      "G08-004"
+    ],
+    "variants": [
+      {
+        "title": "A note on five dimensional kissing arrangements",
+        "url": "https://arxiv.org/abs/2301.08272",
+        "year": 2023,
+        "status": "Q₅ 原始發現報告",
+        "verificationScope": "核對摘要所述的 40 球構形與已有排列分類的關係。",
+        "dossierIds": [
+          "G08-004"
+        ]
+      }
+    ]
+  },
+  {
     "id": "G07-001-P",
     "type": "paper",
     "title": "A sub-Earth-mass planet orbiting Barnard’s star",

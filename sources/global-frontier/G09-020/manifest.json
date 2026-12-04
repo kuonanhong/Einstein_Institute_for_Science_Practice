@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-020",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-020/check.py",
+      "sha256": "f819cf821ad8621e5c352aff151c0bd6a57da59aac0ffa10226a33db561828c2"
+    },
+    "summary": "把論文的模型井深區間除以 85 mK 的熱能。 程式輸出 0.09 eV = 12287.14 kBT  0.44 eV = 60070.45 kBT。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。把論文的模型井深區間除以 85 mK 的熱能。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

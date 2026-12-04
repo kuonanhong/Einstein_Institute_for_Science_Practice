@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-052",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-052/check.py",
+      "sha256": "0e6e449378e36dd301b0f47cf1cebdabc0dfc4636eca88925443934a8fd549d5"
+    },
+    "summary": "0.03 星等對應約 1.39% 的距離變動。示例所需修正約 0.173 星等。"
+  },
+  "notes": [
+    "讀摘要、距離模數差分式與測光敏感度比較。另對照 Planck 基準模型結果。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

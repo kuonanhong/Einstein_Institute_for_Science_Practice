@@ -251,6 +251,11 @@
     "dossierIds": [
       "D-E02",
       "B01-006",
+      "G09-045",
+      "G09-046",
+      "G09-047",
+      "G09-048",
+      "G09-049",
       "G04-011",
       "G03-011",
       "G02-011",
@@ -259,6 +264,8 @@
     "disciplineIds": [
       "E02",
       "X01",
+      "E05",
+      "P07",
       "X05",
       "X04",
       "E06",
@@ -294,6 +301,86 @@
             "id": "B01-006-I",
             "url": "https://www.aais.pku.edu.cn/",
             "title": "北京大学前沿交叉学科研究院"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-045",
+        "relation": "Wu、Wang 等作者列北京大學天文系與科維理研究所。多個觀測團隊共同取得光譜。",
+        "sources": [
+          {
+            "id": "G09-045-A",
+            "url": "https://arxiv.org/pdf/1502.07418v2",
+            "title": "An ultraluminous quasar with a twelve-billion-solar-mass black hole at redshift 6.30（作者稿）"
+          },
+          {
+            "id": "G09-045-I",
+            "url": "https://kiaa.pku.edu.cn/info/1076/5499.htm",
+            "title": "J0100+2802 論文典藏"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-046",
+        "relation": "Jiang 等作者列北京大學科維理研究所與天文系。研究使用 Keck 的 MOSFIRE 光譜。",
+        "sources": [
+          {
+            "id": "G09-046-A",
+            "url": "https://arxiv.org/pdf/2012.06936",
+            "title": "Evidence for GN-z11 as a luminous galaxy at redshift 10.957（作者稿）"
+          },
+          {
+            "id": "G09-046-I",
+            "url": "https://english.phy.pku.edu.cn/info/1031/4665.htm",
+            "title": "GN-z11 早期光譜研究"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-047",
+        "relation": "Zhang、Tian 等列北京大學地球與空間科學學院。團隊分析活躍紅矮星 AD Leo 的射電動態譜。",
+        "sources": [
+          {
+            "id": "G09-047-A",
+            "url": "https://arxiv.org/pdf/2510.17547v1",
+            "title": "Starspots as the origin of ultrafast drifting radio bursts from an active M dwarf（作者稿）"
+          },
+          {
+            "id": "G09-047-I",
+            "url": "https://newsen.pku.edu.cn/news_events/news/research/15264.html",
+            "title": "PKU Researchers Discovered Radio Bursts from Starspots with the FAST Telescope"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-048",
+        "relation": "Mao 等列北京大學量子材料科學中心，論文另列北京師範大學的共同研究團隊。",
+        "sources": [
+          {
+            "id": "G09-048-A",
+            "url": "https://arxiv.org/pdf/2509.04012",
+            "title": "Orbital hybridization in graphene-based artificial atoms（作者稿）"
+          },
+          {
+            "id": "G09-048-I",
+            "url": "https://newsen.pku.edu.cn/news_events/news/research/14784.html",
+            "title": "Quantum leap: graphene unlocks orbital hybridization"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-049",
+        "relation": "Fu、Zhang、Jiang 等列北京大學天文系與科維理研究所。團隊對照 JWST 光譜、影像及其他波段。",
+        "sources": [
+          {
+            "id": "G09-049-A",
+            "url": "https://arxiv.org/pdf/2512.02096v1",
+            "title": "Discovery of two little red dots transitioning into quasars（作者稿第一版）"
+          },
+          {
+            "id": "G09-049-I",
+            "url": "https://kiaa.pku.edu.cn/info/1031/12032.htm",
+            "title": "Observations Reveal Little Red Dots as Growing Supermassive Black Holes"
           }
         ]
       },
@@ -411,6 +498,12 @@
     "dossierIds": [
       "D-M05",
       "B01-008",
+      "G09-040",
+      "G09-041",
+      "G09-042",
+      "G09-043",
+      "G09-044",
+      "G09-055",
       "G04-010",
       "G03-010",
       "G02-010",
@@ -419,8 +512,10 @@
     "disciplineIds": [
       "M05",
       "X02",
-      "E06",
       "P07",
+      "X01",
+      "E05",
+      "E06",
       "P03",
       "X04"
     ],
@@ -449,6 +544,102 @@
             "id": "B01-008-I",
             "url": "https://www.au.tsinghua.edu.cn/info/1062/3677.htm",
             "title": "清华大学自动化系生命基础模型实验室合作发表人工智能细胞大模型"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-040",
+        "relation": "Chang、Xue 等作者列清華物理系，另有中科院與史丹佛合作者。",
+        "sources": [
+          {
+            "id": "G09-040-A",
+            "url": "https://arxiv.org/pdf/1605.08829",
+            "title": "Experimental Observation of the Quantum Anomalous Hall Effect in a Magnetic Topological Insulator（作者稿）"
+          },
+          {
+            "id": "G09-040-I",
+            "url": "https://www.tsinghua.edu.cn/en/info/1418/14914.htm",
+            "title": "The Experimental Realization of the Quantum Anomalous Hall Effect"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-041",
+        "relation": "Lu、Zhu 等作者列清華大學電腦科學與技術系，合作者另列中國人民大學。",
+        "sources": [
+          {
+            "id": "G09-041-A",
+            "url": "https://arxiv.org/pdf/2206.00927v3",
+            "title": "DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps（作者稿）"
+          },
+          {
+            "id": "G09-041-I",
+            "url": "https://ml.cs.tsinghua.edu.cn/publications.html",
+            "title": "TSAIL publications"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-042",
+        "relation": "Wu、Xu、Wang、Long 的作者稿列清華軟體學院與 BNRist。",
+        "sources": [
+          {
+            "id": "G09-042-A",
+            "url": "https://arxiv.org/pdf/2106.13008v5",
+            "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting（作者稿）"
+          },
+          {
+            "id": "G09-042-I",
+            "url": "https://ise.thss.tsinghua.edu.cn/~mlong/",
+            "title": "Mingsheng Long 研究與著作"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-043",
+        "relation": "Wu、Hu、Liu 等作者列清華軟體學院與 BNRist。",
+        "sources": [
+          {
+            "id": "G09-043-A",
+            "url": "https://arxiv.org/pdf/2210.02186v3",
+            "title": "TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis（作者稿）"
+          },
+          {
+            "id": "G09-043-I",
+            "url": "https://ise.thss.tsinghua.edu.cn/~mlong/",
+            "title": "Mingsheng Long 研究與著作"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-044",
+        "relation": "Liu、Hu、Zhang 等列清華軟體學院，論文另列螞蟻集團合作者。",
+        "sources": [
+          {
+            "id": "G09-044-A",
+            "url": "https://arxiv.org/pdf/2310.06625v4",
+            "title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting（作者稿）"
+          },
+          {
+            "id": "G09-044-I",
+            "url": "https://ise.thss.tsinghua.edu.cn/~mlong/",
+            "title": "Mingsheng Long 研究與著作"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-055",
+        "relation": "作者稿列清華大學天文系，校方說明李菂團隊與多機構合作分析仙女座星系的中性氫。",
+        "sources": [
+          {
+            "id": "G09-055-A",
+            "url": "https://arxiv.org/pdf/2609.21854v1v1",
+            "title": "Supernova origin of galactic turbulence revealed by superbubbles（作者稿）"
+          },
+          {
+            "id": "G09-055-I",
+            "url": "https://astro.tsinghua.edu.cn/en/info/1026/2866.htm",
+            "title": "Tsinghua-led team finds that superbubbles drive turbulence in the Andromeda galaxy"
           }
         ]
       },
@@ -911,6 +1102,13 @@
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
       "B01-016",
+      "G09-028",
+      "G09-029",
+      "G09-030",
+      "G09-031",
+      "G09-032",
+      "G09-033",
+      "G09-034",
       "G04-008",
       "G03-008",
       "G02-008",
@@ -918,9 +1116,11 @@
     ],
     "disciplineIds": [
       "X05",
+      "E05",
+      "E04",
+      "P07",
       "P08",
       "E02",
-      "E05",
       "C06"
     ],
     "evidence": [
@@ -937,6 +1137,123 @@
             "id": "B01-016-I",
             "url": "https://www.t.u-tokyo.ac.jp/en/press/pr2025-11-26-002",
             "title": "Resolving the dilemma between hardware scale and computational speed in fault-tolerant quantum computers"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-028",
+        "relation": "論文署名的Kotaro Kohno來自東京大學天文學教育研究中心及早期宇宙研究中心。第一作者 Huang 署名日本國立天文台與名古屋大學。",
+        "sources": [
+          {
+            "id": "G09-028-P",
+            "url": "https://doi.org/10.1038/s41586-025-08914-2",
+            "title": "Large gas inflow driven by a matured galactic bar in the early Universe"
+          },
+          {
+            "id": "G09-028-I",
+            "url": "https://www.s.u-tokyo.ac.jp/en/press/10799/",
+            "title": "A fierce storm in a giant barred spiral galaxy 11 billion years ago"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-029",
+        "relation": "東京大學天文學教育研究中心的 Kotaro Kohno 與 Kazuhiro Shimasaku 參與跨國合作，運用引力透鏡、JWST 與 ALMA 研究同一星系。",
+        "sources": [
+          {
+            "id": "G09-029-P",
+            "url": "https://doi.org/10.1038/s41550-025-02592-w",
+            "title": "Primordial rotating disk composed of at least 15 dense star-forming clumps at cosmic dawn"
+          },
+          {
+            "id": "G09-029-I",
+            "url": "https://www.s.u-tokyo.ac.jp/en/press/10891/",
+            "title": "The galaxy was grainier than expected just after birth."
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-030",
+        "relation": "東京大學理學系研究科 Akiyoshi Tsujita 與赫特福德大學 Chiaki Kobayashi 等人合作，把 ALMA 吸收線限制與化學演化模型比對。",
+        "sources": [
+          {
+            "id": "G09-030-P",
+            "url": "https://doi.org/10.3847/2041-8213/ae36a2",
+            "title": "Upper Limit on HF(1–0) Absorption in a Dusty Star-forming Galaxy at z = 6: Constraints on Early Fluorine Enrichment"
+          },
+          {
+            "id": "G09-030-I",
+            "url": "https://www.s.u-tokyo.ac.jp/en/press/11077/",
+            "title": "No Fluorine Detected in a Galaxy 12.9 Billion Years Ago"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-031",
+        "relation": "東京大學生產技術研究所 Yusuke Yokota 與日本防災科學技術研究所 Tomohiro Inoue、Tatsuya Kubota 共同分析海底溫度。",
+        "sources": [
+          {
+            "id": "G09-031-P",
+            "url": "https://doi.org/10.1007/s10872-025-00770-y",
+            "title": "In-phase variation along the Nankai trough in the ocean bottom temperature records of DONET"
+          },
+          {
+            "id": "G09-031-I",
+            "url": "https://www.iis.u-tokyo.ac.jp/en/news/4844/",
+            "title": "Thermometers in the DONET seafloor cable seismic observation network detect synchronous ocean waves over more than 100 km"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-032",
+        "relation": "東京大學 Ryotaro Arita 團隊與東京科學大學合作，研究 (111) 取向釕酸鍶薄膜的面內自旋與面外軌道磁化耦合。",
+        "sources": [
+          {
+            "id": "G09-032-P",
+            "url": "https://doi.org/10.1002/adma.202502624",
+            "title": "Spontaneous In‐Plane Anomalous Hall Response Observed in a Ferromagnetic Oxide"
+          },
+          {
+            "id": "G09-032-I",
+            "url": "https://www.s.u-tokyo.ac.jp/en/press/10912/",
+            "title": "Discovery of the In-Plane Anomalous Hall Effect in Ferromagnetic Materials"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-033",
+        "relation": "東京大學 Ryo Shimano 團隊以時間解析磁光影像觀察多晶 Mn₃Sn 中的磁八極序切換。",
+        "sources": [
+          {
+            "id": "G09-033-P",
+            "url": "https://doi.org/10.1038/s41563-025-02402-8",
+            "title": "Ultrafast time-resolved observation of non-thermal current-induced switching in an antiferromagnetic Weyl semimetal"
+          },
+          {
+            "id": "G09-033-I",
+            "url": "https://www.s.u-tokyo.ac.jp/en/press/10998/",
+            "title": "Blink and you will miss it: magnetism switching in antiferromagnets"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-034",
+        "relation": "東京大學物理系 Kensuke Kobayashi 參與超導環研究。",
+        "sources": [
+          {
+            "id": "G09-034-P",
+            "url": "https://doi.org/10.1126/sciadv.adw6625",
+            "title": "Observation of the crossover from quantum fluxoid to half-quantum fluxoid in a chiral superconducting device"
+          },
+          {
+            "id": "G09-034-I",
+            "url": "https://resou.osaka-u.ac.jp/en/research/2025/20250904_2",
+            "title": "Topological superconductors that switch the magnetic flux quantum to a half-integer"
+          },
+          {
+            "id": "G09-034-T",
+            "url": "https://www.s.u-tokyo.ac.jp/en/press/10902/",
+            "title": "Switching Flux Quanta to Half-Integer in a Topological Superconductor"
           }
         ]
       },
@@ -1095,6 +1412,8 @@
       "D-L05",
       "D-X02",
       "B01-019",
+      "G09-008",
+      "G09-011",
       "G08-004"
     ],
     "disciplineIds": [
@@ -1106,6 +1425,7 @@
       "L05",
       "X02",
       "P04",
+      "M06",
       "M04"
     ],
     "evidence": [
@@ -1238,6 +1558,38 @@
         ]
       },
       {
+        "dossierId": "G09-008",
+        "relation": "研究合作者列 MIT 物理系。",
+        "sources": [
+          {
+            "id": "G09-008-P",
+            "url": "https://doi.org/10.1126/science.adk1348",
+            "title": "Wigner molecular crystals from multielectron moiré artificial atoms"
+          },
+          {
+            "id": "G09-008-F",
+            "url": "https://escholarship.org/uc/item/6rg4t3rw",
+            "title": "Wigner molecular crystals from multielectron moiré artificial atoms"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-011",
+        "relation": "正式稿列 Stephen Bates 與 Adam Fisch 屬 MIT。",
+        "sources": [
+          {
+            "id": "G09-011-P",
+            "url": "https://openreview.net/forum?id=33XGfHLtZg",
+            "title": "Conformal Risk Control"
+          },
+          {
+            "id": "G09-011-F",
+            "url": "https://openreview.net/pdf?id=33XGfHLtZg",
+            "title": "Conformal Risk Control"
+          }
+        ]
+      },
+      {
         "dossierId": "G08-004",
         "relation": "期刊作者隸屬與 MIT 典藏的作者名單交叉核對。",
         "sources": [
@@ -1303,6 +1655,13 @@
     "dossierIds": [
       "D-P03",
       "B01-021",
+      "G09-001",
+      "G09-002",
+      "G09-003",
+      "G09-004",
+      "G09-005",
+      "G09-006",
+      "G09-011",
       "G04-001",
       "G03-001",
       "G02-001",
@@ -1312,6 +1671,8 @@
     "disciplineIds": [
       "P03",
       "M06",
+      "E05",
+      "E03",
       "P04",
       "E02",
       "P05",
@@ -1347,6 +1708,123 @@
             "id": "B01-021-I",
             "url": "https://profiles.stanford.edu/emmanuel-candes?tab=bio",
             "title": "Emmanuel Candes — Stanford Profiles"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-001",
+        "relation": "Romani、Beleznay 列史丹佛物理系，Filippenko、Brink、Zheng 列柏克萊天文系。團隊結合 Keck 光度與光譜。",
+        "sources": [
+          {
+            "id": "G09-001-P",
+            "url": "https://doi.org/10.3847/1538-4357/ae28c5",
+            "title": "PSR J0952-0607: Tightening a Record-high Neutron Star Mass"
+          },
+          {
+            "id": "G09-001-I",
+            "url": "https://profiles.stanford.edu/roger-romani",
+            "title": "Roger Romani’s Profile"
+          },
+          {
+            "id": "G09-001-F",
+            "url": "https://arxiv.org/html/2512.05099v1",
+            "title": "PSR J0952-0607: Tightening a Record-High Neutron Star Mass"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-002",
+        "relation": "Isaac Gibbs 與 Emmanuel Candès 在 JMLR 作者頁均列 Stanford University。",
+        "sources": [
+          {
+            "id": "G09-002-P",
+            "url": "https://www.jmlr.org/papers/v25/22-1218.html",
+            "title": "Conformal Inference for Online Prediction with Arbitrary Distribution Shifts"
+          },
+          {
+            "id": "G09-002-I",
+            "url": "https://profiles.stanford.edu/emmanuel-candes",
+            "title": "Emmanuel Candes’ Profile"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-003",
+        "relation": "Barnes、Diffenbaugh、Seneviratne 合作研究，作者程式庫及校方訪談均列 Diffenbaugh 所屬的史丹佛團隊。",
+        "sources": [
+          {
+            "id": "G09-003-P",
+            "url": "https://doi.org/10.1088/1748-9326/ad91ca",
+            "title": "Combining climate models and observations to predict the time remaining until regional warming thresholds are reached"
+          },
+          {
+            "id": "G09-003-I",
+            "url": "https://news.stanford.edu/stories/2024/12/ai-predicts-earths-peak-warming",
+            "title": "AI predicts Earth’s peak warming"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-004",
+        "relation": "Shanhui Fan 的史丹佛研究室將此文列為 2025 年第 752 號成果。前期熱電研究亦列 Ginzton Laboratory。",
+        "sources": [
+          {
+            "id": "G09-004-P",
+            "url": "https://doi.org/10.1016/j.xcrp.2024.102362",
+            "title": "Nighttime electric power generation at a density of 350 mW/m² via radiative cooling"
+          },
+          {
+            "id": "G09-004-I",
+            "url": "https://shanhui.people.stanford.edu/publications-1/2025",
+            "title": "2025 publications, item 752"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-005",
+        "relation": "原文列 Feng Pan、Jennifer Dionne 等的史丹佛隸屬。校方訪談說明材料、光譜與設計團隊的合作。",
+        "sources": [
+          {
+            "id": "G09-005-P",
+            "url": "https://doi.org/10.1038/s41467-025-66502-4",
+            "title": "Room-temperature valley-selective emission in Si-MoSe₂ heterostructures enabled by high-quality-factor chiroptical cavities"
+          },
+          {
+            "id": "G09-005-I",
+            "url": "https://news.stanford.edu/stories/2025/12/quantum-communication-room-temperature-breakthrough-research",
+            "title": "Scientists achieve breakthrough on quantum signaling"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-006",
+        "relation": "期刊列 Tony Zhang、Monika Schleier-Smith 等的史丹佛物理系及 SLAC 隸屬，亦列應用物理系與 Jefferson Lab 合作者。",
+        "sources": [
+          {
+            "id": "G09-006-P",
+            "url": "https://doi.org/10.1103/4b8v-qdcj",
+            "title": "Optically accessible high-finesse millimeter-wave resonator for cavity quantum electrodynamics with atom arrays"
+          },
+          {
+            "id": "G09-006-I",
+            "url": "https://qfarm.stanford.edu/news/optically-accessible-high-finesse-millimeter-wave-resonator-cavity-quantum-electrodynamics",
+            "title": "Optically accessible high-finesse millimeter-wave resonator for cavity quantum electrodynamics with atom arrays"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-011",
+        "relation": "正式稿列 Lihua Lei 屬史丹佛。",
+        "sources": [
+          {
+            "id": "G09-011-P",
+            "url": "https://openreview.net/forum?id=33XGfHLtZg",
+            "title": "Conformal Risk Control"
+          },
+          {
+            "id": "G09-011-F",
+            "url": "https://openreview.net/pdf?id=33XGfHLtZg",
+            "title": "Conformal Risk Control"
           }
         ]
       },
@@ -1445,12 +1923,14 @@
     "dossierIds": [
       "D-P01",
       "B01-022",
+      "G09-003",
       "G07-005",
       "G04-007"
     ],
     "disciplineIds": [
       "P01",
       "X02",
+      "E03",
       "P05",
       "E06"
     ],
@@ -1484,6 +1964,27 @@
             "id": "B01-022-A",
             "url": "https://arxiv.org/html/2405.19101v2",
             "title": "Poseidon: Efficient Foundation Models for PDEs"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-003",
+        "relation": "校方訪談列共同作者 Sonia Seneviratne 為 ETH Zürich 研究者，作者程式庫亦列 ETH。",
+        "sources": [
+          {
+            "id": "G09-003-P",
+            "url": "https://doi.org/10.1088/1748-9326/ad91ca",
+            "title": "Combining climate models and observations to predict the time remaining until regional warming thresholds are reached"
+          },
+          {
+            "id": "G09-003-F",
+            "url": "https://github.com/eabarnes1010/paper_regional_thresholds_erl2024",
+            "title": "paper_regional_thresholds_erl2024"
+          },
+          {
+            "id": "G09-003-I",
+            "url": "https://news.stanford.edu/stories/2024/12/ai-predicts-earths-peak-warming",
+            "title": "AI predicts Earth’s peak warming"
           }
         ]
       },
@@ -1604,6 +2105,13 @@
     "dossierIds": [
       "D-P06",
       "B01-025",
+      "G09-001",
+      "G09-007",
+      "G09-008",
+      "G09-009",
+      "G09-010",
+      "G09-011",
+      "G09-012",
       "G04-002",
       "G03-002",
       "G02-002",
@@ -1614,8 +2122,11 @@
       "P06",
       "M06",
       "E05",
-      "E06",
+      "L06",
       "P07",
+      "X01",
+      "E02",
+      "E06",
       "X02",
       "C05"
     ],
@@ -1649,6 +2160,118 @@
             "id": "B01-025-A",
             "url": "https://arxiv.org/html/2301.09633v4",
             "title": "Prediction-Powered Inference"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-001",
+        "relation": "Filippenko、Brink、Zheng 列柏克萊天文系。",
+        "sources": [
+          {
+            "id": "G09-001-P",
+            "url": "https://doi.org/10.3847/1538-4357/ae28c5",
+            "title": "PSR J0952-0607: Tightening a Record-high Neutron Star Mass"
+          },
+          {
+            "id": "G09-001-F",
+            "url": "https://arxiv.org/html/2512.05099v1",
+            "title": "PSR J0952-0607: Tightening a Record-High Neutron Star Mass"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-007",
+        "relation": "柏克萊新聞與論文列 James Fong、Ren Ng 等的研究團隊，並記錄華盛頓大學參與的視覺量測。",
+        "sources": [
+          {
+            "id": "G09-007-P",
+            "url": "https://doi.org/10.1126/sciadv.adu1052",
+            "title": "Novel color via stimulation of individual photoreceptors at population scale"
+          },
+          {
+            "id": "G09-007-I",
+            "url": "https://news.berkeley.edu/2025/04/22/scientists-trick-the-eye-into-seeing-new-color-olo/",
+            "title": "Scientists trick the eye into seeing new color ‘olo’"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-008",
+        "relation": "期刊及加州大學典藏列柏克萊物理團隊、國家實驗室材料科學部及 MIT 物理系合作者。",
+        "sources": [
+          {
+            "id": "G09-008-P",
+            "url": "https://doi.org/10.1126/science.adk1348",
+            "title": "Wigner molecular crystals from multielectron moiré artificial atoms"
+          },
+          {
+            "id": "G09-008-I",
+            "url": "https://kavli.berkeley.edu/publications/wigner-molecular-crystals-multielectron-moir%C3%A9-artificial-atoms",
+            "title": "Wigner molecular crystals from multielectron moiré artificial atoms"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-009",
+        "relation": "Deng、Ceder 等在原文列柏克萊與勞倫斯柏克萊國家實驗室隸屬。",
+        "sources": [
+          {
+            "id": "G09-009-P",
+            "url": "https://doi.org/10.1038/s41524-024-01500-6",
+            "title": "Systematic softening in universal machine learning interatomic potentials"
+          },
+          {
+            "id": "G09-009-I",
+            "url": "https://kavli.berkeley.edu/node/2308",
+            "title": "Systematic softening in universal machine learning interatomic potentials"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-010",
+        "relation": "作者稿首頁列 Casey Y. Lam、Jessica R. Lu 均屬柏克萊天文系。另列 Sahu 團隊的後續獨立分析供比較。",
+        "sources": [
+          {
+            "id": "G09-010-P",
+            "url": "https://doi.org/10.3847/1538-4357/aced4a",
+            "title": "A Reanalysis of the Isolated Black Hole Candidate OGLE-2011-BLG-0462/MOA-2011-BLG-191"
+          },
+          {
+            "id": "G09-010-I",
+            "url": "https://news.berkeley.edu/2022/06/10/astronomers-may-have-detected-a-dark-free-floating-black-hole/",
+            "title": "Astronomers may have detected a ‘dark’ free-floating black hole"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-011",
+        "relation": "ICLR 正式稿列第一作者 Anastasios N. Angelopoulos 屬柏克萊，Bates、Fisch 屬 MIT，Lei 屬史丹佛，Schuster 屬 Google Research。",
+        "sources": [
+          {
+            "id": "G09-011-P",
+            "url": "https://openreview.net/forum?id=33XGfHLtZg",
+            "title": "Conformal Risk Control"
+          },
+          {
+            "id": "G09-011-I",
+            "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2024/EECS-2024-226.html",
+            "title": "Statistical Guarantees for Black-Box Models"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-012",
+        "relation": "期刊首頁列 Bürgmann、Taira、Allen 的柏克萊地震實驗室隸屬，第一作者 Cheng 列同濟大學。",
+        "sources": [
+          {
+            "id": "G09-012-P",
+            "url": "https://doi.org/10.1029/2025JB032164",
+            "title": "Stress Model of California: Fault-Stress Interactions Across a Complex Plate Boundary System From Focal Mechanisms of Small Earthquakes"
+          },
+          {
+            "id": "G09-012-I",
+            "url": "https://rallen.berkeley.edu/pub/",
+            "title": "Richard M. Allen — Publications"
           }
         ]
       },
@@ -1761,11 +2384,13 @@
     "dossierIds": [
       "D-P01",
       "D-E06",
+      "G09-051",
       "G06-007"
     ],
     "disciplineIds": [
       "P01",
       "E06",
+      "E05",
       "M06"
     ],
     "evidence": [
@@ -1793,6 +2418,22 @@
             "id": "E06-I",
             "url": "https://www.cam.ac.uk/stories/strongest-hints-of-biological-activity",
             "title": "Strongest hints yet of biological activity outside the solar system"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-051",
+        "relation": "劍橋大學典藏收錄本篇，合作組署名包含劍橋大學研究人員。參數來自整個 Planck 合作組。",
+        "sources": [
+          {
+            "id": "G09-051-A",
+            "url": "https://arxiv.org/pdf/1807.06209v4",
+            "title": "Planck 2018 results. VI. Cosmological parameters（作者稿）"
+          },
+          {
+            "id": "G09-051-I",
+            "url": "https://www.repository.cam.ac.uk/items/13afa496-7458-438a-b3a1-1354471b2bff",
+            "title": "Planck 2018 results VI 典藏"
           }
         ]
       },
@@ -1839,12 +2480,30 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G09-050",
       "G07-004"
     ],
     "disciplineIds": [
+      "E05",
       "E04"
     ],
     "evidence": [
+      {
+        "dossierId": "G09-050",
+        "relation": "第一作者 Bunker 列牛津大學物理系。JADES 合作團隊使用韋伯 NIRSpec 取得跨波段光譜。",
+        "sources": [
+          {
+            "id": "G09-050-A",
+            "url": "https://arxiv.org/pdf/2302.07256v2",
+            "title": "JADES NIRSpec Spectroscopy of GN-z11: Lyman-α emission and possible enhanced nitrogen abundance in a z = 10.60 luminous galaxy（作者稿）"
+          },
+          {
+            "id": "G09-050-I",
+            "url": "https://www.physics.ox.ac.uk/our-people/bunker",
+            "title": "Professor Andrew Bunker"
+          }
+        ]
+      },
       {
         "dossierId": "G07-004",
         "relation": "Thomas Monahan、Tianning Tang、Stephen Roberts 與 Thomas A. A. Adcock 均列牛津大學工程科學系。Monahan 等人將 SWOT 水面剖面與遠端地震站時間序列連結，並公開分析筆記本。",
@@ -2154,6 +2813,7 @@
     "dossierIds": [
       "D-M01",
       "D-X01",
+      "G09-054",
       "G04-003"
     ],
     "disciplineIds": [
@@ -2186,6 +2846,22 @@
             "id": "X01-I",
             "url": "https://www.ai4science.caltech.edu/projects/neural-operator.html",
             "title": "AI4Science at Caltech: Neural Operator — Solving PDEs"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-054",
+        "relation": "論文列加州理工學院 LIGO 實驗室等機構，訊號由兩座 LIGO 觀測站記錄。",
+        "sources": [
+          {
+            "id": "G09-054-A",
+            "url": "https://arxiv.org/pdf/2507.08219v3",
+            "title": "GW231123: A Binary Black Hole Merger with Total Mass 190–265 M☉（作者稿）"
+          },
+          {
+            "id": "G09-054-I",
+            "url": "https://dcc.ligo-wa.caltech.edu/LIGO-P2500026-v6/public",
+            "title": "GW231123 研究文件"
           }
         ]
       },
@@ -2542,13 +3218,34 @@
     "name": "Johns Hopkins University (JHU)",
     "country": "United States of America (USA)",
     "batch": "B03",
-    "status": "queued",
-    "statusLabel": "待盤點",
+    "status": "topic-evidence-linked",
+    "statusLabel": "已有專題證據連結",
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
-    "dossierIds": [],
-    "disciplineIds": [],
-    "evidence": []
+    "dossierIds": [
+      "G09-052"
+    ],
+    "disciplineIds": [
+      "E05"
+    ],
+    "evidence": [
+      {
+        "dossierId": "G09-052",
+        "relation": "Riess 等作者列約翰霍普金斯大學與太空望遠鏡科學研究所。NASA 公開對照兩部望遠鏡分離擁擠星場的影像。",
+        "sources": [
+          {
+            "id": "G09-052-A",
+            "url": "https://arxiv.org/pdf/2401.04773v1",
+            "title": "JWST Observations Reject Unrecognized Crowding of Cepheid Photometry as an Explanation for the Hubble Tension at 8σ Confidence（作者稿）"
+          },
+          {
+            "id": "G09-052-I",
+            "url": "https://science.nasa.gov/asset/webb/uncrowding-cepheids-in-the-near-infrared/",
+            "title": "Uncrowding Cepheids in the Near Infrared"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ni2026-066",
@@ -2894,18 +3591,108 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G09-018",
+      "G09-019",
+      "G09-020",
+      "G09-021",
+      "G09-022",
       "G04-005",
       "G03-005",
       "G02-005",
       "G01-005"
     ],
     "disciplineIds": [
+      "P05",
+      "X05",
+      "P07",
+      "E03",
+      "E04",
       "E02",
       "X06",
       "P08",
       "X01"
     ],
     "evidence": [
+      {
+        "dossierId": "G09-018",
+        "relation": "Michael Knap 列 TUM 自然科學學院物理系。這是與里德堡原子實驗團隊合作的研究。",
+        "sources": [
+          {
+            "id": "G09-018-P",
+            "url": "https://doi.org/10.1038/s41586-026-10904-x",
+            "title": "Observation of conformal field theory spectra in a quantum simulator"
+          },
+          {
+            "id": "G09-018-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13538145/",
+            "title": "作者與機構署名 · Observation of conformal field theory spectra in a quantum simulator"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-019",
+        "relation": "Lucas Berent 與 Robert Wille 的署名包含 TUM。論文由多機構量子錯誤更正研究者共同完成。",
+        "sources": [
+          {
+            "id": "G09-019-P",
+            "url": "https://doi.org/10.1038/s41467-025-63214-7",
+            "title": "Localized statistics decoding for quantum low-density parity-check codes"
+          },
+          {
+            "id": "G09-019-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12405505/",
+            "title": "作者與機構署名 · Localized statistics decoding for quantum low-density parity-check codes"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-020",
+        "relation": "Thomas Luschmann、Lukas Niekamp、Rudolf Gross 和 Hans Huebl 等列 TUM 物理系。",
+        "sources": [
+          {
+            "id": "G09-020-P",
+            "url": "https://doi.org/10.1038/s41467-026-75676-4",
+            "title": "Resolving Abrikosov vortex entry in superconducting nanostring resonators via displacement-noise spectroscopy in cavity optomechanics"
+          },
+          {
+            "id": "G09-020-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13380624/",
+            "title": "作者與機構署名 · Resolving Abrikosov vortex entry in superconducting nanostring resonators via displacement-noise spectroscopy in cavity optomechanics"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-021",
+        "relation": "Niklas Boers 列 TUM 工程與設計學院 Earth System Modelling。研究由跨校團隊完成。",
+        "sources": [
+          {
+            "id": "G09-021-P",
+            "url": "https://doi.org/10.1126/sciadv.adp0558",
+            "title": "Reconstructing historical climate fields with deep learning"
+          },
+          {
+            "id": "G09-021-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11963980/",
+            "title": "作者與機構署名 · Reconstructing historical climate fields with deep learning"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-022",
+        "relation": "Tian Li、Konrad Heidler、Xiao Xiang Zhu、Jonathan Bamber 等署名 TUM 地球觀測資料科學研究單位。",
+        "sources": [
+          {
+            "id": "G09-022-P",
+            "url": "https://doi.org/10.1038/s41467-025-55948-1",
+            "title": "Pervasive glacier retreats across Svalbard from 1985 to 2023"
+          },
+          {
+            "id": "G09-022-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11735618/",
+            "title": "作者與機構署名 · Pervasive glacier retreats across Svalbard from 1985 to 2023"
+          }
+        ]
+      },
       {
         "dossierId": "G04-005",
         "relation": "Schreiber、Hugentobler 與合作者使用 Wettzell 的 G 環形雷射。TUM 研究產出頁列出論文，公開資料由標註 TUM 的 Schreiber 與 Hugentobler 整理。",
@@ -3148,16 +3935,51 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G09-008",
+      "G09-009",
       "G08-003",
       "G02-002",
       "G02-003"
     ],
     "disciplineIds": [
-      "C05",
       "P07",
+      "X01",
+      "C05",
       "E05"
     ],
     "evidence": [
+      {
+        "dossierId": "G09-008",
+        "relation": "作者署名含 Lawrence Berkeley National Laboratory 材料科學部。",
+        "sources": [
+          {
+            "id": "G09-008-P",
+            "url": "https://doi.org/10.1126/science.adk1348",
+            "title": "Wigner molecular crystals from multielectron moiré artificial atoms"
+          },
+          {
+            "id": "G09-008-F",
+            "url": "https://escholarship.org/uc/item/6rg4t3rw",
+            "title": "Wigner molecular crystals from multielectron moiré artificial atoms"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-009",
+        "relation": "研究室典藏正文列 Lawrence Berkeley National Laboratory。",
+        "sources": [
+          {
+            "id": "G09-009-P",
+            "url": "https://doi.org/10.1038/s41524-024-01500-6",
+            "title": "Systematic softening in universal machine learning interatomic potentials"
+          },
+          {
+            "id": "G09-009-F",
+            "url": "https://ceder.berkeley.edu/publications/2025_Bowen_PES-softening.pdf",
+            "title": "Systematic softening in universal machine learning interatomic potentials"
+          }
+        ]
+      },
       {
         "dossierId": "G08-003",
         "relation": "研究使用 Advanced Light Source 取得鈉與氧 K 邊吸收光譜，作者 Yang 與 Guo 署名該設施。",
@@ -3224,17 +4046,121 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G09-034",
+      "G09-035",
+      "G09-036",
+      "G09-037",
+      "G09-038",
+      "G09-039",
       "G04-009",
       "G03-009",
       "G02-009",
       "G01-008"
     ],
     "disciplineIds": [
-      "C03",
       "P07",
+      "X05",
+      "C04",
+      "C03",
       "P06"
     ],
     "evidence": [
+      {
+        "dossierId": "G09-034",
+        "relation": "大阪大學 Yasuhiro Niimi 團隊與校內理論組、京都大學、東邦大學、復旦大學及東京大學等合作研究 Bi/Ni 雙層超導環。",
+        "sources": [
+          {
+            "id": "G09-034-P",
+            "url": "https://doi.org/10.1126/sciadv.adw6625",
+            "title": "Observation of the crossover from quantum fluxoid to half-quantum fluxoid in a chiral superconducting device"
+          },
+          {
+            "id": "G09-034-I",
+            "url": "https://resou.osaka-u.ac.jp/en/research/2025/20250904_2",
+            "title": "Topological superconductors that switch the magnetic flux quantum to a half-integer"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-035",
+        "relation": "Yusuke Kobayashi、Junichi Shiogai 與 Jobu Matsuno 等作者署名大阪大學物理系，並與日本東北大學合作。",
+        "sources": [
+          {
+            "id": "G09-035-P",
+            "url": "https://doi.org/10.1038/s42005-025-02118-w",
+            "title": "A scaling relation of vortex-induced rectification effects in a superconducting thin-film heterostructure"
+          },
+          {
+            "id": "G09-035-I",
+            "url": "https://resou.osaka-u.ac.jp/en/research/2025/20250514_4",
+            "title": "Resistance is futile: superconducting diodes are the future"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-036",
+        "relation": "Shin-ichi Kimura 在大阪大學與廣島大學等合作，分別量測 CeRhSn 面內與面外偏振的光學響應。",
+        "sources": [
+          {
+            "id": "G09-036-P",
+            "url": "https://doi.org/10.1038/s41535-025-00797-w",
+            "title": "Anisotropic non-Fermi liquid and dynamical Planckian scaling of a quasi-kagome Kondo lattice system"
+          },
+          {
+            "id": "G09-036-I",
+            "url": "https://resou.osaka-u.ac.jp/en/research/2025/20250820_2",
+            "title": "Heavy fermions entangled: Quantum computing’s new frontier?"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-037",
+        "relation": "大阪大學 Takashi Yamamoto 團隊與日本情報通信研究機構、濱松光子合作，將中性原子陣列的放光分配至積體波導。",
+        "sources": [
+          {
+            "id": "G09-037-P",
+            "url": "https://doi.org/10.1364/OPTICA.588749",
+            "title": "Waveguide-array-based multiplexed photonic interface for an atom array"
+          },
+          {
+            "id": "G09-037-I",
+            "url": "https://resou.osaka-u.ac.jp/en/research/2026/20260901_2",
+            "title": "A Multiplexed Quantum Photonic Interface for Neutral-Atom Quantum Computers"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-038",
+        "relation": "大阪大學 Ryusei Oketani 與合作者以發光光譜、拉曼與同步輻射繞射比較兩種芳香烴晶體。",
+        "sources": [
+          {
+            "id": "G09-038-P",
+            "url": "https://doi.org/10.1039/D6TC01401A",
+            "title": "Pressure-induced fluorescence enhancement and highly sensitive colour change of anthracene-introduced phenacene derivatives in solid state"
+          },
+          {
+            "id": "G09-038-I",
+            "url": "https://resou.osaka-u.ac.jp/en/research/2026/20260916_1",
+            "title": "Crystal brightens and changes color under pressure"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-039",
+        "relation": "大阪大學 Yumi Yakiyama、Junyi Han 等與慶應義塾大學合作研究碗形受體 TPA-TOS 的近紅外放光。篇名、DOI 與量子產率以皇家化學學會期刊為準。",
+        "sources": [
+          {
+            "id": "G09-039-P",
+            "url": "https://doi.org/10.1039/D5QM00818B",
+            "title": "High quantum yield NIR emission via charge transfer states in buckybowl-TPA based D–A systems"
+          },
+          {
+            "id": "G09-039-I",
+            "url": "https://resou.osaka-u.ac.jp/en/research/2026/20260210_2",
+            "title": "Generating light that deeply penetrates the body by engineering molecular shape"
+          }
+        ]
+      },
       {
         "dossierId": "G04-009",
         "relation": "共同第一作者 Ryusei Oketani、Musashi Okada 與通訊作者 Ichiro Hisaki 署名大阪大學基礎工學研究科。結構鑑定與偏振光學量測是跨組合作成果。",
@@ -3499,18 +4425,108 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G09-023",
+      "G09-024",
+      "G09-025",
+      "G09-026",
+      "G09-027",
       "G04-006",
       "G03-006",
       "G02-006",
       "G01-006"
     ],
     "disciplineIds": [
+      "X05",
+      "E02",
+      "P06",
+      "E03",
+      "C05",
       "E01",
       "P05",
       "E05",
       "P07"
     ],
     "evidence": [
+      {
+        "dossierId": "G09-023",
+        "relation": "Immanuel Bloch 同列 LMU 物理學院。研究結合馬克斯普朗克量子光學研究所等機構的冷原子工作。",
+        "sources": [
+          {
+            "id": "G09-023-P",
+            "url": "https://doi.org/10.1038/s41586-026-10356-3",
+            "title": "High-fidelity collisional quantum gates with fermionic atoms"
+          },
+          {
+            "id": "G09-023-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13083236/",
+            "title": "作者與機構署名 · High-fidelity collisional quantum gates with fermionic atoms"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-024",
+        "relation": "Alice-Agnes Gabriel 的作者隸屬包含 LMU 地球與環境科學系。論文以日本東北外海地震為研究對象。",
+        "sources": [
+          {
+            "id": "G09-024-P",
+            "url": "https://doi.org/10.1038/s41467-026-71722-3",
+            "title": "Dynamic restrengthening and fault heterogeneity explain megathrust earthquake complexity"
+          },
+          {
+            "id": "G09-024-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13323747/",
+            "title": "作者與機構署名 · Dynamic restrengthening and fault heterogeneity explain megathrust earthquake complexity"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-025",
+        "relation": "GRAVITY 合作團隊作者 A. Burkert 與 J. Stadler 等列 LMU 物理學院大學天文臺。研究結合歐洲南方天文臺的干涉觀測。",
+        "sources": [
+          {
+            "id": "G09-025-P",
+            "url": "https://doi.org/10.1038/s41586-026-10894-w",
+            "title": "Discovery of a star sensitive to the spin of Sagittarius A*"
+          },
+          {
+            "id": "G09-025-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13558046/",
+            "title": "作者與機構署名 · Discovery of a star sensitive to the spin of Sagittarius A*"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-026",
+        "relation": "Meri Räty、Julia Pongratz 列 LMU。研究以歐洲區域氣候情境評估森林組成的生物地球物理效應。",
+        "sources": [
+          {
+            "id": "G09-026-P",
+            "url": "https://doi.org/10.1038/s41467-025-64580-y",
+            "title": "Conversion from coniferous to broadleaved trees can make European forests more climate-effective"
+          },
+          {
+            "id": "G09-026-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12572288/",
+            "title": "作者與機構署名 · Conversion from coniferous to broadleaved trees can make European forests more climate-effective"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-027",
+        "relation": "Cem Yilmaz、Ali Buyruk 等署名 LMU 化學系。研究將界面力學量測與元件熱循環測試相連。",
+        "sources": [
+          {
+            "id": "G09-027-P",
+            "url": "https://doi.org/10.1038/s41467-026-70293-7",
+            "title": "Perovskite solar cells with enhanced thermal fatigue resistance under extreme temperature cycling"
+          },
+          {
+            "id": "G09-027-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13100044/",
+            "title": "作者與機構署名 · Perovskite solar cells with enhanced thermal fatigue resistance under extreme temperature cycling"
+          }
+        ]
+      },
       {
         "dossierId": "G04-006",
         "relation": "原文列 LMU 地球與環境科學系及化學系為參與單位。研究亦聯合智利 Universidad Católica del Maule、夏威夷大學及巴伐利亞自然科學典藏單位，LMU 保存已刊版本。",
@@ -5170,10 +6186,12 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
-      "D-E01"
+      "D-E01",
+      "G09-053"
     ],
     "disciplineIds": [
-      "E01"
+      "E01",
+      "P06"
     ],
     "evidence": [
       {
@@ -5189,6 +6207,22 @@
             "id": "E01-I",
             "url": "https://experts.arizona.edu/en/publications/a-485-million-year-history-of-earths-surface-temperature/",
             "title": "A 485-million-year history of Earth’s surface temperature — Research output"
+          }
+        ]
+      },
+      {
+        "dossierId": "G09-053",
+        "relation": "合作組署名含亞利桑那大學，校方紀錄說明當地望遠鏡與成像研究人員的參與。",
+        "sources": [
+          {
+            "id": "G09-053-A",
+            "url": "https://arxiv.org/pdf/2311.08680v2",
+            "title": "First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way（作者稿）"
+          },
+          {
+            "id": "G09-053-I",
+            "url": "https://news.arizona.edu/news/uarizona-astronomers-lead-efforts-reveal-black-hole-heart-our-galaxy",
+            "title": "UArizona astronomers lead efforts that reveal the black hole at the heart of our galaxy"
           }
         ]
       }

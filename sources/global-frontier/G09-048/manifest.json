@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-048",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-048/check.py",
+      "sha256": "ae04011906fd80e265c8ecd0cc9986af9e7d8503ee9a8fcd0bb0e14307bdafa2"
+    },
+    "summary": "原圖半徑給 η≈0.158。教學例反推耦合 4 meV，若忽略失諧會估成 5 meV。"
+  },
+  "notes": [
+    "查讀量子點半徑、歸一化各向異性定義、掃描穿隧圖樣與能級分裂。下列是簡化角向投影。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

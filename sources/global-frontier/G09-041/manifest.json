@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-041",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-041/check.py",
+      "sha256": "e3462d13c240d9b0668aec8bb1d5f85c868c3560909dc46ba8191c77b9cfdf74"
+    },
+    "summary": "教學例得到 1.8。論文兩個 FID 相差 1.83，較低值相對下降約 38.94%。"
+  },
+  "notes": [
+    "讀命題中的擴散 ODE 積分表示、第一階更新、CIFAR-10 摘要指標。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

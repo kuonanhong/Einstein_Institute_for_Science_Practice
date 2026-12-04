@@ -29,3 +29,9 @@
 .knowledge-detail section h2{font-size:1.3rem}
 .knowledge-detail li{margin-block:.6rem}
 .knowledge-detail summary{cursor:pointer;text-decoration:underline;text-underline-offset:.18em}
+
+.research-grid > [hidden] { display: none; }
+.edition-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 22px 0; }
+.edition-filters .search-wrap { flex: 1 1 240px; min-width: 0; }
+.edition-filters select { max-width: 100%; min-width: 0; }
+.edition-filters output { color: var(--forest); font-size: .92rem; }

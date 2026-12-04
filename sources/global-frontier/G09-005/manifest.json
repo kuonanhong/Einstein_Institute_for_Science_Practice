@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-005",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-005/check.py",
+      "sha256": "3cdf35bcb2cc04d7ccee75b7abab525f285d2282e642cbf8ededb849a5af96d8"
+    },
+    "summary": "由 0.5 換得 3 比 1，並驗算人口或輻射速率不同可產生相同偏振。"
+  },
+  "notes": [
+    "只驗算偏振定義和兩組同解，尚未擬合作者衰減曲線。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

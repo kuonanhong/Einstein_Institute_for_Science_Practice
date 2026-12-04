@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-050",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-050/check.py",
+      "sha256": "1d16c25aac547cf028a1e1be724ea405b3e9e624dfd9f41e684f4ae746227f9b"
+    },
+    "summary": "由作者的速度偏移換得約 26.11 Å，等效紅移增量約 0.02148。"
+  },
+  "notes": [
+    "查讀系統紅移、多線辨識及萊曼 α 速度偏移，與 G09-046 的早期三峰對照。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

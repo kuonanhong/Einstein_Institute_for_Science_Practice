@@ -119,7 +119,7 @@ export function validateGlobalDossier(d,disciplineIds,institutionIds){
   for(const l of d.institutionLinks)assert(d.institutionIds.includes(l.id)&&nonempty(l.relation)&&strings(l.sourceIds)&&l.sourceIds.every(id=>sources.has(id)),'Global affiliation lacks evidence');
   assert(d.sources.length>=4&&Array.isArray(d.derivation)&&d.derivation.length>=5,'Global research requires four sources and five derivation steps');
   for(const s of d.derivation)assert(nonempty(s.title)&&nonempty(s.equation)&&nonempty(s.reason)&&(nonempty(s.assumptions)||strings(s.assumptions))&&strings(s.sourceIds)&&s.sourceIds.every(id=>sources.has(id)),'Incomplete global derivation');
-  if(d.knowledgeCard||['G05','G06','G07','G08'].includes(d.collectionId)){
+  if(d.knowledgeCard||['G05','G06','G07','G08','G09'].includes(d.collectionId)){
     const k=d.knowledgeCard;
     assert(k&&['question','answer','boundary','recallQuestion','recallAnswer'].every(key=>nonempty(k[key])),'Incomplete knowledge card '+d.id);
     assert(strings(k.reasoning)&&k.reasoning.length>=3,'Knowledge card reasoning missing '+d.id);
@@ -180,6 +180,7 @@ export function loadResearch(disciplines,institutions){
   const sourceArchives=globalDossiers.map(d=>validateSourceArchive(JSON.parse(fs.readFileSync(path.join(root,'sources/global-frontier',d.id,'manifest.json'),'utf8')),globalIds));
   assert(sourceArchives.every((a,n)=>a.dossierId===globalDossiers[n].id),'Source archive must match its dossier directory');
   for(const [i,archive] of sourceArchives.entries()){
+    if(globalDossiers[i].knowledgeCard)assert(archive.exercise,archive.dossierId+': knowledge card requires an executable check');
     if(archive.exercise){
       globalDossiers[i].reproduction.tableCheck=archive.exercise;
       globalDossiers[i].reproduction.executionKind='published-summary-check';

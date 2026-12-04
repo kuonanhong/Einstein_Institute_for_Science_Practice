@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-030",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-030/check.py",
+      "sha256": "d2f38e0fc122461d1bcaf78778ab48bcfda39c2a257b3313723f9ba0acc9fb8d"
+    },
+    "summary": "核對觀測頻率、兩種速度窗的訊噪比與柱密度比"
+  },
+  "notes": [
+    "核對公開期刊稿第 3 頁兩種速度窗、連續譜、柱密度與圖 3 的比較。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "175.467 GHz, S/N 2.15 and 5.71, HF/H2 limit 2.222e-09"
+  ]
+}

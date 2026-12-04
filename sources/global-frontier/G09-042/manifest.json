@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-042",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-042/check.py",
+      "sha256": "cc618121b81dd9ceacc272dcf00f9d8ce2c0236c8124f4adf2677706ce9d96ad"
+    },
+    "summary": "教學例在延遲 4 得到 4，在延遲 2 得到 −4。原表該列 MSE 相對減少 30.14%。"
+  },
+  "notes": [
+    "查讀序列分解、自相關機制與多變量預測表 ETT 的 96 步列。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

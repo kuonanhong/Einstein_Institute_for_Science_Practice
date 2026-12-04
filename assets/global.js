@@ -19,10 +19,53 @@
       <div class="global-feature-count"><strong>${latest.count}</strong><span>本次新增導讀</span></div></section>`;
   }
   function card(d){
-    return `<article class="research-card"><div class="research-card-meta"><span>${e(d.institutionName)}</span><span>${e(d.group)}</span></div>
+    const paper=d.sources.find(s=>['paper','preprint'].includes(s.type));
+    return `<article class="research-card"><div class="research-card-meta"><span>${e(d.institutionName)}</span><span>${e(d.group)} · ${paper.year}</span></div>
       <h2><a href="#/frontier/${e(d.id)}">${e(d.title)}</a></h2><p>${e(d.researchQuestion)}</p>
       <div class="tags">${d.tags.slice(0,3).map(t=>`<span class="tag">${e(t)}</span>`).join('')}</div>
-      <div class="research-card-foot"><span>${d.derivation.length} 步推導 · ${d.sources.length} 筆來源${material(d)?.exercise?' · 附數值核對程式':''}</span><a href="#/frontier/${e(d.id)}">閱讀導讀</a></div></article>`;
+      <div class="research-card-foot"><span>${d.derivation.length} 步推導 · ${d.sources.length} 筆來源${material(d)?.exercise?' · 附數值核對程式':''}</span>
+        <a href="${e(C.safeUrl(paper.url))}" target="_blank" rel="noopener noreferrer" aria-label="原論文 · ${e(paper.title)}">原論文</a>
+        ${d.knowledgeCard?`<a href="#/cards/${e(d.id)}">知識卡</a>`:''}<a href="#/frontier/${e(d.id)}">閱讀導讀</a></div></article>`;
+  }
+  function enableFilters(ds){
+    const grid=document.querySelector('#main .research-grid');
+    const entries=Array.from(grid.children);
+    const institutions=[...D.institutions,...D.additionalInstitutions];
+    const names=new Map(institutions.map(i=>[i.id,i.nameZh||i.name]));
+    const english=new Map(institutions.map(i=>[i.id,i.name]));
+    names.set('ni2026-105','慕尼黑大學（LMU）');
+    names.set('ni2026-083','慕尼黑工業大學（TUM）');
+    names.set('ni2026-008','北京清華大學');
+    names.set('ni2026-065','約翰霍普金斯大學');
+    names.set('ni2026-199','亞利桑那大學');
+    const counts=new Map();
+    for(const d of ds)counts.set(d.institutionKey,(counts.get(d.institutionKey)||0)+1);
+    const options=Array.from(counts,([id,n])=>{
+      const label=names.get(id)||ds.find(d=>d.institutionKey===id).institutionName;
+      return `<option value="${e(id)}">${e(label)}（${n}）</option>`;
+    });
+    const bar=document.createElement('div');
+    bar.className='toolbar edition-filters';
+    bar.innerHTML=`<div class="search-wrap"><input type="search" aria-label="搜尋本頁論文與知識卡" placeholder="搜尋主題、作者、論文或 DOI"></div>
+      <select aria-label="依導讀所列主機構篩選"><option value="">全部主機構</option>${options.join('')}</select>
+      <output aria-live="polite"></output>`;
+    grid.before(bar);
+    const search=bar.querySelector('input'),select=bar.querySelector('select');
+    const index=ds.map(d=>C.normalize([d.id,d.title,d.titleEn,d.researchQuestion,d.institutionName,names.get(d.institutionKey),english.get(d.institutionKey),
+      ...d.tags,d.knowledgeCard?.question,d.knowledgeCard?.answer,
+      ...d.sources.flatMap(s=>[s.title,s.url,s.doi,s.year,...s.authors])].join(' ')));
+    function update(){
+      const terms=C.normalize(search.value).split(/\s+/);
+      let count=0;
+      entries.forEach((item,i)=>{
+        const match=(!select.value||ds[i].institutionKey===select.value)&&terms.every(t=>index[i].includes(t));
+        item.hidden=!match;
+        if(match)count++;
+      });
+      bar.querySelector('output').textContent=count?`顯示 ${count} / ${ds.length} 篇`:'查無結果，請更換關鍵字或主機構';
+    }
+    search.oninput=select.onchange=update;
+    update();
   }
   function page(id){
     const edition=D.globalCollections.find(c=>c.id===id)||D.globalCollections[0];
@@ -33,10 +76,12 @@
       <h1>${title}博士級論文導讀</h1><p>${e(edition.description)} 每一步推導附成立條件與來源。專題內可查作者隸屬、證據限制與研究實作。</p></div>
       <div class="research-stats"><div><strong>${ds.length}</strong><span>本輯導讀</span></div><div><strong>${total('derivation')}</strong><span>推導步驟</span></div><div><strong>${total('sources')}</strong><span>逐篇引用紀錄</span></div><div><strong>${total('openQuestions')}</strong><span>未解與延伸問題</span></div></div>
       <div class="form-actions"><a class="button" href="#/frontier/collection-${collection}">搜尋${title}</a>
+      <a class="button secondary" href="exports/global-${collection}-papers.csv" download>下載 ${ds.length} 篇論文閱讀清單</a>
       <a class="button secondary" href="exports/global-${collection}.md" download>${title}全文 Markdown</a><a class="button secondary" href="exports/global-${collection}-sources.csv" download>${title}逐篇來源 CSV</a>
       ${editionLinks(collection)}</div>
       <div class="research-grid">${ds.map(card).join('')}</div>
       <div class="form-actions"><a class="button secondary" href="exports/global-frontier.md" download>各輯完整導讀</a><a class="button secondary" href="exports/global-source-materials.zip" download>公開材料與核對程式</a><a class="button secondary" href="sources/global-frontier/manifest.json" download>材料與雜湊清單</a></div>`;
+    enableFilters(ds);
   }
   function cards(id){
     const main=document.querySelector('#main');
@@ -47,6 +92,7 @@
         <div class="form-actions"><a class="button secondary" href="exports/xiaoguo-knowledge-cards.zip" download>下載全部 ${ds.length} 張知識卡</a></div>
         <div class="research-grid">${ds.map(d=>`<article class="research-card"><div class="research-card-meta"><span>${e(d.institutionName)}</span><span>${e(d.id)}</span></div>
           <h2><a href="#/cards/${e(d.id)}">${e(d.knowledgeCard.question)}</a></h2><p>${e(d.knowledgeCard.answer)}</p></article>`).join('')}</div>`;
+      enableFilters(ds);
       return;
     }
     const d=ds.find(d=>d.id===id);

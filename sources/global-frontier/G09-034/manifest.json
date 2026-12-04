@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-034",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-034/check.py",
+      "sha256": "2d918ed101af357dd9de237c4ae1d248c11e74541baf3f58ca7b55120107e905"
+    },
+    "summary": "由論文兩個場週期估有效環面積及半週期偏移"
+  },
+  "notes": [
+    "核對圖 2、零場偏移、兩個環的振盪週期與相位改變的判讀。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "Effective areas (um^2): [2.154, 2.4617] Bi/Ni half-period (mT): 0.48"
+  ]
+}

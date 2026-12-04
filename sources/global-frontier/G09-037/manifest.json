@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-037",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-037/check.py",
+      "sha256": "e8e7b6b440d4052e44448797f911a7e1f28fe28bf93dcb1bf567c6f2dc033f8a"
+    },
+    "summary": "依作者稿表 I 逐路回算十個耦合率，另估背景及假設獨立時的並行點擊機率"
+  },
+  "notes": [
+    "核對期刊摘要及作者稿表 I、圖 3 附近的條件偵測機率、效率因子和串擾對照。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "Coupling (%) [0.881, 0.7774, 0.9069, 1.0106, 0.6737, 0.3369, 0.9847, 1.2179, 0.285, 0.4923] background ppm [1.6, 4.8] assuming independent channels, any click probability 0.02883"
+  ]
+}

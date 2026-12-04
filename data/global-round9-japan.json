@@ -1,0 +1,3454 @@
+[
+  {
+    "id": "G09-028",
+    "collectionId": "G09",
+    "title": "星系棒每年送進約六百個太陽質量，足夠補上新生恆星消耗的氣體嗎？",
+    "titleEn": "Large gas inflow driven by a matured galactic bar in the early Universe",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P01",
+      "M07"
+    ],
+    "institutionKey": "ni2026-016",
+    "institutionName": "東京大學",
+    "institutionIds": [
+      "ni2026-016"
+    ],
+    "institutionRelation": "論文署名的Kotaro Kohno來自東京大學天文學教育研究中心及早期宇宙研究中心。第一作者 Huang 署名日本國立天文台與名古屋大學。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-016",
+        "relation": "論文署名的Kotaro Kohno來自東京大學天文學教育研究中心及早期宇宙研究中心。第一作者 Huang 署名日本國立天文台與名古屋大學。",
+        "sourceIds": [
+          "G09-028-P",
+          "G09-028-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "summary": "在紅移 2.467 的棒旋星系，氣體的位置決定了引力矩在方位平均後還剩多少。把論文的流入率誤差帶進氣體收支，連正負號都有可能改變。",
+    "researchQuestion": "J0107a 的氣體流入率與恆星形成率接近，為什麼仍難判定中心能長期維持星暴？",
+    "whyFrontier": "速度場可以同時含閉合橢圓軌道與真正的徑向輸運。若只挑一條視線，往返運動很容易被誤認為持續流入。",
+    "prerequisites": [
+      "柱座標力矩",
+      "質量連續方程",
+      "譜線面亮度"
+    ],
+    "formalism": {
+      "equation": "Ṁin = −2πR Σ̄ ⟨vR⟩Σ",
+      "interpretation": "將圓周上每一段向內的質量通量相加，向中心輸送定義為正。",
+      "notation": [
+        "R 為半徑",
+        "Σ 為氣體面密度",
+        "j 為單位質量角動量"
+      ],
+      "assumptions": [
+        "薄盤且已去投影",
+        "時間平均後用準圓軌道近似徑向漂移"
+      ]
+    },
+    "status": "已核算指定推論。核對棒區質量收支的中央值與上下端點",
+    "methods": [
+      "把兩張質量示蹤圖旋至相同盤面與波束。",
+      "從恆星分布求平面勢梯度，逐像素計算扭矩。",
+      "以氣體質量作環帶加權，與旋轉曲線梯度合併。"
+    ],
+    "tags": [
+      "星系動力學",
+      "J0107a",
+      "角動量",
+      "ALMA",
+      "恆星形成"
+    ],
+    "derivation": [
+      {
+        "title": "從勢求局部扭矩",
+        "equation": "τz = R Fφ = −∂Φ/∂φ",
+        "reason": "棒造成非軸對稱勢，同一半徑可同時有正負力矩。",
+        "assumptions": "Φ 是單位質量的盤面引力勢。",
+        "sourceIds": [
+          "G09-028-P",
+          "G09-028-A"
+        ]
+      },
+      {
+        "title": "以氣體加權",
+        "equation": "⟨τ⟩Σ = ∫Στ dφ / ∫Σ dφ",
+        "reason": "若每個方位氣體一樣多，週期勢的導數積分為零。偏離棒軸的密度峰讓力矩留下淨值。",
+        "assumptions": "環帶取樣完整，面亮度已轉為質量。",
+        "sourceIds": [
+          "G09-028-P",
+          "G09-028-A"
+        ]
+      },
+      {
+        "title": "將角動量損失換成漂移",
+        "equation": "dj/dt ≈ (dj/dR)vR = ⟨τ⟩Σ",
+        "reason": "平坦旋轉曲線給 j=Rvc，所以負扭矩對應負的平均徑向速度。",
+        "assumptions": "忽略勢的顯含時項及壓力輸運，dj/dR 為正。",
+        "sourceIds": [
+          "G09-028-P",
+          "G09-028-A"
+        ]
+      },
+      {
+        "title": "沿圓周積分",
+        "equation": "Ṁin = −R∫ΣvR dφ",
+        "reason": "氣體面密度大時，相同的漂移速度也能產生很大的流率。",
+        "assumptions": "取固定半徑，向外速度為正。",
+        "sourceIds": [
+          "G09-028-P",
+          "G09-028-A"
+        ]
+      },
+      {
+        "title": "建立氣體帳目",
+        "equation": "dMg/dt = Ṁin − SFR − Ṁout + Ṁreturn",
+        "reason": "恆星形成會消耗氣體，恆星質量回饋又把一部分送回。",
+        "assumptions": "只計所選區域，所有項的單位為質量除以時間。",
+        "sourceIds": [
+          "G09-028-P",
+          "G09-028-A"
+        ]
+      },
+      {
+        "title": "檢查符號穩定性",
+        "equation": "579 − 500 = 79，405 − 500 = −95",
+        "reason": "固定恆星形成率且先令外流和回饋為零，僅流入率下端就讓餘額轉負。",
+        "assumptions": "這是條件式端點，未傳播恆星形成率的不確定度。",
+        "sourceIds": [
+          "G09-028-P",
+          "G09-028-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "團隊用近紅外與中性碳分布估計勢及氣體權重，棒區淨引力矩支持向內輸運。",
+        "limits": "質光比、盤傾角和氣體示蹤轉換都進入力矩圖。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-028-P",
+          "G09-028-A"
+        ]
+      },
+      {
+        "claim": "作者估計流入率為每年 579 個太陽質量，上下偏差 +188 和 −174，棒區恆星形成率約 500。",
+        "limits": "這兩個估計的空間孔徑、時間尺度和系統誤差不同。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-028-P",
+          "G09-028-A"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "將棒長、盤傾角與氣體質量轉換係數一起抽樣後，有多少半徑仍保持淨負力矩？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-028-P",
+          "G09-028-A"
+        ]
+      },
+      {
+        "question": "若中心外流與盤內恆星形成同時消耗氣體，哪些半徑還能穩定向核心供氣？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-028-P",
+          "G09-028-A",
+          "G09-028-B"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G09-028-P",
+        "title": "Large gas inflow driven by a matured galactic bar in the early Universe",
+        "url": "https://doi.org/10.1038/s41586-025-08914-2",
+        "authors": [
+          "Shuo Huang",
+          "Ryohei Kawabe",
+          "Hideki Umehata",
+          "Kotaro Kohno",
+          "Yoichi Tamura",
+          "Toshiki Saito"
+        ],
+        "year": 2025,
+        "type": "paper",
+        "status": "Nature 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對作者稿前兩節、圖 2 的力矩說明、含誤差的流入率與棒區恆星形成率。",
+        "doi": "10.1038/s41586-025-08914-2"
+      },
+      {
+        "id": "G09-028-I",
+        "title": "A fierce storm in a giant barred spiral galaxy 11 billion years ago",
+        "url": "https://www.s.u-tokyo.ac.jp/en/press/10799/",
+        "authors": [
+          "東京大學"
+        ],
+        "year": 2025,
+        "type": "institution",
+        "status": "校方研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "論文署名的Kotaro Kohno來自東京大學天文學教育研究中心及早期宇宙研究中心。第一作者 Huang 署名日本國立天文台與名古屋大學。"
+      },
+      {
+        "id": "G09-028-A",
+        "title": "Large gas inflow driven by a matured galactic bar in the early Universe",
+        "url": "https://arxiv.org/abs/2511.16078",
+        "authors": [
+          "Shuo Huang",
+          "Ryohei Kawabe",
+          "Hideki Umehata",
+          "Kotaro Kohno",
+          "Yoichi Tamura",
+          "Toshiki Saito"
+        ],
+        "year": 2025,
+        "type": "preprint",
+        "status": "同篇作者稿",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "讀圖 2 前後的角動量、氣體面密度與質量流率，注意摘要將數值取整。"
+      },
+      {
+        "id": "G09-028-B",
+        "title": "ALMA Measures Evolution of Monster Barred Spiral Galaxy",
+        "url": "https://www.nao.ac.jp/en/news/science/2025/20250522-alma.html",
+        "authors": [
+          "日本國立天文台"
+        ],
+        "year": 2025,
+        "type": "institution",
+        "status": "機構說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "比對 ALMA 的氣體示蹤與 JWST 恆星棒形態，各自提供不同資訊。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-028-I",
+        "purpose": "論文署名的Kotaro Kohno來自東京大學天文學教育研究中心及早期宇宙研究中心。第一作者 Huang 署名日本國立天文台與名古屋大學。"
+      },
+      {
+        "sourceId": "G09-028-P",
+        "purpose": "核對作者稿前兩節、圖 2 的力矩說明、含誤差的流入率與棒區恆星形成率。"
+      },
+      {
+        "sourceId": "G09-028-A",
+        "purpose": "讀圖 2 前後的角動量、氣體面密度與質量流率，注意摘要將數值取整。"
+      },
+      {
+        "sourceId": "G09-028-B",
+        "purpose": "比對 ALMA 的氣體示蹤與 JWST 恆星棒形態，各自提供不同資訊。"
+      }
+    ],
+    "reproduction": {
+      "title": "核對棒區質量收支的中央值與上下端點",
+      "inputs": "作者稿圖 2 前後的 579、+188、−174 與約 500，單位均為太陽質量／年。延伸分析需校準後的影像及譜線立方體。",
+      "baseline": "先固定形成率，略去回饋及外流。",
+      "compute": "已執行 Python 3 標準庫核算。Net supply (solar masses/year): [-95, 79, 267] ratios: [0.81, 1.158, 1.534]",
+      "scope": "已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。",
+      "steps": [
+        "把兩張質量示蹤圖旋至相同盤面與波束。",
+        "從恆星分布求平面勢梯度，逐像素計算扭矩。",
+        "以氣體質量作環帶加權，與旋轉曲線梯度合併。",
+        "把推得的流量和相同孔徑下的恆星形成率比較。"
+      ],
+      "diagnostics": [
+        "以軸對稱假圖驗證淨力矩趨近零。",
+        "改動棒位置角，檢查輸運符號。"
+      ],
+      "deliverables": [
+        "本篇附 check.py 與預期數值。",
+        "延伸實作應交付輸入來源、逐步估計表及敏感度比較。"
+      ],
+      "expectedOutcome": "中央值比率 1.158，固定分母時端點約 0.81、1.534。"
+    },
+    "knowledgeCard": {
+      "question": "J0107a 的氣體流入率與恆星形成率接近，為什麼仍難判定中心能長期維持星暴？",
+      "answer": "作者的中央估計恰好能供應星暴，但可容納的流入率範圍也包含供應不足。能維持多久還取決於外流、恆星回饋與原有庫存。",
+      "reasoning": [
+        "先依氣體的位置加權棒施加的力矩，判斷它是否失去角動量。",
+        "把淨漂移換成每年跨過環帶的質量，作者估計為 579 個太陽質量。",
+        "暫時只扣每年約 500 個太陽質量的恆星形成，餘額在流入率兩端為 −95 和 +267。"
+      ],
+      "boundary": "瞬時流率難以指定星暴壽命，還得追蹤同一區域的氣體庫存。",
+      "recallQuestion": "若另有每年 100 個太陽質量的外流，回饋先略去，中央估計的收支是多少？",
+      "recallAnswer": "579 − 500 − 100 = −21 個太陽質量／年。此時庫存會下降。",
+      "sourceIds": [
+        "G09-028-P",
+        "G09-028-A",
+        "G09-028-B"
+      ]
+    }
+  },
+  {
+    "id": "G09-029",
+    "collectionId": "G09",
+    "title": "宇宙葡萄星系的氣體平順旋轉，為什麼還能碎裂成至少十五個恆星形成團塊？",
+    "titleEn": "Primordial rotating disk composed of at least 15 dense star-forming clumps at cosmic dawn",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "M07",
+      "P01"
+    ],
+    "institutionKey": "ni2026-016",
+    "institutionName": "東京大學",
+    "institutionIds": [
+      "ni2026-016"
+    ],
+    "institutionRelation": "東京大學天文學教育研究中心的 Kotaro Kohno 與 Kazuhiro Shimasaku 參與跨國合作，運用引力透鏡、JWST 與 ALMA 研究同一星系。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-016",
+        "relation": "東京大學天文學教育研究中心的 Kotaro Kohno 與 Kazuhiro Shimasaku 參與跨國合作，運用引力透鏡、JWST 與 ALMA 研究同一星系。",
+        "sourceIds": [
+          "G09-029-P",
+          "G09-029-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "summary": "把盤面擾動分成不同波長。長波受到旋轉穩定，短波受到壓力穩定。若兩者之間出現增長帶，整體速度梯度平滑也能伴隨細碎亮斑。",
+    "researchQuestion": "一個規則旋轉的星系盤，如何同時容許局部自重使氣體碎裂？",
+    "whyFrontier": "透鏡放大會同時改變有效解析度與團塊可見度。要把結構和盤失穩連起來，必須讓同一源的多幅像在共同的透鏡模型下吻合。",
+    "prerequisites": [
+      "流體擾動",
+      "傅立葉模態",
+      "本輪頻率"
+    ],
+    "formalism": {
+      "equation": "ω² = κ² − 2πGΣk + c²k²，k>0",
+      "interpretation": "三項各代表旋轉回復、自重吸引、壓力回復，負的平方頻率意味著指數成長解。",
+      "notation": [
+        "κ 是本輪頻率",
+        "Σ 是面密度",
+        "c 是有效速度彌散",
+        "k 是徑向波數"
+      ],
+      "assumptions": [
+        "軸對稱局部擾動",
+        "薄而單一的流體盤，使用常數有效壓力係數"
+      ]
+    },
+    "status": "已核算指定推論。從作者稿的 Q 範圍計算薄盤線性增長率",
+    "methods": [
+      "對每個透鏡像擬合共同的源平面亮度模型。",
+      "把旋轉場與彌散場先卷積波束再擬合。",
+      "從旋轉曲線求 κ，按環帶估計 Σ 及 Q。"
+    ],
+    "tags": [
+      "宇宙葡萄",
+      "引力透鏡",
+      "Toomre不穩定性",
+      "JWST",
+      "ALMA"
+    ],
+    "derivation": [
+      {
+        "title": "線性化守恆式",
+        "equation": "ωδΣ = kΣδu",
+        "reason": "平面波 exp[i(kR−ωt)] 將連續方程轉為代數關係。",
+        "assumptions": "背景量在一個波長內變化很慢。",
+        "sourceIds": [
+          "G09-029-P",
+          "G09-029-B"
+        ]
+      },
+      {
+        "title": "求盤面擾動勢",
+        "equation": "δΦ(0) = −2πGδΣ/k",
+        "reason": "盤外解隨高度按 exp(−k abs(z)) 衰減，跨過薄盤的法向導數跳躍為 4πGδΣ。",
+        "assumptions": "質量集中於 z=0。",
+        "sourceIds": [
+          "G09-029-P",
+          "G09-029-B"
+        ]
+      },
+      {
+        "title": "消去方位速度",
+        "equation": "(ω²−κ²)δu = ωk(c²δΣ/Σ + δΦ)",
+        "reason": "徑向與方位的科氏耦合留下本輪項。代回前兩式即得色散關係。",
+        "assumptions": "忽略黏滯與磁場，線性壓力擾動。",
+        "sourceIds": [
+          "G09-029-P",
+          "G09-029-B"
+        ]
+      },
+      {
+        "title": "找最易失穩的尺度",
+        "equation": "k* = πGΣ/c²，ω²min = κ² − (πGΣ/c)²",
+        "reason": "對 k 微分，正的二階導數保證這是極小值。",
+        "assumptions": "c>0，局部模型可解析該尺度。",
+        "sourceIds": [
+          "G09-029-P",
+          "G09-029-B"
+        ]
+      },
+      {
+        "title": "將增長率無因次化",
+        "equation": "Q = κc/(πGΣ)，γ/κ = √(Q⁻²−1)",
+        "reason": "Q 小於一時令 ω=iγ。代入 0.2 和 0.3 得 4.90 和 3.18，可看出有效速度彌散如何限制增長。",
+        "assumptions": "只描述線性早期。厚盤會削弱短波自重。",
+        "sourceIds": [
+          "G09-029-P",
+          "G09-029-A",
+          "G09-029-B"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "紅移 6.072 的 Cosmic Grapes 經重建有至少 15 個緻密恆星形成區，冷氣體仍呈有序旋轉。",
+        "limits": "團塊數是目前解析度下的下限，需辨識同一源的多重像。",
+        "evidenceLevel": "abstract",
+        "sourceIds": [
+          "G09-029-P",
+          "G09-029-I",
+          "G09-029-A"
+        ]
+      },
+      {
+        "claim": "作者稿報告 Q 約 0.2–0.3，並列出約 10–60 pc 的有效半徑。",
+        "limits": "氣體質量轉換、厚度及波束展寬會改變 Q。有效半徑也可能隨重建版本調整。",
+        "evidenceLevel": "abstract",
+        "sourceIds": [
+          "G09-029-P",
+          "G09-029-A"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "把模擬星系經同一透鏡、噪聲和點擴散函數前向成像，能解釋多少團塊數差距？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-029-P",
+          "G09-029-I",
+          "G09-029-A"
+        ]
+      },
+      {
+        "question": "納入盤厚與恆星引力後，增長最快模態和觀測團塊間距是否仍相容？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-029-P",
+          "G09-029-A",
+          "G09-029-B"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G09-029-P",
+        "title": "Primordial rotating disk composed of at least 15 dense star-forming clumps at cosmic dawn",
+        "url": "https://doi.org/10.1038/s41550-025-02592-w",
+        "authors": [
+          "Seiji Fujimoto 等"
+        ],
+        "year": 2025,
+        "type": "paper",
+        "status": "Nature Astronomy 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對期刊摘要、作者稿摘要與校方說明。以下 Q 範圍採作者稿的薄盤估計。",
+        "doi": "10.1038/s41550-025-02592-w"
+      },
+      {
+        "id": "G09-029-I",
+        "title": "The galaxy was grainier than expected just after birth.",
+        "url": "https://www.s.u-tokyo.ac.jp/en/press/10891/",
+        "authors": [
+          "東京大學"
+        ],
+        "year": 2025,
+        "type": "institution",
+        "status": "校方研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "東京大學天文學教育研究中心的 Kotaro Kohno 與 Kazuhiro Shimasaku 參與跨國合作，運用引力透鏡、JWST 與 ALMA 研究同一星系。"
+      },
+      {
+        "id": "G09-029-A",
+        "title": "Primordial Rotating Disk Composed of ≥15 Dense Star-Forming Clumps at Cosmic Dawn",
+        "url": "https://arxiv.org/abs/2402.18543",
+        "authors": [
+          "Seiji Fujimoto 等"
+        ],
+        "year": 2024,
+        "type": "preprint",
+        "status": "同篇作者稿",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對源平面的團塊數量、半光半徑與 Toomre 參數估計。"
+      },
+      {
+        "id": "G09-029-B",
+        "title": "I. Gravitational Stability of Uniformly Rotating Disks",
+        "url": "https://doi.org/10.1093/mnras/130.2.97",
+        "authors": [
+          "P. Goldreich",
+          "D. Lynden-Bell"
+        ],
+        "year": 1965,
+        "type": "paper",
+        "status": "延伸論文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "對照旋轉自重盤穩定性。下列為忽略垂向厚度的局部流體極限。",
+        "doi": "10.1093/mnras/130.2.97"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-029-I",
+        "purpose": "東京大學天文學教育研究中心的 Kotaro Kohno 與 Kazuhiro Shimasaku 參與跨國合作，運用引力透鏡、JWST 與 ALMA 研究同一星系。"
+      },
+      {
+        "sourceId": "G09-029-P",
+        "purpose": "核對期刊摘要、作者稿摘要與校方說明。以下 Q 範圍採作者稿的薄盤估計。"
+      },
+      {
+        "sourceId": "G09-029-A",
+        "purpose": "核對源平面的團塊數量、半光半徑與 Toomre 參數估計。"
+      },
+      {
+        "sourceId": "G09-029-B",
+        "purpose": "對照旋轉自重盤穩定性。下列為忽略垂向厚度的局部流體極限。"
+      }
+    ],
+    "reproduction": {
+      "title": "從作者稿的 Q 範圍計算薄盤線性增長率",
+      "inputs": "程式採 Q=0.2 與 0.3。影像重建另需各透鏡像、放大矩陣與氣體速度立方體。",
+      "baseline": "比較無厚度的單組分氣體盤與具有有限尺度高的盤。",
+      "compute": "已執行 Python 3 標準庫核算。Q=0.2, growth/kappa=4.89898\nQ=0.3, growth/kappa=3.17980",
+      "scope": "已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。",
+      "steps": [
+        "對每個透鏡像擬合共同的源平面亮度模型。",
+        "把旋轉場與彌散場先卷積波束再擬合。",
+        "從旋轉曲線求 κ，按環帶估計 Σ 及 Q。",
+        "將最快模態波長和源平面團塊間距比較。"
+      ],
+      "diagnostics": [
+        "保留一幅像做預測檢驗。",
+        "改用有限厚度自重因子，觀察短波端移動。"
+      ],
+      "deliverables": [
+        "本篇附 check.py 與預期數值。",
+        "延伸實作應交付輸入來源、逐步估計表及敏感度比較。"
+      ],
+      "expectedOutcome": "理想薄盤模型給 γ/κ 約 3.18–4.90。"
+    },
+    "knowledgeCard": {
+      "question": "一個規則旋轉的星系盤，如何同時容許局部自重使氣體碎裂？",
+      "answer": "規則旋轉描寫平均流場。局部擾動還要比較自重、旋轉與壓力。作者估計的 Q 約 0.2–0.3，在薄氣體盤模型下有可快速成長的模態。",
+      "reasoning": [
+        "透鏡放大使原本混在一起的發光區能夠分開。",
+        "ALMA 的平滑速度場提供整體旋轉的資訊，局部壓縮則由色散關係檢驗。",
+        "令 Q 跨過一，最小平方頻率隨之換號。"
+      ],
+      "boundary": "線性理論能預測不穩定波長，實際團塊數還取決於冷卻、回饋、合併與解析度。",
+      "recallQuestion": "若 Q 原為 0.25，只把有效速度彌散翻倍，其餘固定，盤會穩定嗎？",
+      "recallAnswer": "Q 變為 0.50，仍有增長帶。要到臨界值需要四倍的初始彌散。",
+      "sourceIds": [
+        "G09-029-P",
+        "G09-029-A",
+        "G09-029-B"
+      ]
+    }
+  },
+  {
+    "id": "G09-030",
+    "collectionId": "G09",
+    "title": "看不清一條吸收線，如何限制早期宇宙的氟富集？",
+    "titleEn": "Upper Limit on HF(1–0) Absorption in a Dusty Star-forming Galaxy at z = 6: Constraints on Early Fluorine Enrichment",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "C04",
+      "M06"
+    ],
+    "institutionKey": "ni2026-016",
+    "institutionName": "東京大學",
+    "institutionIds": [
+      "ni2026-016"
+    ],
+    "institutionRelation": "東京大學理學系研究科 Akiyoshi Tsujita 與赫特福德大學 Chiaki Kobayashi 等人合作，把 ALMA 吸收線限制與化學演化模型比對。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-016",
+        "relation": "東京大學理學系研究科 Akiyoshi Tsujita 與赫特福德大學 Chiaki Kobayashi 等人合作，把 ALMA 吸收線限制與化學演化模型比對。",
+        "sourceIds": [
+          "G09-030-P",
+          "G09-030-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "summary": "預先決定的氣體速度窗與依吸收訊號選出的窄窗，對隨機起伏的敏感度不同。先追溯選窗規則，再把保守上限換成氟化氫與分子氫的柱密度比。",
+    "researchQuestion": "同一星系的氟化氫譜線，為何可以讀出 2.2σ 與 5.7σ，作者最後仍報上限？",
+    "whyFrontier": "這個年輕星系有助區分大質量恆星和晚期恆星的富集貢獻。從視線吸收到整體元素產額，還要處理前景覆蓋與氣體幾何。",
+    "prerequisites": [
+      "輻射轉移",
+      "光學深度",
+      "雜訊共變異"
+    ],
+    "formalism": {
+      "equation": "R = N(HF)/N(H₂)",
+      "interpretation": "以單位面積積分的分子數比較兩種分子，分子與分母都仰賴不同的示蹤。",
+      "notation": [
+        "N 是柱密度",
+        "fc 是覆蓋因子",
+        "τ 是光學深度"
+      ],
+      "assumptions": [
+        "吸收前景的發射可略",
+        "將 HF 視為大多佔據基態"
+      ]
+    },
+    "status": "已核算指定推論。核對觀測頻率、兩種速度窗的訊噪比與柱密度比",
+    "methods": [
+      "依獨立氣體示蹤設定主窗。",
+      "在離線通道估計相關噪聲。",
+      "對每條空白模擬譜重跑相同縮窗程序。"
+    ],
+    "tags": [
+      "氟化氫",
+      "ALMA",
+      "上限",
+      "選窗偏差",
+      "恆星核合成"
+    ],
+    "derivation": [
+      {
+        "title": "定位頻率",
+        "equation": "νobs=1232.48/(1+6.024) GHz",
+        "reason": "用先驗紅移定位到約 175.47 GHz，再以相對速度積分。",
+        "assumptions": "忽略紅移估計誤差。",
+        "sourceIds": [
+          "G09-030-P"
+        ]
+      },
+      {
+        "title": "積分通量並傳播方差",
+        "equation": "F = Σ wi Si，Var(F)=wᵀCw",
+        "reason": "權重包含通道寬度，重採樣後相鄰通道可相關。",
+        "assumptions": "窗函數在檢驗前固定。",
+        "sourceIds": [
+          "G09-030-P"
+        ]
+      },
+      {
+        "title": "比較選窗",
+        "equation": "43/20=2.15，97/17≈5.71",
+        "reason": "若搜尋許多窄窗再挑吸收最深者，虛警率要依整個搜尋流程校準。",
+        "assumptions": "比值用已四捨五入的積分值。",
+        "sourceIds": [
+          "G09-030-P"
+        ]
+      },
+      {
+        "title": "從殘餘強度換算",
+        "equation": "I/Ic=1−fc(1−exp(−τ))",
+        "reason": "弱吸收時深度約為 fcτ。相同深度若覆蓋減半，就需要約兩倍光學深度。",
+        "assumptions": "均勻薄前景，連續譜 Ic 已知。",
+        "sourceIds": [
+          "G09-030-P"
+        ]
+      },
+      {
+        "title": "把光學深度積分轉成分子數",
+        "equation": "∫τ dv ≈ 4.16×10⁻¹³ N(HF)",
+        "reason": "以 km/s 與 cm⁻² 計。作者柱密度上端對應約 25 km/s 的光深積分。",
+        "assumptions": "採文中基態佔據與譜線係數。",
+        "sourceIds": [
+          "G09-030-P"
+        ]
+      },
+      {
+        "title": "用同一孔徑正規化",
+        "equation": "6.0×10¹⁴ / (2.7×10²³) ≈ 2.22×10⁻⁹",
+        "reason": "固定氫柱密度後得到上限。與另一星系比較前必須對齊示蹤假設。",
+        "assumptions": "兩種分子取樣的區域足夠重疊。",
+        "sourceIds": [
+          "G09-030-P",
+          "G09-030-B"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "主速度窗給積分通量 −43 ± 20 mJy km/s，依吸收較明顯處縮窗後為 −97 ± 17。",
+        "limits": "後一速度窗使用了待檢驗訊號的資訊。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-030-P"
+        ]
+      },
+      {
+        "claim": "作者給五倍標準差 N(HF)<6.0×10¹⁴ cm⁻²，對應 R<2.2×10⁻⁹。",
+        "limits": "覆蓋不足會讓同量 HF 顯得更弱。分母也取決於 CO 換算。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-030-P",
+          "G09-030-A"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若用獨立分子線預先鎖定速度模板，跨次觀測是否出現一致的負通量？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-030-P",
+          "G09-030-A"
+        ]
+      },
+      {
+        "question": "在相同透鏡模型與氣體幾何下，紅移 6 與 4.4 兩個星系的結果能約束多少產額演變？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-030-P",
+          "G09-030-B"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G09-030-P",
+        "title": "Upper Limit on HF(1–0) Absorption in a Dusty Star-forming Galaxy at z = 6: Constraints on Early Fluorine Enrichment",
+        "url": "https://doi.org/10.3847/2041-8213/ae36a2",
+        "authors": [
+          "Akiyoshi Tsujita",
+          "Chiaki Kobayashi",
+          "Yuki Yoshimura",
+          "Kotaro Kohno",
+          "Ken-ichi Tadaki",
+          "Fumiya Maeda",
+          "Hideki Umehata",
+          "Shuo Huang",
+          "Bunyo Hatsukade",
+          "Fumi Egusa",
+          "Kana Morokuma-Matsui",
+          "Yoichi Tamura",
+          "Yuri Nishimura"
+        ],
+        "year": 2026,
+        "type": "paper",
+        "status": "The Astrophysical Journal Letters 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對公開期刊稿第 3 頁兩種速度窗、連續譜、柱密度與圖 3 的比較。",
+        "doi": "10.3847/2041-8213/ae36a2"
+      },
+      {
+        "id": "G09-030-I",
+        "title": "No Fluorine Detected in a Galaxy 12.9 Billion Years Ago",
+        "url": "https://www.s.u-tokyo.ac.jp/en/press/11077/",
+        "authors": [
+          "東京大學"
+        ],
+        "year": 2026,
+        "type": "institution",
+        "status": "校方研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "東京大學理學系研究科 Akiyoshi Tsujita 與赫特福德大學 Chiaki Kobayashi 等人合作，把 ALMA 吸收線限制與化學演化模型比對。"
+      },
+      {
+        "id": "G09-030-A",
+        "title": "Upper limit on HF(1-0) absorption in a dusty star-forming galaxy at z = 6: Constraints on early fluorine enrichment",
+        "url": "https://arxiv.org/abs/2602.12885",
+        "authors": [
+          "Akiyoshi Tsujita",
+          "Chiaki Kobayashi",
+          "Yuki Yoshimura",
+          "Kotaro Kohno",
+          "Ken-ichi Tadaki",
+          "Fumiya Maeda",
+          "Hideki Umehata",
+          "Shuo Huang",
+          "Bunyo Hatsukade",
+          "Fumi Egusa",
+          "Kana Morokuma-Matsui",
+          "Yoichi Tamura",
+          "Yuri Nishimura"
+        ],
+        "year": 2026,
+        "type": "preprint",
+        "status": "同篇作者稿",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對五倍標準差上限及作者對大質量恆星產額的解釋。"
+      },
+      {
+        "id": "G09-030-B",
+        "title": "The ramp-up of interstellar medium enrichment at z > 4",
+        "url": "https://doi.org/10.1038/s41550-021-01515-9",
+        "authors": [
+          "M. Franco 等"
+        ],
+        "year": 2021,
+        "type": "paper",
+        "status": "延伸論文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "對照紅移 4.4 星系的 HF 吸收偵測，留意目標及氫柱密度不同。",
+        "doi": "10.1038/s41550-021-01515-9"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-030-I",
+        "purpose": "東京大學理學系研究科 Akiyoshi Tsujita 與赫特福德大學 Chiaki Kobayashi 等人合作，把 ALMA 吸收線限制與化學演化模型比對。"
+      },
+      {
+        "sourceId": "G09-030-P",
+        "purpose": "核對公開期刊稿第 3 頁兩種速度窗、連續譜、柱密度與圖 3 的比較。"
+      },
+      {
+        "sourceId": "G09-030-A",
+        "purpose": "核對五倍標準差上限及作者對大質量恆星產額的解釋。"
+      },
+      {
+        "sourceId": "G09-030-B",
+        "purpose": "對照紅移 4.4 星系的 HF 吸收偵測，留意目標及氫柱密度不同。"
+      }
+    ],
+    "reproduction": {
+      "title": "核對觀測頻率、兩種速度窗的訊噪比與柱密度比",
+      "inputs": "原文第 3 頁的積分值、誤差與柱密度。完整重讀需要連續譜圖、原始通道與噪聲共變異。",
+      "baseline": "比較固定窗與逐個模擬譜重新選窗的統計量。",
+      "compute": "已執行 Python 3 標準庫核算。175.467 GHz, S/N 2.15 and 5.71, HF/H2 limit 2.222e-09",
+      "scope": "已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。",
+      "steps": [
+        "依獨立氣體示蹤設定主窗。",
+        "在離線通道估計相關噪聲。",
+        "對每條空白模擬譜重跑相同縮窗程序。",
+        "依最大吸收的經驗分布校準虛警率，再掃描覆蓋因子。"
+      ],
+      "diagnostics": [
+        "保留無線區檢驗噪聲尾部。",
+        "將覆蓋與 CO 換算的偏差分開列示。"
+      ],
+      "deliverables": [
+        "本篇附 check.py 與預期數值。",
+        "延伸實作應交付輸入來源、逐步估計表及敏感度比較。"
+      ],
+      "expectedOutcome": "重得約 2.2×10⁻⁹ 的條件上限。校正後的搜尋顯著性須另估。"
+    },
+    "knowledgeCard": {
+      "question": "同一星系的氟化氫譜線，為何可以讀出 2.2σ 與 5.7σ，作者最後仍報上限？",
+      "answer": "窄窗是看過吸收譜後才決定的。它能凸顯局部凹陷，但顯著性會受到挑選影響。作者以主速度窗作保守限制。",
+      "reasoning": [
+        "主窗吸收幅度除以標準差約為 2.15。",
+        "縮到吸收最強的一段可得 5.71，另一次獨立觀測可驗證這個速度窗。",
+        "作者採用的兩種柱密度相除，給 HF/H₂ 小於約 2.2×10⁻⁹。"
+      ],
+      "boundary": "這個上限依賴覆蓋因子、基態比例與 CO 換算。它限制特定模型下的早期富集。",
+      "recallQuestion": "若只把推定的氫柱密度加倍，HF 絕對上限固定，比例怎麼變？",
+      "recallAnswer": "上限減半至約 1.1×10⁻⁹。",
+      "sourceIds": [
+        "G09-030-P",
+        "G09-030-A",
+        "G09-030-B"
+      ]
+    }
+  },
+  {
+    "id": "G09-031",
+    "collectionId": "G09",
+    "title": "相隔百公里的海底溫度同步起伏，水深差為什麼比水平距離更有解釋力？",
+    "titleEn": "In-phase variation along the Nankai trough in the ocean bottom temperature records of DONET",
+    "focusDisciplineId": "E04",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E04",
+      "M06",
+      "E02"
+    ],
+    "institutionKey": "ni2026-016",
+    "institutionName": "東京大學",
+    "institutionIds": [
+      "ni2026-016"
+    ],
+    "institutionRelation": "東京大學生產技術研究所 Yusuke Yokota 與日本防災科學技術研究所 Tomohiro Inoue、Tatsuya Kubota 共同分析海底溫度。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-016",
+        "relation": "東京大學生產技術研究所 Yusuke Yokota 與日本防災科學技術研究所 Tomohiro Inoue、Tatsuya Kubota 共同分析海底溫度。",
+        "sourceIds": [
+          "G09-031-P",
+          "G09-031-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "summary": "海底地震儀旁的溫度計留下另一種觀測。研究以 25 至 120 日頻帶比較測站，再問相關性沿等深線能維持多遠。",
+    "researchQuestion": "41 座海底站組成 820 對，如何檢驗同水深站的長週期溫度是否同步？",
+    "whyFrontier": "沿坡共同起伏、廣域海流及儀器漂移都能產生慢變訊號。相關係數、相位和波速分別需要不同證據。",
+    "prerequisites": [
+      "傅立葉分析",
+      "平穩隨機過程",
+      "海洋分層"
+    ],
+    "formalism": {
+      "equation": "γ²(f)=abs(Sxy)²/(Sxx Syy)",
+      "interpretation": "延伸檢驗以交叉譜衡量頻率相干，另以相角辨認同步或延遲。",
+      "notation": [
+        "Sxy 是平均交叉譜",
+        "f 是每日週期數",
+        "γ² 是平方相干"
+      ],
+      "assumptions": [
+        "區段內近似平穩",
+        "相同時間基準及頻帶"
+      ]
+    },
+    "status": "已核算指定推論。核對測站組合數、頻率範圍與名義格距",
+    "methods": [
+      "沿用文中共通時段並標記缺值。",
+      "按約 352 日窗、95% 重疊估譜。",
+      "同頻帶濾波後對所有站對算相關，再估交叉譜相位。"
+    ],
+    "tags": [
+      "南海海槽",
+      "DONET",
+      "海底測溫",
+      "頻譜",
+      "同相"
+    ],
+    "derivation": [
+      {
+        "title": "先計算配對數",
+        "equation": "N=41×40/2=820",
+        "reason": "去除自身比較及重複順序。每一站仍參與 40 對，誤差有共同來源。",
+        "assumptions": "採用相同的 41 站時間窗。",
+        "sourceIds": [
+          "G09-031-P"
+        ]
+      },
+      {
+        "title": "將週期換成頻帶",
+        "equation": "f∈[1/120,1/25] 日⁻¹",
+        "reason": "端點約 0.00833 與 0.0400。352 日窗的名義頻率格距約 0.00284 日⁻¹。",
+        "assumptions": "等間隔採樣且此處不補零。",
+        "sourceIds": [
+          "G09-031-P",
+          "G09-031-B"
+        ]
+      },
+      {
+        "title": "先平均各段譜",
+        "equation": "Sxy ∝ Σ Xk* Yk / K",
+        "reason": "對每段同窗加權，再平均複數乘積。若只用一段，代入相干式會在非零頻點恆得一。",
+        "assumptions": "Xk、Yk 是各段變換，星號為共軛。",
+        "sourceIds": [
+          "G09-031-P",
+          "G09-031-B"
+        ]
+      },
+      {
+        "title": "區別同相與延遲",
+        "equation": "τ = −arg(Sxy)/(2πf) mod 1/f",
+        "reason": "若 y 落後 x，採負指數傅立葉慣例時交叉譜呈負相位。",
+        "assumptions": "延伸分析只在高相干且相位可解纏處判讀。",
+        "sourceIds": [
+          "G09-031-P",
+          "G09-031-B"
+        ]
+      },
+      {
+        "title": "比較兩種空間距離",
+        "equation": "atanh(rij) = a + b Δzij + c dij + εij",
+        "reason": "用絕對深度差和水平距離共同預測帶通相關。逐站留出可減輕共享站造成的樂觀偏差。",
+        "assumptions": "這是延伸回歸設計，需檢查非線性與殘差空間相關。",
+        "sourceIds": [
+          "G09-031-P",
+          "G09-031-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "研究選用 2017 年 9 月至 2019 年 8 月間 41 站資料，分析 25–120 日變動。",
+        "limits": "缺測排除與黑潮路徑背景限制可比較的期間。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-031-P",
+          "G09-031-A"
+        ]
+      },
+      {
+        "claim": "在這段頻帶，溫度相關和測站深度差關聯更強。相距超過百公里也有同步起伏。",
+        "limits": "沿岸捕捉波是候選解釋，同相本身無法唯一決定波種。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-031-P",
+          "G09-031-I"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "固定深度差後，交叉譜相角是否隨沿等深線距離單調增加？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-031-P",
+          "G09-031-A",
+          "G09-031-B"
+        ]
+      },
+      {
+        "question": "排除共同黑潮指標後，深度差的預測力能否跨年維持？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-031-P",
+          "G09-031-A"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G09-031-P",
+        "title": "In-phase variation along the Nankai trough in the ocean bottom temperature records of DONET",
+        "url": "https://doi.org/10.1007/s10872-025-00770-y",
+        "authors": [
+          "Tomohiro Inoue",
+          "Yusuke Yokota",
+          "Tatsuya Kubota"
+        ],
+        "year": 2025,
+        "type": "paper",
+        "status": "Journal of Oceanography（2025 線上，2026 卷期） 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對期刊方法、圖 4 頻帶、第 3.2 節測站配對數及相關性的空間依賴。",
+        "doi": "10.1007/s10872-025-00770-y"
+      },
+      {
+        "id": "G09-031-I",
+        "title": "Thermometers in the DONET seafloor cable seismic observation network detect synchronous ocean waves over more than 100 km",
+        "url": "https://www.iis.u-tokyo.ac.jp/en/news/4844/",
+        "authors": [
+          "東京大學"
+        ],
+        "year": 2025,
+        "type": "institution",
+        "status": "校方研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "東京大學生產技術研究所 Yusuke Yokota 與日本防災科學技術研究所 Tomohiro Inoue、Tatsuya Kubota 共同分析海底溫度。"
+      },
+      {
+        "id": "G09-031-A",
+        "title": "NIED DONET",
+        "url": "https://doi.org/10.17598/NIED.0008",
+        "authors": [
+          "NIED"
+        ],
+        "year": null,
+        "type": "dataset",
+        "status": "資料入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "測網資料識別碼。研究使用的特定溫度通道與申請方式仍須向提供者確認。",
+        "doi": "10.17598/NIED.0008"
+      },
+      {
+        "id": "G09-031-B",
+        "title": "The use of fast Fourier transform for the estimation of power spectra: A method based on time averaging over short, modified periodograms",
+        "url": "https://doi.org/10.1109/TAU.1967.1161901",
+        "authors": [
+          "P. D. Welch"
+        ],
+        "year": 1967,
+        "type": "paper",
+        "status": "延伸論文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "對照分段平均週期圖的估計原理。",
+        "doi": "10.1109/TAU.1967.1161901"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-031-I",
+        "purpose": "東京大學生產技術研究所 Yusuke Yokota 與日本防災科學技術研究所 Tomohiro Inoue、Tatsuya Kubota 共同分析海底溫度。"
+      },
+      {
+        "sourceId": "G09-031-P",
+        "purpose": "核對期刊方法、圖 4 頻帶、第 3.2 節測站配對數及相關性的空間依賴。"
+      },
+      {
+        "sourceId": "G09-031-A",
+        "purpose": "測網資料識別碼。研究使用的特定溫度通道與申請方式仍須向提供者確認。"
+      },
+      {
+        "sourceId": "G09-031-B",
+        "purpose": "對照分段平均週期圖的估計原理。"
+      }
+    ],
+    "reproduction": {
+      "title": "核對測站組合數、頻率範圍與名義格距",
+      "inputs": "原文 41 站、約 352 日窗與分析頻帶。進一步估計需向 NIED 確認各站溫度序列、深度及缺測旗標。",
+      "baseline": "比較只含水平距離的模型與加入水深差的模型。",
+      "compute": "已執行 Python 3 標準庫核算。820 pairs; 780 retained. Band 0.008333–0.040000 cycles/day, spacing 0.002841.",
+      "scope": "已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。",
+      "steps": [
+        "沿用文中共通時段並標記缺值。",
+        "按約 352 日窗、95% 重疊估譜。",
+        "同頻帶濾波後對所有站對算相關，再估交叉譜相位。",
+        "逐站留出並按長時間區塊重抽樣。"
+      ],
+      "diagnostics": [
+        "高重疊窗會降低有效獨立段數。",
+        "改變窗長與帶通端點，檢查深度排序。"
+      ],
+      "deliverables": [
+        "本篇附 check.py 與預期數值。",
+        "延伸實作應交付輸入來源、逐步估計表及敏感度比較。"
+      ],
+      "expectedOutcome": "820 對，留一站後 780 對。相干和群速另需原始時序。"
+    },
+    "knowledgeCard": {
+      "question": "41 座海底站組成 820 對，如何檢驗同水深站的長週期溫度是否同步？",
+      "answer": "先把各站限制在相同的慢變頻帶，再比較深度相近與水平距離相近的站對。研究發現深度較接近的測站往往更同步。",
+      "reasoning": [
+        "41 站共有 820 對，任一站會重複出現 40 次。",
+        "研究聚焦 25 到 120 日，能檢查沿大陸坡的共同變化。",
+        "要判斷是否有傳播方向，可再估不同頻率的相位隨距離變化。"
+      ],
+      "boundary": "820 對共享測站，信賴區間需處理這種依賴，也要考慮慢變時間序列的自相關。",
+      "recallQuestion": "留出一整站後，訓練資料剩幾對？",
+      "recallAnswer": "剩 40×39/2=780 對。少掉的 40 對全都涉及那一站。",
+      "sourceIds": [
+        "G09-031-P",
+        "G09-031-A",
+        "G09-031-B"
+      ]
+    }
+  },
+  {
+    "id": "G09-032",
+    "collectionId": "G09",
+    "title": "磁化在膜面內，為什麼轉過六十度就能翻轉霍爾電壓？",
+    "titleEn": "Spontaneous In‐Plane Anomalous Hall Response Observed in a Ferromagnetic Oxide",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "M03",
+      "P02"
+    ],
+    "institutionKey": "ni2026-016",
+    "institutionName": "東京大學",
+    "institutionIds": [
+      "ni2026-016"
+    ],
+    "institutionRelation": "東京大學 Ryotaro Arita 團隊與東京科學大學合作，研究 (111) 取向釕酸鍶薄膜的面內自旋與面外軌道磁化耦合。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-016",
+        "relation": "東京大學 Ryotaro Arita 團隊與東京科學大學合作，研究 (111) 取向釕酸鍶薄膜的面內自旋與面外軌道磁化耦合。",
+        "sourceIds": [
+          "G09-032-P",
+          "G09-032-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "summary": "先消去磁化反轉後仍同號的背景，再將剩餘角掃描分解為不同諧波。這能把晶體對稱允許的三次項與簡單傾斜帶來的一次項分開。",
+    "researchQuestion": "如何辨認 SrRuO₃ 的三重面內霍爾訊號，並估計樣品輕微傾斜的影響？",
+    "whyFrontier": "反常霍爾效應反映軌道與自旋的耦合。三重對稱允許由面內磁化構造出變號的面外響應，為識別磁化方向增加一個觀測量。",
+    "prerequisites": [
+      "電阻率張量",
+      "晶體對稱",
+      "傅立葉投影"
+    ],
+    "formalism": {
+      "equation": "H(φ)≈A cos(3φ)+B sin(3φ)",
+      "interpretation": "適當選擇晶軸原點後可把相位收入角度。在易軸鎖定的零場還可能有更高諧波。",
+      "notation": [
+        "φ 為面內方位角",
+        "H 為反對稱橫向電阻率",
+        "A 與 B 為振幅"
+      ],
+      "assumptions": [
+        "磁化反轉使霍爾奇分量變號",
+        "樣品具有三重旋轉對稱"
+      ]
+    },
+    "status": "已核算指定推論。以合成角掃描驗證奇偶分解與一、三次係數",
+    "methods": [
+      "依磁場強度整理角度和掃描方向。",
+      "配對相差半圈的資料求奇部。",
+      "擬合正弦與餘弦的一、三、九次係數。"
+    ],
+    "tags": [
+      "反常霍爾效應",
+      "釕酸鍶",
+      "三重對稱",
+      "傅立葉分析"
+    ],
+    "derivation": [
+      {
+        "title": "反轉取奇部",
+        "equation": "H(φ)=[ρ(φ)−ρ(φ+π)]/2",
+        "reason": "消去接點混入的偶分量。",
+        "assumptions": "兩次掃描對應互為反向的磁態。",
+        "sourceIds": [
+          "G09-032-P",
+          "G09-032-A"
+        ]
+      },
+      {
+        "title": "施加晶體限制",
+        "equation": "H(φ+2π/3)=H(φ)",
+        "reason": "傅立葉模態 n 必須滿足 exp(2πin/3)=1，故 n 是三的倍數。",
+        "assumptions": "理想晶體的內禀面外霍爾分量。",
+        "sourceIds": [
+          "G09-032-P",
+          "G09-032-A"
+        ]
+      },
+      {
+        "title": "合併奇偶條件",
+        "equation": "exp(inπ)=−1 ⇒ n=3,9,15,…",
+        "reason": "奇數與三的倍數取交集，最低允許諧波為三。",
+        "assumptions": "完整轉角且用弧度。",
+        "sourceIds": [
+          "G09-032-P",
+          "G09-032-A"
+        ]
+      },
+      {
+        "title": "預測變號",
+        "equation": "cos[3(φ+π/3)]=−cos(3φ)",
+        "reason": "六十度變號，一百二十度復原。九次等高次項也服從相同變號。",
+        "assumptions": "固定磁化大小，依指定晶軸定義零角。",
+        "sourceIds": [
+          "G09-032-P",
+          "G09-032-A"
+        ]
+      },
+      {
+        "title": "用正交投影找傾斜",
+        "equation": "An=(2/N)Σ Hj cos(nφj)",
+        "reason": "等角樣本使一次與三次正交。教學算例把 0.2 倍一次傾斜加到單位三次訊號，兩係數都能回收。",
+        "assumptions": "取樣足夠密，缺角時改用含正弦項的聯合最小平方。",
+        "sourceIds": [
+          "G09-032-P",
+          "G09-032-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者對 4.1 nm 的樣品 A 量測，面內磁場掃描到零時仍保有橫向訊號。",
+        "limits": "需區分外加場方位與磁滯後真正的磁化方向。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-032-P",
+          "G09-032-A"
+        ]
+      },
+      {
+        "claim": "超過面內矯頑場時角響應近三重正弦。移除極化場後則更像方波。",
+        "limits": "單一餘弦模型只近似主成分，不能反推出完整能帶。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-032-P",
+          "G09-032-A",
+          "G09-032-B"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "同時擬合一、三、九次諧波後，零場九次分量是否跟隨磁區翻轉寬度？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-032-P",
+          "G09-032-A"
+        ]
+      },
+      {
+        "question": "改變晶面應變並獨立量測軌道磁矩時，三次振幅是否可預測？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-032-P",
+          "G09-032-B"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G09-032-P",
+        "title": "Spontaneous In‐Plane Anomalous Hall Response Observed in a Ferromagnetic Oxide",
+        "url": "https://doi.org/10.1002/adma.202502624",
+        "authors": [
+          "Shinichi Nishihaya",
+          "Yuta Matsuki",
+          "Haruto Kaminakamura",
+          "Hiroki Sugeno",
+          "Ming‐Chun Jiang",
+          "Yoshiya Murakami",
+          "Ryotaro Arita",
+          "Hiroaki Ishizuka",
+          "Masaki Uchida"
+        ],
+        "year": 2025,
+        "type": "paper",
+        "status": "Advanced Materials 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對公開正文圖 2、圖 3、方位角反對稱化及零場剩磁訊號。",
+        "doi": "10.1002/adma.202502624"
+      },
+      {
+        "id": "G09-032-I",
+        "title": "Discovery of the In-Plane Anomalous Hall Effect in Ferromagnetic Materials",
+        "url": "https://www.s.u-tokyo.ac.jp/en/press/10912/",
+        "authors": [
+          "東京大學"
+        ],
+        "year": 2025,
+        "type": "institution",
+        "status": "校方研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "東京大學 Ryotaro Arita 團隊與東京科學大學合作，研究 (111) 取向釕酸鍶薄膜的面內自旋與面外軌道磁化耦合。"
+      },
+      {
+        "id": "G09-032-A",
+        "title": "Spontaneous In-Plane Anomalous Hall Response Observed in a Ferromagnetic Oxide",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12651109/",
+        "authors": [
+          "Shinichi Nishihaya",
+          "Yuta Matsuki",
+          "Haruto Kaminakamura",
+          "Hiroki Sugeno",
+          "Ming‐Chun Jiang",
+          "Yoshiya Murakami",
+          "Ryotaro Arita",
+          "Hiroaki Ishizuka",
+          "Masaki Uchida"
+        ],
+        "year": 2025,
+        "type": "full-text",
+        "status": "同篇公開版本",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查看第 2.2 節的場角掃描、傾斜誤差與高場、零場曲線的差別。"
+      },
+      {
+        "id": "G09-032-B",
+        "title": "Ultrathin films of ferromagnetic oxide reveal a hidden Hall effect mechanism",
+        "url": "https://www.isct.ac.jp/en/news/z52u0seow4yj",
+        "authors": [
+          "東京科學大學"
+        ],
+        "year": 2025,
+        "type": "institution",
+        "status": "機構說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "比對兩校分工及自旋、軌道磁化方向的物理解釋。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-032-I",
+        "purpose": "東京大學 Ryotaro Arita 團隊與東京科學大學合作，研究 (111) 取向釕酸鍶薄膜的面內自旋與面外軌道磁化耦合。"
+      },
+      {
+        "sourceId": "G09-032-P",
+        "purpose": "核對公開正文圖 2、圖 3、方位角反對稱化及零場剩磁訊號。"
+      },
+      {
+        "sourceId": "G09-032-A",
+        "purpose": "查看第 2.2 節的場角掃描、傾斜誤差與高場、零場曲線的差別。"
+      },
+      {
+        "sourceId": "G09-032-B",
+        "purpose": "比對兩校分工及自旋、軌道磁化方向的物理解釋。"
+      }
+    ],
+    "reproduction": {
+      "title": "以合成角掃描驗證奇偶分解與一、三次係數",
+      "inputs": "示例含單位三次、0.2 倍一次及 0.4 倍二次背景。實驗比較需圖 3 角掃描。",
+      "baseline": "一次傾斜項與三次晶體項共同擬合。",
+      "compute": "已執行 Python 3 標準庫核算。Synthetic harmonic amplitudes: [0.2, 0.0, 1.0]",
+      "scope": "已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。",
+      "steps": [
+        "依磁場強度整理角度和掃描方向。",
+        "配對相差半圈的資料求奇部。",
+        "擬合正弦與餘弦的一、三、九次係數。",
+        "比較高場和零場殘差。"
+      ],
+      "diagnostics": [
+        "移除部分角度檢查混疊。",
+        "獨立翻轉樣品傾角，檢查一次項符號。"
+      ],
+      "deliverables": [
+        "本篇附 check.py 與預期數值。",
+        "延伸實作應交付輸入來源、逐步估計表及敏感度比較。"
+      ],
+      "expectedOutcome": "合成例回收 0.2、0、1，依序為前三階餘弦係數。"
+    },
+    "knowledgeCard": {
+      "question": "如何辨認 SrRuO₃ 的三重面內霍爾訊號，並估計樣品輕微傾斜的影響？",
+      "answer": "三重晶體對稱要求轉 120° 復原，磁化反向要求轉 180° 變號，兩條限制合起來恰好允許轉 60° 變號。樣品傾斜常產生一次諧波，可另估振幅。",
+      "reasoning": [
+        "反向掃描相減再除二，先去掉偶背景。",
+        "三次諧波每圈有三次完整振盪。",
+        "同時估計一次和三次係數，避免把傾斜混入晶體項。"
+      ],
+      "boundary": "零場磁滯會令曲線接近方波，應保留高次項並記錄掃描歷史。",
+      "recallQuestion": "只有磁化反轉取奇部，能否去掉傾斜產生的 cos φ？",
+      "recallAnswer": "不能。cos φ 本身也在轉 180° 時變號，仍須比較不同角諧波。",
+      "sourceIds": [
+        "G09-032-P",
+        "G09-032-A",
+        "G09-032-B"
+      ]
+    }
+  },
+  {
+    "id": "G09-033",
+    "collectionId": "G09",
+    "title": "140 皮秒電流脈衝如何區分反鐵磁切換與加熱後重新排序？",
+    "titleEn": "Ultrafast time-resolved observation of non-thermal current-induced switching in an antiferromagnetic Weyl semimetal",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P04",
+      "X06"
+    ],
+    "institutionKey": "ni2026-016",
+    "institutionName": "東京大學",
+    "institutionIds": [
+      "ni2026-016"
+    ],
+    "institutionRelation": "東京大學 Ryo Shimano 團隊以時間解析磁光影像觀察多晶 Mn₃Sn 中的磁八極序切換。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-016",
+        "relation": "東京大學 Ryo Shimano 團隊以時間解析磁光影像觀察多晶 Mn₃Sn 中的磁八極序切換。",
+        "sourceIds": [
+          "G09-033-P",
+          "G09-033-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "summary": "比較等注入能量、不同峰值電流的切換歷程，可以拆解熱鬆弛和電流驅動。導讀用一個熱時間常數推算這項對照的盲點。",
+    "researchQuestion": "Mn₃Sn 的磁序在電流脈衝之後翻轉，怎麼判斷過程是否需要加熱到有序溫度以上？",
+    "whyFrontier": "磁序消失再恢復和磁序持續存在的切換，可能留下相同終態。時間解析和獨立溫度校準讓兩條路徑可供檢驗。",
+    "prerequisites": [
+      "熱平衡",
+      "線性系統卷積",
+      "磁序參量"
+    ],
+    "formalism": {
+      "equation": "C dΔT/dt = I²R − GΔT",
+      "interpretation": "熱容吸收焦耳功率，同時透過基板散熱。這是一個用來設計對照的簡化熱模型。",
+      "notation": [
+        "C 是有效熱容",
+        "G 是熱導",
+        "R 是電阻",
+        "ΔT 是相對基板的溫升"
+      ],
+      "assumptions": [
+        "單一熱節點",
+        "脈衝期間材料參數固定"
+      ]
+    },
+    "status": "已核算指定推論。以兩個假設脈寬檢查等能量脈衝的峰溫差",
+    "methods": [
+      "由獨立冷卻曲線估熱時間常數。",
+      "逐時積分實測焦耳功率。",
+      "按峰溫與脈寬配對磁光軌跡。"
+    ],
+    "tags": [
+      "反鐵磁",
+      "Mn₃Sn",
+      "磁光克爾效應",
+      "焦耳熱",
+      "時間解析"
+    ],
+    "derivation": [
+      {
+        "title": "計算注能",
+        "equation": "E=I²Rtₚ",
+        "reason": "矩形脈衝電流加倍且寬度減為四分之一時，總能量相同。",
+        "assumptions": "電阻不隨時間變化。",
+        "sourceIds": [
+          "G09-033-P",
+          "G09-033-I"
+        ]
+      },
+      {
+        "title": "求熱鬆弛時間",
+        "equation": "τ=C/G",
+        "reason": "令輸入為零，溫差按 exp(−t/τ) 衰減。",
+        "assumptions": "初始與環境平衡，脈衝間隔足夠長。",
+        "sourceIds": [
+          "G09-033-P",
+          "G09-033-I"
+        ]
+      },
+      {
+        "title": "積分加熱段",
+        "equation": "ΔTpeak=(I²R/G)[1−exp(−tₚ/τ)]",
+        "reason": "用積分因子解一階方程，恆功率下在脈衝末達峰。",
+        "assumptions": "無延遲熱源或多層溫差。",
+        "sourceIds": [
+          "G09-033-P",
+          "G09-033-I"
+        ]
+      },
+      {
+        "title": "固定能量比較",
+        "equation": "ΔTpeak/(E/C)=(1−e⁻ˣ)/x，x=tₚ/τ",
+        "reason": "x=0.1 得 0.952，x=1 得 0.632。長脈衝可在加熱中先散掉一部分能量。",
+        "assumptions": "兩個 x 僅作示範。",
+        "sourceIds": [
+          "G09-033-P",
+          "G09-033-I"
+        ]
+      },
+      {
+        "title": "接回磁光觀測",
+        "equation": "Kobs(t)=∫g(t−s)K(s)ds",
+        "reason": "把候選切換曲線與量得的儀器響應 g 卷積，再和影像比。同時檢查峰溫是否足以跨越有序溫度。",
+        "assumptions": "光學讀出在校準範圍內近似線性，溫度另需量測。",
+        "sourceIds": [
+          "G09-033-P",
+          "G09-033-I",
+          "G09-033-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "團隊用磁光克爾成像追蹤多晶薄膜，施加的最短電流脈衝為 140 ps。",
+        "limits": "激發寬度與材料內在最快切換時間需要分別估計。",
+        "evidenceLevel": "abstract",
+        "sourceIds": [
+          "G09-033-P",
+          "G09-033-I"
+        ]
+      },
+      {
+        "claim": "研究辨認需暫時超過有序溫度的熱輔助過程，也看到磁序無須先熔解的切換。",
+        "limits": "非熱切換仍可能伴隨焦耳升溫。",
+        "evidenceLevel": "abstract",
+        "sourceIds": [
+          "G09-033-P",
+          "G09-033-I",
+          "G09-033-A"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "在獨立量過峰溫的等能量脈衝對中，切換比例較依賴電流峰值還是持續時間？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-033-P",
+          "G09-033-A"
+        ]
+      },
+      {
+        "question": "若縮小觀察區到單一晶粒，瞬態對比下降中還有多少源自磁區平均？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-033-P",
+          "G09-033-B"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G09-033-P",
+        "title": "Ultrafast time-resolved observation of non-thermal current-induced switching in an antiferromagnetic Weyl semimetal",
+        "url": "https://doi.org/10.1038/s41563-025-02402-8",
+        "authors": [
+          "Kazuma Ogawa",
+          "Hanshen Tsai",
+          "Naotaka Yoshikawa",
+          "Takumi Matsuo",
+          "Yutaro Tsushima",
+          "Mihiro Asakura",
+          "Hanyi Peng",
+          "Takuya Matsuda",
+          "Tomoya Higo",
+          "Satoru Nakatsuji",
+          "Ryo Shimano"
+        ],
+        "year": 2025,
+        "type": "paper",
+        "status": "Nature Materials（2025 線上，2026 卷期） 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對 Nature Materials 摘要、圖說、140 ps 驅動脈衝與兩種機制的判準。",
+        "doi": "10.1038/s41563-025-02402-8"
+      },
+      {
+        "id": "G09-033-I",
+        "title": "Blink and you will miss it: magnetism switching in antiferromagnets",
+        "url": "https://www.s.u-tokyo.ac.jp/en/press/10998/",
+        "authors": [
+          "東京大學"
+        ],
+        "year": 2025,
+        "type": "institution",
+        "status": "校方研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "東京大學 Ryo Shimano 團隊以時間解析磁光影像觀察多晶 Mn₃Sn 中的磁八極序切換。"
+      },
+      {
+        "id": "G09-033-A",
+        "title": "電流による反強磁性体の超高速磁化スイッチングを時間分解イメージング測定で可視化",
+        "url": "https://www.jst.go.jp/pr/announce/20251204-2/index.html",
+        "authors": [
+          "日本科學技術振興機構"
+        ],
+        "year": 2025,
+        "type": "institution",
+        "status": "機構說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "比對時間解析量測與研究團隊對非熱切換的說明。"
+      },
+      {
+        "id": "G09-033-B",
+        "title": "Electrical manipulation of a topological antiferromagnetic state",
+        "url": "https://doi.org/10.1038/s41586-020-2211-2",
+        "authors": [
+          "H. Tsai 等"
+        ],
+        "year": 2020,
+        "type": "paper",
+        "status": "延伸論文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "對照先前電流操控 Mn₃Sn 磁序的研究，追問終態與時間歷程提供的不同資訊。",
+        "doi": "10.1038/s41586-020-2211-2"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-033-I",
+        "purpose": "東京大學 Ryo Shimano 團隊以時間解析磁光影像觀察多晶 Mn₃Sn 中的磁八極序切換。"
+      },
+      {
+        "sourceId": "G09-033-P",
+        "purpose": "核對 Nature Materials 摘要、圖說、140 ps 驅動脈衝與兩種機制的判準。"
+      },
+      {
+        "sourceId": "G09-033-A",
+        "purpose": "比對時間解析量測與研究團隊對非熱切換的說明。"
+      },
+      {
+        "sourceId": "G09-033-B",
+        "purpose": "對照先前電流操控 Mn₃Sn 磁序的研究，追問終態與時間歷程提供的不同資訊。"
+      }
+    ],
+    "reproduction": {
+      "title": "以兩個假設脈寬檢查等能量脈衝的峰溫差",
+      "inputs": "使用無因次脈寬 0.1 和 1。延伸需輸入電流波形、溫度校準和磁光影像。",
+      "baseline": "單熱節點模型與允許多層散熱的模型。",
+      "compute": "已執行 Python 3 標準庫核算。Illustrative normalized peaks 0.95163, 0.63212; ratio 1.5054",
+      "scope": "已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。",
+      "steps": [
+        "由獨立冷卻曲線估熱時間常數。",
+        "逐時積分實測焦耳功率。",
+        "按峰溫與脈寬配對磁光軌跡。",
+        "卷積儀器響應後比較短暫失序和直接切換模型。"
+      ],
+      "diagnostics": [
+        "核對正反電流的偶熱項。",
+        "改變影像平均面積檢查磁區抵消。"
+      ],
+      "deliverables": [
+        "本篇附 check.py 與預期數值。",
+        "延伸實作應交付輸入來源、逐步估計表及敏感度比較。"
+      ],
+      "expectedOutcome": "等能量示例的峰溫比約 1.51。薄膜實際溫升仍需校準。"
+    },
+    "knowledgeCard": {
+      "question": "Mn₃Sn 的磁序在電流脈衝之後翻轉，怎麼判斷過程是否需要加熱到有序溫度以上？",
+      "answer": "要追蹤磁序在脈衝中是否消失，並獨立檢查峰溫能否到達有序溫度。東京團隊在不同驅動條件下看到兩條路徑。",
+      "reasoning": [
+        "同一終態可由不同歷程產生。",
+        "總焦耳能量一樣時，較長的脈衝仍有更多時間散熱。",
+        "將磁光影像與熱鬆弛時間、儀器響應一起比較，才能估計切換時序。"
+      ],
+      "boundary": "140 ps 指研究使用的短脈衝，材料內在極限仍待更快量測。",
+      "recallQuestion": "若脈衝寬度遠小於熱時間常數，峰溫升接近多少？",
+      "recallAnswer": "因 1−exp(−x) 約等於 x，峰溫升接近注入能量 E 除以熱容 C。",
+      "sourceIds": [
+        "G09-033-P",
+        "G09-033-A",
+        "G09-033-B"
+      ]
+    }
+  },
+  {
+    "id": "G09-034",
+    "collectionId": "G09",
+    "title": "磁通子偏移半個量子，電阻振盪的週期也會減半嗎？",
+    "titleEn": "Observation of the crossover from quantum fluxoid to half-quantum fluxoid in a chiral superconducting device",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P05",
+      "M04"
+    ],
+    "institutionKey": "ni2026-094",
+    "institutionName": "大阪大學與東京大學等合作團隊",
+    "institutionIds": [
+      "ni2026-094",
+      "ni2026-016"
+    ],
+    "institutionRelation": "大阪大學 Yasuhiro Niimi 團隊與校內理論組、京都大學、東邦大學、復旦大學及東京大學等合作研究 Bi/Ni 雙層超導環。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-094",
+        "relation": "大阪大學 Yasuhiro Niimi 團隊與校內理論組、京都大學、東邦大學、復旦大學及東京大學等合作研究 Bi/Ni 雙層超導環。",
+        "sourceIds": [
+          "G09-034-P",
+          "G09-034-I"
+        ]
+      },
+      {
+        "id": "ni2026-016",
+        "relation": "東京大學物理系 Kensuke Kobayashi 參與超導環研究。",
+        "sourceIds": [
+          "G09-034-P",
+          "G09-034-I",
+          "G09-034-T"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "summary": "用鈮環作對照，先校正磁場零點，再分別估振盪間距與峰列截距。這兩個參數分別對應有效面積和相位偏移。",
+    "researchQuestion": "Bi/Ni 超導環的電阻峰整列平移半個週期，如何和週期變成一半區分？",
+    "whyFrontier": "具有內部自由度的超導序參量能容許不同繞行分支。辨認分支要排除殘磁與磁場聚焦造成的相位表象。",
+    "prerequisites": [
+      "規範不變性",
+      "序參量相位",
+      "磁通量"
+    ],
+    "formalism": {
+      "equation": "Fn ∝ (n+δ−BAeff/Φ₀)²",
+      "interpretation": "n 為整數。當分支偏移 δ 從零變為二分之一，最低能量位置平移，間距可保持固定。",
+      "notation": [
+        "Φ₀=h/(2e)",
+        "Aeff 是有效面積",
+        "B 是垂直磁場"
+      ],
+      "assumptions": [
+        "薄環近似",
+        "每個擬合區間面積和分支固定"
+      ]
+    },
+    "status": "已核算指定推論。由論文兩個場週期估有效環面積及半週期偏移",
+    "methods": [
+      "校正磁場零點及平滑磁阻背景。",
+      "排除振幅低至無法定位的區段。",
+      "分別擬合兩側峰列和谷列。"
+    ],
+    "tags": [
+      "超導環",
+      "磁通子",
+      "Little–Parks效應",
+      "相位繞行"
+    ],
+    "derivation": [
+      {
+        "title": "封閉路徑的相位",
+        "equation": "∮∇θ·dl=2πn",
+        "reason": "單分量配對場繞一圈須回到原態。",
+        "assumptions": "環上幅度非零，先取傳統分支。",
+        "sourceIds": [
+          "G09-034-P",
+          "G09-034-B"
+        ]
+      },
+      {
+        "title": "扣除向量勢",
+        "equation": "∮(∇θ−2eA/ℏ)·dl=2π(n−Φ/Φ₀)",
+        "reason": "用 Stokes 定理把線積分換穿環磁通。",
+        "assumptions": "採電荷量值並固定方向約定。",
+        "sourceIds": [
+          "G09-034-P",
+          "G09-034-B"
+        ]
+      },
+      {
+        "title": "容許內部變號",
+        "equation": "θ(L)−θ(0)=2π(n+1/2)",
+        "reason": "若內部向量同步變號，總序參量仍可單值。這提供半整數分支的一種解釋。",
+        "assumptions": "需有相應內部自由度，還須比較兩分支能量。",
+        "sourceIds": [
+          "G09-034-P",
+          "G09-034-A"
+        ]
+      },
+      {
+        "title": "列出極值直線",
+        "equation": "Bn=Boff+(n+δ)Φ₀/Aeff",
+        "reason": "最小化超流動能。相同類型極值的序號斜率給週期，截距對零場極敏感。",
+        "assumptions": "同區間取一致的峰或谷。",
+        "sourceIds": [
+          "G09-034-P",
+          "G09-034-A"
+        ]
+      },
+      {
+        "title": "核對半週期",
+        "equation": "Aeff=Φ₀/ΔB，ΔBshift=ΔB/2",
+        "reason": "0.96 mT 換算約 2.15 μm²，偏移量 0.48 mT。若週期真的減半，同一掃場寬度內的峰數將近加倍。",
+        "assumptions": "已扣固定背景，假定區間內週期穩定。",
+        "sourceIds": [
+          "G09-034-P",
+          "G09-034-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "Bi/Ni 環與參考鈮環的場週期分別約 0.96、0.84 mT。",
+        "limits": "面積差會改變週期，應先對各自週期歸一。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-034-P",
+          "G09-034-A"
+        ]
+      },
+      {
+        "claim": "Bi/Ni 在約 ±8 mT 附近振幅變弱，恢復後呈半週期相移，鈮對照未呈現相同變化。",
+        "limits": "輸運相位單獨難以確定微觀配對態或零能準粒子。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-034-P",
+          "G09-034-I",
+          "G09-034-A"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "改變環有效面積後，轉換較接近固定外場還是固定穿環磁通？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-034-P",
+          "G09-034-A"
+        ]
+      },
+      {
+        "question": "掃場方向與冷卻歷史改變後，半週期偏移能否和困住的磁通區別？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-034-P",
+          "G09-034-A",
+          "G09-034-B"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G09-034-P",
+        "title": "Observation of the crossover from quantum fluxoid to half-quantum fluxoid in a chiral superconducting device",
+        "url": "https://doi.org/10.1126/sciadv.adw6625",
+        "authors": [
+          "Masashi Tokuda",
+          "Fumiya Matsumoto",
+          "Noriaki Maeda",
+          "Tomo Higashihara",
+          "Mai Nakao",
+          "Mori Watanabe",
+          "Sanghyun Lee",
+          "Ryoya Nakamura",
+          "Masaki Maeda",
+          "Nan Jiang",
+          "Di Yue",
+          "Hideki Narita",
+          "Kazushi Aoyama",
+          "Takeshi Mizushima",
+          "Jun-ichiro Ohe",
+          "Teruo Ono",
+          "Xiaofeng Jin",
+          "Kensuke Kobayashi",
+          "Yasuhiro Niimi"
+        ],
+        "year": 2025,
+        "type": "paper",
+        "status": "Science Advances 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對圖 2、零場偏移、兩個環的振盪週期與相位改變的判讀。",
+        "doi": "10.1126/sciadv.adw6625"
+      },
+      {
+        "id": "G09-034-I",
+        "title": "Topological superconductors that switch the magnetic flux quantum to a half-integer",
+        "url": "https://resou.osaka-u.ac.jp/en/research/2025/20250904_2",
+        "authors": [
+          "大阪大學"
+        ],
+        "year": 2025,
+        "type": "institution",
+        "status": "校方研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "大阪大學 Yasuhiro Niimi 團隊與校內理論組、京都大學、東邦大學、復旦大學及東京大學等合作研究 Bi/Ni 雙層超導環。"
+      },
+      {
+        "id": "G09-034-A",
+        "title": "Observation of the crossover from quantum fluxoid to half-quantum fluxoid in a chiral superconducting device",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12407050/",
+        "authors": [
+          "Masashi Tokuda",
+          "Fumiya Matsumoto",
+          "Noriaki Maeda",
+          "Tomo Higashihara",
+          "Mai Nakao",
+          "Mori Watanabe",
+          "Sanghyun Lee",
+          "Ryoya Nakamura",
+          "Masaki Maeda",
+          "Nan Jiang",
+          "Di Yue",
+          "Hideki Narita",
+          "Kazushi Aoyama",
+          "Takeshi Mizushima",
+          "Jun-ichiro Ohe",
+          "Teruo Ono",
+          "Xiaofeng Jin",
+          "Kensuke Kobayashi",
+          "Yasuhiro Niimi"
+        ],
+        "year": 2025,
+        "type": "full-text",
+        "status": "同篇公開版本",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查閱 Bi/Ni 與鈮環的原始比較、低場及高場振盪。"
+      },
+      {
+        "id": "G09-034-B",
+        "title": "Observation of Quantum Periodicity in the Transition Temperature of a Superconducting Cylinder",
+        "url": "https://doi.org/10.1103/PhysRevLett.9.9",
+        "authors": [
+          "W. A. Little",
+          "R. D. Parks"
+        ],
+        "year": 1962,
+        "type": "paper",
+        "status": "延伸論文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "對照傳統超導環的週期量子化。",
+        "doi": "10.1103/PhysRevLett.9.9"
+      },
+      {
+        "id": "G09-034-T",
+        "title": "Switching Flux Quanta to Half-Integer in a Topological Superconductor",
+        "url": "https://www.s.u-tokyo.ac.jp/en/press/10902/",
+        "authors": [
+          "東京大學"
+        ],
+        "year": 2025,
+        "type": "institution",
+        "status": "合作校研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對兩校研究團隊及 Bi/Ni 薄膜與環形幾何。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-034-I",
+        "purpose": "大阪大學 Yasuhiro Niimi 團隊與校內理論組、京都大學、東邦大學、復旦大學及東京大學等合作研究 Bi/Ni 雙層超導環。"
+      },
+      {
+        "sourceId": "G09-034-P",
+        "purpose": "核對圖 2、零場偏移、兩個環的振盪週期與相位改變的判讀。"
+      },
+      {
+        "sourceId": "G09-034-A",
+        "purpose": "查閱 Bi/Ni 與鈮環的原始比較、低場及高場振盪。"
+      },
+      {
+        "sourceId": "G09-034-B",
+        "purpose": "對照傳統超導環的週期量子化。"
+      }
+    ],
+    "reproduction": {
+      "title": "由論文兩個場週期估有效環面積及半週期偏移",
+      "inputs": "圖 2 報告的 0.96 與 0.84 mT，搭配精確 SI 常數 h 和 e。",
+      "baseline": "同週期異相位對照變週期同相位。",
+      "compute": "已執行 Python 3 標準庫核算。Effective areas (um^2): [2.154, 2.4617] Bi/Ni half-period (mT): 0.48",
+      "scope": "已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。",
+      "steps": [
+        "校正磁場零點及平滑磁阻背景。",
+        "排除振幅低至無法定位的區段。",
+        "分別擬合兩側峰列和谷列。",
+        "與鈮環及反向掃場比較。"
+      ],
+      "diagnostics": [
+        "檢查漏峰導致的序號跳躍。",
+        "擾動背景平滑尺度後重估相位。"
+      ],
+      "deliverables": [
+        "本篇附 check.py 與預期數值。",
+        "延伸實作應交付輸入來源、逐步估計表及敏感度比較。"
+      ],
+      "expectedOutcome": "Bi/Ni 約 2.15 μm²，鈮約 2.46 μm²。"
+    },
+    "knowledgeCard": {
+      "question": "Bi/Ni 超導環的電阻峰整列平移半個週期，如何和週期變成一半區分？",
+      "answer": "平移半個週期時相鄰峰距可以維持 0.96 mT，整列只移動約 0.48 mT。真正的半週期振盪會把相鄰峰距也縮至 0.48 mT。",
+      "reasoning": [
+        "先用參考環處理磁場零點。",
+        "在振幅消失區兩側各自擬合峰位置對序號的直線。",
+        "比較斜率及截距對週期取餘後的差異。"
+      ],
+      "boundary": "半整數分支提供序參量的線索。要判定微觀配對還需要獨立觀測。",
+      "recallQuestion": "若原週期 1.2 mT，平移 π 相位後相鄰峰距是多少？",
+      "recallAnswer": "仍為 1.2 mT，每個峰相對原來偏移 0.6 mT。",
+      "sourceIds": [
+        "G09-034-P",
+        "G09-034-A",
+        "G09-034-B"
+      ]
+    }
+  },
+  {
+    "id": "G09-035",
+    "collectionId": "G09",
+    "title": "超導二極體效率 15%，正反向臨界電流究竟差多少？",
+    "titleEn": "A scaling relation of vortex-induced rectification effects in a superconducting thin-film heterostructure",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P04",
+      "P02"
+    ],
+    "institutionKey": "ni2026-094",
+    "institutionName": "大阪大學",
+    "institutionIds": [
+      "ni2026-094"
+    ],
+    "institutionRelation": "Yusuke Kobayashi、Junichi Shiogai 與 Jobu Matsuno 等作者署名大阪大學物理系，並與日本東北大學合作。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-094",
+        "relation": "Yusuke Kobayashi、Junichi Shiogai 與 Jobu Matsuno 等作者署名大阪大學物理系，並與日本東北大學合作。",
+        "sourceIds": [
+          "G09-035-P",
+          "G09-035-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "summary": "Fe(Se,Te)/FeTe 薄膜的正反向去釘扎需克服不同斜率。簡化的非對稱位阱可把大電流閾值差和小電流的二次電壓項寫成同一個幾何不對稱量。",
+    "researchQuestion": "超導二極體的臨界電流不對稱，如何和微小驅動下的非互易電阻連在一起？",
+    "whyFrontier": "跨磁場與溫度的尺度關係可檢查熱活化渦旋解釋。臨界電流不對稱本身尚難定位微觀的反演對稱破缺來源。",
+    "prerequisites": [
+      "渦旋動力學",
+      "熱活化速率",
+      "非線性響應"
+    ],
+    "formalism": {
+      "equation": "η=(J₊−J₋)/(J₊+J₋)",
+      "interpretation": "兩個臨界電流密度都以正的大小代入。符號隨選定的正方向改變。",
+      "notation": [
+        "J 是電流密度",
+        "η 是整流效率",
+        "d± 是兩側位壘寬度"
+      ],
+      "assumptions": [
+        "兩側位壘等高的鋸齒近似",
+        "弱驅動展開只用於熱活化區"
+      ]
+    },
+    "status": "已核算指定推論。核算作者所報效率對應的臨界電流比",
+    "methods": [
+      "依相同電壓準則取兩向閾值。",
+      "用磁場反轉取整流奇部。",
+      "按驅動振幅外推低電流非互易係數。"
+    ],
+    "tags": [
+      "超導二極體",
+      "渦旋釘扎",
+      "熱活化",
+      "非互易電阻"
+    ],
+    "derivation": [
+      {
+        "title": "從力平衡求閾值",
+        "equation": "J± B Vc = U₀/d±",
+        "reason": "洛倫茲驅動克服位壘斜率時渦旋脫離。",
+        "assumptions": "固定正 B，共同有效體積 Vc，U₀ 為位壘高。",
+        "sourceIds": [
+          "G09-035-P",
+          "G09-035-A"
+        ]
+      },
+      {
+        "title": "消去未知高度",
+        "equation": "η=(d₋−d₊)/(d₋+d₊)",
+        "reason": "較短的爬坡距離意味較大閾值。",
+        "assumptions": "依驅動方向標記 d，兩側高度相同。",
+        "sourceIds": [
+          "G09-035-P",
+          "G09-035-A"
+        ]
+      },
+      {
+        "title": "算出電流比",
+        "equation": "J₊/J₋=(1+η)/(1−η)",
+        "reason": "η=0.15 對應約 1.353，因效率以兩方向之和作分母。",
+        "assumptions": "採效率為正的場向。",
+        "sourceIds": [
+          "G09-035-P",
+          "G09-035-A",
+          "G09-035-B"
+        ]
+      },
+      {
+        "title": "展開淨跳躍速率",
+        "equation": "v ∝ exp(fd₊/kBT)−exp(−fd₋/kBT)",
+        "reason": "令 f=JBVc。二次項除以一次項的係數為 (d₊−d₋)/(2kBT)，因此大小含 η。",
+        "assumptions": "共同零力速率，fd 遠小於 kBT。",
+        "sourceIds": [
+          "G09-035-P",
+          "G09-035-A"
+        ]
+      },
+      {
+        "title": "代入渦旋面積",
+        "equation": "abs(γ)≈Vc d₀ abs(η)/(kBT)≈Φ₀ λ d₀ abs(η)/(kB B T)",
+        "reason": "d₀ 是平均寬度。將電阻寫成 R₀(1+γBJ)，單渦旋佔據面積約 Φ₀/B，得到可檢查的直線。",
+        "assumptions": "忽略渦旋集體運動，係數正負取決於接線。",
+        "sourceIds": [
+          "G09-035-P",
+          "G09-035-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "團隊看到隨磁場反向而翻轉的整流，作者稿報告效率最高約 15%。",
+        "limits": "取極值的溫度與磁場決定數值，不能套用於整個超導相圖。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-035-P",
+          "G09-035-A"
+        ]
+      },
+      {
+        "claim": "熱活化區的非互易係數可與 η/(BT) 對照。在假設穿透深度約 580 nm 下，作者估特徵寬度約 2.3 nm。",
+        "limits": "估算依賴渦旋束體積與穿透深度模型。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-035-P",
+          "G09-035-A"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "把穿透深度改為獨立測得的 λ(T) 後，推回的位壘寬度是否仍近常數？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-035-P",
+          "G09-035-A"
+        ]
+      },
+      {
+        "question": "改變邊界粗糙度並保持界面方向時，尺度斜率如何隨樣品寬度變動？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-035-P",
+          "G09-035-A",
+          "G09-035-B"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G09-035-P",
+        "title": "A scaling relation of vortex-induced rectification effects in a superconducting thin-film heterostructure",
+        "url": "https://doi.org/10.1038/s42005-025-02118-w",
+        "authors": [
+          "Yusuke Kobayashi",
+          "Junichi Shiogai",
+          "Tsutomu Nojima",
+          "Jobu Matsuno"
+        ],
+        "year": 2025,
+        "type": "paper",
+        "status": "Communications Physics 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對作者稿圖 2、圖 3 及式 3、4，採用文中臨界電流大小定義。",
+        "doi": "10.1038/s42005-025-02118-w"
+      },
+      {
+        "id": "G09-035-I",
+        "title": "Resistance is futile: superconducting diodes are the future",
+        "url": "https://resou.osaka-u.ac.jp/en/research/2025/20250514_4",
+        "authors": [
+          "大阪大學"
+        ],
+        "year": 2025,
+        "type": "institution",
+        "status": "校方研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "Yusuke Kobayashi、Junichi Shiogai 與 Jobu Matsuno 等作者署名大阪大學物理系，並與日本東北大學合作。"
+      },
+      {
+        "id": "G09-035-A",
+        "title": "A scaling relation of vortex-induced rectification effects in a superconducting thin-film heterostructure",
+        "url": "https://arxiv.org/abs/2504.12853",
+        "authors": [
+          "Yusuke Kobayashi",
+          "Junichi Shiogai",
+          "Tsutomu Nojima",
+          "Jobu Matsuno"
+        ],
+        "year": 2025,
+        "type": "preprint",
+        "status": "同篇作者稿",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查閱熱活化渦旋移動的假設及尺度關係適用區域。"
+      },
+      {
+        "id": "G09-035-B",
+        "title": "Observation of superconducting diode effect",
+        "url": "https://doi.org/10.1038/s41586-020-2590-4",
+        "authors": [
+          "F. Ando 等"
+        ],
+        "year": 2020,
+        "type": "paper",
+        "status": "延伸論文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "對照方向相關臨界電流的先前實驗。",
+        "doi": "10.1038/s41586-020-2590-4"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-035-I",
+        "purpose": "Yusuke Kobayashi、Junichi Shiogai 與 Jobu Matsuno 等作者署名大阪大學物理系，並與日本東北大學合作。"
+      },
+      {
+        "sourceId": "G09-035-P",
+        "purpose": "核對作者稿圖 2、圖 3 及式 3、4，採用文中臨界電流大小定義。"
+      },
+      {
+        "sourceId": "G09-035-A",
+        "purpose": "查閱熱活化渦旋移動的假設及尺度關係適用區域。"
+      },
+      {
+        "sourceId": "G09-035-B",
+        "purpose": "對照方向相關臨界電流的先前實驗。"
+      }
+    ],
+    "reproduction": {
+      "title": "核算作者所報效率對應的臨界電流比",
+      "inputs": "取 η=0.15。檢驗尺度律另需圖 2 的方向閾值與圖 3 的諧波資料。",
+      "baseline": "先依原文分出熱活化區，再對照所有溫度合併的擬合。",
+      "compute": "已執行 Python 3 標準庫核算。Critical-current ratio 1.352941, reversed 0.739130",
+      "scope": "已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。",
+      "steps": [
+        "依相同電壓準則取兩向閾值。",
+        "用磁場反轉取整流奇部。",
+        "按驅動振幅外推低電流非互易係數。",
+        "逐溫度擬合並比較 λ 修正後斜率。"
+      ],
+      "diagnostics": [
+        "排除 B 接近零的除法放大。",
+        "檢查電流與電流密度的截面換算。"
+      ],
+      "deliverables": [
+        "本篇附 check.py 與預期數值。",
+        "延伸實作應交付輸入來源、逐步估計表及敏感度比較。"
+      ],
+      "expectedOutcome": "15% 對應約 1.353 倍，交換方向後比值互為倒數。"
+    },
+    "knowledgeCard": {
+      "question": "超導二極體的臨界電流不對稱，如何和微小驅動下的非互易電阻連在一起？",
+      "answer": "作者以正反向臨界電流之差除以兩者之和。效率 15% 代表大的一側約為小的一側 1.35 倍。若兩個方向共用位壘高度，差異便能換成位壘寬度比。",
+      "reasoning": [
+        "臨界電流隨爬坡斜率增大。",
+        "同一不對稱也會出現在正反熱跳躍速率的二次項。",
+        "加入單渦旋佔據的面積，便可用 η/(BT) 比較多組條件。"
+      ],
+      "boundary": "尺度關係只在相應熱活化和低驅動近似下有此解讀。",
+      "recallQuestion": "若兩向電流大小比為 3 比 2，η 是多少？",
+      "recallAnswer": "(3−2)/(3+2)=0.2，即 20%。",
+      "sourceIds": [
+        "G09-035-P",
+        "G09-035-A",
+        "G09-035-B"
+      ]
+    }
+  },
+  {
+    "id": "G09-036",
+    "collectionId": "G09",
+    "title": "不同溫度的光譜何時能疊成一條曲線？CeRhSn 的兩個晶軸給出不同答案",
+    "titleEn": "Anisotropic non-Fermi liquid and dynamical Planckian scaling of a quasi-kagome Kondo lattice system",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P04",
+      "C04"
+    ],
+    "institutionKey": "ni2026-094",
+    "institutionName": "大阪大學",
+    "institutionIds": [
+      "ni2026-094"
+    ],
+    "institutionRelation": "Shin-ichi Kimura 在大阪大學與廣島大學等合作，分別量測 CeRhSn 面內與面外偏振的光學響應。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-094",
+        "relation": "Shin-ichi Kimura 在大阪大學與廣島大學等合作，分別量測 CeRhSn 面內與面外偏振的光學響應。",
+        "sourceIds": [
+          "G09-036-P",
+          "G09-036-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "summary": "將光子能量除以熱能，並嘗試用同一冪次修正光譜振幅。只有在多個溫度的共同能量區仍能預測未參與擬合的曲線，這項檢驗才有辨別力。",
+    "researchQuestion": "CeRhSn 光譜如何檢驗散逸是否由溫度設定唯一時間尺度？",
+    "whyFrontier": "同一晶體的兩個偏振方向提供內部對照，能追問近藤相干與幾何挫折如何共同限制尺度行為。",
+    "prerequisites": [
+      "複電導",
+      "尺度不變性",
+      "對數回歸"
+    ],
+    "formalism": {
+      "equation": "σin(ω,T)Tᵅ=F(ℏω/kBT)",
+      "interpretation": "固定無因次頻率，光譜對溫度的對數斜率應為 −α。",
+      "notation": [
+        "σin 為扣背景後重載子電導",
+        "ω 為角頻率",
+        "α 為尺度指數"
+      ],
+      "assumptions": [
+        "只比較共同頻率範圍",
+        "固定溫度單位和一致背景模型"
+      ]
+    },
+    "status": "已核算指定推論。核對熱時間與作者稿指數給出的固定尺度振幅比",
+    "methods": [
+      "按晶軸拆分光譜。",
+      "在數個合理背景下重算 σin。",
+      "插值到共同的 x 格點。"
+    ],
+    "tags": [
+      "重費米子",
+      "近藤晶格",
+      "普朗克時間",
+      "光學電導",
+      "量子臨界"
+    ],
+    "derivation": [
+      {
+        "title": "定義熱時間",
+        "equation": "τP=ℏ/(kBT)",
+        "reason": "熱能除以 ℏ 給特徵角頻率。40 K 約 191 fs，80 K 約 95.5 fs。",
+        "assumptions": "這是比較尺度，實測散射時間可有額外係數。",
+        "sourceIds": [
+          "G09-036-P",
+          "G09-036-B"
+        ]
+      },
+      {
+        "title": "配對對應頻率",
+        "equation": "x=ωτP，E₂/E₁=T₂/T₁",
+        "reason": "同一 x 要在高溫曲線讀較高光子能量。",
+        "assumptions": "E=ℏω，兩段波譜皆有覆蓋。",
+        "sourceIds": [
+          "G09-036-P",
+          "G09-036-A"
+        ]
+      },
+      {
+        "title": "剝離背景",
+        "equation": "σin=σ₁−σlight−σinter",
+        "reason": "平滑但隨溫度改變的背景也能扭曲尺度指數。",
+        "assumptions": "各通道可加，殘餘電導為正才取對數。",
+        "sourceIds": [
+          "G09-036-P",
+          "G09-036-A"
+        ]
+      },
+      {
+        "title": "取固定 x 的比值",
+        "equation": "α=−ln(σ₂/σ₁)/ln(T₂/T₁)",
+        "reason": "共同函數 F 被消去。若採 1.02，溫度翻倍時振幅比約 0.493。",
+        "assumptions": "在同一尺度區間插值。",
+        "sourceIds": [
+          "G09-036-P",
+          "G09-036-A"
+        ]
+      },
+      {
+        "title": "驗證整條曲線",
+        "equation": "r=ln σin+α ln T−ln F(x)",
+        "reason": "留一溫度估 F，再看殘差是否仍隨 x 或溫度系統改變。對 c 軸重做可檢查方向專一性。",
+        "assumptions": "此為交叉驗證延伸，須限制函數複雜度。",
+        "sourceIds": [
+          "G09-036-P",
+          "G09-036-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者稿在約 80 K 以下、電場沿 a 軸時看到動態尺度行為，圖 4 的最佳 α 約 1.02。",
+        "limits": "數值依背景扣除和擬合區域而變。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-036-P",
+          "G09-036-A"
+        ]
+      },
+      {
+        "claim": "沿 c 軸的資料在作者測試的指數下仍難疊合。",
+        "limits": "方向依賴支持各向異性解釋，光學疊合無法直接量得多體糾纏量。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-036-P",
+          "G09-036-A"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "將帶間躍遷背景的協方差帶入後，α 與一的差異是否仍可解析？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-036-P",
+          "G09-036-A"
+        ]
+      },
+      {
+        "question": "單軸應變改變幾何挫折時，兩個偏振的尺度溫區會否一起移動？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-036-P",
+          "G09-036-A",
+          "G09-036-B"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G09-036-P",
+        "title": "Anisotropic non-Fermi liquid and dynamical Planckian scaling of a quasi-kagome Kondo lattice system",
+        "url": "https://doi.org/10.1038/s41535-025-00797-w",
+        "authors": [
+          "Shin-ichi Kimura",
+          "Muhammad Frassetia Lubis",
+          "Hiroshi Watanabe",
+          "Yasuyuki Shimura",
+          "Toshiro Takabatake"
+        ],
+        "year": 2025,
+        "type": "paper",
+        "status": "npj Quantum Materials 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對作者稿圖 3、4 及尺度指數的擬合方式。指數與溫度範圍採所讀作者稿。",
+        "doi": "10.1038/s41535-025-00797-w"
+      },
+      {
+        "id": "G09-036-I",
+        "title": "Heavy fermions entangled: Quantum computing’s new frontier?",
+        "url": "https://resou.osaka-u.ac.jp/en/research/2025/20250820_2",
+        "authors": [
+          "大阪大學"
+        ],
+        "year": 2025,
+        "type": "institution",
+        "status": "校方研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "Shin-ichi Kimura 在大阪大學與廣島大學等合作，分別量測 CeRhSn 面內與面外偏振的光學響應。"
+      },
+      {
+        "id": "G09-036-A",
+        "title": "Anisotropic Non-Fermi Liquid and Dynamical Planckian Scaling of a Quasi-Kagome Kondo Lattice System",
+        "url": "https://arxiv.org/abs/2402.18176",
+        "authors": [
+          "Shin-ichi Kimura",
+          "Muhammad Frassetia Lubis",
+          "Hiroshi Watanabe",
+          "Yasuyuki Shimura",
+          "Toshiro Takabatake"
+        ],
+        "year": 2024,
+        "type": "preprint",
+        "status": "同篇作者稿",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對重載子光譜的背景扣除、a 軸最佳指數與 c 軸對照。"
+      },
+      {
+        "id": "G09-036-B",
+        "title": "Colloquium: Planckian dissipation in metals",
+        "url": "https://doi.org/10.1103/RevModPhys.94.041002",
+        "authors": [
+          "S. A. Hartnoll",
+          "A. P. Mackenzie"
+        ],
+        "year": 2022,
+        "type": "paper",
+        "status": "延伸論文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "比對普朗克散逸時間的定義及不同實驗中散射率的物理意義。",
+        "doi": "10.1103/RevModPhys.94.041002"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-036-I",
+        "purpose": "Shin-ichi Kimura 在大阪大學與廣島大學等合作，分別量測 CeRhSn 面內與面外偏振的光學響應。"
+      },
+      {
+        "sourceId": "G09-036-P",
+        "purpose": "核對作者稿圖 3、4 及尺度指數的擬合方式。指數與溫度範圍採所讀作者稿。"
+      },
+      {
+        "sourceId": "G09-036-A",
+        "purpose": "核對重載子光譜的背景扣除、a 軸最佳指數與 c 軸對照。"
+      },
+      {
+        "sourceId": "G09-036-B",
+        "purpose": "比對普朗克散逸時間的定義及不同實驗中散射率的物理意義。"
+      }
+    ],
+    "reproduction": {
+      "title": "核對熱時間與作者稿指數給出的固定尺度振幅比",
+      "inputs": "精確 SI 常數與作者稿 α≈1.02。重擬合還需偏振電導及背景估計。",
+      "baseline": "α 固定為一，對照由資料自由估計。",
+      "compute": "已執行 Python 3 標準庫核算。Thermal times (fs) [190.956, 95.478] predicted ratio 0.49312",
+      "scope": "已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。",
+      "steps": [
+        "按晶軸拆分光譜。",
+        "在數個合理背景下重算 σin。",
+        "插值到共同的 x 格點。",
+        "留一溫度估計並預測振幅，按晶軸報殘差。"
+      ],
+      "diagnostics": [
+        "檢查角頻率與普通頻率的 2π 因子。",
+        "縮小高能端以檢查帶間背景。"
+      ],
+      "deliverables": [
+        "本篇附 check.py 與預期數值。",
+        "延伸實作應交付輸入來源、逐步估計表及敏感度比較。"
+      ],
+      "expectedOutcome": "40、80 K 的熱時間相差兩倍，固定 x 的預測振幅比約 0.493。"
+    },
+    "knowledgeCard": {
+      "question": "CeRhSn 光譜如何檢驗散逸是否由溫度設定唯一時間尺度？",
+      "answer": "先扣除輕載子和帶間躍遷，再用熱能縮放頻率。作者稿中 a 軸的光譜乘以接近一次方的溫度後能疊合，c 軸缺少同樣的規律。",
+      "reasoning": [
+        "溫度翻倍時熱時間減半。",
+        "要比同一尺度，光子能量也須翻倍。",
+        "若 α=1.02，此時重載子電導應降到約 49.3%。"
+      ],
+      "boundary": "尺度吻合仍容許不同微觀機制，不能單憑光譜估計糾纏熵。",
+      "recallQuestion": "20 K 時讀 4 meV，40 K 應讀哪個能量才有相同 x？",
+      "recallAnswer": "8 meV，因為 x 等於光子能量除以 kBT。",
+      "sourceIds": [
+        "G09-036-P",
+        "G09-036-A",
+        "G09-036-B"
+      ]
+    }
+  },
+  {
+    "id": "G09-037",
+    "collectionId": "G09",
+    "title": "十路原子光子介面中，偵測率、耦合率和串擾各代表什麼？",
+    "titleEn": "Waveguide-array-based multiplexed photonic interface for an atom array",
+    "focusDisciplineId": "X05",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X05",
+      "P03",
+      "M06"
+    ],
+    "institutionKey": "ni2026-094",
+    "institutionName": "大阪大學",
+    "institutionIds": [
+      "ni2026-094"
+    ],
+    "institutionRelation": "大阪大學 Takashi Yamamoto 團隊與日本情報通信研究機構、濱松光子合作，將中性原子陣列的放光分配至積體波導。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-094",
+        "relation": "大阪大學 Takashi Yamamoto 團隊與日本情報通信研究機構、濱松光子合作，將中性原子陣列的放光分配至積體波導。",
+        "sourceIds": [
+          "G09-037-P",
+          "G09-037-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "summary": "同一個點擊率同時包含原子準備、激發、波導耦合、轉接與偵測。先扣背景再除以已校準的因子，另用空位測試鄰道洩漏。",
+    "researchQuestion": "十路原子光子實驗中，單路點擊機率低於 0.5%，如何回推出波導耦合效率？",
+    "whyFrontier": "多路化要同時維持空間對準、低串擾與量子態相關。單一路徑的通光效率難以代表網路層的糾纏產生率。",
+    "prerequisites": [
+      "條件機率",
+      "光學損耗",
+      "卜瓦松計數"
+    ],
+    "formalism": {
+      "equation": "ηguide ≈ (pon−pbg)/(ηinit ηexc ηadapter ηdet)",
+      "interpretation": "將端到端機率按條件機率鏈拆開，保留所求的波導耦合項。",
+      "notation": [
+        "pon 是有原子時點擊機率",
+        "pbg 是背景點擊機率",
+        "η 是各段成功率"
+      ],
+      "assumptions": [
+        "稀有事件，訊號和背景重疊可略",
+        "外部效率校準可套用於該通道"
+      ]
+    },
+    "status": "已核算指定推論。依作者稿表 I 逐路回算十個耦合率，另估背景及假設獨立時的並行點擊機率",
+    "methods": [
+      "按原子佔據分類每次試驗。",
+      "對每路估計有原子與無原子點擊率。",
+      "逐段傳播校準誤差並估耦合。"
+    ],
+    "tags": [
+      "中性原子",
+      "光子介面",
+      "波導",
+      "串擾",
+      "條件機率"
+    ],
+    "derivation": [
+      {
+        "title": "計算時間窗背景",
+        "equation": "pbg=1−exp(−rΔt)",
+        "reason": "16–48 Hz 對 100 ns 約為 1.6–4.8 百萬分之一。",
+        "assumptions": "背景近似平穩卜瓦松過程。",
+        "sourceIds": [
+          "G09-037-P",
+          "G09-037-A"
+        ]
+      },
+      {
+        "title": "處理重疊點擊",
+        "equation": "ps=(pon−pbg)/(1−pbg)",
+        "reason": "由無點擊機率相乘得到。如此可評估直接減背景的近似誤差。",
+        "assumptions": "背景與訊號獨立，二元讀出。",
+        "sourceIds": [
+          "G09-037-P",
+          "G09-037-A"
+        ]
+      },
+      {
+        "title": "合併外部損耗",
+        "equation": "ηother≈0.90×0.67×0.80×0.80=0.38592",
+        "reason": "依序納入初始化、激發、光纖轉接及偵測，總效率隨環節相乘。",
+        "assumptions": "採作者稿給的典型數值。",
+        "sourceIds": [
+          "G09-037-P",
+          "G09-037-A"
+        ]
+      },
+      {
+        "title": "反算耦合",
+        "equation": "ηguide=ps/ηother",
+        "reason": "忽略極小背景時，報告範圍兩端約為 0.285% 和 1.218%。",
+        "assumptions": "端點換算未用個別通道校準。",
+        "sourceIds": [
+          "G09-037-P",
+          "G09-037-A"
+        ]
+      },
+      {
+        "title": "把洩漏相對主通道表示",
+        "equation": "Cij=10 log₁₀[P(click i ∣ i空,j有)/P(click i ∣ i有)]",
+        "reason": "−20 dB 相當於機率比 1%。需再與無激發時的背景相比，才知道能否分辨洩漏。",
+        "assumptions": "功率或計數機率比，採十倍對數。",
+        "sourceIds": [
+          "G09-037-P",
+          "G09-037-A"
+        ]
+      },
+      {
+        "title": "推估並行收益",
+        "equation": "Pany=1−∏(1−pi)",
+        "reason": "若十路各有 0.3% 點擊且獨立，至少一路點擊約 2.96%。",
+        "assumptions": "教學假設。遠端糾纏還要滿足額外的符合條件。",
+        "sourceIds": [
+          "G09-037-P",
+          "G09-037-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "研究在 32 路波導中展示 10 路耦合，期刊摘要報原子態與光子偏振相關可見度 0.87。",
+        "limits": "單一相關可見度不足以完整重建聯合量子態。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-037-P",
+          "G09-037-I",
+          "G09-037-B"
+        ]
+      },
+      {
+        "claim": "作者稿的有原子條件點擊率約 0.11% 至 0.47%，扣其他損耗後估耦合約 0.3% 至 1.2%。",
+        "limits": "通道間校準差異與背景不確定度均會傳到耦合估計。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-037-P",
+          "G09-037-A"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "通道數增加時，共同對準漂移是否限制每輪至少一次成功的增益？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-037-P",
+          "G09-037-A"
+        ]
+      },
+      {
+        "question": "若以多組互補偏振基底讀出，考慮偶然符合後能得到多緊的糾纏保真度下限？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-037-P",
+          "G09-037-A",
+          "G09-037-B"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G09-037-P",
+        "title": "Waveguide-array-based multiplexed photonic interface for an atom array",
+        "url": "https://doi.org/10.1364/OPTICA.588749",
+        "authors": [
+          "Yuya Maeda",
+          "Toshiki Kobayashi",
+          "Takuma Ueno",
+          "Kentaro Shibata",
+          "Shinichi Takenaka",
+          "Kazuki Ito",
+          "Yuma Fujiwara",
+          "Shigehito Miki",
+          "Hirotaka Terai",
+          "Tsuyoshi Kodama",
+          "Hideki Shimoi",
+          "Rikizo Ikuta",
+          "Makoto Yamashita",
+          "Shuta Nakajima",
+          "Takashi Yamamoto"
+        ],
+        "year": 2026,
+        "type": "paper",
+        "status": "Optica 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對期刊摘要及作者稿表 I、圖 3 附近的條件偵測機率、效率因子和串擾對照。",
+        "doi": "10.1364/OPTICA.588749"
+      },
+      {
+        "id": "G09-037-I",
+        "title": "A Multiplexed Quantum Photonic Interface for Neutral-Atom Quantum Computers",
+        "url": "https://resou.osaka-u.ac.jp/en/research/2026/20260901_2",
+        "authors": [
+          "大阪大學"
+        ],
+        "year": 2026,
+        "type": "institution",
+        "status": "校方研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "大阪大學 Takashi Yamamoto 團隊與日本情報通信研究機構、濱松光子合作，將中性原子陣列的放光分配至積體波導。"
+      },
+      {
+        "id": "G09-037-A",
+        "title": "Waveguide-array-based multiplexed photonic interface for atom array",
+        "url": "https://arxiv.org/abs/2512.21533",
+        "authors": [
+          "Yuya Maeda",
+          "Toshiki Kobayashi",
+          "Takuma Ueno",
+          "Kentaro Shibata",
+          "Shinichi Takenaka",
+          "Kazuki Ito",
+          "Yuma Fujiwara",
+          "Shigehito Miki",
+          "Hirotaka Terai",
+          "Tsuyoshi Kodama",
+          "Hideki Shimoi",
+          "Rikizo Ikuta",
+          "Makoto Yamashita",
+          "Shuta Nakajima",
+          "Takashi Yamamoto"
+        ],
+        "year": 2025,
+        "type": "preprint",
+        "status": "同篇作者稿",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依表 I 附近數值回推波導耦合與背景，保留作者稿的版本。"
+      },
+      {
+        "id": "G09-037-B",
+        "title": "A Multiplexed Quantum Photonic Interface for Neutral-Atom Quantum Computers",
+        "url": "https://v4-www1.nict.go.jp/en/press/2026/09/09-1.html",
+        "authors": [
+          "NICT"
+        ],
+        "year": 2026,
+        "type": "institution",
+        "status": "機構說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對合作分工、實際展示通道數與未來擴展目標。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-037-I",
+        "purpose": "大阪大學 Takashi Yamamoto 團隊與日本情報通信研究機構、濱松光子合作，將中性原子陣列的放光分配至積體波導。"
+      },
+      {
+        "sourceId": "G09-037-P",
+        "purpose": "核對期刊摘要及作者稿表 I、圖 3 附近的條件偵測機率、效率因子和串擾對照。"
+      },
+      {
+        "sourceId": "G09-037-A",
+        "purpose": "依表 I 附近數值回推波導耦合與背景，保留作者稿的版本。"
+      },
+      {
+        "sourceId": "G09-037-B",
+        "purpose": "核對合作分工、實際展示通道數與未來擴展目標。"
+      }
+    ],
+    "reproduction": {
+      "title": "依作者稿表 I 逐路回算十個耦合率，另估背景及假設獨立時的並行點擊機率",
+      "inputs": "表 I 十路有原子的條件點擊率與作者估計耦合率，取其列出的有效位數。使用典型效率、100 ns 時窗和背景率。進一步分析需各次原子佔據及光子時間標記。",
+      "baseline": "以無激發背景對照有鄰道原子、本站空置時的計數。",
+      "compute": "已執行 Python 3 標準庫核算。Coupling (%) [0.881, 0.7774, 0.9069, 1.0106, 0.6737, 0.3369, 0.9847, 1.2179, 0.285, 0.4923] background ppm [1.6, 4.8] assuming independent channels, any click probability 0.02883",
+      "scope": "已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。",
+      "steps": [
+        "按原子佔據分類每次試驗。",
+        "對每路估計有原子與無原子點擊率。",
+        "逐段傳播校準誤差並估耦合。",
+        "建立串擾矩陣並以共同漂移分段重估。"
+      ],
+      "diagnostics": [
+        "低計數以二項區間報上限。",
+        "改變時間窗檢查偶然點擊比例。"
+      ],
+      "deliverables": [
+        "本篇附 check.py 與預期數值。",
+        "延伸實作應交付輸入來源、逐步估計表及敏感度比較。"
+      ],
+      "expectedOutcome": "忽略極小背景時十路耦合端點約為 0.285%、1.218%。四捨五入到百分比小數一位，十路均與表 I 吻合。"
+    },
+    "knowledgeCard": {
+      "question": "十路原子光子實驗中，單路點擊機率低於 0.5%，如何回推出波導耦合效率？",
+      "answer": "實驗看到的是整條光路通過後的點擊。用作者給的典型校準，波導之外的成功率合計約 38.6%，所以波導耦合約為觀測點擊率的 2.59 倍。",
+      "reasoning": [
+        "先用短偵測窗和背景率估計偶然點擊。",
+        "把準備、激發、轉接和偵測效率相乘。",
+        "將十路點擊率各除以 0.38592，可得約 0.29% 到 1.22%。十路逐項取到百分比小數一位，都與作者表 I 一致。"
+      ],
+      "boundary": "十路點擊展示光學介面。計算遠端糾纏率還需傳輸損耗、符合條件及態驗證。",
+      "recallQuestion": "把同一背景率下的時間窗由 100 ns 加至 200 ns，稀有背景點擊會如何變化？",
+      "recallAnswer": "近似加倍，因為 rΔt 很小。訊號是否也加倍要看光子的抵達時間分布。",
+      "sourceIds": [
+        "G09-037-P",
+        "G09-037-A",
+        "G09-037-B"
+      ]
+    }
+  },
+  {
+    "id": "G09-038",
+    "collectionId": "G09",
+    "title": "把晶體從藍光壓到黃光，37.4 奈米每吉帕相當於多少能量變化？",
+    "titleEn": "Pressure-induced fluorescence enhancement and highly sensitive colour change of anthracene-introduced phenacene derivatives in solid state",
+    "focusDisciplineId": "C04",
+    "group": "化學",
+    "disciplineIds": [
+      "C04",
+      "C05",
+      "P03"
+    ],
+    "institutionKey": "ni2026-094",
+    "institutionName": "大阪大學",
+    "institutionIds": [
+      "ni2026-094"
+    ],
+    "institutionRelation": "大阪大學 Ryusei Oketani 與合作者以發光光譜、拉曼與同步輻射繞射比較兩種芳香烴晶體。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-094",
+        "relation": "大阪大學 Ryusei Oketani 與合作者以發光光譜、拉曼與同步輻射繞射比較兩種芳香烴晶體。",
+        "sourceIds": [
+          "G09-038-P",
+          "G09-038-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "summary": "波長與光子能量互為倒數。同樣的波長位移在短波端對應更大的能量變化。將峰位與亮度分開記錄，才看得清壓縮如何改變發光態。",
+    "researchQuestion": "受壓晶體的放光峰紅移 131 nm，為何用能量刻度讀出的靈敏度隨起始波長而變？",
+    "whyFrontier": "壓力同時改變堆疊間距與分子振動。光子能量可約束能階差，發光強度還受吸收、非輻射衰減和收光幾何影響。",
+    "prerequisites": [
+      "光譜座標轉換",
+      "微分靈敏度",
+      "晶格應變"
+    ],
+    "formalism": {
+      "equation": "dE/dP=−(hc/λ²)dλ/dP",
+      "interpretation": "即使波長對壓力為直線，能量曲線的局部斜率仍會改變。",
+      "notation": [
+        "P 是壓力",
+        "λ 是真空波長",
+        "E 是該波長的光子能量"
+      ],
+      "assumptions": [
+        "追蹤同一波長峰位置",
+        "以 hc≈1239.84 eV nm 換算"
+      ]
+    },
+    "status": "已核算指定推論。依兩端峰位核對波長與能量的平均壓力靈敏度",
+    "methods": [
+      "逐次校準光譜響應並保留壓力歷史。",
+      "在波長域擬合峰位和峰寬。",
+      "分別轉換峰位與完整計數密度。"
+    ],
+    "tags": [
+      "壓致變色",
+      "螢光",
+      "晶體壓縮",
+      "光子能量"
+    ],
+    "derivation": [
+      {
+        "title": "以端點求割線",
+        "equation": "Δλ/ΔP=(589−458)/3.5",
+        "reason": "得到約 37.43 nm/GPa，與期刊摘要相符。",
+        "assumptions": "起點壓力相對 3.5 GPa 可略。",
+        "sourceIds": [
+          "G09-038-P",
+          "G09-038-I"
+        ]
+      },
+      {
+        "title": "換算光子能量",
+        "equation": "E=hc/λ",
+        "reason": "兩個峰的光子能量約為 2.707 和 2.105 eV。",
+        "assumptions": "以原波長峰作標記。",
+        "sourceIds": [
+          "G09-038-P",
+          "G09-038-I",
+          "G09-038-B"
+        ]
+      },
+      {
+        "title": "直接取能量差",
+        "equation": "ΔE=hc(1/589−1/458)",
+        "reason": "能量減少約 0.602 eV，平均斜率約 −0.172 eV/GPa。",
+        "assumptions": "波長以 nm 計。",
+        "sourceIds": [
+          "G09-038-P",
+          "G09-038-I",
+          "G09-038-B"
+        ]
+      },
+      {
+        "title": "比較兩端局部尺度",
+        "equation": "abs(E′₄₅₈/E′₅₈₉)=(589/458)²",
+        "reason": "若兩端 dλ/dP 相同，短波端能量靈敏度約高 65%。",
+        "assumptions": "相等斜率是用來分離座標效應的假設。",
+        "sourceIds": [
+          "G09-038-P",
+          "G09-038-B"
+        ]
+      },
+      {
+        "title": "轉換整條光譜",
+        "equation": "IE(E)=Iλ(λ)λ²/(hc)",
+        "reason": "要求同一小區間的積分光子數相同。乘上的 Jacobian 可改變寬譜峰位置。",
+        "assumptions": "兩者皆為每單位橫軸的光子計數密度，已校正響應。",
+        "sourceIds": [
+          "G09-038-P",
+          "G09-038-B"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "較細長分子的晶體在壓力升至 3.5 GPa 時，峰位從 458 移到 589 nm。",
+        "limits": "兩端點給平均靈敏度，區間內線性程度需更多壓力點。",
+        "evidenceLevel": "abstract",
+        "sourceIds": [
+          "G09-038-P",
+          "G09-038-I",
+          "G09-038-A"
+        ]
+      },
+      {
+        "claim": "校方列出 0.4 至 1.4 GPa 間亮度約增至 1.7 倍，並報告卸壓後光譜恢復。",
+        "limits": "亮度資料的壓力範圍短於完整紅移區間。",
+        "evidenceLevel": "abstract",
+        "sourceIds": [
+          "G09-038-P",
+          "G09-038-I"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "若把峰能量對層間距作圖，不同分子及壓力循環是否落在共同曲線？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-038-P",
+          "G09-038-I"
+        ]
+      },
+      {
+        "question": "同時量絕對量子產率與壽命，增亮可分配給輻射與非輻射速率各多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-038-P",
+          "G09-038-A"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G09-038-P",
+        "title": "Pressure-induced fluorescence enhancement and highly sensitive colour change of anthracene-introduced phenacene derivatives in solid state",
+        "url": "https://doi.org/10.1039/D6TC01401A",
+        "authors": [
+          "Ryusei Oketani",
+          "Kaisei Niibori",
+          "Hikaru Sotome",
+          "Yuki Nakamoto",
+          "Naohisa Hirao",
+          "Hirokazu Kadobayashi",
+          "Ryoya Kamiyama",
+          "Hiroyasu Sato",
+          "Ichiro Hisaki"
+        ],
+        "year": 2026,
+        "type": "paper",
+        "status": "Journal of Materials Chemistry C 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對大阪大學典藏摘要中的波長靈敏度與校方說明中的兩段壓力範圍。",
+        "doi": "10.1039/D6TC01401A"
+      },
+      {
+        "id": "G09-038-I",
+        "title": "Crystal brightens and changes color under pressure",
+        "url": "https://resou.osaka-u.ac.jp/en/research/2026/20260916_1",
+        "authors": [
+          "大阪大學"
+        ],
+        "year": 2026,
+        "type": "institution",
+        "status": "校方研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "大阪大學 Ryusei Oketani 與合作者以發光光譜、拉曼與同步輻射繞射比較兩種芳香烴晶體。"
+      },
+      {
+        "id": "G09-038-A",
+        "title": "Pressure-induced fluorescence enhancement and highly sensitive colour change of anthracene-introduced phenacene derivatives in solid state",
+        "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/106094/",
+        "authors": [
+          "Ryusei Oketani",
+          "Kaisei Niibori",
+          "Hikaru Sotome",
+          "Yuki Nakamoto",
+          "Naohisa Hirao",
+          "Hirokazu Kadobayashi",
+          "Ryoya Kamiyama",
+          "Hiroyasu Sato",
+          "Ichiro Hisaki"
+        ],
+        "year": 2026,
+        "type": "institution",
+        "status": "大阪大學典藏書目與摘要",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "典藏書目及摘要。核對壓致增亮範圍、最高壓和總紅移。"
+      },
+      {
+        "id": "G09-038-B",
+        "title": "2022 CODATA Recommended Values of the Fundamental Constants of Physics and Chemistry",
+        "url": "https://physics.nist.gov/cuu/pdf/wallet_2022.pdf",
+        "authors": [
+          "NIST"
+        ],
+        "year": 2024,
+        "type": "reference",
+        "status": "方法或常數",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 NIST SP 959 核對國際單位制基本常數和能量換算。"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-038-I",
+        "purpose": "大阪大學 Ryusei Oketani 與合作者以發光光譜、拉曼與同步輻射繞射比較兩種芳香烴晶體。"
+      },
+      {
+        "sourceId": "G09-038-P",
+        "purpose": "核對大阪大學典藏摘要中的波長靈敏度與校方說明中的兩段壓力範圍。"
+      },
+      {
+        "sourceId": "G09-038-A",
+        "purpose": "典藏書目及摘要。核對壓致增亮範圍、最高壓和總紅移。"
+      },
+      {
+        "sourceId": "G09-038-B",
+        "purpose": "依 NIST SP 959 核對國際單位制基本常數和能量換算。"
+      }
+    ],
+    "reproduction": {
+      "title": "依兩端峰位核對波長與能量的平均壓力靈敏度",
+      "inputs": "使用 458、589 nm 和 3.5 GPa。局部校準需逐壓力光譜和壓力誤差。",
+      "baseline": "以端點割線對照局部平滑斜率。",
+      "compute": "已執行 Python 3 標準庫核算。37.4286 nm/GPa, -0.60208 eV, -0.17202 eV/GPa, illustrative slope ratio 1.6539",
+      "scope": "已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。",
+      "steps": [
+        "逐次校準光譜響應並保留壓力歷史。",
+        "在波長域擬合峰位和峰寬。",
+        "分別轉換峰位與完整計數密度。",
+        "對照加壓與卸壓的能量斜率及積分亮度。"
+      ],
+      "diagnostics": [
+        "檢查座標轉換前後總計數。",
+        "將峰重疊造成的漂移與單一峰移動分開。"
+      ],
+      "deliverables": [
+        "本篇附 check.py 與預期數值。",
+        "延伸實作應交付輸入來源、逐步估計表及敏感度比較。"
+      ],
+      "expectedOutcome": "平均波長斜率 37.43 nm/GPa，能量斜率約 −0.172 eV/GPa。"
+    },
+    "knowledgeCard": {
+      "question": "受壓晶體的放光峰紅移 131 nm，為何用能量刻度讀出的靈敏度隨起始波長而變？",
+      "answer": "從 458 到 589 nm 對應約 0.602 eV 的下降。除以 3.5 GPa 得平均 −0.172 eV/GPa。局部值還要乘一個隨波長變化的換算因子。",
+      "reasoning": [
+        "先從兩端求得約 37.4 nm/GPa。",
+        "再各自換成能量，相減後才除以壓力差。",
+        "若要重畫整條光譜，還須改變縱軸密度以保持積分。"
+      ],
+      "boundary": "這裡追蹤原波長峰所對應的光子能量。增亮涉及另一組量測。",
+      "recallQuestion": "若峰位波長翻倍，而每吉帕的波長位移相同，局部能量靈敏度變成多少？",
+      "recallAnswer": "大小剩四分之一，因為換算因子與波長平方成反比。",
+      "sourceIds": [
+        "G09-038-P",
+        "G09-038-A",
+        "G09-038-B"
+      ]
+    }
+  },
+  {
+    "id": "G09-039",
+    "collectionId": "G09",
+    "title": "近紅外放光量子產率達 0.66，能否只靠一個壽命推回輻射速率？",
+    "titleEn": "High quantum yield NIR emission via charge transfer states in buckybowl-TPA based D–A systems",
+    "focusDisciplineId": "C03",
+    "group": "化學",
+    "disciplineIds": [
+      "C03",
+      "C04",
+      "P05"
+    ],
+    "institutionKey": "ni2026-094",
+    "institutionName": "大阪大學",
+    "institutionIds": [
+      "ni2026-094"
+    ],
+    "institutionRelation": "大阪大學 Yumi Yakiyama、Junyi Han 等與慶應義塾大學合作研究碗形受體 TPA-TOS 的近紅外放光。篇名、DOI 與量子產率以皇家化學學會期刊為準。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-094",
+        "relation": "大阪大學 Yumi Yakiyama、Junyi Han 等與慶應義塾大學合作研究碗形受體 TPA-TOS 的近紅外放光。篇名、DOI 與量子產率以皇家化學學會期刊為準。",
+        "sourceIds": [
+          "G09-039-P",
+          "G09-039-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "summary": "先推導單一激發態的標準關係，再把單重態、三重態往返加回模型。不同路徑能產生相同總光子數，延遲光的譜形與溫度依賴提供額外約束。",
+    "researchQuestion": "碗形分子 TPA-TOS 的放光量子產率約 0.66，這個數字能決定單重態的輻射速率嗎？",
+    "whyFrontier": "電荷轉移、熱活化延遲螢光與磷光能在不同時間窗重疊。使用錯誤的動力學模型，即使精確測得總產率也會誤判速率。",
+    "prerequisites": [
+      "激發態動力學",
+      "連立線性微分方程",
+      "光子收支"
+    ],
+    "formalism": {
+      "equation": "Φ = ∫₀^∞ [kF S(t)+kP T(t)]dt",
+      "interpretation": "每吸收一個光子後，沿時間累加單重態螢光與三重態磷光的光子機率。",
+      "notation": [
+        "S 是單重態佔據",
+        "T 是三重態佔據",
+        "kF 與 kP 是輻射速率"
+      ],
+      "assumptions": [
+        "弱激發且無多激子效應",
+        "用兩個有效態作教學近似，其他通道合併進損耗"
+      ]
+    },
+    "status": "已核算指定推論。用相同產率的兩個教學模型檢查速率可辨識性",
+    "methods": [
+      "按吸收光子數校準不同溶劑的光譜。",
+      "以儀器響應卷積候選衰減。",
+      "同時擬合早期及延遲光子數並限制速率非負。"
+    ],
+    "tags": [
+      "近紅外放光",
+      "電荷轉移",
+      "量子產率",
+      "延遲螢光",
+      "室溫磷光"
+    ],
+    "derivation": [
+      {
+        "title": "先解單態模型",
+        "equation": "S(t)=exp[−(kF+knr)t]",
+        "reason": "若只有兩條不可逆衰減路徑，積分壽命 τ=1/(kF+knr)。",
+        "assumptions": "初始 S=1，速率與時間無關。",
+        "sourceIds": [
+          "G09-039-P",
+          "G09-039-B"
+        ]
+      },
+      {
+        "title": "檢查單態反推",
+        "equation": "Φ=kFτ，kF/knr=Φ/(1−Φ)",
+        "reason": "代入 0.66 得 1.94。這只是單態反推的條件值。",
+        "assumptions": "所有放光皆來自單一態。",
+        "sourceIds": [
+          "G09-039-P",
+          "G09-039-B"
+        ]
+      },
+      {
+        "title": "把往返寫成矩陣",
+        "equation": "d(S,T)ᵀ/dt=−M(S,T)ᵀ，M=[[a,−b],[−c,d]]",
+        "reason": "c 是去三重態的速率，b 是回單重態的速率。a、d 各含該態所有離開速率。",
+        "assumptions": "忽略額外電荷分離態的顯式時間演化。",
+        "sourceIds": [
+          "G09-039-P",
+          "G09-039-A"
+        ]
+      },
+      {
+        "title": "對時間積分",
+        "equation": "∫(S,T)ᵀdt=M⁻¹(1,0)ᵀ=(d,c)ᵀ/(ad−bc)",
+        "reason": "長時間兩態都回到零。積分佔據包含反覆返回的貢獻。",
+        "assumptions": "ad>bc 且 a、d 為正。",
+        "sourceIds": [
+          "G09-039-P",
+          "G09-039-A"
+        ]
+      },
+      {
+        "title": "分解發光",
+        "equation": "Φ=(kF d+kP c)/(ad−bc)",
+        "reason": "單一總量只能限制一個組合。示例令 a=d=1、b=0、c=0.4、kF=0.5、kP=0.4，也得到 0.66。",
+        "assumptions": "示例速率以同一任意時間單位表示，剩餘非輻射速率非負。",
+        "sourceIds": [
+          "G09-039-P",
+          "G09-039-A",
+          "G09-039-B"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者報告氮氣下己烷中的 TPA-TOS 在約 703 nm 放光，量子產率約 0.66。",
+        "limits": "分母為吸收光子數。光譜峰值無法直接取代積分光子數。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-039-P",
+          "G09-039-A",
+          "G09-039-B"
+        ]
+      },
+      {
+        "claim": "非極性溶劑有強近紅外發光，乙腈中呈較弱而快速的放光。作者討論延遲螢光、室溫磷光及電荷分離。",
+        "limits": "對個別態的歸屬還倚賴時間解析光譜和模型。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-039-P",
+          "G09-039-A"
+        ]
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "將不同溫度的延遲光譜聯合擬合，能否分離反系間竄越與三重態直接放光？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-039-P",
+          "G09-039-A"
+        ]
+      },
+      {
+        "question": "控制吸收光子數與溶氧後，溶劑極性和黏度對非輻射速率各提供多少解釋？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-039-P",
+          "G09-039-A",
+          "G09-039-B"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "G09-039-P",
+        "title": "High quantum yield NIR emission via charge transfer states in buckybowl-TPA based D–A systems",
+        "url": "https://doi.org/10.1039/D5QM00818B",
+        "authors": [
+          "Yumi Yakiyama",
+          "Junyi Han",
+          "Hayato Sakai",
+          "Taku Hasobe",
+          "Youhei Takeda",
+          "Ryohei Kishi",
+          "Kei Ohkubo",
+          "Hidehiro Sakurai"
+        ],
+        "year": 2026,
+        "type": "paper",
+        "status": "Materials Chemistry Frontiers 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "讀取 RSC 期刊摘要及溶劑光譜、時間解析討論段落。校方英文稿末尾的 DOI 指向其他出版品，本文依期刊頁修正。",
+        "doi": "10.1039/D5QM00818B"
+      },
+      {
+        "id": "G09-039-I",
+        "title": "Generating light that deeply penetrates the body by engineering molecular shape",
+        "url": "https://resou.osaka-u.ac.jp/en/research/2026/20260210_2",
+        "authors": [
+          "大阪大學"
+        ],
+        "year": 2026,
+        "type": "institution",
+        "status": "校方研究說明",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "大阪大學 Yumi Yakiyama、Junyi Han 等與慶應義塾大學合作研究碗形受體 TPA-TOS 的近紅外放光。篇名、DOI 與量子產率以皇家化學學會期刊為準。"
+      },
+      {
+        "id": "G09-039-A",
+        "title": "High quantum yield NIR emission via charge transfer states in buckybowl-TPA based D–A systems",
+        "url": "https://pubs.rsc.org/en/content/articlehtml/2026/qm/d5qm00818b",
+        "authors": [
+          "Yumi Yakiyama",
+          "Junyi Han",
+          "Hayato Sakai",
+          "Taku Hasobe",
+          "Youhei Takeda",
+          "Ryohei Kishi",
+          "Kei Ohkubo",
+          "Hidehiro Sakurai"
+        ],
+        "year": 2026,
+        "type": "full-text",
+        "status": "同篇公開版本",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對己烷、氮氣及 703 nm 放光條件，對照乙腈中的快速衰減與補充光譜。"
+      },
+      {
+        "id": "G09-039-B",
+        "title": "Quantum yield",
+        "url": "https://doi.org/10.1351/goldbook.Q04991",
+        "authors": [
+          "IUPAC"
+        ],
+        "year": null,
+        "type": "reference",
+        "status": "方法或常數",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對光化學量子產率的分母為吸收的光子數。",
+        "doi": "10.1351/goldbook.Q04991"
+      }
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-039-I",
+        "purpose": "大阪大學 Yumi Yakiyama、Junyi Han 等與慶應義塾大學合作研究碗形受體 TPA-TOS 的近紅外放光。篇名、DOI 與量子產率以皇家化學學會期刊為準。"
+      },
+      {
+        "sourceId": "G09-039-P",
+        "purpose": "讀取 RSC 期刊摘要及溶劑光譜、時間解析討論段落。校方英文稿末尾的 DOI 指向其他出版品，本文依期刊頁修正。"
+      },
+      {
+        "sourceId": "G09-039-A",
+        "purpose": "核對己烷、氮氣及 703 nm 放光條件，對照乙腈中的快速衰減與補充光譜。"
+      },
+      {
+        "sourceId": "G09-039-B",
+        "purpose": "核對光化學量子產率的分母為吸收的光子數。"
+      }
+    ],
+    "reproduction": {
+      "title": "用相同產率的兩個教學模型檢查速率可辨識性",
+      "inputs": "目標產率採文中約 0.66。兩態速率為構造反例所設。實驗延伸需分時光譜與絕對產率。",
+      "baseline": "比較單態與可往返的雙態模型。",
+      "compute": "已執行 Python 3 標準庫核算。Illustrative yields 0.66, 0.66. Single-state rate ratio 1.9412",
+      "scope": "已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。",
+      "steps": [
+        "按吸收光子數校準不同溶劑的光譜。",
+        "以儀器響應卷積候選衰減。",
+        "同時擬合早期及延遲光子數並限制速率非負。",
+        "以不同溫度的保留光譜比較模型。"
+      ],
+      "diagnostics": [
+        "檢查所有分支機率和為一。",
+        "掃描反系間竄越速率，畫出可容許的參數範圍。"
+      ],
+      "deliverables": [
+        "本篇附 check.py 與預期數值。",
+        "延伸實作應交付輸入來源、逐步估計表及敏感度比較。"
+      ],
+      "expectedOutcome": "兩模型均得 0.66，但直接螢光貢獻分別為 0.66 與 0.50。"
+    },
+    "knowledgeCard": {
+      "question": "碗形分子 TPA-TOS 的放光量子產率約 0.66，這個數字能決定單重態的輻射速率嗎？",
+      "answer": "只知道 0.66，無法唯一決定單重態輻射速率。三重態也可發光，或回到單重態才放光。每條路徑都對總產率有貢獻。",
+      "reasoning": [
+        "0.66 表示平均每吸收一百個光子放出約六十六個。",
+        "單態模型才可把總產率直接除以該態壽命。",
+        "碗形分子的延遲放光使分時光譜與溫度依賴格外重要。"
+      ],
+      "boundary": "己烷、氮氣及光譜校準都是此數值的條件。換到乙腈需重新量測。",
+      "recallQuestion": "假設每次激發直接放光機率 0.50，另有 0.40 進入三重態，其中 0.40 放光且沒有回跳，總產率是多少？",
+      "recallAnswer": "0.50+0.40×0.40=0.66。同一總值能容納不同放光分配。",
+      "sourceIds": [
+        "G09-039-P",
+        "G09-039-A",
+        "G09-039-B"
+      ]
+    }
+  }
+]

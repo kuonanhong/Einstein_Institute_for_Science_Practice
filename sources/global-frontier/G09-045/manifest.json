@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-045",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-045/check.py",
+      "sha256": "7c29a2874cb160e7619a186ec86e7f32b5ac08aee5b61e68027ee39104069a32"
+    },
+    "summary": "由光度重算極限質量 1.2875×10¹⁰ 個太陽質量，按寬線質量算得愛丁頓比約 1.038。"
+  },
+  "notes": [
+    "查讀 Mg II 擬合、3000 Å 連續譜、總光度修正及文中質量誤差說明。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

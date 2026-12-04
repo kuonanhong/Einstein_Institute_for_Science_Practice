@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-039",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-039/check.py",
+      "sha256": "305f674f5e6fab7b94c9d20f54542b43a07776da00d199fde42f4b0aa3f90ce9"
+    },
+    "summary": "用相同產率的兩個教學模型檢查速率可辨識性"
+  },
+  "notes": [
+    "讀取 RSC 期刊摘要及溶劑光譜、時間解析討論段落。校方英文稿末尾的 DOI 指向其他出版品，本文依期刊頁修正。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "Illustrative yields 0.66, 0.66. Single-state rate ratio 1.9412"
+  ]
+}

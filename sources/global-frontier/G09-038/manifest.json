@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-038",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-038/check.py",
+      "sha256": "b1547b6b6ec9453ff8e39171550229bc774c0476068cdc7363897e2764f4d79d"
+    },
+    "summary": "依兩端峰位核對波長與能量的平均壓力靈敏度"
+  },
+  "notes": [
+    "核對大阪大學典藏摘要中的波長靈敏度與校方說明中的兩段壓力範圍。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "37.4286 nm/GPa, -0.60208 eV, -0.17202 eV/GPa, illustrative slope ratio 1.6539"
+  ]
+}

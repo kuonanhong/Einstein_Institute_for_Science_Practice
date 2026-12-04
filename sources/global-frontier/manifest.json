@@ -1,7 +1,922 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-03",
+  "checkedOn": "2026-12-05",
   "records": [
+    {
+      "dossierId": "G09-001",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-001/check.py",
+          "sha256": "7cf1eefde44b8baf7846e8051dd7522dc00e8bdf3f2d68397f690b597cc05a62"
+        },
+        "summary": "由作者稿表一重算兩種樣本的質量差 8.61%，並算出傾角在 60.2° 附近每度約影響質量 3.0%。"
+      },
+      "notes": [
+        "已從表一算兩欄質量差及傾角導數。完整光度與光譜聯合擬合待做。",
+        "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+      ]
+    },
+    {
+      "dossierId": "G09-002",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-002/check.py",
+          "sha256": "3c778f68a5da74ddc67ad5d7a48dba5154ec2351931ebee573000c4254daf9b5"
+        },
+        "summary": "教學算例執行兩種步長的單輪更新，核對錯失後的名目水準與分享機率。"
+      },
+      "notes": [
+        "只執行一次合成更新。作者實驗及其長序列保證另見原文。",
+        "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+      ]
+    },
+    {
+      "dossierId": "G09-003",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-003/check.py",
+          "sha256": "71239e213d5230fe4458ae365e1f766784a49467da0ceac7877cd42cec76f573"
+        },
+        "summary": "核對摘要的 31/34=91.18% 及 17 年跨度，另用合成序列示範時間平滑如何改變越界年。"
+      },
+      "notes": [
+        "已算摘要的區域比例與年份差，模型再訓練待做。",
+        "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+      ]
+    },
+    {
+      "dossierId": "G09-004",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-004/check.py",
+          "sha256": "dacee802e97ecdd25304f24a875defff854d3ffcae1c9c1d2ce9a9cbca3a4742"
+        },
+        "summary": "用無因次負載掃描核對匹配點。若維持 350 mW/m² 十小時，條件能量為 3.50 Wh/m²。"
+      },
+      "notes": [
+        "已算固定溫差的負載最適值與條件能量。未重建戶外時序。",
+        "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+      ]
+    },
+    {
+      "dossierId": "G09-005",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-005/check.py",
+          "sha256": "3cdf35bcb2cc04d7ccee75b7abab525f285d2282e642cbf8ededb849a5af96d8"
+        },
+        "summary": "由 0.5 換得 3 比 1，並驗算人口或輻射速率不同可產生相同偏振。"
+      },
+      "notes": [
+        "只驗算偏振定義和兩組同解，尚未擬合作者衰減曲線。",
+        "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+      ]
+    },
+    {
+      "dossierId": "G09-006",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-006/check.py",
+          "sha256": "c917578b99562f21bc64d49ac58d63f0f98e581b2a3390d3390e06ff9db7db39"
+        },
+        "summary": "核算作者稿圖四的能量壽命 2.89 ms、品質因子約 1.71×10⁹ 與約 953 萬次往返。"
+      },
+      "notes": [
+        "已核算圖四標示量的物理換算，衰減時序重擬合待做。",
+        "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+      ]
+    },
+    {
+      "dossierId": "G09-007",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-007/check.py",
+          "sha256": "9f6c0d12956a51234bb0c079a8ad4859427aa64c39dd5a36586cb9ef53c35736"
+        },
+        "summary": "以合成三刺激座標核對加白反解，白光份額 0.75 時匹配誤差放大四倍。"
+      },
+      "notes": [
+        "只用合成座標檢查反解。延伸限公開配色資料的數學分析。",
+        "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+      ]
+    },
+    {
+      "dossierId": "G09-008",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-008/check.py",
+          "sha256": "106d8e741fb8ee558ace6cae043267cefff727f1782d406ea46caa4d04f16aba"
+        },
+        "summary": "等角三粒子教學模型以解析解與數值掃描交叉檢查，曲率增八倍時半徑減半。"
+      },
+      "notes": [
+        "已算等向經典變分半徑，影像分析與量子多體求解仍待做。",
+        "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+      ]
+    },
+    {
+      "dossierId": "G09-009",
+      "checkedOn": "2026-12-05",
+      "files": [
+        {
+          "path": "sources/global-frontier/G09-009/wbm-inventory.json",
+          "sha256": "478970a41198b8ea021b714eaadc3c6e5909d813c6ab66c7a0ee44412c65f3e9",
+          "url": "https://ndownloader.figshare.com/files/50005317",
+          "license": "本站獨立計算的統計摘要，原始資料請依 Figshare 作者條款取得。",
+          "description": "依 Bowen Deng 的 WBM high energy states 逐材料彙整構形數、力分量數及力平方和。從 Figshare 下載檔案 50005317，MD5 f55bff9e1ca3fda509d75d0184788099 與作者紀錄相符。SHA-256 為 d474db258b4038f4d58294d7a297b2181262dd7a988926826f00b5a0a92f9019。"
+        }
+      ],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-009/check.py",
+          "sha256": "55406541a3389a2bb13f271c8a63924164b79a476b87fee4e1177bba2370596d"
+        },
+        "summary": "已核對作者公開檔案，讀得 979 個材料鍵、9,308 個構形與 214,554 個 DFT 力分量。原檔沒有三模型的預測力。"
+      },
+      "notes": [
+        "原文圖五描述抽樣 1,000 種材料、各 10 個高能態。公開檔案中有 821 個鍵含十個構形，其餘鍵各有一至九個。差異原因及模型實際納入筆數須另查。",
+        "以 python3 check.py 檢查隨附摘要。從 Figshare 取得原 JSON 後，另執行 python3 check.py --source WBM_high_energy_states.json 比對雜湊、欄位、原子與力的數量及逐材料平方和。"
+      ]
+    },
+    {
+      "dossierId": "G09-010",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-010/check.py",
+          "sha256": "4b2df6e93f9563e1cfa6c8b9daeb08138dec89e3d7a6622bbdd07068577aabd1"
+        },
+        "summary": "從 4.79 mas 與 0.10 重得最大光心偏移 1.69 mas，代入質量約 5.88 個太陽質量。"
+      },
+      "notes": [
+        "已換算表列角尺度與質量量級。尚未從底片重做測位。",
+        "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+      ]
+    },
+    {
+      "dossierId": "G09-011",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-011/check.py",
+          "sha256": "b5413c8d9ffb58508002025e3897a13aef6fc43bb93f5097f4bc74eaa461dab9"
+        },
+        "summary": "逐一枚舉十種留一方式。目標 0.25 時，預留規則的平均損失為 0.2，直接校準則為 0.3。"
+      },
+      "notes": [
+        "已完整枚舉十筆教學例，未重跑論文影像及語言資料。",
+        "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+      ]
+    },
+    {
+      "dossierId": "G09-012",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-012/check.py",
+          "sha256": "85a1d276f29299015043346fc1a422d97107d6367a8ebaf51983cac2db49358a"
+        },
+        "summary": "用三種合成斷層方向驗證 Σ→3Σ+7I 保留滑移方向及 R=0.5。"
+      },
+      "notes": [
+        "已用合成張量驗證不變性。未重新反演全州目錄。",
+        "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+      ]
+    },
+    {
+      "dossierId": "G09-013",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-013/check.py",
+          "sha256": "ab9b691f5301125cd584883c0ced21302b37373a904cd4b8599217af258e5fe0"
+        },
+        "summary": "將圖 2 的 74 ± 2 meV 代入熱活化式，換算 100 K 與 130 K 的時間比及端點。 程式輸出 72 meV gives ratio 6.877  74 meV gives ratio 7.255  76 meV gives ratio 7.654。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。將圖 2 的 74 ± 2 meV 代入熱活化式，換算 100 K 與 130 K 的時間比及端點。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-014",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-014/check.py",
+          "sha256": "feb6e81e96c52d4c12979a44c207acdc2e2a99575ace8f7b1d3324d77ffab201"
+        },
+        "summary": "以自訂梯度比檢驗半差及固定接點偏移抵消。 程式輸出 odd ratio 0.003, conductivity 0.012 W/(m K)。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。以自訂梯度比檢驗半差及固定接點偏移抵消。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-015",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-015/check.py",
+          "sha256": "b21a6482f8f7c05a4c743dcef2319a994a0d576ac2ee07b4a0ad53850dd43bb4"
+        },
+        "summary": "以兩個自訂模板相關係數核對條件數對光譜重疊的敏感度。 程式輸出 correlation 0.5, condition 1.7321  correlation 0.98, condition 9.9499。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。以兩個自訂模板相關係數核對條件數對光譜重疊的敏感度。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-016",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-016/check.py",
+          "sha256": "17916e2669fb5118f677e9b398b95b0ca7878a82e8169ad038ed1863dfa0e61a"
+        },
+        "summary": "對自訂正弦訊號做一週期離散平均並與解析混頻式比對。 程式輸出 50.00 microvolt。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。對自訂正弦訊號做一週期離散平均並與解析混頻式比對。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-017",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-017/check.py",
+          "sha256": "9210d1c45a01e6e7be8dbc4146e2f93f15992a0d2fe36fcdc5fa302448c80766"
+        },
+        "summary": "比較自訂六片鏈的解析乘積與複數傳遞，驗證純延遲只改變單節相位。 程式輸出 sixth / first = 2.48832。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。比較自訂六片鏈的解析乘積與複數傳遞，驗證純延遲只改變單節相位。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-018",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-018/check.py",
+          "sha256": "9a9567f1a0a6e9c8d384b173891f90f4304fa9938ffd6e53472b614121578087"
+        },
+        "summary": "從原文兩組伊辛理論譜計算共同尺度下的比值，並比較自由三臨界邊界。 程式輸出 even [1.0, 2.0, 3.0, 4.0] odd [1.5, 2.5, 3.5] free TCI 4/3。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。從原文兩組伊辛理論譜計算共同尺度下的比值，並比較自由三臨界邊界。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-019",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-019/check.py",
+          "sha256": "fc69f0f5911d036b90ae6e7499b84e2c8741b68392ec02306ba583f38c45e0f9"
+        },
+        "summary": "枚舉三位重複碼全部錯誤，檢驗同症候的兩個邏輯解。這是二元通道教學例。 程式輸出 syndrome 10 [(0, 1, 1), (1, 0, 0)]。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。枚舉三位重複碼全部錯誤，檢驗同症候的兩個邏輯解。這是二元通道教學例。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-020",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-020/check.py",
+          "sha256": "f819cf821ad8621e5c352aff151c0bd6a57da59aac0ffa10226a33db561828c2"
+        },
+        "summary": "把論文的模型井深區間除以 85 mK 的熱能。 程式輸出 0.09 eV = 12287.14 kBT  0.44 eV = 60070.45 kBT。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。把論文的模型井深區間除以 85 mK 的熱能。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-021",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-021/check.py",
+          "sha256": "1c090282e35c52a80e673b7427427e83737726d9025ca4915f03b70b97444cf7"
+        },
+        "summary": "按表 1 已取整的兩組 RMSE 重算相對改善。 程式輸出 20.988%  16.807%。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。按表 1 已取整的兩組 RMSE 重算相對改善。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-022",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-022/check.py",
+          "sha256": "761b6c2f5464ecb9fe4c3c83458e0affc386de856c7967f8d38b56efe1168cb4"
+        },
+        "summary": "核對兩個分母下的季節比例，並把公開平均範圍換成單諧波示意振幅。 程式輸出 group 62.32%, all 57.72%, harmonic amplitude 51 m。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。核對兩個分母下的季節比例，並把公開平均範圍換成單諧波示意振幅。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-023",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-023/check.py",
+          "sha256": "97fd0294655affa3d032f1ad78a35ddd0d4f5fc618caef40c4dec368dcd8e589"
+        },
+        "summary": "以理想二維交換矩陣比較保相干與完全去相干的雙脈衝教學例。 程式輸出 coherent 1.00, dephased 0.50。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。以理想二維交換矩陣比較保相干與完全去相干的雙脈衝教學例。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-024",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-024/check.py",
+          "sha256": "7cb54e5f150ec0b977af2d0d4ceb12673bb761ab7d595c73a6e186908de2646c"
+        },
+        "summary": "對兩組自訂滑速時間序列做梯形積分，檢驗相同總滑移對應不同時序。 程式輸出 one pulse 4.0 m, two pulses 4.0 m。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。對兩組自訂滑速時間序列做梯形積分，檢驗相同總滑移對應不同時序。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-025",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-025/check.py",
+          "sha256": "1bbafc05e4213a2d757b92f23da056475fc0960f8091791f95e8aaf31fc07e91"
+        },
+        "summary": "取原文其中一個分支的取整參數，用克卜勒近似重算近心距、峰速及單位自旋下的主階節點進動。 程式輸出 rp 136.13 Rs, speed 25586 km/s, node 0.0574 deg/orbit for unit spin。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。取原文其中一個分支的取整參數，用克卜勒近似重算近心距、峰速及單位自旋下的主階節點進動。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-026",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-026/check.py",
+          "sha256": "4bb92e9e78ad04811cdfcdfcc6fc0a79cc1b56c0f0ed3989908b51f88ec2c765"
+        },
+        "summary": "核對摘要中共同基準的溫差，另用自訂短波通量檢查一階近似漏掉的交叉項。 程式輸出 published scenario contrast -1.0 C, illustrative correction 0.15 W/m2。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。核對摘要中共同基準的溫差，另用自訂短波通量檢查一階近似漏掉的交叉項。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-027",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-027/check.py",
+          "sha256": "e88cb9887318bcec45308449095f820e5a152427aebdb9b5898b97451de0821a"
+        },
+        "summary": "依圖 4 報告值換算總測試時間、保持率差及相對損失減幅。 程式輸出 about 24 h, 5.0 percentage points, relative loss reduction 23.81%。"
+      },
+      "notes": [
+        "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+        "執行 python3 check.py 可重算以下範圍。依圖 4 報告值換算總測試時間、保持率差及相對損失減幅。",
+        "完整研究的後續檢驗設計見導讀。"
+      ]
+    },
+    {
+      "dossierId": "G09-028",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-028/check.py",
+          "sha256": "d0293bd11caa03cf99c8b321403b389b66164019e653f0ecbd52b65c6aace800"
+        },
+        "summary": "核對棒區質量收支的中央值與上下端點"
+      },
+      "notes": [
+        "核對作者稿前兩節、圖 2 的力矩說明、含誤差的流入率與棒區恆星形成率。",
+        "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+        "Net supply (solar masses/year): [-95, 79, 267] ratios: [0.81, 1.158, 1.534]"
+      ]
+    },
+    {
+      "dossierId": "G09-029",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-029/check.py",
+          "sha256": "5826968ad79ef332b4e75932ee379ac12f70327a868d0fc917eea48c0af7a096"
+        },
+        "summary": "從作者稿的 Q 範圍計算薄盤線性增長率"
+      },
+      "notes": [
+        "核對期刊摘要、作者稿摘要與校方說明。以下 Q 範圍採作者稿的薄盤估計。",
+        "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+        "Q=0.2, growth/kappa=4.89898\nQ=0.3, growth/kappa=3.17980"
+      ]
+    },
+    {
+      "dossierId": "G09-030",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-030/check.py",
+          "sha256": "d2f38e0fc122461d1bcaf78778ab48bcfda39c2a257b3313723f9ba0acc9fb8d"
+        },
+        "summary": "核對觀測頻率、兩種速度窗的訊噪比與柱密度比"
+      },
+      "notes": [
+        "核對公開期刊稿第 3 頁兩種速度窗、連續譜、柱密度與圖 3 的比較。",
+        "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+        "175.467 GHz, S/N 2.15 and 5.71, HF/H2 limit 2.222e-09"
+      ]
+    },
+    {
+      "dossierId": "G09-031",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-031/check.py",
+          "sha256": "b479d4f3a2357508bc1642860bba5ed31005daaa46d100a91367d11efb4c83f0"
+        },
+        "summary": "核對測站組合數、頻率範圍與名義格距"
+      },
+      "notes": [
+        "核對期刊方法、圖 4 頻帶、第 3.2 節測站配對數及相關性的空間依賴。",
+        "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+        "820 pairs; 780 retained. Band 0.008333–0.040000 cycles/day, spacing 0.002841."
+      ]
+    },
+    {
+      "dossierId": "G09-032",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-032/check.py",
+          "sha256": "ce2e1d2ede77b24eeabcc269dd3789765eda70e3273043e54b60878d4d7ff477"
+        },
+        "summary": "以合成角掃描驗證奇偶分解與一、三次係數"
+      },
+      "notes": [
+        "核對公開正文圖 2、圖 3、方位角反對稱化及零場剩磁訊號。",
+        "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+        "Synthetic harmonic amplitudes: [0.2, 0.0, 1.0]"
+      ]
+    },
+    {
+      "dossierId": "G09-033",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-033/check.py",
+          "sha256": "5aee1643ab33e6d6967bba5c1514e58f5f78aa6b6c8f7ee14d345564bc737e28"
+        },
+        "summary": "以兩個假設脈寬檢查等能量脈衝的峰溫差"
+      },
+      "notes": [
+        "核對 Nature Materials 摘要、圖說、140 ps 驅動脈衝與兩種機制的判準。",
+        "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+        "Illustrative normalized peaks 0.95163, 0.63212; ratio 1.5054"
+      ]
+    },
+    {
+      "dossierId": "G09-034",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-034/check.py",
+          "sha256": "2d918ed101af357dd9de237c4ae1d248c11e74541baf3f58ca7b55120107e905"
+        },
+        "summary": "由論文兩個場週期估有效環面積及半週期偏移"
+      },
+      "notes": [
+        "核對圖 2、零場偏移、兩個環的振盪週期與相位改變的判讀。",
+        "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+        "Effective areas (um^2): [2.154, 2.4617] Bi/Ni half-period (mT): 0.48"
+      ]
+    },
+    {
+      "dossierId": "G09-035",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-035/check.py",
+          "sha256": "f5a97aadd0f019ac2ea303ac35e97a07afcf7d8cf4f7b2552acca20f5cf29ab8"
+        },
+        "summary": "核算作者所報效率對應的臨界電流比"
+      },
+      "notes": [
+        "核對作者稿圖 2、圖 3 及式 3、4，採用文中臨界電流大小定義。",
+        "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+        "Critical-current ratio 1.352941, reversed 0.739130"
+      ]
+    },
+    {
+      "dossierId": "G09-036",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-036/check.py",
+          "sha256": "d162577bf3a00db74dcea5445c1ac915436af9f7545f82610dc1515cb64e26ca"
+        },
+        "summary": "核對熱時間與作者稿指數給出的固定尺度振幅比"
+      },
+      "notes": [
+        "核對作者稿圖 3、4 及尺度指數的擬合方式。指數與溫度範圍採所讀作者稿。",
+        "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+        "Thermal times (fs) [190.956, 95.478] predicted ratio 0.49312"
+      ]
+    },
+    {
+      "dossierId": "G09-037",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-037/check.py",
+          "sha256": "e8e7b6b440d4052e44448797f911a7e1f28fe28bf93dcb1bf567c6f2dc033f8a"
+        },
+        "summary": "依作者稿表 I 逐路回算十個耦合率，另估背景及假設獨立時的並行點擊機率"
+      },
+      "notes": [
+        "核對期刊摘要及作者稿表 I、圖 3 附近的條件偵測機率、效率因子和串擾對照。",
+        "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+        "Coupling (%) [0.881, 0.7774, 0.9069, 1.0106, 0.6737, 0.3369, 0.9847, 1.2179, 0.285, 0.4923] background ppm [1.6, 4.8] assuming independent channels, any click probability 0.02883"
+      ]
+    },
+    {
+      "dossierId": "G09-038",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-038/check.py",
+          "sha256": "b1547b6b6ec9453ff8e39171550229bc774c0476068cdc7363897e2764f4d79d"
+        },
+        "summary": "依兩端峰位核對波長與能量的平均壓力靈敏度"
+      },
+      "notes": [
+        "核對大阪大學典藏摘要中的波長靈敏度與校方說明中的兩段壓力範圍。",
+        "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+        "37.4286 nm/GPa, -0.60208 eV, -0.17202 eV/GPa, illustrative slope ratio 1.6539"
+      ]
+    },
+    {
+      "dossierId": "G09-039",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-039/check.py",
+          "sha256": "305f674f5e6fab7b94c9d20f54542b43a07776da00d199fde42f4b0aa3f90ce9"
+        },
+        "summary": "用相同產率的兩個教學模型檢查速率可辨識性"
+      },
+      "notes": [
+        "讀取 RSC 期刊摘要及溶劑光譜、時間解析討論段落。校方英文稿末尾的 DOI 指向其他出版品，本文依期刊頁修正。",
+        "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+        "Illustrative yields 0.66, 0.66. Single-state rate ratio 1.9412"
+      ]
+    },
+    {
+      "dossierId": "G09-040",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-040/check.py",
+          "sha256": "d24b79b0a274f474fedf3a27c36e96c187228d781ee5baf5f3091ab3c5f0709e"
+        },
+        "summary": "以取整橫向值算得 gₓᵧ 約 0.9905，霍爾角約 84.4°。保留與原文平台相差約 0.0035 的結果。"
+      },
+      "notes": [
+        "對照圖 2A–D 的零場閘壓掃描與電導換算，並讀高場耗散討論。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-041",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-041/check.py",
+          "sha256": "e3462d13c240d9b0668aec8bb1d5f85c868c3560909dc46ba8191c77b9cfdf74"
+        },
+        "summary": "教學例得到 1.8。論文兩個 FID 相差 1.83，較低值相對下降約 38.94%。"
+      },
+      "notes": [
+        "讀命題中的擴散 ODE 積分表示、第一階更新、CIFAR-10 摘要指標。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-042",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-042/check.py",
+          "sha256": "cc618121b81dd9ceacc272dcf00f9d8ce2c0236c8124f4adf2677706ce9d96ad"
+        },
+        "summary": "教學例在延遲 4 得到 4，在延遲 2 得到 −4。原表該列 MSE 相對減少 30.14%。"
+      },
+      "notes": [
+        "查讀序列分解、自相關機制與多變量預測表 ETT 的 96 步列。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-043",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-043/check.py",
+          "sha256": "81cf95ff9991219a973ef8c1e317e4be2f6cfa356e23b0883bcc9893ad6d4ddd"
+        },
+        "summary": "教學例補三點。Traffic 上 TimesNet 的 MSE 比 FEDformer 高 0.010，MAE 低 0.040，兩個指標的排序相反。"
+      },
+      "notes": [
+        "讀週期擷取、二維重排、振幅加權公式及長期預測彙總表。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-044",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-044/check.py",
+          "sha256": "dd4bbf8165c2a97e0182ab5025c13b5923c8545187a017d047c5ccc21602dd52"
+        },
+        "summary": "N=24、T=96 時元素比為 1/16，N=192 時為 4。ECL 表列 MSE 相對下降 7.29%。"
+      },
+      "notes": [
+        "讀倒置嵌入與注意力模組、ECL 長期預測表及多變量實驗討論。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-045",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-045/check.py",
+          "sha256": "7c29a2874cb160e7619a186ec86e7f32b5ac08aee5b61e68027ee39104069a32"
+        },
+        "summary": "由光度重算極限質量 1.2875×10¹⁰ 個太陽質量，按寬線質量算得愛丁頓比約 1.038。"
+      },
+      "notes": [
+        "查讀 Mg II 擬合、3000 Å 連續譜、總光度修正及文中質量誤差說明。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-046",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-046/check.py",
+          "sha256": "3632f49388919ade54dbafd19072f2c781442662e5b4fb9b0a4cb0802fdfa4ce"
+        },
+        "summary": "按早期紅移換回三個靜止波長，再按 JADES 紅移預測 1908.73 Å 線的位置約 22147 Å。"
+      },
+      "notes": [
+        "讀早期文獻圖 1、候選線波長與辨識，並對讀 Bunker 等摘要和多線結果（本輯 G09-050）。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-047",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-047/check.py",
+          "sha256": "23656b0f5a912a897e9cf431a5f203796f6d04c7bd8a6934f3addd5830f35a4e"
+        },
+        "summary": "基頻場強約 357–536 G。取 1.25 GHz 和示例速度，得到沿路徑尺度約 4688 km。"
+      },
+      "notes": [
+        "讀電子迴旋頻率關係、動態譜漂移及尺度高度與偶極場比較。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-048",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-048/check.py",
+          "sha256": "ae04011906fd80e265c8ecd0cc9986af9e7d8503ee9a8fcd0bb0e14307bdafa2"
+        },
+        "summary": "原圖半徑給 η≈0.158。教學例反推耦合 4 meV，若忽略失諧會估成 5 meV。"
+      },
+      "notes": [
+        "查讀量子點半徑、歸一化各向異性定義、掃描穿隧圖樣與能級分裂。下列是簡化角向投影。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-049",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-049/check.py",
+          "sha256": "5e7955c89b9c17fcd0d70c6c06231da2fac7f032b47e6803b7ee1998461f9842"
+        },
+        "summary": "依作者稿重算觀測光度比為 3.423。若第二源多承受 ln 2 的光深，模型中的內禀比為 6.846。"
+      },
+      "notes": [
+        "查讀作者稿影像分解、Chandra 光度與吸收柱密度段落，並核對 2026 年正式篇名。算例沿用作者稿第一版的數值。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-050",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-050/check.py",
+          "sha256": "1d16c25aac547cf028a1e1be724ea405b3e9e624dfd9f41e684f4ae746227f9b"
+        },
+        "summary": "由作者的速度偏移換得約 26.11 Å，等效紅移增量約 0.02148。"
+      },
+      "notes": [
+        "查讀系統紅移、多線辨識及萊曼 α 速度偏移，與 G09-046 的早期三峰對照。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-051",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-051/check.py",
+          "sha256": "eb8bde345f238dd8173f869d4ac43eb5448d9ea6e09ffd344964507ec04bee70"
+        },
+        "summary": "重算 ℓA 約 301.76。角尺度與 H₀ 的相對誤差分別約 0.0288% 和 0.742%。"
+      },
+      "notes": [
+        "閱讀摘要、基準 ΛCDM 參數表與聲學尺度討論，核對 θ* 與晚期推論所用假設。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-052",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-052/check.py",
+          "sha256": "0e6e449378e36dd301b0f47cf1cebdabc0dfc4636eca88925443934a8fd549d5"
+        },
+        "summary": "0.03 星等對應約 1.39% 的距離變動。示例所需修正約 0.173 星等。"
+      },
+      "notes": [
+        "讀摘要、距離模數差分式與測光敏感度比較。另對照 Planck 基準模型結果。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-053",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-053/check.py",
+          "sha256": "5dbe298167e91d22099e1df19f0e312e11d4adb2a96b8a8064a681b44d689423"
+        },
+        "summary": "非旋轉臨界角直徑約 49.88 微角秒。換用示例距離與作者角重力半徑得約 399 萬太陽質量。"
+      },
+      "notes": [
+        "查讀環直徑、角重力半徑與陰影校準的結果表，對讀第六篇度規檢驗的書目。以下推導非旋轉極限。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-054",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-054/check.py",
+          "sha256": "bd621884b0622f68486ead23b8c9f54bec8b515d862e305b39c9d5786bdeb33a"
+        },
+        "summary": "兩個中心值相加為 238 個太陽質量。對應探測器總質量約 333.2 個太陽質量，對稱質量比約 0.244。"
+      },
+      "notes": [
+        "讀摘要、源端參數與波形系統誤差討論。比較同組早期 GW150914 論文的質量標示。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
+    {
+      "dossierId": "G09-055",
+      "checkedOn": "2026-12-05",
+      "files": [],
+      "exercise": {
+        "script": {
+          "path": "sources/global-frontier/G09-055/check.py",
+          "sha256": "c1124093160face4b4bc3c6c570693565a22d722597cfbc1e9f7e29c013e0cb9"
+        },
+        "summary": "示例年齡約 11.73 Myr，供能率約 7.11×10⁻²⁸ erg cm⁻³ s⁻¹。初稿樣本中有投影重疊的比例約 35.6%。"
+      },
+      "notes": [
+        "查讀 2026 年作者初稿式 (1)、圖 2–3 與重疊討論，核對正式出版摘要與資料入口。數值例依初稿模型。",
+        "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+      ]
+    },
     {
       "dossierId": "G08-001",
       "checkedOn": "2026-12-03",

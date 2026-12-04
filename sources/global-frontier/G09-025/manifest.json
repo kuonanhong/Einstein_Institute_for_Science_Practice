@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-025",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-025/check.py",
+      "sha256": "1bbafc05e4213a2d757b92f23da056475fc0960f8091791f95e8aaf31fc07e91"
+    },
+    "summary": "取原文其中一個分支的取整參數，用克卜勒近似重算近心距、峰速及單位自旋下的主階節點進動。 程式輸出 rp 136.13 Rs, speed 25586 km/s, node 0.0574 deg/orbit for unit spin。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。取原文其中一個分支的取整參數，用克卜勒近似重算近心距、峰速及單位自旋下的主階節點進動。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

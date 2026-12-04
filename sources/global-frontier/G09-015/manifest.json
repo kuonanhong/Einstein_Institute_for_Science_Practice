@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-015",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-015/check.py",
+      "sha256": "b21a6482f8f7c05a4c743dcef2319a994a0d576ac2ee07b4a0ad53850dd43bb4"
+    },
+    "summary": "以兩個自訂模板相關係數核對條件數對光譜重疊的敏感度。 程式輸出 correlation 0.5, condition 1.7321  correlation 0.98, condition 9.9499。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。以兩個自訂模板相關係數核對條件數對光譜重疊的敏感度。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

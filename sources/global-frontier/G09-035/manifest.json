@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-035",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-035/check.py",
+      "sha256": "f5a97aadd0f019ac2ea303ac35e97a07afcf7d8cf4f7b2552acca20f5cf29ab8"
+    },
+    "summary": "核算作者所報效率對應的臨界電流比"
+  },
+  "notes": [
+    "核對作者稿圖 2、圖 3 及式 3、4，採用文中臨界電流大小定義。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "Critical-current ratio 1.352941, reversed 0.739130"
+  ]
+}

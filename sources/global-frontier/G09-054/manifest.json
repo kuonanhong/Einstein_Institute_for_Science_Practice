@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-054",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-054/check.py",
+      "sha256": "bd621884b0622f68486ead23b8c9f54bec8b515d862e305b39c9d5786bdeb33a"
+    },
+    "summary": "兩個中心值相加為 238 個太陽質量。對應探測器總質量約 333.2 個太陽質量，對稱質量比約 0.244。"
+  },
+  "notes": [
+    "讀摘要、源端參數與波形系統誤差討論。比較同組早期 GW150914 論文的質量標示。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

@@ -1,0 +1,4438 @@
+[
+  {
+    "id": "G09-013",
+    "collectionId": "G09",
+    "title": "鋨氧化物摻入電子後仍然絕緣，核磁共振怎麼辨認局域電荷的跳遷？",
+    "titleEn": "Spin-orbital Jahn-Teller bipolarons",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P05",
+      "C04"
+    ],
+    "institutionKey": "ip-paris",
+    "institutionIds": [],
+    "institutionName": "巴黎理工學院聯盟（IP Paris）／École polytechnique",
+    "institutionRelation": "Dario Fiore Mosca 與 Leonid V. Pourovskii 列 CPHT、CNRS、École polytechnique、IP Paris。研究結合多校電子結構與局部磁性量測。",
+    "institutionLinks": [],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "在 Ba₂Na₁₋ₓCaₓOsO₆ 中，計算得到 d¹ 與 d² 位點共存，後者比例隨摻雜增加，整個系列仍保持絕緣。 鈣取代鈉增加電子數。局部晶格畸變可降低把額外電子留在特定鋨位點的能量。電子偶爾跨越能障時會擾動附近核自旋，於是絕緣體仍有能測到的電荷動力學。",
+    "researchQuestion": "鋨氧化物摻入電子後仍然絕緣，核磁共振怎麼辨認局域電荷的跳遷？",
+    "whyFrontier": "從弛豫峰看到的時間尺度，如何和計算所得的局部多重態及整體能隙接起來，決定了雙極化子解釋的說服力。",
+    "prerequisites": [
+      "晶場分裂",
+      "自旋軌道耦合",
+      "核磁弛豫"
+    ],
+    "formalism": {
+      "equation": "τ(100 K)/τ(130 K)=exp[(E_a/k_B)(1/100−1/130)]",
+      "interpretation": "代入 74 meV 得約 7.26。降溫使跳遷變慢，峰高卻可能在穿越共振後下降。",
+      "notation": [
+        "Q 為局部畸變，K 為有效彈性常數，g 為線性耦合。",
+        "ω 是核自旋角頻率，τ 是局部場相關時間，k_B 為波茲曼常數。"
+      ],
+      "assumptions": [
+        "氧化學計量固定，價數為離子計數。",
+        "沿用圖 2 擬合能障，時間比是外推算例。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "用電中性固定平均價數",
+        "equation": "2×2+(1−x)+2x+v−12=0，v=7−x",
+        "reason": "每個 Ca²⁺ 取代 Na⁺ 多供一電子，名義 5d 佔據為 1+x。",
+        "assumptions": [
+          "氧化學計量固定，價數為離子計數。"
+        ],
+        "sourceIds": [
+          "G09-013-P"
+        ]
+      },
+      {
+        "title": "估計局部晶格鬆弛",
+        "equation": "E(Q)=KQ²/2−gQ，Q*=g/K，ΔE=−g²/(2K)",
+        "reason": "對 Q 微分為零得到畸變後的能量收益。局域化還要與動能損失競爭。",
+        "assumptions": [
+          "單一諧振座標示意，K>0。"
+        ],
+        "sourceIds": [
+          "G09-013-P"
+        ]
+      },
+      {
+        "title": "把跳遷時間轉成可測訊號",
+        "equation": "J(ω)=2⟨δB²⟩τ/(1+ω²τ²)",
+        "reason": "指數衰減的局部場自相關做傅立葉轉換後，在固定 ω 下對 τ 有極大值。",
+        "assumptions": [
+          "平穩、單相關時間，先忽略高次諧波。"
+        ],
+        "sourceIds": [
+          "G09-013-P"
+        ]
+      },
+      {
+        "title": "用峰溫排除未知前因子",
+        "equation": "ωτ(T_p)=1，ln(ω₂/ω₁)=(E_a/k_B)(1/T_p1−1/T_p2)",
+        "reason": "把 τ=τ₀ exp(E_a/k_BT) 代入兩個共振條件，再相除，即可規劃變磁場交叉檢驗。",
+        "assumptions": [
+          "兩場共用 τ₀ 和 E_a，弛豫由單個譜項主導。"
+        ],
+        "sourceIds": [
+          "G09-013-P"
+        ]
+      },
+      {
+        "title": "把能障換成時間尺度比",
+        "equation": "τ(100 K)/τ(130 K)=exp[(E_a/k_B)(1/100−1/130)]",
+        "reason": "代入 74 meV 得約 7.26。降溫使跳遷變慢，峰高卻可能在穿越共振後下降。",
+        "assumptions": [
+          "沿用圖 2 擬合能障，時間比是外推算例。"
+        ],
+        "sourceIds": [
+          "G09-013-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "在 Ba₂Na₁₋ₓCaₓOsO₆ 中，計算得到 d¹ 與 d² 位點共存，後者比例隨摻雜增加，整個系列仍保持絕緣。",
+        "limits": "局部有效角動量由含關聯與自旋軌道耦合的模型指認。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-013-P"
+        ]
+      },
+      {
+        "claim": "核磁自旋晶格弛豫異常峰的熱活化擬合給出 74 ± 2 meV，作者用局部結構與磁性探針交叉判讀。",
+        "limits": "單一弛豫峰的位置同時依賴嘗試時間與能障。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-013-P"
+        ]
+      }
+    ],
+    "methods": [
+      "用電中性固定平均價數",
+      "把跳遷時間轉成可測訊號",
+      "把能障換成時間尺度比"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "若分布式能障取代單一 τ，變磁場峰寬能否分離無序與熱活化？",
+        "sourceIds": [
+          "G09-013-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "固定載子數施加單軸應變，局部 d² 比例與跳遷能障會同步改變嗎？",
+        "sourceIds": [
+          "G09-013-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 雙極化子",
+      "inputs": "圖 2 弛豫點、外場與誤差，及維也納大學 PHAIDRA 結構檔。完整能帶計算另需作者所列授權軟體。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "按探針分開讀取峰位與背景。",
+        "以單能障和能障分布分別擬合，保存 τ₀ 與 E_a 的共變異。",
+        "留出一個外場，以其他峰位預測其峰溫。",
+        "在相同晶胞比較允許和禁止局部畸變時的能量與能隙。"
+      ],
+      "baseline": "圖 1–4。在 Ba₂Na₁₋ₓCaₓOsO₆ 中，計算得到 d¹ 與 d² 位點共存，後者比例隨摻雜增加，整個系列仍保持絕緣。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "將圖 2 的 74 ± 2 meV 代入熱活化式，換算 100 K 與 130 K 的時間比及端點。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "留出一個外場，以其他峰位預測其峰溫。",
+        "在相同晶胞比較允許和禁止局部畸變時的能量與能隙。"
+      ],
+      "deliverables": [
+        "雙極化子的參數、單位與輸入版本表",
+        "圖 1–4的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "將圖 2 的 74 ± 2 meV 代入熱活化式，換算 100 K 與 130 K 的時間比及端點。 程式輸出 72 meV gives ratio 6.877  74 meV gives ratio 7.255  76 meV gives ratio 7.654。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-013/check.py",
+          "sha256": "ab9b691f5301125cd584883c0ced21302b37373a904cd4b8599217af258e5fe0"
+        },
+        "summary": "將圖 2 的 74 ± 2 meV 代入熱活化式，換算 100 K 與 130 K 的時間比及端點。 程式輸出 72 meV gives ratio 6.877  74 meV gives ratio 7.255  76 meV gives ratio 7.654。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-013-P",
+        "type": "paper",
+        "title": "Spin-orbital Jahn-Teller bipolarons",
+        "url": "https://doi.org/10.1038/s41467-024-46621-0",
+        "authors": [
+          "Lorenzo Celiberti",
+          "Dario Fiore Mosca",
+          "Giuseppe Allodi",
+          "Leonid V Pourovskii 等"
+        ],
+        "year": 2024,
+        "status": "Nature Communications 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 1–4與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1038/s41467-024-46621-0",
+        "date": "2024-03-18"
+      },
+      {
+        "id": "G09-013-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Spin-orbital Jahn-Teller bipolarons",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11258125/",
+        "authors": [
+          "Lorenzo Celiberti",
+          "Dario Fiore Mosca",
+          "Giuseppe Allodi",
+          "Leonid V Pourovskii 等"
+        ],
+        "year": 2024,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Dario Fiore Mosca 與 Leonid V. Pourovskii 列 CPHT、CNRS、École polytechnique、IP Paris。研究結合多校電子結構與局部磁性量測。",
+        "doi": "10.1038/s41467-024-46621-0"
+      },
+      {
+        "id": "G09-013-A",
+        "type": "paper",
+        "title": "Doping Evolution of the Local Electronic and Structural Properties of the Double Perovskite Ba2Na1–xCaxOsO6",
+        "url": "https://doi.org/10.1021/acs.jpcc.0c04807",
+        "authors": [
+          "Jagadesh Kopula Kesavan",
+          "Dario Fiore Mosca",
+          "Samuele Sanna",
+          "Francesco Borgatti 等"
+        ],
+        "year": 2020,
+        "status": "The Journal of Physical Chemistry C · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 36 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1021/acs.jpcc.0c04807"
+      },
+      {
+        "id": "G09-013-B",
+        "type": "paper",
+        "title": "Effects of charge doping on Mott insulator with strong spin-orbit coupling, Ba2Na1−xCaxOsO6",
+        "url": "https://doi.org/10.1103/PhysRevMaterials.7.084409",
+        "authors": [
+          "Rong Cong",
+          "Erick Garcia",
+          "Paola C. Forino",
+          "Anna Tassetti 等"
+        ],
+        "year": 2023,
+        "status": "Physical Review Materials · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 39 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1103/PhysRevMaterials.7.084409"
+      },
+      {
+        "id": "G09-013-D1",
+        "type": "data",
+        "title": "作者存放的晶體結構檔",
+        "url": "https://phaidra.univie.ac.at/o:2045864",
+        "authors": [
+          "Lorenzo Celiberti",
+          "Dario Fiore Mosca",
+          "Giuseppe Allodi",
+          "Leonid V Pourovskii 等"
+        ],
+        "year": null,
+        "status": "論文所列公開入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依主文資料或程式可用性聲明定位。未驗收外部檔案，版本與授權以典藏為準。"
+      }
+    ],
+    "tags": [
+      "晶場分裂",
+      "自旋軌道耦合",
+      "核磁弛豫",
+      "雙極化子"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-013-P",
+        "purpose": "先看圖 1–4，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-013-I",
+        "purpose": "對照署名、方法與圖說。按探針分開讀取峰位與背景。"
+      },
+      {
+        "sourceId": "G09-013-A",
+        "purpose": "追溯主文的背景文獻「Doping Evolution of the Local Electronic and Structural Properties of the Double Perovskite Ba2Na1–xCaxOsO6」。"
+      },
+      {
+        "sourceId": "G09-013-B",
+        "purpose": "追溯主文的背景文獻「Effects of charge doping on Mott insulator with strong spin-orbit coupling, Ba2Na1−xCaxOsO6」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "鋨氧化物摻入電子後仍然絕緣，核磁共振怎麼辨認局域電荷的跳遷？",
+      "answer": "鈣取代鈉增加電子數。局部晶格畸變可降低把額外電子留在特定鋨位點的能量。電子偶爾跨越能障時會擾動附近核自旋，於是絕緣體仍有能測到的電荷動力學。",
+      "reasoning": [
+        "每個 Ca 取代 Na 多帶一單位正電，電中性要求鋨的名義 d 電子數從 1 增到 1+x。",
+        "若局部晶格鬆弛足以抵銷離域收益，額外電子可留在部分鋨位點。此時局部的 d² 多重態與原有 d¹ 位點能同時存在。",
+        "升溫會縮短場漲落的相關時間。當它接近核自旋進動角頻率的倒數，弛豫出現峰值。圖 2 擬合的 74 ± 2 meV 描述這項熱活化過程。"
+      ],
+      "boundary": "局部有效角動量由含關聯與自旋軌道耦合的模型指認。單一弛豫峰的位置同時依賴嘗試時間與能障。",
+      "recallQuestion": "若把核自旋角頻率提高兩倍，單能障模型的峰溫向哪裡移？",
+      "recallAnswer": "共振所需 τ 減半。熱活化相關時間隨溫度升高而縮短，所以峰溫升高。",
+      "sourceIds": [
+        "G09-013-P",
+        "G09-013-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-014",
+    "collectionId": "G09",
+    "title": "關掉磁場後，怎麼判斷籠目超導體的橫向溫差來自時間反演對稱破缺？",
+    "titleEn": "Observation of anomalous thermal Hall effect in a Kagome superconductor",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P04",
+      "X06"
+    ],
+    "institutionKey": "ip-paris",
+    "institutionIds": [],
+    "institutionName": "巴黎理工學院聯盟（IP Paris）／École polytechnique",
+    "institutionRelation": "Marcin Konczykowski 列 École polytechnique 所屬 Laboratoire des Solides Irradiés，並列 CEA、CNRS 與 IP Paris。",
+    "institutionLinks": [],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "CsV₃Sb₅ 在超導轉變以下出現零外場異常熱霍爾訊號，相同裝置上的 2H-NbS₂ 對照沒有相應訊號。 先用正負磁場分別冷卻，再回到同一讀出場。兩次橫向訊號的半差會消去與訓練方向無關的縱向漏訊。被困磁通也能記住歷史，所以還要直接量殘磁，並與傳統超導體對照。",
+    "researchQuestion": "關掉磁場後，怎麼判斷籠目超導體的橫向溫差來自時間反演對稱破缺？",
+    "whyFrontier": "從訓練方向可逆的熱流推到手徵配對，途中必須量化渦旋、雜質和接點偏移各自能產生的訊號。",
+    "prerequisites": [
+      "熱傳導張量",
+      "時間反演對稱",
+      "散射理論"
+    ],
+    "formalism": {
+      "equation": "δκ_xy≈(∂κ_xy/∂B)₀ δB",
+      "interpretation": "將獨立量得的殘磁上限乘小場斜率，檢查普通場響應可解釋多少半差。",
+      "notation": [
+        "j 是熱流密度，κ 是熱導張量，x 沿熱流，y 橫向。",
+        "± 指訓練場方向，讀出時外場相同。"
+      ],
+      "assumptions": [
+        "樣品側面漏熱可忽略。",
+        "線性近似只限制平滑背景，局部渦旋需另外估計。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "設定橫向絕熱邊界",
+        "equation": "j=−κ∇T，j_y=0",
+        "reason": "穩態橫向溫度梯度會自行建立，抵銷非對角熱流。",
+        "assumptions": [
+          "樣品側面漏熱可忽略。"
+        ],
+        "sourceIds": [
+          "G09-014-P"
+        ]
+      },
+      {
+        "title": "解出熱霍爾角",
+        "equation": "r=∂yT/∂xT=−κ_yx/κ_yy",
+        "reason": "用溫差除以各自溫度計間距，再取比可消去熱流振幅。",
+        "assumptions": [
+          "溫度梯度在測點間近似均勻。"
+        ],
+        "sourceIds": [
+          "G09-014-P"
+        ]
+      },
+      {
+        "title": "消除接點錯位",
+        "equation": "r_obs,±=r_±+ε，r_odd=(r_obs,+−r_obs,−)/2",
+        "reason": "固定錯位 ε 同時進入兩次量測，相減後抵消。",
+        "assumptions": [
+          "接點和溫度校準在兩次循環間穩定。"
+        ],
+        "sourceIds": [
+          "G09-014-P"
+        ]
+      },
+      {
+        "title": "恢復非對角導熱率",
+        "equation": "κ_xy,odd=κ_yy r_odd",
+        "reason": "若非對角奇分量反對稱，可用縱向尺度換回帶單位的橫向導熱率。",
+        "assumptions": [
+          "κ_yy 對訓練方向為偶，正負號依上述座標。"
+        ],
+        "sourceIds": [
+          "G09-014-P"
+        ]
+      },
+      {
+        "title": "以殘磁量測限制替代解釋",
+        "equation": "δκ_xy≈(∂κ_xy/∂B)₀ δB",
+        "reason": "將獨立量得的殘磁上限乘小場斜率，檢查普通場響應可解釋多少半差。",
+        "assumptions": [
+          "線性近似只限制平滑背景，局部渦旋需另外估計。"
+        ],
+        "sourceIds": [
+          "G09-014-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "CsV₃Sb₅ 在超導轉變以下出現零外場異常熱霍爾訊號，相同裝置上的 2H-NbS₂ 對照沒有相應訊號。",
+        "limits": "單看場歷史的奇對稱部分，仍可能混入同樣隨場反轉的系統誤差。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-014-P"
+        ]
+      },
+      {
+        "claim": "作者用微霍爾陣列檢查困磁，並發現訊號的量級與溫變更符合雜質參與的手徵散射解釋。",
+        "limits": "這些比較仍容許多種微觀配對模型。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-014-P"
+        ]
+      }
+    ],
+    "methods": [
+      "設定橫向絕熱邊界",
+      "消除接點錯位",
+      "以殘磁量測限制替代解釋"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "固定超導轉變溫度附近的散射率，熱霍爾峰值是否隨缺陷類型改變？",
+        "sourceIds": [
+          "G09-014-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "不同接點間距取得的奇分量能否辨認手徵疇壁通過？",
+        "sourceIds": [
+          "G09-014-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 異常熱霍爾效應",
+      "inputs": "圖 2–5 的兩種訓練方向、殘磁掃描、微霍爾剖面與對照樣品。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "核對兩方向的讀出溫度和場值，將溫差換成梯度。",
+        "逐溫度求奇偶分量並保留共用溫度計造成的協方差。",
+        "以圖 3 小場斜率及圖 5 局部場建立背景區間。",
+        "按 T/T_c 對齊兩種材料，測試改變擬合場窗後結論是否穩定。"
+      ],
+      "baseline": "圖 2–5。CsV₃Sb₅ 在超導轉變以下出現零外場異常熱霍爾訊號，相同裝置上的 2H-NbS₂ 對照沒有相應訊號。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "以自訂梯度比檢驗半差及固定接點偏移抵消。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "以圖 3 小場斜率及圖 5 局部場建立背景區間。",
+        "按 T/T_c 對齊兩種材料，測試改變擬合場窗後結論是否穩定。"
+      ],
+      "deliverables": [
+        "異常熱霍爾效應的參數、單位與輸入版本表",
+        "圖 2–5的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "以自訂梯度比檢驗半差及固定接點偏移抵消。 程式輸出 odd ratio 0.003, conductivity 0.012 W/(m K)。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-014/check.py",
+          "sha256": "feb6e81e96c52d4c12979a44c207acdc2e2a99575ace8f7b1d3324d77ffab201"
+        },
+        "summary": "以自訂梯度比檢驗半差及固定接點偏移抵消。 程式輸出 odd ratio 0.003, conductivity 0.012 W/(m K)。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-014-P",
+        "type": "paper",
+        "title": "Observation of anomalous thermal Hall effect in a Kagome superconductor",
+        "url": "https://doi.org/10.1126/sciadv.adu2973",
+        "authors": [
+          "Hiroki Yoshida",
+          "Hikaru Takeda",
+          "Jian Yan",
+          "Yui Kanemori 等"
+        ],
+        "year": 2025,
+        "status": "Science Advances 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 2–5與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1126/sciadv.adu2973",
+        "date": "2025-10-03"
+      },
+      {
+        "id": "G09-014-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Observation of anomalous thermal Hall effect in a Kagome superconductor",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12494027/",
+        "authors": [
+          "Hiroki Yoshida",
+          "Hikaru Takeda",
+          "Jian Yan",
+          "Yui Kanemori 等"
+        ],
+        "year": 2025,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Marcin Konczykowski 列 École polytechnique 所屬 Laboratoire des Solides Irradiés，並列 CEA、CNRS 與 IP Paris。",
+        "doi": "10.1126/sciadv.adu2973"
+      },
+      {
+        "id": "G09-014-A",
+        "type": "paper",
+        "title": "Impurity-Induced Anomalous Thermal Hall Effect in Chiral Superconductors",
+        "url": "https://doi.org/10.1103/PhysRevLett.124.157002",
+        "authors": [
+          "Vudtiwat Ngampruetikorn",
+          "J. A. Sauls"
+        ],
+        "year": 2020,
+        "status": "Physical Review Letters · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 14 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1103/PhysRevLett.124.157002"
+      },
+      {
+        "id": "G09-014-B",
+        "type": "paper",
+        "title": "Cs V 3 Sb 5 : A Z 2 Topological Kagome Metal with a Superconducting Ground State",
+        "url": "https://doi.org/10.1103/PhysRevLett.125.247002",
+        "authors": [
+          "Brenden R. Ortiz",
+          "Samuel M. L. Teicher",
+          "Yong Hu",
+          "Julia L. Zuo 等"
+        ],
+        "year": 2020,
+        "status": "Physical Review Letters · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 19 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1103/PhysRevLett.125.247002"
+      }
+    ],
+    "tags": [
+      "熱傳導張量",
+      "時間反演對稱",
+      "散射理論",
+      "異常熱霍爾效應"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-014-P",
+        "purpose": "先看圖 2–5，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-014-I",
+        "purpose": "對照署名、方法與圖說。核對兩方向的讀出溫度和場值，將溫差換成梯度。"
+      },
+      {
+        "sourceId": "G09-014-A",
+        "purpose": "追溯主文的背景文獻「Impurity-Induced Anomalous Thermal Hall Effect in Chiral Superconductors」。"
+      },
+      {
+        "sourceId": "G09-014-B",
+        "purpose": "追溯主文的背景文獻「Cs V 3 Sb 5 : A Z 2 Topological Kagome Metal with a Superconducting Ground State」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "關掉磁場後，怎麼判斷籠目超導體的橫向溫差來自時間反演對稱破缺？",
+      "answer": "先用正負磁場分別冷卻，再回到同一讀出場。兩次橫向訊號的半差會消去與訓練方向無關的縱向漏訊。被困磁通也能記住歷史，所以還要直接量殘磁，並與傳統超導體對照。",
+      "reasoning": [
+        "沿樣品送入熱流，側邊絕熱迫使橫向總熱流為零。非對角熱導因此會表現在橫向溫度梯度上。",
+        "分別在兩個方向的磁場下冷卻，回到相同外場後取梯度比的半差。若溫度計只是固定錯位，兩次相減會把它消去。",
+        "剩餘訊號還要和微霍爾陣列量到的殘磁及小場響應比較。作者由量級和溫變判斷，雜質參與的手徵散射較符合觀測。"
+      ],
+      "boundary": "單看場歷史的奇對稱部分，仍可能混入同樣隨場反轉的系統誤差。這些比較仍容許多種微觀配對模型。",
+      "recallQuestion": "兩次讀出的梯度比分別是 0.013 與 0.007，若 κ_yy=4 W/(m K)，奇分量是多少？",
+      "recallAnswer": "半差為 0.003，乘以 4 得 0.012 W/(m K)。共同的 0.010 偶分量需另查來源。",
+      "sourceIds": [
+        "G09-014-P",
+        "G09-014-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-015",
+    "collectionId": "G09",
+    "title": "相機只有一張散斑影像，怎麼分辨不同顏色的波前斜率？",
+    "titleEn": "Single-shot hyperspectral wavefront imaging",
+    "focusDisciplineId": "P03",
+    "group": "物理",
+    "disciplineIds": [
+      "P03",
+      "M02",
+      "X01"
+    ],
+    "institutionKey": "ip-paris",
+    "institutionIds": [],
+    "institutionName": "巴黎理工學院聯盟（IP Paris）／École polytechnique",
+    "institutionRelation": "Nathalie Lebas、Dimitrios Papadopoulos 署名 LULI，隸屬 École polytechnique、IP Paris、CNRS、CEA 與 Sorbonne Université 等合作單位。",
+    "institutionLinks": [],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "研究以多芯光纖在 Apollon 單脈衝量測中恢復多波長波前，並用稜鏡的差分偏折檢驗。 多芯光纖在不同波長產生可校準的散斑。小角度傾斜會局部平移圖樣。只要這些圖樣及其空間導數足夠獨立，就能從同一個視窗估計各色亮度和兩個方向的位移。",
+    "researchQuestion": "相機只有一張散斑影像，怎麼分辨不同顏色的波前斜率？",
+    "whyFrontier": "增加光譜通道會消耗同一視窗的自由度。可恢復的色散細節由校準矩陣的最弱奇異方向限制。",
+    "prerequisites": [
+      "傅立葉光學",
+      "反問題",
+      "最小平方法"
+    ],
+    "formalism": {
+      "equation": "∇²φ=∇·g，OPD=λφ/(2π)",
+      "interpretation": "最小化 ∫‖∇φ−g‖² 的變分給出卜瓦松方程，指定背景相位可固定常數。",
+      "notation": [
+        "R_j 是第 j 色參考強度，a_j 是局部非負亮度，u_j 是二維位移。",
+        "k_j=2π/λ_j，d_eff 為換回物平面後的有效傳播距離。"
+      ],
+      "assumptions": [
+        "視窗內各色亮度和斜率近似常數。",
+        "有效遮罩若不連通，各區要獨立設定基準。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "寫下局部影像模型",
+        "equation": "I(r)=Σ_j a_j R_j(r−u_j)+η(r)",
+        "reason": "不同顏色的電場交叉項經曝光平均後消失，保留各色強度和。",
+        "assumptions": [
+          "視窗內各色亮度和斜率近似常數。"
+        ],
+        "sourceIds": [
+          "G09-015-P"
+        ]
+      },
+      {
+        "title": "將平移線性化",
+        "equation": "R(r−u)≈R−u_x R_x−u_y R_y",
+        "reason": "每個波段形成三張模板，待估係數是 a、a u_x、a u_y。",
+        "assumptions": [
+          "位移相對散斑尺度足夠小，大位移需迭代重定位。"
+        ],
+        "sourceIds": [
+          "G09-015-P"
+        ]
+      },
+      {
+        "title": "檢查局部可識別性",
+        "equation": "A=[R_j,−R_j,x,−R_j,y]ⱼ，rank(A)=3K",
+        "reason": "K 個波段至少需要 3K 個獨立像素約束。相近波長若圖樣相似，最小奇異值會趨近零。",
+        "assumptions": [
+          "此為無先驗線性模型的必要秩條件。"
+        ],
+        "sourceIds": [
+          "G09-015-P"
+        ]
+      },
+      {
+        "title": "從係數恢復相位梯度",
+        "equation": "∇φ_j≈k_j u_j/d_eff",
+        "reason": "將位移係數除以亮度，利用近軸偏折角換成局部相位梯度。",
+        "assumptions": [
+          "先校正放大率，微弱通道不可直接除以接近零的強度。"
+        ],
+        "sourceIds": [
+          "G09-015-P"
+        ]
+      },
+      {
+        "title": "以積分重建光程差",
+        "equation": "∇²φ=∇·g，OPD=λφ/(2π)",
+        "reason": "最小化 ∫‖∇φ−g‖² 的變分給出卜瓦松方程，指定背景相位可固定常數。",
+        "assumptions": [
+          "有效遮罩若不連通，各區要獨立設定基準。"
+        ],
+        "sourceIds": [
+          "G09-015-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "研究以多芯光纖在 Apollon 單脈衝量測中恢復多波長波前，並用稜鏡的差分偏折檢驗。",
+        "limits": "波前斜率僅約束相對空間相位，每個波段仍有未知常數。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-015-P"
+        ]
+      },
+      {
+        "claim": "作者在約 5.2 μm 聚甲基丙烯酸甲酯微球上同時重建三波段的光程差。",
+        "limits": "顯微資料與雷射單脈衝展示使用不同光學條件。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-015-P"
+        ]
+      }
+    ],
+    "methods": [
+      "寫下局部影像模型",
+      "檢查局部可識別性",
+      "以積分重建光程差"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "能否用已知材料的色散光滑性，在低光量減少模板共線性的影響？",
+        "sourceIds": [
+          "G09-015-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "如何用相位梯度的旋度辨認光纖受熱造成的校準漂移？",
+        "sourceIds": [
+          "G09-015-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 高光譜波前",
+      "inputs": "Zenodo 17523847 的顯微量測與演算法，核對圖 4 微球剖面。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "讀出三波段參考圖與倍率，重建校準矩陣。",
+        "逐視窗保存奇異值譜，分別做無截斷和截斷反演。",
+        "比較單次與逐色量測的微球中心光程差。",
+        "改變視窗寬度，繪製偏差、噪聲和可辨細節的折衷曲線。"
+      ],
+      "baseline": "圖 1–4。研究以多芯光纖在 Apollon 單脈衝量測中恢復多波長波前，並用稜鏡的差分偏折檢驗。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "以兩個自訂模板相關係數核對條件數對光譜重疊的敏感度。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "比較單次與逐色量測的微球中心光程差。",
+        "改變視窗寬度，繪製偏差、噪聲和可辨細節的折衷曲線。"
+      ],
+      "deliverables": [
+        "高光譜波前的參數、單位與輸入版本表",
+        "圖 1–4的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "以兩個自訂模板相關係數核對條件數對光譜重疊的敏感度。 程式輸出 correlation 0.5, condition 1.7321  correlation 0.98, condition 9.9499。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-015/check.py",
+          "sha256": "b21a6482f8f7c05a4c743dcef2319a994a0d576ac2ee07b4a0ad53850dd43bb4"
+        },
+        "summary": "以兩個自訂模板相關係數核對條件數對光譜重疊的敏感度。 程式輸出 correlation 0.5, condition 1.7321  correlation 0.98, condition 9.9499。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-015-P",
+        "type": "paper",
+        "title": "Single-shot hyperspectral wavefront imaging",
+        "url": "https://doi.org/10.1038/s41467-025-66847-w",
+        "authors": [
+          "Baptiste Blochet",
+          "Nathalie Lebas",
+          "Pascal Berto",
+          "Dimitrios Papadopoulos 等"
+        ],
+        "year": 2025,
+        "status": "Nature Communications 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 1–4與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1038/s41467-025-66847-w",
+        "date": "2025-12-04"
+      },
+      {
+        "id": "G09-015-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Single-shot hyperspectral wavefront imaging",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12774951/",
+        "authors": [
+          "Baptiste Blochet",
+          "Nathalie Lebas",
+          "Pascal Berto",
+          "Dimitrios Papadopoulos 等"
+        ],
+        "year": 2025,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Nathalie Lebas、Dimitrios Papadopoulos 署名 LULI，隸屬 École polytechnique、IP Paris、CNRS、CEA 與 Sorbonne Université 等合作單位。",
+        "doi": "10.1038/s41467-025-66847-w"
+      },
+      {
+        "id": "G09-015-A",
+        "type": "paper",
+        "title": "All-fiber spectrometer based on speckle pattern reconstruction",
+        "url": "https://doi.org/10.1364/OE.21.006584",
+        "authors": [
+          "Brandon Redding",
+          "Sebastien M. Popoff",
+          "Hui Cao"
+        ],
+        "year": 2013,
+        "status": "Optics Express · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 30 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1364/OE.21.006584"
+      },
+      {
+        "id": "G09-015-B",
+        "type": "paper",
+        "title": "Speckle-based hyperspectral imaging combining multiple scattering and compressive sensing in nanowire mats",
+        "url": "https://doi.org/10.1364/OL.42.001820",
+        "authors": [
+          "Rebecca French",
+          "Sylvain Gigan",
+          "Otto L. Muskens"
+        ],
+        "year": 2017,
+        "status": "Optics Letters · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 31 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1364/OL.42.001820"
+      },
+      {
+        "id": "G09-015-D1",
+        "type": "data",
+        "title": "顯微色散量測與後處理程式",
+        "url": "https://doi.org/10.5281/zenodo.17523847",
+        "authors": [
+          "Baptiste Blochet",
+          "Nathalie Lebas",
+          "Pascal Berto",
+          "Dimitrios Papadopoulos 等"
+        ],
+        "year": null,
+        "status": "論文所列公開入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依主文資料或程式可用性聲明定位。未驗收外部檔案，版本與授權以典藏為準。"
+      }
+    ],
+    "tags": [
+      "傅立葉光學",
+      "反問題",
+      "最小平方法",
+      "高光譜波前"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-015-P",
+        "purpose": "先看圖 1–4，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-015-I",
+        "purpose": "對照署名、方法與圖說。讀出三波段參考圖與倍率，重建校準矩陣。"
+      },
+      {
+        "sourceId": "G09-015-A",
+        "purpose": "追溯主文的背景文獻「All-fiber spectrometer based on speckle pattern reconstruction」。"
+      },
+      {
+        "sourceId": "G09-015-B",
+        "purpose": "追溯主文的背景文獻「Speckle-based hyperspectral imaging combining multiple scattering and compressive sensing in nanowire mats」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "相機只有一張散斑影像，怎麼分辨不同顏色的波前斜率？",
+      "answer": "多芯光纖在不同波長產生可校準的散斑。小角度傾斜會局部平移圖樣。只要這些圖樣及其空間導數足夠獨立，就能從同一個視窗估計各色亮度和兩個方向的位移。",
+      "reasoning": [
+        "先逐色校準光纖散斑，找出哪些波長的圖樣已可區分。",
+        "在小視窗內，圖樣的平移可拆成兩個方向導數。每個波段需估一個亮度和兩個位移係數，三個波段至少要九個獨立約束。",
+        "位移除以有效傳播距離得到偏折角，乘波數得到相位梯度。積分後仍需指定參考相位，才能比較微球內外的光程差。"
+      ],
+      "boundary": "波前斜率僅約束相對空間相位，每個波段仍有未知常數。顯微資料與雷射單脈衝展示使用不同光學條件。",
+      "recallQuestion": "若兩個歸一化模板相關係數為 0.98，其設計矩陣條件數有多大？",
+      "recallAnswer": "Gram 矩陣特徵值為 1±0.98，設計矩陣條件數為 √99，約 9.95。三波段的完整問題還有梯度模板。",
+      "sourceIds": [
+        "G09-015-P",
+        "G09-015-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-016",
+    "collectionId": "G09",
+    "title": "反鐵磁體的淨磁矩很小，為什麼微波驅動仍會產生直流共振峰？",
+    "titleEn": "Spin-torque–driven antiferromagnetic resonance",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P02",
+      "X06"
+    ],
+    "institutionKey": "ip-paris",
+    "institutionIds": [],
+    "institutionName": "巴黎理工學院聯盟（IP Paris）／École polytechnique",
+    "institutionRelation": "Tingwen Guo 列巴黎理工的 LSI，與 CEA、CNRS 等共同署名。",
+    "institutionLinks": [],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "YIG／α-Fe₂O₃／Pt 三層在室溫出現自旋力矩驅動的共振證據。磁阻角度依賴與 YIG／Pt 雙層呈相反符號。 交變電流驅動兩個磁性子晶格的相對方向振盪。這會調變白金層讀到的電阻。電流和電阻含有同頻成分，乘積在一個週期後保留依賴相位的直流項。",
+    "researchQuestion": "反鐵磁體的淨磁矩很小，為什麼微波驅動仍會產生直流共振峰？",
+    "whyFrontier": "整流、自旋泵浦與熱背景可產生相似峰形。角度、層厚和對照樣品共同決定哪些力矩能被識別。",
+    "prerequisites": [
+      "自旋霍爾效應",
+      "線性響應",
+      "相敏偵測"
+    ],
+    "formalism": {
+      "equation": "V_mix∝−ΔR sin(2φ)δφ cosψ",
+      "interpretation": "若整流項單獨主導，改變磁阻符號會反轉混頻符號，且一階角靈敏度在主軸為零。",
+      "notation": [
+        "m_A、m_B 是等長子晶格磁化，n 指交錯序，m 指淨分量。",
+        "φ 為平衡方向，δφ 為小振幅，ψ 為電流與磁阻的相位差。"
+      ],
+      "assumptions": [
+        "採半差正規化，與使用全差時差一常數。",
+        "不同樣品比較前要核對驅動振幅和相位。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "改用交錯磁序",
+        "equation": "n=(m_A−m_B)/2，m=(m_A+m_B)/2，n·m=0",
+        "reason": "兩子晶格等長使內積消失，即使 m 很小，n 仍能顯著改變方向。",
+        "assumptions": [
+          "採半差正規化，與使用全差時差一常數。"
+        ],
+        "sourceIds": [
+          "G09-016-P"
+        ]
+      },
+      {
+        "title": "把磁序映成電阻",
+        "equation": "R(φ)=R₀+ΔR cos²φ，R′=−ΔR sin2φ",
+        "reason": "偶於磁序反轉的磁阻仍可對偏壓角附近的微小轉角有線性靈敏度。",
+        "assumptions": [
+          "角度零點已指定，ΔR 容許帶符號。"
+        ],
+        "sourceIds": [
+          "G09-016-P"
+        ]
+      },
+      {
+        "title": "混頻並做時間平均",
+        "equation": "V_dc=I₀ R′ δφ cosψ/2",
+        "reason": "cosωt 與 cos(ωt+ψ) 的乘積含一個常數和一個二倍頻項，後者在整週期平均消失。",
+        "assumptions": [
+          "電流與電阻採峰值，保留線性小角項。"
+        ],
+        "sourceIds": [
+          "G09-016-P"
+        ]
+      },
+      {
+        "title": "把磁場線形投影成兩部分",
+        "equation": "V(H)=S/(1+h²)+A h/(1+h²)+B，h=(H−H_r)/w",
+        "reason": "單極點響應的吸收與色散分量分別對共振場為偶與奇。",
+        "assumptions": [
+          "假定單一孤立共振，w 為半高半寬。"
+        ],
+        "sourceIds": [
+          "G09-016-P"
+        ]
+      },
+      {
+        "title": "用角度零點限制機制",
+        "equation": "V_mix∝−ΔR sin(2φ)δφ cosψ",
+        "reason": "若整流項單獨主導，改變磁阻符號會反轉混頻符號，且一階角靈敏度在主軸為零。",
+        "assumptions": [
+          "不同樣品比較前要核對驅動振幅和相位。"
+        ],
+        "sourceIds": [
+          "G09-016-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "YIG／α-Fe₂O₃／Pt 三層在室溫出現自旋力矩驅動的共振證據。磁阻角度依賴與 YIG／Pt 雙層呈相反符號。",
+        "limits": "YIG 和赤鐵礦的磁序有耦合，單一峰無法獨立分離兩層。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-016-P"
+        ]
+      },
+      {
+        "claim": "作者比較 5 至 20 nm 的赤鐵礦厚度，微磁模擬顯示 Néel 向量和傾斜磁矩皆作橢圓運動。",
+        "limits": "軌跡形狀來自模擬，電壓量到的是投影。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-016-P"
+        ]
+      }
+    ],
+    "methods": [
+      "改用交錯磁序",
+      "混頻並做時間平均",
+      "用角度零點限制機制"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "若同時量得射頻相位，整流與泵浦的振幅退化會縮小多少？",
+        "sourceIds": [
+          "G09-016-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "改變兩層界面交換耦合時，角度零點和共振線寬能否共同追蹤磁序鎖定？",
+        "sourceIds": [
+          "G09-016-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 反鐵磁共振",
+      "inputs": "圖 2 的 4 GHz 電壓掃描、圖 3 厚度序列及補充資料。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "固定角度慣例，分別擬合三層與雙層磁阻。",
+        "共同估計共振場、線寬、奇偶線形與背景。",
+        "在主軸檢查殘餘電壓，測試額外泵浦項。",
+        "改變背景階數，追蹤 S/A 對層厚的信賴區間。"
+      ],
+      "baseline": "圖 2–4。YIG／α-Fe₂O₃／Pt 三層在室溫出現自旋力矩驅動的共振證據。磁阻角度依賴與 YIG／Pt 雙層呈相反符號。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "對自訂正弦訊號做一週期離散平均並與解析混頻式比對。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "在主軸檢查殘餘電壓，測試額外泵浦項。",
+        "改變背景階數，追蹤 S/A 對層厚的信賴區間。"
+      ],
+      "deliverables": [
+        "反鐵磁共振的參數、單位與輸入版本表",
+        "圖 2–4的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "對自訂正弦訊號做一週期離散平均並與解析混頻式比對。 程式輸出 50.00 microvolt。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-016/check.py",
+          "sha256": "17916e2669fb5118f677e9b398b95b0ca7878a82e8169ad038ed1863dfa0e61a"
+        },
+        "summary": "對自訂正弦訊號做一週期離散平均並與解析混頻式比對。 程式輸出 50.00 microvolt。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-016-P",
+        "type": "paper",
+        "title": "Spin-torque–driven antiferromagnetic resonance",
+        "url": "https://doi.org/10.1126/sciadv.adk7935",
+        "authors": [
+          "Yongjian Zhou",
+          "Tingwen Guo",
+          "Lei Han",
+          "Liyang Liao 等"
+        ],
+        "year": 2024,
+        "status": "Science Advances 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 2–4與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1126/sciadv.adk7935",
+        "date": "2024-01-12"
+      },
+      {
+        "id": "G09-016-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Spin-torque–driven antiferromagnetic resonance",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10786412/",
+        "authors": [
+          "Yongjian Zhou",
+          "Tingwen Guo",
+          "Lei Han",
+          "Liyang Liao 等"
+        ],
+        "year": 2024,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Tingwen Guo 列巴黎理工的 LSI，與 CEA、CNRS 等共同署名。",
+        "doi": "10.1126/sciadv.adk7935"
+      },
+      {
+        "id": "G09-016-A",
+        "type": "paper",
+        "title": "Subterahertz spin pumping from an insulating antiferromagnet",
+        "url": "https://doi.org/10.1126/science.aaz4247",
+        "authors": [
+          "Priyanka Vaidya",
+          "Sophie A. Morley",
+          "Johan van Tol",
+          "Yan Liu 等"
+        ],
+        "year": 2020,
+        "status": "Science · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 4 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1126/science.aaz4247"
+      },
+      {
+        "id": "G09-016-B",
+        "type": "paper",
+        "title": "Spin Pumping of an Easy-Plane Antiferromagnet Enhanced by Dzyaloshinskii–Moriya Interaction",
+        "url": "https://doi.org/10.1103/PhysRevLett.127.117202",
+        "authors": [
+          "Hailong Wang",
+          "Yuxuan Xiao",
+          "Mingda Guo",
+          "Eric Lee-Wong 等"
+        ],
+        "year": 2021,
+        "status": "Physical Review Letters · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 11 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1103/PhysRevLett.127.117202"
+      }
+    ],
+    "tags": [
+      "自旋霍爾效應",
+      "線性響應",
+      "相敏偵測",
+      "反鐵磁共振"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-016-P",
+        "purpose": "先看圖 2–4，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-016-I",
+        "purpose": "對照署名、方法與圖說。固定角度慣例，分別擬合三層與雙層磁阻。"
+      },
+      {
+        "sourceId": "G09-016-A",
+        "purpose": "追溯主文的背景文獻「Subterahertz spin pumping from an insulating antiferromagnet」。"
+      },
+      {
+        "sourceId": "G09-016-B",
+        "purpose": "追溯主文的背景文獻「Spin Pumping of an Easy-Plane Antiferromagnet Enhanced by Dzyaloshinskii–Moriya Interaction」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "反鐵磁體的淨磁矩很小，為什麼微波驅動仍會產生直流共振峰？",
+      "answer": "交變電流驅動兩個磁性子晶格的相對方向振盪。這會調變白金層讀到的電阻。電流和電阻含有同頻成分，乘積在一個週期後保留依賴相位的直流項。",
+      "reasoning": [
+        "兩個子晶格幾乎抵銷時，把注意力移到兩者之差。這個交錯向量描述 Néel 序，仍會被力矩驅動。",
+        "當它轉動，磁阻跟著振盪。若電流和電阻振盪同相，兩者同時變號，乘積保留直流分量。若相差四分之一週期，這一項消失。",
+        "圖 3 比較四種赤鐵礦厚度。研究者聯合檢查磁場峰形與角度依賴，再用模擬判讀耦合的磁序運動。"
+      ],
+      "boundary": "YIG 和赤鐵礦的磁序有耦合，單一峰無法獨立分離兩層。軌跡形狀來自模擬，電壓量到的是投影。",
+      "recallQuestion": "電流峰值 2 mA，電阻調變峰值 0.1 Ω，相差 60° 時平均電壓是多少？",
+      "recallAnswer": "2 mA × 0.1 Ω × cos60° / 2 = 50 μV。相差 90° 時一階混頻項消失。",
+      "sourceIds": [
+        "G09-016-P",
+        "G09-016-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-017",
+    "collectionId": "G09",
+    "title": "兩片拍翼能鎖定間距，為什麼排成長隊反而會撞在一起？",
+    "titleEn": "Flow interactions lead to self-organized flight formations disrupted by self-amplifying waves",
+    "focusDisciplineId": "M07",
+    "group": "數學",
+    "disciplineIds": [
+      "M07",
+      "P01",
+      "X03"
+    ],
+    "institutionKey": "ip-paris",
+    "institutionIds": [],
+    "institutionName": "巴黎理工學院聯盟（IP Paris）／École polytechnique",
+    "institutionRelation": "Sophie Ramananarivo 署名 École polytechnique、IP Paris 的流體力學實驗室 LadHyX。",
+    "institutionLinks": [],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "機械拍翼會形成偏好的跟隨距離。較長隊列中，位置擾動向後放大，可能造成碰撞。 單個跟隨者偏離平衡時受回復力，但它也把上游振動當成外力。若每一節都在相近頻率共振，小擾動沿隊列逐級放大。改變個體參數可讓共振頻帶錯開。",
+    "researchQuestion": "兩片拍翼能鎖定間距，為什麼排成長隊反而會撞在一起？",
+    "whyFrontier": "要連接短程有序和長程失穩，必須同時測量自由衰減及沿隊列傳遞的增益。",
+    "prerequisites": [
+      "受迫振盪",
+      "線性穩定性",
+      "延遲微分方程"
+    ],
+    "formalism": {
+      "equation": "ln(A_N/A₁)=Σ_{n=2}^N ln abs(H_n)",
+      "interpretation": "同頻增益逐段相乘，因此幾何平均增益決定長鏈的空間成長。",
+      "notation": [
+        "x_n 是相對平衡位置的位移，m、γ、k 分別是質量、阻尼和局部回復剛度。",
+        "τ 是尾流傳播時間，ω 是擾動角頻率。"
+      ],
+      "assumptions": [
+        "線性化只涵蓋同一鎖定間距。",
+        "開放鏈且尚未碰撞，環形鏈還需閉合相位條件。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "從受力曲線取切線",
+        "equation": "k=−∂F/∂x>0",
+        "reason": "平衡點附近向前偏移若引起向後的力，局部相對位置具有回復性。",
+        "assumptions": [
+          "線性化只涵蓋同一鎖定間距。"
+        ],
+        "sourceIds": [
+          "G09-017-P"
+        ]
+      },
+      {
+        "title": "引入上游記憶",
+        "equation": "m ẍ_n+γ ẋ_n+k x_n=k x_(n−1)(t−τ)",
+        "reason": "把上游的延遲位置視為移動平衡點。固定上游時，正阻尼令擾動衰減。",
+        "assumptions": [
+          "只留最近上游，忽略反向作用。"
+        ],
+        "sourceIds": [
+          "G09-017-P"
+        ]
+      },
+      {
+        "title": "求單節傳遞函數",
+        "equation": "H(ω)=k exp(−iωτ)/(k−mω²+iγω)",
+        "reason": "代入複指數解，純延遲改變相位，振幅由慣性、阻尼和剛度決定。",
+        "assumptions": [
+          "穩態簡諧驅動，τ 固定。"
+        ],
+        "sourceIds": [
+          "G09-017-P"
+        ]
+      },
+      {
+        "title": "找出空間放大頻帶",
+        "equation": "abs(H)>1 ⇔ 0<ω²<2k/m−(γ/m)²",
+        "reason": "展開分母平方與 k² 比較。阻尼太大時此區間為空。",
+        "assumptions": [
+          "m、γ、k 均為正。"
+        ],
+        "sourceIds": [
+          "G09-017-P"
+        ]
+      },
+      {
+        "title": "串接不同個體",
+        "equation": "ln(A_N/A₁)=Σ_{n=2}^N ln abs(H_n)",
+        "reason": "同頻增益逐段相乘，因此幾何平均增益決定長鏈的空間成長。",
+        "assumptions": [
+          "開放鏈且尚未碰撞，環形鏈還需閉合相位條件。"
+        ],
+        "sourceIds": [
+          "G09-017-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "機械拍翼會形成偏好的跟隨距離。較長隊列中，位置擾動向後放大，可能造成碰撞。",
+        "limits": "裝置限制運動方向，真實動物另有感知與回饋。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-017-P"
+        ]
+      },
+      {
+        "claim": "實驗約束的尾流模型以共振級聯解釋放大，並顯示個體差異可用位置無序換取穩定。",
+        "limits": "下列單向線性模型只描述小擾動，原文亦處理環形邊界和非線性尾流。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-017-P"
+        ]
+      }
+    ],
+    "methods": [
+      "從受力曲線取切線",
+      "求單節傳遞函數",
+      "串接不同個體"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "尾流傳播時間若隨距離改變，閉合環的最低失穩模態如何移動？",
+        "sourceIds": [
+          "G09-017-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "固定平均推力，何種個體差異分布能降低最大放大率而維持平均間距？",
+        "sourceIds": [
+          "G09-017-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 編隊尾流",
+      "inputs": "論文隨附 Source Data 的力距曲線和位置軌跡。作者完整程式須另索取。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "用各穩定間距附近斜率估 k，從自由衰減估 γ/m。",
+        "將相鄰位移做交叉頻譜，保留相干性高的頻帶。",
+        "比較實測與單向模型的逐節增益和相位差。",
+        "加入環形閉合條件後，檢查首個碰撞位置對失諧量的敏感度。"
+      ],
+      "baseline": "圖 2–5。機械拍翼會形成偏好的跟隨距離。較長隊列中，位置擾動向後放大，可能造成碰撞。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "比較自訂六片鏈的解析乘積與複數傳遞，驗證純延遲只改變單節相位。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "比較實測與單向模型的逐節增益和相位差。",
+        "加入環形閉合條件後，檢查首個碰撞位置對失諧量的敏感度。"
+      ],
+      "deliverables": [
+        "編隊尾流的參數、單位與輸入版本表",
+        "圖 2–5的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "比較自訂六片鏈的解析乘積與複數傳遞，驗證純延遲只改變單節相位。 程式輸出 sixth / first = 2.48832。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-017/check.py",
+          "sha256": "9210d1c45a01e6e7be8dbc4146e2f93f15992a0d2fe36fcdc5fa302448c80766"
+        },
+        "summary": "比較自訂六片鏈的解析乘積與複數傳遞，驗證純延遲只改變單節相位。 程式輸出 sixth / first = 2.48832。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-017-P",
+        "type": "paper",
+        "title": "Flow interactions lead to self-organized flight formations disrupted by self-amplifying waves",
+        "url": "https://doi.org/10.1038/s41467-024-47525-9",
+        "authors": [
+          "Joel W Newbolt",
+          "Nickolas Lewis",
+          "Mathilde Bleu",
+          "Jiajie Wu 等"
+        ],
+        "year": 2024,
+        "status": "Nature Communications 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 2–5與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1038/s41467-024-47525-9",
+        "date": "2024-04-24"
+      },
+      {
+        "id": "G09-017-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Flow interactions lead to self-organized flight formations disrupted by self-amplifying waves",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11043384/",
+        "authors": [
+          "Joel W Newbolt",
+          "Nickolas Lewis",
+          "Mathilde Bleu",
+          "Jiajie Wu 等"
+        ],
+        "year": 2024,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Sophie Ramananarivo 署名 École polytechnique、IP Paris 的流體力學實驗室 LadHyX。",
+        "doi": "10.1038/s41467-024-47525-9"
+      },
+      {
+        "id": "G09-017-A",
+        "type": "paper",
+        "title": "Flow interactions between uncoordinated flapping swimmers give rise to group cohesion",
+        "url": "https://doi.org/10.1073/pnas.1816098116",
+        "authors": [
+          "Joel W. Newbolt",
+          "Jun Zhang",
+          "Leif Ristroph"
+        ],
+        "year": 2019,
+        "status": "Proceedings of the National Academy of Sciences · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 33 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1073/pnas.1816098116"
+      },
+      {
+        "id": "G09-017-B",
+        "type": "paper",
+        "title": "Collective locomotion of two-dimensional lattices of flapping plates. Part 2. Lattice flows and propulsive efficiency",
+        "url": "https://doi.org/10.1017/jfm.2021.43",
+        "authors": [
+          "Silas Alben"
+        ],
+        "year": 2021,
+        "status": "Journal of Fluid Mechanics · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 36 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1017/jfm.2021.43"
+      }
+    ],
+    "tags": [
+      "受迫振盪",
+      "線性穩定性",
+      "延遲微分方程",
+      "編隊尾流"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-017-P",
+        "purpose": "先看圖 2–5，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-017-I",
+        "purpose": "對照署名、方法與圖說。用各穩定間距附近斜率估 k，從自由衰減估 γ/m。"
+      },
+      {
+        "sourceId": "G09-017-A",
+        "purpose": "追溯主文的背景文獻「Flow interactions between uncoordinated flapping swimmers give rise to group cohesion」。"
+      },
+      {
+        "sourceId": "G09-017-B",
+        "purpose": "追溯主文的背景文獻「Collective locomotion of two-dimensional lattices of flapping plates. Part 2. Lattice flows and propulsive efficiency」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "兩片拍翼能鎖定間距，為什麼排成長隊反而會撞在一起？",
+      "answer": "單個跟隨者偏離平衡時受回復力，但它也把上游振動當成外力。若每一節都在相近頻率共振，小擾動沿隊列逐級放大。改變個體參數可讓共振頻帶錯開。",
+      "reasoning": [
+        "先固定領頭翼的運動。跟隨翼偏離平衡後若受回復力和阻尼，就會逐漸回到原間距。",
+        "若改讓前翼週期擾動，後翼變成受迫振子。靠近共振時，它的位移振幅可能比前翼大。",
+        "這個輸出又成為下一片的輸入。若各節增益都大於一，向後傳遞便會放大。個體差異可讓某些環節衰減，降低整串增益。"
+      ],
+      "boundary": "裝置限制運動方向，真實動物另有感知與回饋。下列單向線性模型只描述小擾動，原文亦處理環形邊界和非線性尾流。",
+      "recallQuestion": "若每節振幅放大 1.2 倍，第六片相對第一片放大多少？",
+      "recallAnswer": "中間共五次傳遞，1.2⁵ 約為 2.49。局部的時間衰減與沿空間放大可以同時存在。",
+      "sourceIds": [
+        "G09-017-P",
+        "G09-017-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-018",
+    "collectionId": "G09",
+    "title": "里德堡鏈裡少了一條譜線，怎麼區分能級缺失與奇偶選擇定則？",
+    "titleEn": "Observation of conformal field theory spectra in a quantum simulator",
+    "focusDisciplineId": "P05",
+    "group": "物理",
+    "disciplineIds": [
+      "P05",
+      "P04",
+      "X05"
+    ],
+    "institutionKey": "ni2026-083",
+    "institutionIds": [
+      "ni2026-083"
+    ],
+    "institutionName": "慕尼黑工業大學（TUM）",
+    "institutionRelation": "Michael Knap 列 TUM 自然科學學院物理系。這是與里德堡原子實驗團隊合作的研究。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-083",
+        "relation": "Michael Knap 列 TUM 自然科學學院物理系。這是與里德堡原子實驗團隊合作的研究。",
+        "sourceIds": [
+          "G09-018-P",
+          "G09-018-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "臨界伊辛鏈的偶反射譜符合 2、4、6、8 的比例，局部反對稱驅動另揭示 3、5、7 的奇反射序列。 把調制圖樣從反射對稱換成反對稱。若原先看不見的峰只在後者出現，就能確認它屬於另一個對稱扇區。再看能隙比隨鏈長和邊界條件的變化，才能辨識臨界場論。",
+    "researchQuestion": "里德堡鏈裡少了一條譜線，怎麼區分能級缺失與奇偶選擇定則？",
+    "whyFrontier": "伊辛與三臨界伊辛的某些邊界條件都給出相同的第一個比值，辨識普適類需要多個峰及可控邊界。",
+    "prerequisites": [
+      "有限尺寸標度",
+      "反射對稱",
+      "時變微擾"
+    ],
+    "formalism": {
+      "equation": "ω_odd,1/ω_even,1→3/2，ω_even,2/ω_even,1→2",
+      "interpretation": "若兩組譜各以自己的首峰歸一，會丟掉奇偶扇區之間可檢驗的相對位置。",
+      "notation": [
+        "R 為空間反射，O 為調制算符，p_n 和 p_O 是反射號。",
+        "L 是有效鏈長，v 為臨界速度，x_n 為相應邊界譜的尺度維度。"
+      ],
+      "assumptions": [
+        "初態接近基態，有限脈衝使峰展寬。",
+        "適用於文中相應伊辛開鏈邊界譜。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "寫出調制光譜的權重",
+        "equation": "I(ω)∝Σ_n abs(⟨n｜O｜0⟩)² δ(ℏω−E_n+E₀)",
+        "reason": "弱正弦驅動下，費米黃金律把可見峰和矩陣元相連。",
+        "assumptions": [
+          "初態接近基態，有限脈衝使峰展寬。"
+        ],
+        "sourceIds": [
+          "G09-018-P"
+        ]
+      },
+      {
+        "title": "把反射插入矩陣元",
+        "equation": "M_n=p_n p_O p₀ M_n",
+        "reason": "利用 R²=1 與反射本徵態，若三個符號相乘為負，矩陣元只能為零。",
+        "assumptions": [
+          "哈密頓量與邊界保持反射對稱。"
+        ],
+        "sourceIds": [
+          "G09-018-P"
+        ]
+      },
+      {
+        "title": "對開鏈做尺度變換",
+        "equation": "E_n−E₀≈πℏv(x_n−x₀)/L",
+        "reason": "臨界動力指數為一，長度決定低能間距。開邊界的算符內容決定允許的 x_n。",
+        "assumptions": [
+          "位於共形固定點附近，省略次領先尺寸修正。"
+        ],
+        "sourceIds": [
+          "G09-018-P"
+        ]
+      },
+      {
+        "title": "用比值消去速度與長度",
+        "equation": "r_n=(E_n−E₀)/(E₁−E₀)≈(x_n−x₀)/(x₁−x₀)",
+        "reason": "以同一邊界和同一調制扇區的第一個可見能隙歸一化。",
+        "assumptions": [
+          "分母需為非零能隙，同一資料組共用速度。"
+        ],
+        "sourceIds": [
+          "G09-018-P"
+        ]
+      },
+      {
+        "title": "合併兩個扇區前先統一尺度",
+        "equation": "ω_odd,1/ω_even,1→3/2，ω_even,2/ω_even,1→2",
+        "reason": "若兩組譜各以自己的首峰歸一，會丟掉奇偶扇區之間可檢驗的相對位置。",
+        "assumptions": [
+          "適用於文中相應伊辛開鏈邊界譜。"
+        ],
+        "sourceIds": [
+          "G09-018-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "臨界伊辛鏈的偶反射譜符合 2、4、6、8 的比例，局部反對稱驅動另揭示 3、5、7 的奇反射序列。",
+        "limits": "這些整數描述可見低能躍遷，某些後裔的簡併仍可能無法分辨。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-018-P"
+        ]
+      },
+      {
+        "claim": "團隊改變鏈端條件，在三臨界伊辛附近觀察到不同低能比值。自由邊界預期第二與第一可見能隙比 4/3，固定邊界可為 2。",
+        "limits": "有限尺寸、失諧與次近鄰耦合會改變實測比值。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-018-P"
+        ]
+      }
+    ],
+    "methods": [
+      "寫出調制光譜的權重",
+      "對開鏈做尺度變換",
+      "合併兩個扇區前先統一尺度"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "邊界失諧隨 L 縮放時，能否從跨界譜擬合邊界算符的標度指數？",
+        "sourceIds": [
+          "G09-018-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "若施加已知微弱反射破缺，原禁戒峰的積分強度何時偏離擾動振幅的平方律？",
+        "sourceIds": [
+          "G09-018-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 共形場論",
+      "inputs": "圖 1–5 的峰位、鏈長、調制圖樣及邊界失諧。原始數據與程式須向作者索取。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "將同一鏈長的奇偶峰分開擬合，保存峰位共變異。",
+        "按相同偶首峰歸一，以共同分母的自助抽樣估誤差。",
+        "繪製 Lω 對 1/L，檢查長鏈外推是否穩定。",
+        "對自由與固定邊界各比較前三條可見峰及選擇定則。"
+      ],
+      "baseline": "圖 1–5 與表 1。臨界伊辛鏈的偶反射譜符合 2、4、6、8 的比例，局部反對稱驅動另揭示 3、5、7 的奇反射序列。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "從原文兩組伊辛理論譜計算共同尺度下的比值，並比較自由三臨界邊界。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "繪製 Lω 對 1/L，檢查長鏈外推是否穩定。",
+        "對自由與固定邊界各比較前三條可見峰及選擇定則。"
+      ],
+      "deliverables": [
+        "共形場論的參數、單位與輸入版本表",
+        "圖 1–5 與表 1的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "從原文兩組伊辛理論譜計算共同尺度下的比值，並比較自由三臨界邊界。 程式輸出 even [1.0, 2.0, 3.0, 4.0] odd [1.5, 2.5, 3.5] free TCI 4/3。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-018/check.py",
+          "sha256": "9a9567f1a0a6e9c8d384b173891f90f4304fa9938ffd6e53472b614121578087"
+        },
+        "summary": "從原文兩組伊辛理論譜計算共同尺度下的比值，並比較自由三臨界邊界。 程式輸出 even [1.0, 2.0, 3.0, 4.0] odd [1.5, 2.5, 3.5] free TCI 4/3。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-018-P",
+        "type": "paper",
+        "title": "Observation of conformal field theory spectra in a quantum simulator",
+        "url": "https://doi.org/10.1038/s41586-026-10904-x",
+        "authors": [
+          "Xiangkai Sun",
+          "Yuan Le",
+          "Stephen Naus",
+          "Richard Bing-Shiun Tsai 等"
+        ],
+        "year": 2026,
+        "status": "Nature 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 1–5 與表 1與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1038/s41586-026-10904-x",
+        "date": "2026-08-19"
+      },
+      {
+        "id": "G09-018-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Observation of conformal field theory spectra in a quantum simulator",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13538145/",
+        "authors": [
+          "Xiangkai Sun",
+          "Yuan Le",
+          "Stephen Naus",
+          "Richard Bing-Shiun Tsai 等"
+        ],
+        "year": 2026,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Michael Knap 列 TUM 自然科學學院物理系。這是與里德堡原子實驗團隊合作的研究。",
+        "doi": "10.1038/s41586-026-10904-x"
+      },
+      {
+        "id": "G09-018-A",
+        "type": "paper",
+        "title": "Quantum Kibble–Zurek mechanism and critical dynamics on a programmable Rydberg simulator",
+        "url": "https://doi.org/10.1038/s41586-019-1070-1",
+        "authors": [
+          "Alexander Keesling",
+          "Ahmed Omran",
+          "Harry Levine",
+          "Hannes Bernien 等"
+        ],
+        "year": 2019,
+        "status": "Nature · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 31 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1038/s41586-019-1070-1"
+      },
+      {
+        "id": "G09-018-B",
+        "type": "paper",
+        "title": "Uncovering Emergent Spacetime Supersymmetry with Rydberg Atom Arrays",
+        "url": "https://doi.org/10.1103/PhysRevLett.133.223401",
+        "authors": [
+          "Chengshu Li",
+          "Shang Liu",
+          "Hanteng Wang",
+          "Wenjun Zhang 等"
+        ],
+        "year": 2024,
+        "status": "Physical Review Letters · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 66 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1103/PhysRevLett.133.223401"
+      }
+    ],
+    "tags": [
+      "有限尺寸標度",
+      "反射對稱",
+      "時變微擾",
+      "共形場論"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-018-P",
+        "purpose": "先看圖 1–5 與表 1，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-018-I",
+        "purpose": "對照署名、方法與圖說。將同一鏈長的奇偶峰分開擬合，保存峰位共變異。"
+      },
+      {
+        "sourceId": "G09-018-A",
+        "purpose": "追溯主文的背景文獻「Quantum Kibble–Zurek mechanism and critical dynamics on a programmable Rydberg simulator」。"
+      },
+      {
+        "sourceId": "G09-018-B",
+        "purpose": "追溯主文的背景文獻「Uncovering Emergent Spacetime Supersymmetry with Rydberg Atom Arrays」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "里德堡鏈裡少了一條譜線，怎麼區分能級缺失與奇偶選擇定則？",
+      "answer": "把調制圖樣從反射對稱換成反對稱。若原先看不見的峰只在後者出現，就能確認它屬於另一個對稱扇區。再看能隙比隨鏈長和邊界條件的變化，才能辨識臨界場論。",
+      "reasoning": [
+        "驅動的空間圖樣決定它能連接哪些態。若初態為偶，反射對稱的調制只能連到偶態，反對稱調制則選出奇態。",
+        "開鏈臨界能隙的主尺度與速度成正比、與鏈長成反比。相同邊界下取能隙比，可以消去這兩項。",
+        "以同一偶首峰為基準，首個奇峰預期落在 1.5 倍。再改變鏈端條件，檢查譜是否沿三臨界理論預期移動。"
+      ],
+      "boundary": "這些整數描述可見低能躍遷，某些後裔的簡併仍可能無法分辨。有限尺寸、失諧與次近鄰耦合會改變實測比值。",
+      "recallQuestion": "只測到同扇區能隙比 2，可以唯一指認伊辛臨界點嗎？",
+      "recallAnswer": "固定邊界的三臨界伊辛也能給 2。可追加奇扇區首峰、第三峰和邊界掃描。",
+      "sourceIds": [
+        "G09-018-P",
+        "G09-018-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-019",
+    "collectionId": "G09",
+    "title": "量子錯誤更正何時能把一個大矩陣拆成許多小問題，同時保住邏輯資訊？",
+    "titleEn": "Localized statistics decoding for quantum low-density parity-check codes",
+    "focusDisciplineId": "X05",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X05",
+      "M02",
+      "M08"
+    ],
+    "institutionKey": "ni2026-083",
+    "institutionIds": [
+      "ni2026-083"
+    ],
+    "institutionName": "慕尼黑工業大學（TUM）",
+    "institutionRelation": "Lucas Berent 與 Robert Wille 的署名包含 TUM。論文由多機構量子錯誤更正研究者共同完成。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-083",
+        "relation": "Lucas Berent 與 Robert Wille 的署名包含 TUM。論文由多機構量子錯誤更正研究者共同完成。",
+        "sourceIds": [
+          "G09-019-P",
+          "G09-019-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "局部統計解碼依可靠度擴張群集，在新增欄位時更新消去分解。作者對多種量子低密度同位檢查碼做數值比較。 若候選錯誤只碰到互不重疊的檢查集合，就能分區求解。局部方程有解只保證重建了量測症候。還要檢查修正後的殘餘算符是否等價於穩定子，才能判定邏輯資訊保留。",
+    "researchQuestion": "量子錯誤更正何時能把一個大矩陣拆成許多小問題，同時保住邏輯資訊？",
+    "whyFrontier": "低錯誤率時，多數群集很小。平行系統的尾端延遲卻可能由少數必須合併的大群集決定。",
+    "prerequisites": [
+      "二元線性代數",
+      "穩定子碼",
+      "信念傳播"
+    ],
+    "formalism": {
+      "equation": "H(e+ê)=0，成功 ⇔ e+ê∈S",
+      "interpretation": "兩個同症候向量相差核空間元素。若差落在非平凡邏輯陪集，所有檢查通過仍會有邏輯錯誤。",
+      "notation": [
+        "H 是二元檢查矩陣，e 為錯誤向量，s 為症候。",
+        "C 為候選錯誤欄集合，S 為對應穩定子所張成的二元子空間。"
+      ],
+      "assumptions": [
+        "以 CSS 碼的一個通道為例，H 與錯誤模型配對。",
+        "模擬內知道注入錯誤，且未把量測錯誤混入碼空間。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "把單一錯誤通道寫成線性系統",
+        "equation": "He=s mod 2",
+        "reason": "每一列計數會翻轉該檢查的錯誤，兩次翻轉互相抵銷。",
+        "assumptions": [
+          "以 CSS 碼的一個通道為例，H 與錯誤模型配對。"
+        ],
+        "sourceIds": [
+          "G09-019-P"
+        ]
+      },
+      {
+        "title": "限制候選支撐",
+        "equation": "H_C e_C=s_C",
+        "reason": "依訊息傳播給的排序加入欄位，連同這些欄所觸及的全部檢查列一起處理。",
+        "assumptions": [
+          "若兩群共享檢查列，需合併或處理邊界相依性。"
+        ],
+        "sourceIds": [
+          "G09-019-P"
+        ]
+      },
+      {
+        "title": "用增廣秩判定可解",
+        "equation": "rank(H_C)=rank([H_C,s_C])",
+        "reason": "右端已在欄空間內時，即使未知數多於秩也至少有一個解。重用舊樞軸即可更新判定。",
+        "assumptions": [
+          "消去須在 GF(2) 進行，普通實數秩可能不同。"
+        ],
+        "sourceIds": [
+          "G09-019-P"
+        ]
+      },
+      {
+        "title": "估算局部化的計算收益",
+        "equation": "W≈Σ_i k_i³，T_parallel≈max_i k_i³",
+        "reason": "以同量級方陣的密集消去作成本模型，平行延遲由最大塊控制。",
+        "assumptions": [
+          "教學上忽略成長、合併、通訊和稀疏性，並假設工作單元充足。"
+        ],
+        "sourceIds": [
+          "G09-019-P"
+        ]
+      },
+      {
+        "title": "檢查邏輯等價類",
+        "equation": "H(e+ê)=0，成功 ⇔ e+ê∈S",
+        "reason": "兩個同症候向量相差核空間元素。若差落在非平凡邏輯陪集，所有檢查通過仍會有邏輯錯誤。",
+        "assumptions": [
+          "模擬內知道注入錯誤，且未把量測錯誤混入碼空間。"
+        ],
+        "sourceIds": [
+          "G09-019-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "局部統計解碼依可靠度擴張群集，在新增欄位時更新消去分解。作者對多種量子低密度同位檢查碼做數值比較。",
+        "limits": "實際延遲還取決於記憶體、通訊和硬體排程。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-019-P"
+        ]
+      },
+      {
+        "claim": "圖 3 追蹤 [[144,12,12]] 雙變量自行車碼的群集大小，閾值以下的模擬支持以小區域平行求解。",
+        "limits": "接近閾值的合併事件會削弱平行化效益。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-019-P"
+        ]
+      }
+    ],
+    "methods": [
+      "把單一錯誤通道寫成線性系統",
+      "用增廣秩判定可解",
+      "檢查邏輯等價類"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "若物理錯誤有空間相關，最大群集尾部分布是否先於平均邏輯錯誤率改變？",
+        "sourceIds": [
+          "G09-019-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "固定延遲預算時，何時值得把超大群集轉給全域解碼器？",
+        "sourceIds": [
+          "G09-019-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 局部統計解碼",
+      "inputs": "文中 LDPC 程式庫、雙變量自行車碼矩陣、圖 3 與圖 6 的電路噪聲設定。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "固定碼、噪聲種子與症候輪數，建立共同測試集。",
+        "比較信念傳播搭配局部消去及全域排序解碼。",
+        "分開記錄方程失敗率、邏輯失敗率及其二項區間。",
+        "畫出最大群集和執行時間的第 99 百分位，另報通訊成本。"
+      ],
+      "baseline": "圖 1–6。局部統計解碼依可靠度擴張群集，在新增欄位時更新消去分解。作者對多種量子低密度同位檢查碼做數值比較。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "枚舉三位重複碼全部錯誤，檢驗同症候的兩個邏輯解。這是二元通道教學例。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "分開記錄方程失敗率、邏輯失敗率及其二項區間。",
+        "畫出最大群集和執行時間的第 99 百分位，另報通訊成本。"
+      ],
+      "deliverables": [
+        "局部統計解碼的參數、單位與輸入版本表",
+        "圖 1–6的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "枚舉三位重複碼全部錯誤，檢驗同症候的兩個邏輯解。這是二元通道教學例。 程式輸出 syndrome 10 [(0, 1, 1), (1, 0, 0)]。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-019/check.py",
+          "sha256": "fc69f0f5911d036b90ae6e7499b84e2c8741b68392ec02306ba583f38c45e0f9"
+        },
+        "summary": "枚舉三位重複碼全部錯誤，檢驗同症候的兩個邏輯解。這是二元通道教學例。 程式輸出 syndrome 10 [(0, 1, 1), (1, 0, 0)]。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-019-P",
+        "type": "paper",
+        "title": "Localized statistics decoding for quantum low-density parity-check codes",
+        "url": "https://doi.org/10.1038/s41467-025-63214-7",
+        "authors": [
+          "Timo Hillmann",
+          "Lucas Berent",
+          "Armanda O. Quintavalle",
+          "Jens Eisert 等"
+        ],
+        "year": 2025,
+        "status": "Nature Communications 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 1–6與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1038/s41467-025-63214-7",
+        "date": "2025-09-02"
+      },
+      {
+        "id": "G09-019-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Localized statistics decoding for quantum low-density parity-check codes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12405505/",
+        "authors": [
+          "Timo Hillmann",
+          "Lucas Berent",
+          "Armanda O. Quintavalle",
+          "Jens Eisert 等"
+        ],
+        "year": 2025,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Lucas Berent 與 Robert Wille 的署名包含 TUM。論文由多機構量子錯誤更正研究者共同完成。",
+        "doi": "10.1038/s41467-025-63214-7"
+      },
+      {
+        "id": "G09-019-A",
+        "type": "paper",
+        "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+        "url": "https://doi.org/10.1038/s41586-024-07107-7",
+        "authors": [
+          "Sergey Bravyi",
+          "Andrew W. Cross",
+          "Jay M. Gambetta",
+          "Dmitri Maslov 等"
+        ],
+        "year": 2024,
+        "status": "Nature · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 12 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1038/s41586-024-07107-7"
+      },
+      {
+        "id": "G09-019-B",
+        "type": "paper",
+        "title": "Parallel window decoding enables scalable fault tolerant quantum computation",
+        "url": "https://doi.org/10.1038/s41467-023-42482-1",
+        "authors": [
+          "Luka Skoric",
+          "Dan E. Browne",
+          "Kenton M. Barnes",
+          "Neil I. Gillespie 等"
+        ],
+        "year": 2023,
+        "status": "Nature Communications · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 20 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1038/s41467-023-42482-1"
+      },
+      {
+        "id": "G09-019-D1",
+        "type": "code",
+        "title": "LDPC 解碼程式庫",
+        "url": "https://github.com/quantumgizmos/ldpc",
+        "authors": [],
+        "year": null,
+        "status": "論文所列公開入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依主文資料或程式可用性聲明定位。未驗收外部檔案，版本與授權以典藏為準。"
+      }
+    ],
+    "tags": [
+      "二元線性代數",
+      "穩定子碼",
+      "信念傳播",
+      "局部統計解碼"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-019-P",
+        "purpose": "先看圖 1–6，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-019-I",
+        "purpose": "對照署名、方法與圖說。固定碼、噪聲種子與症候輪數，建立共同測試集。"
+      },
+      {
+        "sourceId": "G09-019-A",
+        "purpose": "追溯主文的背景文獻「High-threshold and low-overhead fault-tolerant quantum memory」。"
+      },
+      {
+        "sourceId": "G09-019-B",
+        "purpose": "追溯主文的背景文獻「Parallel window decoding enables scalable fault tolerant quantum computation」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "量子錯誤更正何時能把一個大矩陣拆成許多小問題，同時保住邏輯資訊？",
+      "answer": "若候選錯誤只碰到互不重疊的檢查集合，就能分區求解。局部方程有解只保證重建了量測症候。還要檢查修正後的殘餘算符是否等價於穩定子，才能判定邏輯資訊保留。",
+      "reasoning": [
+        "先把各檢查的翻轉記為二元向量。用信念傳播排序候選錯誤，再沿它們會觸及的檢查擴張群集。",
+        "每加入一欄就更新既有消去結果。若加入症候作為增廣欄後秩不變，局部方程已有解。共享檢查的群集要一起處理。",
+        "最後在模擬裡比較注入錯誤和估計修正。殘差若是非平凡邏輯算符，症候雖然歸零，儲存資訊仍會改變。"
+      ],
+      "boundary": "實際延遲還取決於記憶體、通訊和硬體排程。接近閾值的合併事件會削弱平行化效益。",
+      "recallQuestion": "三位重複碼檢查相鄰位元的異或。100 與 011 的症候一樣嗎？",
+      "recallAnswer": "皆為 10。兩者相差 111，會交換重複碼的兩個碼字。這是同症候仍可邏輯失敗的最小示例之一。",
+      "sourceIds": [
+        "G09-019-P",
+        "G09-019-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-020",
+    "collectionId": "G09",
+    "title": "超導奈米弦的共振頻率突然跳動，能讀出單一渦旋的釘扎能嗎？",
+    "titleEn": "Resolving Abrikosov vortex entry in superconducting nanostring resonators via displacement-noise spectroscopy in cavity optomechanics",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P01",
+      "X06"
+    ],
+    "institutionKey": "ni2026-083",
+    "institutionIds": [
+      "ni2026-083"
+    ],
+    "institutionName": "慕尼黑工業大學（TUM）",
+    "institutionRelation": "Thomas Luschmann、Lukas Niekamp、Rudolf Gross 和 Hans Huebl 等列 TUM 物理系。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-083",
+        "relation": "Thomas Luschmann、Lukas Niekamp、Rudolf Gross 和 Hans Huebl 等列 TUM 物理系。",
+        "sourceIds": [
+          "G09-020-P",
+          "G09-020-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "團隊在約 85 mK、面內磁場間隔 0.25 mT 下量到離散頻移。不同熱循環的事件場值會變化。 頻率平方先告訴我們有效剛度變了多少。要把剛度換成勢阱深度，還需要釘扎作用長度、模態幾何和參與渦旋數。這些假設決定了能量估計的含義。",
+    "researchQuestion": "超導奈米弦的共振頻率突然跳動，能讀出單一渦旋的釘扎能嗎？",
+    "whyFrontier": "同一頻譜同時包含集體彈性背景和離散進入事件。若背景曲率估錯，弱跳變可能被漏掉或高估。",
+    "prerequisites": [
+      "諧振子",
+      "雜訊頻譜",
+      "第二類超導"
+    ],
+    "formalism": {
+      "equation": "U_p/(k_BT)≈1.23×10⁴ 至 6.01×10⁴",
+      "interpretation": "把原文模型範圍換成 85 mK 的熱能單位。高比值說明零偏壓井深與實際掃場進入能障需要分別建模。",
+      "notation": [
+        "m_eff 為模態有效質量，f 為機械共振頻率，K 為等效剛度。",
+        "κ_p 為單個有效勢阱的曲率，ℓ 為離開局部諧振區的位移尺度。"
+      ],
+      "assumptions": [
+        "峰附近力雜訊近似白色，背景另估。",
+        "假設熱浴溫度等於樣品溫度，場依賴能障可顯著降低。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "從位移譜找出模態",
+        "equation": "abs(χ)²=1/[m_eff²((ω₀²−ω²)²+Γ²ω²)]",
+        "reason": "以受阻尼機械響應乘驅動力譜，擬合峰位和線寬，可避免把單一最高頻格當成固有頻率。",
+        "assumptions": [
+          "峰附近力雜訊近似白色，背景另估。"
+        ],
+        "sourceIds": [
+          "G09-020-P"
+        ]
+      },
+      {
+        "title": "轉成剛度變化",
+        "equation": "ΔK=4π²m_eff Δ(f²)",
+        "reason": "因角頻率平方與剛度成正比，先平方再差分能處理較大頻移。",
+        "assumptions": [
+          "前後有效質量與模態形狀近似固定。"
+        ],
+        "sourceIds": [
+          "G09-020-P"
+        ]
+      },
+      {
+        "title": "將平滑背景與跳變分離",
+        "equation": "f²(B)=b(B)+Σ_j a_j Θ(B−B_j)",
+        "reason": "b 捕捉集體硬化，a_j 描述局部階躍。用不同平滑尺度重擬可檢查假事件。",
+        "assumptions": [
+          "這是掃場資料的分段近似，場格內的近鄰事件可能合併。"
+        ],
+        "sourceIds": [
+          "G09-020-P"
+        ]
+      },
+      {
+        "title": "從局部曲率估能量",
+        "equation": "U_p≈κ_p ℓ²/2",
+        "reason": "將恢復力 κ_p x 從零積到 ℓ。若 ℓ 估錯兩倍，能量會偏四倍。",
+        "assumptions": [
+          "教學諧振勢阱，需先把模態剛度投影回局部位移。"
+        ],
+        "sourceIds": [
+          "G09-020-P"
+        ]
+      },
+      {
+        "title": "比較熱尺度",
+        "equation": "U_p/(k_BT)≈1.23×10⁴ 至 6.01×10⁴",
+        "reason": "把原文模型範圍換成 85 mK 的熱能單位。高比值說明零偏壓井深與實際掃場進入能障需要分別建模。",
+        "assumptions": [
+          "假設熱浴溫度等於樣品溫度，場依賴能障可顯著降低。"
+        ],
+        "sourceIds": [
+          "G09-020-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "團隊在約 85 mK、面內磁場間隔 0.25 mT 下量到離散頻移。不同熱循環的事件場值會變化。",
+        "limits": "每次跳變可能涉及一個或少數渦旋。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-020-P"
+        ]
+      },
+      {
+        "claim": "以單事件模型估計的典型釘扎能為 0.09 至 0.44 eV，平滑背景則用集體 Campbell–Labusch 彈性解釋。",
+        "limits": "用同一勢阱長度外推不同事件會引入共同尺度誤差。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-020-P"
+        ]
+      }
+    ],
+    "methods": [
+      "從位移譜找出模態",
+      "將平滑背景與跳變分離",
+      "比較熱尺度"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "提高掃場解析度後，原本的大階躍有多少會分裂成數個小事件？",
+        "sourceIds": [
+          "G09-020-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "若同時觀察兩個機械模態，能否由剛度投影反推出釘扎位置？",
+        "sourceIds": [
+          "G09-020-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 磁通渦旋釘扎",
+      "inputs": "Zenodo 17629487 中的位移譜與磁場序列，另需模態質量及作者幾何參數。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "逐場擬合機械峰，按熱循環分組保存 f² 與誤差。",
+        "比較平滑冪律背景和帶階躍背景。",
+        "注入不同振幅與間距的模擬階躍，估計漏檢率。",
+        "將單渦旋和雙渦旋分配下的釘扎能區間並列。"
+      ],
+      "baseline": "圖 2–4。團隊在約 85 mK、面內磁場間隔 0.25 mT 下量到離散頻移。不同熱循環的事件場值會變化。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "把論文的模型井深區間除以 85 mK 的熱能。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "注入不同振幅與間距的模擬階躍，估計漏檢率。",
+        "將單渦旋和雙渦旋分配下的釘扎能區間並列。"
+      ],
+      "deliverables": [
+        "磁通渦旋釘扎的參數、單位與輸入版本表",
+        "圖 2–4的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "把論文的模型井深區間除以 85 mK 的熱能。 程式輸出 0.09 eV = 12287.14 kBT  0.44 eV = 60070.45 kBT。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-020/check.py",
+          "sha256": "f819cf821ad8621e5c352aff151c0bd6a57da59aac0ffa10226a33db561828c2"
+        },
+        "summary": "把論文的模型井深區間除以 85 mK 的熱能。 程式輸出 0.09 eV = 12287.14 kBT  0.44 eV = 60070.45 kBT。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-020-P",
+        "type": "paper",
+        "title": "Resolving Abrikosov vortex entry in superconducting nanostring resonators via displacement-noise spectroscopy in cavity optomechanics",
+        "url": "https://doi.org/10.1038/s41467-026-75676-4",
+        "authors": [
+          "Thomas Luschmann",
+          "Tahereh Sadat Parvini",
+          "Lukas Niekamp",
+          "Achim Marx 等"
+        ],
+        "year": 2026,
+        "status": "Nature Communications 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 2–4與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1038/s41467-026-75676-4",
+        "date": "2026-07-18"
+      },
+      {
+        "id": "G09-020-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Resolving Abrikosov vortex entry in superconducting nanostring resonators via displacement-noise spectroscopy in cavity optomechanics",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13380624/",
+        "authors": [
+          "Thomas Luschmann",
+          "Tahereh Sadat Parvini",
+          "Lukas Niekamp",
+          "Achim Marx 等"
+        ],
+        "year": 2026,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Thomas Luschmann、Lukas Niekamp、Rudolf Gross 和 Hans Huebl 等列 TUM 物理系。",
+        "doi": "10.1038/s41467-026-75676-4"
+      },
+      {
+        "id": "G09-020-A",
+        "type": "paper",
+        "title": "Probing dynamics and pinning of single vortices in superconductors at nanometer scales",
+        "url": "https://doi.org/10.1038/srep07598",
+        "authors": [
+          "L. Embon",
+          "Y. Anahory",
+          "A. Suhov",
+          "D. Halbertal 等"
+        ],
+        "year": 2015,
+        "status": "Scientific Reports · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 37 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1038/srep07598"
+      },
+      {
+        "id": "G09-020-B",
+        "type": "paper",
+        "title": "Observation of mesoscopic vortex physics using micromechanical oscillators",
+        "url": "https://doi.org/10.1038/19924",
+        "authors": [
+          "C. A. Bolle",
+          "V. Aksyuk",
+          "F. Pardo",
+          "P. L. Gammel 等"
+        ],
+        "year": 1999,
+        "status": "Nature · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 45 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1038/19924"
+      },
+      {
+        "id": "G09-020-D1",
+        "type": "data",
+        "title": "奈米弦量測資料",
+        "url": "https://doi.org/10.5281/zenodo.17629487",
+        "authors": [
+          "Thomas Luschmann",
+          "Tahereh Sadat Parvini",
+          "Lukas Niekamp",
+          "Achim Marx 等"
+        ],
+        "year": null,
+        "status": "論文所列公開入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依主文資料或程式可用性聲明定位。未驗收外部檔案，版本與授權以典藏為準。"
+      }
+    ],
+    "tags": [
+      "諧振子",
+      "雜訊頻譜",
+      "第二類超導",
+      "磁通渦旋釘扎"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-020-P",
+        "purpose": "先看圖 2–4，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-020-I",
+        "purpose": "對照署名、方法與圖說。逐場擬合機械峰，按熱循環分組保存 f² 與誤差。"
+      },
+      {
+        "sourceId": "G09-020-A",
+        "purpose": "追溯主文的背景文獻「Probing dynamics and pinning of single vortices in superconductors at nanometer scales」。"
+      },
+      {
+        "sourceId": "G09-020-B",
+        "purpose": "追溯主文的背景文獻「Observation of mesoscopic vortex physics using micromechanical oscillators」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "超導奈米弦的共振頻率突然跳動，能讀出單一渦旋的釘扎能嗎？",
+      "answer": "頻率平方先告訴我們有效剛度變了多少。要把剛度換成勢阱深度，還需要釘扎作用長度、模態幾何和參與渦旋數。這些假設決定了能量估計的含義。",
+      "reasoning": [
+        "在相同有效質量下，共振頻率平方與剛度成正比。應先從掃場曲線分離平滑硬化，再量離散跳變。",
+        "跳變的場值會隨熱循環改變。若一次有兩個渦旋參與，就不能把整個剛度變化歸給單一釘扎點。",
+        "以單事件模型估得 0.09 至 0.44 eV。簡化為諧振勢阱時，寬度的估計會以平方進入井深，這是關鍵的不確定性。"
+      ],
+      "boundary": "每次跳變可能涉及一個或少數渦旋。用同一勢阱長度外推不同事件會引入共同尺度誤差。",
+      "recallQuestion": "在相同曲率下，若採用的勢阱寬度增加 20%，推算井深如何變化？",
+      "recallAnswer": "井深乘 1.2²=1.44，增加 44%。寬度的不確定性必須一同傳遞。",
+      "sourceIds": [
+        "G09-020-P",
+        "G09-020-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-021",
+    "collectionId": "G09",
+    "title": "歷史氣溫缺測大片海域，怎麼檢驗深度學習補出的聖嬰事件？",
+    "titleEn": "Reconstructing historical climate fields with deep learning",
+    "focusDisciplineId": "E03",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E03",
+      "X02",
+      "M06"
+    ],
+    "institutionKey": "ni2026-083",
+    "institutionIds": [
+      "ni2026-083"
+    ],
+    "institutionName": "慕尼黑工業大學（TUM）",
+    "institutionRelation": "Niklas Boers 列 TUM 工程與設計學院 Earth System Modelling。研究由跨校團隊完成。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-083",
+        "relation": "Niklas Boers 列 TUM 工程與設計學院 Earth System Modelling。研究由跨校團隊完成。",
+        "sourceIds": [
+          "G09-021-P",
+          "G09-021-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "依表 1，LaMa 的逐格時間 RMSE 再做空間平均為 0.64 °C，克利金法為 0.81 °C，相對降低約 21%。 把完整氣候模擬留在測試集，套用歷史測站實際缺測圖樣，才有可比較的隱藏真值。再以近代觀測做遮蔽試驗，檢查模型能否保留區域振幅和極端事件。",
+    "researchQuestion": "歷史氣溫缺測大片海域，怎麼檢驗深度學習補出的聖嬰事件？",
+    "whyFrontier": "歷史上最稀疏的年月恰好最難驗證。整體均方根誤差容易掩蓋關鍵海域的偏差及模式依賴。",
+    "prerequisites": [
+      "空間統計",
+      "傅立葉卷積",
+      "交叉驗證"
+    ],
+    "formalism": {
+      "equation": "G=100×(1−R_LaMa/R_kriging)",
+      "interpretation": "由表 1 的四個四捨五入值可得到兩個不同的相對改善幅度。",
+      "notation": [
+        "X_it 是格點 i 在月份 t 的真值，M_it=1 表示有觀測，H=1−M。",
+        "e 是重建誤差，N_i 和 N_t 分別計算相關列及行中的留出點。"
+      ],
+      "assumptions": [
+        "教學檢驗流程，若觀測含噪應另估測量模型。",
+        "需明列聚合次序，基準誤差須大於零。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "把缺測資訊顯式傳給模型",
+        "equation": "Y=M⊙X，X̂=M⊙X+H⊙f(Y,M)",
+        "reason": "用遮罩分辨缺值與零距平。合成輸出式讓已有觀測保持原值。",
+        "assumptions": [
+          "教學檢驗流程，若觀測含噪應另估測量模型。"
+        ],
+        "sourceIds": [
+          "G09-021-P"
+        ]
+      },
+      {
+        "title": "理解全域感受野",
+        "equation": "g(x)=ℱ⁻¹[W(k)ℱx(k)]",
+        "reason": "簡化的頻域乘法對應空間卷積，遠端格點有機會影響大片缺口中央。",
+        "assumptions": [
+          "示意線性頻域層，完整 LaMa 有非線性與局部分支。"
+        ],
+        "sourceIds": [
+          "G09-021-P"
+        ]
+      },
+      {
+        "title": "先看每個位置的時間誤差",
+        "equation": "R_i=√(Σ_t H_it e_it²/N_i)",
+        "reason": "缺測位置在不同月份數量不一，逐格歸一可避免長紀錄直接主導。",
+        "assumptions": [
+          "只平均 N_i>0 的格點，面積權重另列。"
+        ],
+        "sourceIds": [
+          "G09-021-P"
+        ]
+      },
+      {
+        "title": "交換平均順序",
+        "equation": "R_t=√(Σ_i H_it e_it²/N_t)",
+        "reason": "先算每月空間誤差會強調當月整張場的品質，通常 mean_i R_i 與 mean_t R_t 不同。",
+        "assumptions": [
+          "同一遮罩、相同單位且 N_t>0。"
+        ],
+        "sourceIds": [
+          "G09-021-P"
+        ]
+      },
+      {
+        "title": "用相同基準比較改善",
+        "equation": "G=100×(1−R_LaMa/R_kriging)",
+        "reason": "由表 1 的四個四捨五入值可得到兩個不同的相對改善幅度。",
+        "assumptions": [
+          "需明列聚合次序，基準誤差須大於零。"
+        ],
+        "sourceIds": [
+          "G09-021-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "依表 1，LaMa 的逐格時間 RMSE 再做空間平均為 0.64 °C，克利金法為 0.81 °C，相對降低約 21%。",
+        "limits": "測試真值主要來自留出的氣候模擬，歷史缺測處仍無直接觀測可比。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-021-P"
+        ]
+      },
+      {
+        "claim": "換成先求每月空間 RMSE 再平均，兩值為 0.99 與 1.19 °C，改善約 16.8%。缺測極多時其他方法可能較佳。",
+        "limits": "非線性開根號及遮罩權重使兩種平均次序各有意義。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-021-P"
+        ]
+      }
+    ],
+    "methods": [
+      "把缺測資訊顯式傳給模型",
+      "先看每個位置的時間誤差",
+      "用相同基準比較改善"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "保留相同缺測比例但把缺口集中在熱帶太平洋時，聖嬰振幅偏差會如何改變？",
+        "sourceIds": [
+          "G09-021-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "以整個氣候模式家族為留出單位後，早期全球均溫的不確定性是否增加？",
+        "sourceIds": [
+          "G09-021-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 歷史氣候補值",
+      "inputs": "作者 lama_reconstruction 程式、HadCRUT4 歷史遮罩與留出的 CMIP5 模式成員。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "先按成員切分，再套歷史遮罩，保存月份與格點對應。",
+        "只在遮蔽點計分，分別跑克利金與 LaMa。",
+        "依缺測比例分箱重算兩種 RMSE，另報面積加權版本。",
+        "留出整次聖嬰事件，比較熱帶太平洋距平峰值、月份和符號。"
+      ],
+      "baseline": "表 1 和圖 2–5。依表 1，LaMa 的逐格時間 RMSE 再做空間平均為 0.64 °C，克利金法為 0.81 °C，相對降低約 21%。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "按表 1 已取整的兩組 RMSE 重算相對改善。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "依缺測比例分箱重算兩種 RMSE，另報面積加權版本。",
+        "留出整次聖嬰事件，比較熱帶太平洋距平峰值、月份和符號。"
+      ],
+      "deliverables": [
+        "歷史氣候補值的參數、單位與輸入版本表",
+        "表 1 和圖 2–5的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "按表 1 已取整的兩組 RMSE 重算相對改善。 程式輸出 20.988%  16.807%。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-021/check.py",
+          "sha256": "1c090282e35c52a80e673b7427427e83737726d9025ca4915f03b70b97444cf7"
+        },
+        "summary": "按表 1 已取整的兩組 RMSE 重算相對改善。 程式輸出 20.988%  16.807%。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-021-P",
+        "type": "paper",
+        "title": "Reconstructing historical climate fields with deep learning",
+        "url": "https://doi.org/10.1126/sciadv.adp0558",
+        "authors": [
+          "Nils Bochow",
+          "Anna Poltronieri",
+          "Martin Rypdal",
+          "Niklas Boers"
+        ],
+        "year": 2025,
+        "status": "Science Advances 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、表 1 和圖 2–5與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1126/sciadv.adp0558",
+        "date": "2025-04-02"
+      },
+      {
+        "id": "G09-021-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Reconstructing historical climate fields with deep learning",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11963980/",
+        "authors": [
+          "Nils Bochow",
+          "Anna Poltronieri",
+          "Martin Rypdal",
+          "Niklas Boers"
+        ],
+        "year": 2025,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Niklas Boers 列 TUM 工程與設計學院 Earth System Modelling。研究由跨校團隊完成。",
+        "doi": "10.1126/sciadv.adp0558"
+      },
+      {
+        "id": "G09-021-A",
+        "type": "paper",
+        "title": "Uncertainties in critical slowing down indicators of observation-based fingerprints of the Atlantic Overturning Circulation",
+        "url": "https://doi.org/10.1038/s41467-023-44046-9",
+        "authors": [
+          "Maya Ben-Yami",
+          "Vanessa Skiba",
+          "Sebastian Bathiany",
+          "Niklas Boers"
+        ],
+        "year": 2023,
+        "status": "Nature Communications · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 1 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1038/s41467-023-44046-9"
+      },
+      {
+        "id": "G09-021-B",
+        "type": "paper",
+        "title": "Version 4 of the CRU TS monthly high-resolution gridded multivariate climate dataset",
+        "url": "https://doi.org/10.1038/s41597-020-0453-3",
+        "authors": [
+          "Ian Harris",
+          "Timothy J. Osborn",
+          "Phil Jones",
+          "David Lister"
+        ],
+        "year": 2020,
+        "status": "Scientific Data · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 3 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1038/s41597-020-0453-3"
+      },
+      {
+        "id": "G09-021-D1",
+        "type": "code",
+        "title": "歷史氣候場重建程式",
+        "url": "https://github.com/NilsBochow/lama_reconstruction",
+        "authors": [],
+        "year": null,
+        "status": "論文所列公開入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依主文資料或程式可用性聲明定位。未驗收外部檔案，版本與授權以典藏為準。"
+      }
+    ],
+    "tags": [
+      "空間統計",
+      "傅立葉卷積",
+      "交叉驗證",
+      "歷史氣候補值"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-021-P",
+        "purpose": "先看表 1 和圖 2–5，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-021-I",
+        "purpose": "對照署名、方法與圖說。先按成員切分，再套歷史遮罩，保存月份與格點對應。"
+      },
+      {
+        "sourceId": "G09-021-A",
+        "purpose": "追溯主文的背景文獻「Uncertainties in critical slowing down indicators of observation-based fingerprints of the Atlantic Overturning Circulation」。"
+      },
+      {
+        "sourceId": "G09-021-B",
+        "purpose": "追溯主文的背景文獻「Version 4 of the CRU TS monthly high-resolution gridded multivariate climate dataset」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "歷史氣溫缺測大片海域，怎麼檢驗深度學習補出的聖嬰事件？",
+      "answer": "把完整氣候模擬留在測試集，套用歷史測站實際缺測圖樣，才有可比較的隱藏真值。再以近代觀測做遮蔽試驗，檢查模型能否保留區域振幅和極端事件。",
+      "reasoning": [
+        "保留實際缺測的地理形狀。隨機挖掉零散格點，通常比重建整片海域容易。",
+        "用同一遮罩比較模型，再說明先沿時間或空間計分。表 1 若先逐格算時間誤差，改善約 21%。若先逐月算空間誤差，改善約 16.8%。",
+        "最後單獨看熱帶太平洋。即使全球平均誤差小，模型仍可能把一次事件的峰值壓低，或把高峰錯移一個月。"
+      ],
+      "boundary": "測試真值主要來自留出的氣候模擬，歷史缺測處仍無直接觀測可比。非線性開根號及遮罩權重使兩種平均次序各有意義。",
+      "recallQuestion": "0.64 與 0.81 °C 的差 0.17 °C，為何報告改善約 21%？",
+      "recallAnswer": "以基準 0.81 為分母，0.17/0.81≈20.99%。溫度差與相對誤差降低有不同單位。",
+      "sourceIds": [
+        "G09-021-P",
+        "G09-021-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-022",
+    "collectionId": "G09",
+    "title": "斯瓦爾巴冰川每年都可能先進後退，怎麼判斷數十年的退縮趨勢？",
+    "titleEn": "Pervasive glacier retreats across Svalbard from 1985 to 2023",
+    "focusDisciplineId": "E04",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E04",
+      "X04",
+      "M06"
+    ],
+    "institutionKey": "ni2026-083",
+    "institutionIds": [
+      "ni2026-083"
+    ],
+    "institutionName": "慕尼黑工業大學（TUM）",
+    "institutionRelation": "Tian Li、Konrad Heidler、Xiao Xiang Zhu、Jonathan Bamber 等署名 TUM 地球觀測資料科學研究單位。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-083",
+        "relation": "Tian Li、Konrad Heidler、Xiao Xiang Zhu、Jonathan Bamber 等署名 TUM 地球觀測資料科學研究單位。",
+        "sourceIds": [
+          "G09-022-P",
+          "G09-022-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "1985–2023 年共整理 149 條冰川的 124,919 筆前緣位置。138 條非躍動型中，86 條達到研究設定的季節週期門檻。 沿固定中心線把各期崩解前緣轉成距離，分開估計季節循環和跨年變化。觀測月份若隨衛星年代改變，固定季節振幅也可能製造表觀長期趨勢。",
+    "researchQuestion": "斯瓦爾巴冰川每年都可能先進後退，怎麼判斷數十年的退縮趨勢？",
+    "whyFrontier": "同一向海冰川的前緣位置同時受到輸冰、海洋融化及崩解影響。西東岸季節相位差提供檢驗海洋作用的機會。",
+    "prerequisites": [
+      "冰川動力學",
+      "衛星遙測",
+      "週期時間序列"
+    ],
+    "formalism": {
+      "equation": "f_season=86/138≈62.32%，峰谷差=2R",
+      "interpretation": "比例以非躍動型群體計算。若用單諧波描述 102 公尺峰谷差，振幅是 51 公尺。",
+      "notation": [
+        "x(t) 向海為正，b 表示長期斜率，ω=2π/年。",
+        "A、B 是一年諧波係數，φ 為位置峰相位。"
+      ],
+      "assumptions": [
+        "多交點和前緣分裂須另立選點規則。",
+        "振幅換算是教學近似，季節分類依原文自相關門檻。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "將前緣幾何化成位置",
+        "equation": "x(t)=s(前緣與固定中心線交點)",
+        "reason": "以同一弧長座標追蹤不同日期，負變化即向陸退縮。",
+        "assumptions": [
+          "多交點和前緣分裂須另立選點規則。"
+        ],
+        "sourceIds": [
+          "G09-022-P"
+        ]
+      },
+      {
+        "title": "估計季節取樣偏差",
+        "equation": "x=a+bt+s(t)+ε，b_naive≈b+Cov(t,s)/Var(t)",
+        "reason": "將遺漏週期項代回最小平方法，得到觀測月份與年份相關所造成的斜率偏差。",
+        "assumptions": [
+          "殘差與時間不相關，該式條件於觀測時點。"
+        ],
+        "sourceIds": [
+          "G09-022-P"
+        ]
+      },
+      {
+        "title": "建立可檢查的諧波對照",
+        "equation": "s=A cosωt+B sinωt=R cos(ωt−φ)",
+        "reason": "R=√(A²+B²)，φ=atan2(B,A)。這個替代模型可與原文濾波和自相關分類比較。",
+        "assumptions": [
+          "季節形狀近似單一諧波且相位穩定。"
+        ],
+        "sourceIds": [
+          "G09-022-P"
+        ]
+      },
+      {
+        "title": "區分位置與速度峰值",
+        "equation": "−ds/dt=ωR sin(ωt−φ)",
+        "reason": "最大退縮速度出現在位置最向海之後約四分之一週期，直接比較不同物理量的峰月會錯位。",
+        "assumptions": [
+          "只在正弦近似下有固定四分之一週期差。"
+        ],
+        "sourceIds": [
+          "G09-022-P"
+        ]
+      },
+      {
+        "title": "正確選擇統計分母",
+        "equation": "f_season=86/138≈62.32%，峰谷差=2R",
+        "reason": "比例以非躍動型群體計算。若用單諧波描述 102 公尺峰谷差，振幅是 51 公尺。",
+        "assumptions": [
+          "振幅換算是教學近似，季節分類依原文自相關門檻。"
+        ],
+        "sourceIds": [
+          "G09-022-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "1985–2023 年共整理 149 條冰川的 124,919 筆前緣位置。138 條非躍動型中，86 條達到研究設定的季節週期門檻。",
+        "limits": "早期影像較稀疏，季節分解主要依賴後期高頻資料。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-022-P"
+        ]
+      },
+      {
+        "claim": "這 86 條沿中心線的平均季節範圍為 102 ± 6 公尺。西岸退縮速率高峰較東岸早，與海溫變化時間相符。",
+        "limits": "前緣位移要換成冰量，還需厚度、寬度及流速等資訊。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-022-P"
+        ]
+      }
+    ],
+    "methods": [
+      "將前緣幾何化成位置",
+      "建立可檢查的諧波對照",
+      "正確選擇統計分母"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "若把後期影像降到早年的觀測頻率，仍能辨認多少條有週期的冰川？",
+        "sourceIds": [
+          "G09-022-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "納入冰舌前方海深後，東西岸的海溫相位差還能解釋多少退縮時差？",
+        "sourceIds": [
+          "G09-022-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 斯瓦爾巴冰川前緣",
+      "inputs": "Zenodo 10407266 的前緣與時間序列，另參照 COBRA v1.0.0 及原文季節分解補圖。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "確認中心線方向、躍動分類及每年有效月份。",
+        "按原文年度自相關門檻 0.08 重算季節群，另擬合諧波。",
+        "只保留相同月份或降採樣後期影像，比較趨勢改變。",
+        "用整年區塊重抽樣，估計各區退縮速度峰月的圓形區間。"
+      ],
+      "baseline": "圖 1–6 和季節分解方法。1985–2023 年共整理 149 條冰川的 124,919 筆前緣位置。138 條非躍動型中，86 條達到研究設定的季節週期門檻。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "核對兩個分母下的季節比例，並把公開平均範圍換成單諧波示意振幅。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "只保留相同月份或降採樣後期影像，比較趨勢改變。",
+        "用整年區塊重抽樣，估計各區退縮速度峰月的圓形區間。"
+      ],
+      "deliverables": [
+        "斯瓦爾巴冰川前緣的參數、單位與輸入版本表",
+        "圖 1–6 和季節分解方法的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "核對兩個分母下的季節比例，並把公開平均範圍換成單諧波示意振幅。 程式輸出 group 62.32%, all 57.72%, harmonic amplitude 51 m。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-022/check.py",
+          "sha256": "761b6c2f5464ecb9fe4c3c83458e0affc386de856c7967f8d38b56efe1168cb4"
+        },
+        "summary": "核對兩個分母下的季節比例，並把公開平均範圍換成單諧波示意振幅。 程式輸出 group 62.32%, all 57.72%, harmonic amplitude 51 m。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-022-P",
+        "type": "paper",
+        "title": "Pervasive glacier retreats across Svalbard from 1985 to 2023",
+        "url": "https://doi.org/10.1038/s41467-025-55948-1",
+        "authors": [
+          "Tian Li",
+          "Stefan Hofer",
+          "Geir Moholdt",
+          "Adam Igneczi 等"
+        ],
+        "year": 2025,
+        "status": "Nature Communications 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 1–6 和季節分解方法與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1038/s41467-025-55948-1",
+        "date": "2025-01-15"
+      },
+      {
+        "id": "G09-022-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Pervasive glacier retreats across Svalbard from 1985 to 2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11735618/",
+        "authors": [
+          "Tian Li",
+          "Stefan Hofer",
+          "Geir Moholdt",
+          "Adam Igneczi 等"
+        ],
+        "year": 2025,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Tian Li、Konrad Heidler、Xiao Xiang Zhu、Jonathan Bamber 等署名 TUM 地球觀測資料科學研究單位。",
+        "doi": "10.1038/s41467-025-55948-1"
+      },
+      {
+        "id": "G09-022-A",
+        "type": "paper",
+        "title": "Decadal changes from a multi-temporal glacier inventory of Svalbard",
+        "url": "https://doi.org/10.5194/tc-7-1603-2013",
+        "authors": [
+          "C. Nuth",
+          "J. Kohler",
+          "M. König",
+          "A. von Deschwanden 等"
+        ],
+        "year": 2013,
+        "status": "The Cryosphere · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 6 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.5194/tc-7-1603-2013"
+      },
+      {
+        "id": "G09-022-B",
+        "type": "paper",
+        "title": "Reconciling Svalbard Glacier Mass Balance",
+        "url": "https://doi.org/10.3389/feart.2020.00156",
+        "authors": [
+          "Thomas V. Schuler",
+          "Jack Kohler",
+          "Nelly Elagina",
+          "Jon Ove M. Hagen 等"
+        ],
+        "year": 2020,
+        "status": "Frontiers in Earth Science · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 7 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.3389/feart.2020.00156"
+      },
+      {
+        "id": "G09-022-D1",
+        "type": "data",
+        "title": "冰川前緣軌跡與時間序列",
+        "url": "https://zenodo.org/records/10407266",
+        "authors": [
+          "Tian Li",
+          "Stefan Hofer",
+          "Geir Moholdt",
+          "Adam Igneczi 等"
+        ],
+        "year": null,
+        "status": "論文所列公開入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依主文資料或程式可用性聲明定位。未驗收外部檔案，版本與授權以典藏為準。"
+      },
+      {
+        "id": "G09-022-D2",
+        "type": "code",
+        "title": "COBRA v1.0.0 前緣辨識",
+        "url": "https://github.com/khdlr/COBRA/releases/tag/v1.0.0",
+        "authors": [],
+        "year": null,
+        "status": "論文所列公開入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依主文資料或程式可用性聲明定位。未驗收外部檔案，版本與授權以典藏為準。"
+      }
+    ],
+    "tags": [
+      "冰川動力學",
+      "衛星遙測",
+      "週期時間序列",
+      "斯瓦爾巴冰川前緣"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-022-P",
+        "purpose": "先看圖 1–6 和季節分解方法，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-022-I",
+        "purpose": "對照署名、方法與圖說。確認中心線方向、躍動分類及每年有效月份。"
+      },
+      {
+        "sourceId": "G09-022-A",
+        "purpose": "追溯主文的背景文獻「Decadal changes from a multi-temporal glacier inventory of Svalbard」。"
+      },
+      {
+        "sourceId": "G09-022-B",
+        "purpose": "追溯主文的背景文獻「Reconciling Svalbard Glacier Mass Balance」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "斯瓦爾巴冰川每年都可能先進後退，怎麼判斷數十年的退縮趨勢？",
+      "answer": "沿固定中心線把各期崩解前緣轉成距離，分開估計季節循環和跨年變化。觀測月份若隨衛星年代改變，固定季節振幅也可能製造表觀長期趨勢。",
+      "reasoning": [
+        "若早期只拍到冬季、後期多拍到夏季，季節差異就會混進長期斜率。可限制在相同月份重算，或對後期影像降採樣。",
+        "在有季節訊號的 86 條冰川中，平均峰谷差為 102 公尺。理想正弦模型的振幅只有峰谷差的一半。",
+        "還須區分位置和速度。正弦模型中，前緣最向海之後要再過四分之一週期，退縮速率才達峰值。"
+      ],
+      "boundary": "早期影像較稀疏，季節分解主要依賴後期高頻資料。前緣位移要換成冰量，還需厚度、寬度及流速等資訊。",
+      "recallQuestion": "用 149 當分母會得到什麼？",
+      "recallAnswer": "約 57.72%，這是已辨認出季節訊號的非躍動型冰川占全部樣本的比例。原研究的群內比例為 62.32%。",
+      "sourceIds": [
+        "G09-022-P",
+        "G09-022-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-023",
+    "collectionId": "G09",
+    "title": "兩個費米原子各有一半機率交換位置，怎麼知道它們真的形成糾纏？",
+    "titleEn": "High-fidelity collisional quantum gates with fermionic atoms",
+    "focusDisciplineId": "X05",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X05",
+      "P05",
+      "P07"
+    ],
+    "institutionKey": "ni2026-105",
+    "institutionIds": [
+      "ni2026-105"
+    ],
+    "institutionName": "慕尼黑大學（LMU）",
+    "institutionRelation": "Immanuel Bloch 同列 LMU 物理學院。研究結合馬克斯普朗克量子光學研究所等機構的冷原子工作。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-105",
+        "relation": "Immanuel Bloch 同列 LMU 物理學院。研究結合馬克斯普朗克量子光學研究所等機構的冷原子工作。",
+        "sourceIds": [
+          "G09-023-P",
+          "G09-023-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "作者在光晶格雙井中實作費米原子碰撞閘。重複操作資料擬合得到最高平均糾纏閘保真度 99.75(6)%。 交換機率只描述兩個基底態的佔據。相干的半交換閘還會留下確定的相對相位。用後續旋轉或反向演化讓兩條振幅干涉，才能區分純糾纏態與各半的古典混合。",
+    "researchQuestion": "兩個費米原子各有一半機率交換位置，怎麼知道它們真的形成糾纏？",
+    "whyFrontier": "碰撞閘同時操控自旋和運動。雙佔據洩漏、空間不均勻與製備誤差都可能改變從重複操作推得的保真度。",
+    "prerequisites": [
+      "費米統計",
+      "Hubbard模型",
+      "量子相干"
+    ],
+    "formalism": {
+      "equation": "U(π/2)²A=−iB",
+      "interpretation": "第二個同相半交換把相干態完全轉到 B。若中途完全去相干且兩分支各半，第二次後仍各半。",
+      "notation": [
+        "t_h 為穿隧矩陣元，U 為同井作用能，J 為交換能。",
+        "A=↑↓、B=↓↑ 表示左右井自旋，S 和 T 是反對稱與對稱組合。"
+      ],
+      "assumptions": [
+        "強耦合極限 U≫t_h，等深雙井。快速實驗脈衝須保留雙佔據。",
+        "理想閘教學對照，實驗分析還需校正脈衝及洩漏。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "在雙井投影到單佔據空間",
+        "equation": "J≈4t_h²/U",
+        "reason": "二階虛穿隧可讓單重態透過雙佔據降低能量。三重態受費米對稱限制，因而產生能級差。",
+        "assumptions": [
+          "強耦合極限 U≫t_h，等深雙井。快速實驗脈衝須保留雙佔據。"
+        ],
+        "sourceIds": [
+          "G09-023-P"
+        ]
+      },
+      {
+        "title": "分解初態",
+        "equation": "A=(T+S)/√2，B=(T−S)/√2",
+        "reason": "在交換本徵基底，初始反平行自旋含兩個等振幅分支。",
+        "assumptions": [
+          "自旋總投影守恆。"
+        ],
+        "sourceIds": [
+          "G09-023-P"
+        ]
+      },
+      {
+        "title": "積分交換相位",
+        "equation": "θ=∫J(t)dt/ℏ，ψ=cos(θ/2)A−i sin(θ/2)B",
+        "reason": "令 S 相對 T 累積正相位，轉回左右井基底並移除整體相位即可得到交換振幅。",
+        "assumptions": [
+          "有效本徵基底固定，忽略環境退相干。"
+        ],
+        "sourceIds": [
+          "G09-023-P"
+        ]
+      },
+      {
+        "title": "檢查半交換條件",
+        "equation": "θ=π/2 ⇒ P_A=P_B=1/2，abs(ρ_AB)=1/2",
+        "reason": "等機率混合也有相同對角元，卻有 ρ_AB=0。額外相位分析可區分兩者。",
+        "assumptions": [
+          "規一化於 A、B 二維子空間。"
+        ],
+        "sourceIds": [
+          "G09-023-P"
+        ]
+      },
+      {
+        "title": "讓干涉回到可觀測的佔據",
+        "equation": "U(π/2)²A=−iB",
+        "reason": "第二個同相半交換把相干態完全轉到 B。若中途完全去相干且兩分支各半，第二次後仍各半。",
+        "assumptions": [
+          "理想閘教學對照，實驗分析還需校正脈衝及洩漏。"
+        ],
+        "sourceIds": [
+          "G09-023-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者在光晶格雙井中實作費米原子碰撞閘。重複操作資料擬合得到最高平均糾纏閘保真度 99.75(6)%。",
+        "limits": "估計條件包含事後選取仍有兩粒子的雙井，需另報遺失機率。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-023-P"
+        ]
+      },
+      {
+        "claim": "團隊另測得超過 10 秒的 Bell 態壽命，且用逐格量測追蹤自旋交換與成對穿隧。",
+        "limits": "儲存壽命、重複閘衰減與單次糾纏見證各有不同的量測流程。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-023-P"
+        ]
+      }
+    ],
+    "methods": [
+      "在雙井投影到單佔據空間",
+      "積分交換相位",
+      "讓干涉回到可觀測的佔據"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "把空間不均勻的相位漂移改為可逆回波後，重複閘衰減會改善多少？",
+        "sourceIds": [
+          "G09-023-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "若把遺失事件一併計入，哪種脈衝使每次初始化成功產生糾纏的機率最高？",
+        "sourceIds": [
+          "G09-023-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 雙井交換閘",
+      "inputs": "圖 4 的重複閘與不同脈衝包絡資料，逐井分析另需原始佔據與遺失紀錄。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "用單重態與雙佔據的完整雙井哈密頓量建立時間演化。",
+        "分別計算兩粒子條件機率和無條件保留率。",
+        "重擬合最多 20 次操作的衰減，測試零次資料與製備偏移的影響。",
+        "依雙井位置分層比較交換相位與雙佔據殘量。"
+      ],
+      "baseline": "圖 2–5 和保真度擬合方法。作者在光晶格雙井中實作費米原子碰撞閘。重複操作資料擬合得到最高平均糾纏閘保真度 99.75(6)%。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "以理想二維交換矩陣比較保相干與完全去相干的雙脈衝教學例。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "重擬合最多 20 次操作的衰減，測試零次資料與製備偏移的影響。",
+        "依雙井位置分層比較交換相位與雙佔據殘量。"
+      ],
+      "deliverables": [
+        "雙井交換閘的參數、單位與輸入版本表",
+        "圖 2–5 和保真度擬合方法的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "以理想二維交換矩陣比較保相干與完全去相干的雙脈衝教學例。 程式輸出 coherent 1.00, dephased 0.50。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-023/check.py",
+          "sha256": "97fd0294655affa3d032f1ad78a35ddd0d4f5fc618caef40c4dec368dcd8e589"
+        },
+        "summary": "以理想二維交換矩陣比較保相干與完全去相干的雙脈衝教學例。 程式輸出 coherent 1.00, dephased 0.50。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-023-P",
+        "type": "paper",
+        "title": "High-fidelity collisional quantum gates with fermionic atoms",
+        "url": "https://doi.org/10.1038/s41586-026-10356-3",
+        "authors": [
+          "Petar Bojović",
+          "Timon Hilker",
+          "Si Wang",
+          "Johannes Obermeyer 等"
+        ],
+        "year": 2026,
+        "status": "Nature 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 2–5 和保真度擬合方法與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1038/s41586-026-10356-3",
+        "date": "2026-04-08"
+      },
+      {
+        "id": "G09-023-I",
+        "type": "institution",
+        "title": "作者與機構署名 · High-fidelity collisional quantum gates with fermionic atoms",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13083236/",
+        "authors": [
+          "Petar Bojović",
+          "Timon Hilker",
+          "Si Wang",
+          "Johannes Obermeyer 等"
+        ],
+        "year": 2026,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Immanuel Bloch 同列 LMU 物理學院。研究結合馬克斯普朗克量子光學研究所等機構的冷原子工作。",
+        "doi": "10.1038/s41586-026-10356-3"
+      },
+      {
+        "id": "G09-023-A",
+        "type": "paper",
+        "title": "Fermionic quantum processing with programmable neutral atom arrays",
+        "url": "https://doi.org/10.1073/pnas.2304294120",
+        "authors": [
+          "D. González-Cuadra",
+          "D. Bluvstein",
+          "M. Kalinowski",
+          "R. Kaubruegger 等"
+        ],
+        "year": 2023,
+        "status": "Proceedings of the National Academy of Sciences · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 2 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1073/pnas.2304294120"
+      },
+      {
+        "id": "G09-023-B",
+        "type": "paper",
+        "title": "Simulating Chemistry with Fermionic Optical Superlattices",
+        "url": "https://doi.org/10.1103/PRXQuantum.6.010318",
+        "authors": [
+          "Fotios Gkritsis",
+          "Daniel Dux",
+          "Jin Zhang",
+          "Naman Jain 等"
+        ],
+        "year": 2025,
+        "status": "PRX Quantum · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 3 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1103/PRXQuantum.6.010318"
+      }
+    ],
+    "tags": [
+      "費米統計",
+      "Hubbard模型",
+      "量子相干",
+      "雙井交換閘"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-023-P",
+        "purpose": "先看圖 2–5 和保真度擬合方法，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-023-I",
+        "purpose": "對照署名、方法與圖說。用單重態與雙佔據的完整雙井哈密頓量建立時間演化。"
+      },
+      {
+        "sourceId": "G09-023-A",
+        "purpose": "追溯主文的背景文獻「Fermionic quantum processing with programmable neutral atom arrays」。"
+      },
+      {
+        "sourceId": "G09-023-B",
+        "purpose": "追溯主文的背景文獻「Simulating Chemistry with Fermionic Optical Superlattices」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "兩個費米原子各有一半機率交換位置，怎麼知道它們真的形成糾纏？",
+      "answer": "交換機率只描述兩個基底態的佔據。相干的半交換閘還會留下確定的相對相位。用後續旋轉或反向演化讓兩條振幅干涉，才能區分純糾纏態與各半的古典混合。",
+      "reasoning": [
+        "反平行的兩自旋可拆成單重態和三重態。交換作用讓它們隨時間累積不同相位。",
+        "相位差到四分之一圈時，轉回左右井基底會得到兩個等大的振幅。這時只量哪一邊有向上自旋，無法分辨是否相干。",
+        "再做一次同相半交換。理想相干態會完全交換，若中途已成等權混合，則仍只有一半交換。實驗還要追蹤原子損失及雙佔據。"
+      ],
+      "boundary": "估計條件包含事後選取仍有兩粒子的雙井，需另報遺失機率。儲存壽命、重複閘衰減與單次糾纏見證各有不同的量測流程。",
+      "recallQuestion": "若第一次半交換後完全去相干，再做一次理想半交換，末態 B 的機率是多少？",
+      "recallAnswer": "為 1/2。若保持相干則為 1。這組對照直接檢驗兩條路徑之間的干涉。",
+      "sourceIds": [
+        "G09-023-P",
+        "G09-023-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-024",
+    "collectionId": "G09",
+    "title": "同一段斷層在一次大地震中為何能停下又重新滑動？",
+    "titleEn": "Dynamic restrengthening and fault heterogeneity explain megathrust earthquake complexity",
+    "focusDisciplineId": "E02",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E02",
+      "M07",
+      "X01"
+    ],
+    "institutionKey": "ni2026-105",
+    "institutionIds": [
+      "ni2026-105"
+    ],
+    "institutionName": "慕尼黑大學（LMU）",
+    "institutionRelation": "Alice-Agnes Gabriel 的作者隸屬包含 LMU 地球與環境科學系。論文以日本東北外海地震為研究對象。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-105",
+        "relation": "Alice-Agnes Gabriel 的作者隸屬包含 LMU 地球與環境科學系。論文以日本東北外海地震為研究對象。",
+        "sourceIds": [
+          "G09-024-P",
+          "G09-024-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "2011 年東北外海地震的優選三維模擬在下傾方向形成可重啟的短脈衝，上傾方向則出現較持續的滑動。 滑速降低後，摩擦強度可快速恢復，讓局部先停止滑動。鄰區繼續破裂產生的動態應力再度超過恢復後的強度時，原區段便可能重啟。最後的滑移量會把這兩次脈衝加在一起。",
+    "researchQuestion": "同一段斷層在一次大地震中為何能停下又重新滑動？",
+    "whyFrontier": "靜態位移和破裂時序能約束不同機制。把兩者一起比較，才有機會區分初始應力不均和動態再強化。",
+    "prerequisites": [
+      "彈性波",
+      "斷層摩擦",
+      "數值偏微分方程"
+    ],
+    "formalism": {
+      "equation": "M₀≈Σ_i μ_i A_i D_i，Ṁ₀(t)≈Σ_i μ_i A_i V_i(t)",
+      "interpretation": "即使總震矩相同，震矩率與波形仍可區分多次重啟。",
+      "notation": [
+        "τ 為沿預定滑向的剪應力，σ′ 為有效正向壓應力，f 為摩擦係數。",
+        "V 為滑速，D 為累積滑移，μ 為剪切模數。"
+      ],
+      "assumptions": [
+        "體內採小應變表示，非彈性區需另給本構律。",
+        "各面片滑向近似一致，幾何複雜時應合成矩張量。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "把區域波動與斷層邊界相接",
+        "equation": "ρ ∂²u/∂t²=∇·σ，τ=τ₀+Δτ_wave",
+        "reason": "鄰區滑動發射的波改變局部牽引力，因此一個斷層點即使已停滑也可能再次受載。",
+        "assumptions": [
+          "體內採小應變表示，非彈性區需另給本構律。"
+        ],
+        "sourceIds": [
+          "G09-024-P"
+        ]
+      },
+      {
+        "title": "定義局部強度餘裕",
+        "equation": "M=f(V,θ)σ′−τ",
+        "reason": "狀態變數 θ 記錄歷史。若摩擦恢復快於載入，正餘裕會增加，滑動受到抑制。",
+        "assumptions": [
+          "標量同向滑動近似，實際求解考慮向量牽引與速率效應。"
+        ],
+        "sourceIds": [
+          "G09-024-P"
+        ]
+      },
+      {
+        "title": "估算再次啟動條件",
+        "equation": "Δτ_wave>M_stop+Δ(fσ′)",
+        "reason": "把停滑時的餘裕與後續強度改變相加，就得到外來應力脈衝需跨越的簡化門檻。",
+        "assumptions": [
+          "局部準靜態判準只描述啟動傾向，能否持續傳播還取決於慣性和空間尺度。"
+        ],
+        "sourceIds": [
+          "G09-024-P"
+        ]
+      },
+      {
+        "title": "從速率恢復最終滑移",
+        "equation": "D=∫V(t)dt=Σ_j D_j",
+        "reason": "對不重疊脈衝逐段積分，單個寬脈衝和多個窄脈衝可給相同總面積。",
+        "assumptions": [
+          "假設固定滑向，反向滑移須保留符號。"
+        ],
+        "sourceIds": [
+          "G09-024-P"
+        ]
+      },
+      {
+        "title": "指出靜態反演失去的資訊",
+        "equation": "M₀≈Σ_i μ_i A_i D_i，Ṁ₀(t)≈Σ_i μ_i A_i V_i(t)",
+        "reason": "即使總震矩相同，震矩率與波形仍可區分多次重啟。",
+        "assumptions": [
+          "各面片滑向近似一致，幾何複雜時應合成矩張量。"
+        ],
+        "sourceIds": [
+          "G09-024-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "2011 年東北外海地震的優選三維模擬在下傾方向形成可重啟的短脈衝，上傾方向則出現較持續的滑動。",
+        "limits": "這是可產生觀測特徵的一組物理情境，應力初值與摩擦演化仍有多組可能。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-024-P"
+        ]
+      },
+      {
+        "claim": "模型近海溝滑移可達約 50 公尺，平均應力降約 2.4 MPa。作者也指出淺部高頻輻射與反投影觀測的差異。",
+        "limits": "局部滑移峰值與空間平均應力降不能直接相乘估總能量。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-024-P"
+        ]
+      }
+    ],
+    "methods": [
+      "把區域波動與斷層邊界相接",
+      "估算再次啟動條件",
+      "指出靜態反演失去的資訊"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "保留相同最終滑移時，哪段頻帶最能區分再強化時間與初始應力差異？",
+        "sourceIds": [
+          "G09-024-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "把淺部非彈性耗散加入模型，能否同時降低高頻輻射並保有大滑移？",
+        "sourceIds": [
+          "G09-024-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 東北外海地震",
+      "inputs": "Zenodo 17382787 的情境輸入、SeisSol 1.2.0 修訂 8cddb43c、日本 GSI 與 K-NET 觀測。完整三維模擬需要平行運算資源。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "固定網格與材料，讀取優選模型沿傾向的牽引力和滑速。",
+        "比較保留及延緩強度恢復的情境，記錄每次停滑與再啟動。",
+        "在不同滑速閾值和網格下計數脈衝，檢查結果收斂。",
+        "分別計算最終位移殘差、震矩率和淺部高頻輻射，避免只依滑移峰值選模。"
+      ],
+      "baseline": "圖 2–7 與模擬參數。2011 年東北外海地震的優選三維模擬在下傾方向形成可重啟的短脈衝，上傾方向則出現較持續的滑動。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "對兩組自訂滑速時間序列做梯形積分，檢驗相同總滑移對應不同時序。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "在不同滑速閾值和網格下計數脈衝，檢查結果收斂。",
+        "分別計算最終位移殘差、震矩率和淺部高頻輻射，避免只依滑移峰值選模。"
+      ],
+      "deliverables": [
+        "東北外海地震的參數、單位與輸入版本表",
+        "圖 2–7 與模擬參數的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "對兩組自訂滑速時間序列做梯形積分，檢驗相同總滑移對應不同時序。 程式輸出 one pulse 4.0 m, two pulses 4.0 m。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-024/check.py",
+          "sha256": "7cb54e5f150ec0b977af2d0d4ceb12673bb761ab7d595c73a6e186908de2646c"
+        },
+        "summary": "對兩組自訂滑速時間序列做梯形積分，檢驗相同總滑移對應不同時序。 程式輸出 one pulse 4.0 m, two pulses 4.0 m。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-024-P",
+        "type": "paper",
+        "title": "Dynamic restrengthening and fault heterogeneity explain megathrust earthquake complexity",
+        "url": "https://doi.org/10.1038/s41467-026-71722-3",
+        "authors": [
+          "Jeremy Wing Ching Wong",
+          "Alice-Agnes Gabriel",
+          "Wenyuan Fan"
+        ],
+        "year": 2026,
+        "status": "Nature Communications 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 2–7 與模擬參數與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1038/s41467-026-71722-3",
+        "date": "2026-04-27"
+      },
+      {
+        "id": "G09-024-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Dynamic restrengthening and fault heterogeneity explain megathrust earthquake complexity",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13323747/",
+        "authors": [
+          "Jeremy Wing Ching Wong",
+          "Alice-Agnes Gabriel",
+          "Wenyuan Fan"
+        ],
+        "year": 2026,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Alice-Agnes Gabriel 的作者隸屬包含 LMU 地球與環境科學系。論文以日本東北外海地震為研究對象。",
+        "doi": "10.1038/s41467-026-71722-3"
+      },
+      {
+        "id": "G09-024-A",
+        "type": "paper",
+        "title": "Shallow Dynamic Overshoot and Energetic Deep Rupture in the 2011 M w 9.0 Tohoku-Oki Earthquake",
+        "url": "https://doi.org/10.1126/science.1207020",
+        "authors": [
+          "Satoshi Ide",
+          "Annemarie Baltay",
+          "Gregory C. Beroza"
+        ],
+        "year": 2011,
+        "status": "Science · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 3 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1126/science.1207020"
+      },
+      {
+        "id": "G09-024-B",
+        "type": "paper",
+        "title": "Low Coseismic Shear Stress on the Tohoku-Oki Megathrust Determined from Laboratory Experiments",
+        "url": "https://doi.org/10.1126/science.1243485",
+        "authors": [
+          "Kohtaro Ujiie",
+          "Hanae Tanaka",
+          "Tsubasa Saito",
+          "Akito Tsutsumi 等"
+        ],
+        "year": 2013,
+        "status": "Science · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 26 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1126/science.1243485"
+      },
+      {
+        "id": "G09-024-D1",
+        "type": "data",
+        "title": "東北外海動力破裂情境參數",
+        "url": "https://zenodo.org/records/17382787",
+        "authors": [
+          "Jeremy Wing Ching Wong",
+          "Alice-Agnes Gabriel",
+          "Wenyuan Fan"
+        ],
+        "year": null,
+        "status": "論文所列公開入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依主文資料或程式可用性聲明定位。未驗收外部檔案，版本與授權以典藏為準。"
+      },
+      {
+        "id": "G09-024-D2",
+        "type": "code",
+        "title": "SeisSol 動力破裂求解器",
+        "url": "https://github.com/SeisSol/SeisSol",
+        "authors": [],
+        "year": null,
+        "status": "論文所列公開入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依主文資料或程式可用性聲明定位。未驗收外部檔案，版本與授權以典藏為準。"
+      }
+    ],
+    "tags": [
+      "彈性波",
+      "斷層摩擦",
+      "數值偏微分方程",
+      "東北外海地震"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-024-P",
+        "purpose": "先看圖 2–7 與模擬參數，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-024-I",
+        "purpose": "對照署名、方法與圖說。固定網格與材料，讀取優選模型沿傾向的牽引力和滑速。"
+      },
+      {
+        "sourceId": "G09-024-A",
+        "purpose": "追溯主文的背景文獻「Shallow Dynamic Overshoot and Energetic Deep Rupture in the 2011 M w 9.0 Tohoku-Oki Earthquake」。"
+      },
+      {
+        "sourceId": "G09-024-B",
+        "purpose": "追溯主文的背景文獻「Low Coseismic Shear Stress on the Tohoku-Oki Megathrust Determined from Laboratory Experiments」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "同一段斷層在一次大地震中為何能停下又重新滑動？",
+      "answer": "滑速降低後，摩擦強度可快速恢復，讓局部先停止滑動。鄰區繼續破裂產生的動態應力再度超過恢復後的強度時，原區段便可能重啟。最後的滑移量會把這兩次脈衝加在一起。",
+      "reasoning": [
+        "斷層上的可用剪應力隨鄰區發出的彈性波而改變。局部滑速降低時，摩擦也可能快速恢復。",
+        "要判斷能否重啟，需一起看停滑時的強度餘裕、之後增加的摩擦強度，以及新到達的應力擾動。",
+        "優選情境在海溝附近可產生約 50 公尺滑移。比較模型時還需檢查高頻波形，它對短脈衝比最終位移敏感。"
+      ],
+      "boundary": "這是可產生觀測特徵的一組物理情境，應力初值與摩擦演化仍有多組可能。局部滑移峰值與空間平均應力降不能直接相乘估總能量。",
+      "recallQuestion": "一個 4 秒、峰值 2 m/s 的三角脈衝，與兩個各 2 秒、同峰值的三角脈衝，能用總滑移區分嗎？",
+      "recallAnswer": "兩者面積都是 4 公尺。還要量測停滑時段或由波形限制滑速歷史。",
+      "sourceIds": [
+        "G09-024-P",
+        "G09-024-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-025",
+    "collectionId": "G09",
+    "title": "為何週期 8.7 年的恆星 S301 能幫助測量銀河中心黑洞的自旋？",
+    "titleEn": "Discovery of a star sensitive to the spin of Sagittarius A*",
+    "focusDisciplineId": "P06",
+    "group": "物理",
+    "disciplineIds": [
+      "P06",
+      "E05",
+      "X06"
+    ],
+    "institutionKey": "ni2026-105",
+    "institutionIds": [
+      "ni2026-105"
+    ],
+    "institutionName": "慕尼黑大學（LMU）",
+    "institutionRelation": "GRAVITY 合作團隊作者 A. Burkert 與 J. Stadler 等列 LMU 物理學院大學天文臺。研究結合歐洲南方天文臺的干涉觀測。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-105",
+        "relation": "GRAVITY 合作團隊作者 A. Burkert 與 J. Stadler 等列 LMU 物理學院大學天文臺。研究結合歐洲南方天文臺的干涉觀測。",
+        "sourceIds": [
+          "G09-025-P",
+          "G09-025-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "團隊辨識出暗星 S301，週期約 8.7 年。兩個軌道朝向的擬合偏心率約為 0.9832 和 0.9821。 S301 軌道極扁長，近心點附近速度約為光速的 8%。黑洞自旋拖曳參考系，會改變軌道平面方向。多期天體位置配合徑向速度，可把這個小效應和較大的質量進動分開。",
+    "researchQuestion": "為何週期 8.7 年的恆星 S301 能幫助測量銀河中心黑洞的自旋？",
+    "whyFrontier": "兩種軌道朝向都能描述部分投影資料，未來光譜和其他恆星給出的質量先驗會影響自旋可辨識性。",
+    "prerequisites": [
+      "克卜勒軌道",
+      "後牛頓展開",
+      "天體測量"
+    ],
+    "formalism": {
+      "equation": "ΔΩ_LT≈4πχ(r_g/p)^(3/2)",
+      "interpretation": "把平均拖曳角速度 2GJ/[c²a³(1−e²)^(3/2)] 乘週期，得到對偏心率更敏感的尺度。",
+      "notation": [
+        "a 是物理半長軸，e 是偏心率，p=a(1−e²)，r_g=GM/c²，R_S=2r_g。",
+        "χ=cJ/(GM²) 為無因次自旋，Ω 是以自旋軸為基準的升交點經度。"
+      ],
+      "assumptions": [
+        "測試粒子近似，先忽略擴展質量。",
+        "弱場、線性自旋。實際天球位移另依自旋方向與視線投影。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "先用週期估長度",
+        "equation": "a³≈GMT²/(4π²)",
+        "reason": "以 430 萬太陽質量和 8.7 年估得約 688 天文單位。這一步可與角尺度和距離做交叉檢驗。",
+        "assumptions": [
+          "測試粒子近似，先忽略擴展質量。"
+        ],
+        "sourceIds": [
+          "G09-025-P"
+        ]
+      },
+      {
+        "title": "把近心距換成重力尺度",
+        "equation": "r_p=a(1−e)，p=r_p(1+e)",
+        "reason": "以 e=0.9832 估得 r_p 約 11.6 天文單位。高偏心率使微小的 e 誤差被放大。",
+        "assumptions": [
+          "用取整後的共同質量與週期，只示範其中一個分支。"
+        ],
+        "sourceIds": [
+          "G09-025-P"
+        ]
+      },
+      {
+        "title": "以能量守恆核對峰速",
+        "equation": "v_p²=GM(2/r_p−1/a)=GM(1+e)/r_p",
+        "reason": "由 vis-viva 式得每秒約 2.5 萬公里，可量化高階相對論項的敏感度。",
+        "assumptions": [
+          "牛頓速度只作量級核對，觀測頻移另含重力與投影。"
+        ],
+        "sourceIds": [
+          "G09-025-P"
+        ]
+      },
+      {
+        "title": "估計非旋轉質量的進動",
+        "equation": "Δω_S=6πr_g/p",
+        "reason": "球對稱時，主階修正轉動軌道面內的近心方向。",
+        "assumptions": [
+          "一階後牛頓近似，每軌道以弧度計。"
+        ],
+        "sourceIds": [
+          "G09-025-P"
+        ]
+      },
+      {
+        "title": "比較拖曳造成的節點進動",
+        "equation": "ΔΩ_LT≈4πχ(r_g/p)^(3/2)",
+        "reason": "把平均拖曳角速度 2GJ/[c²a³(1−e²)^(3/2)] 乘週期，得到對偏心率更敏感的尺度。",
+        "assumptions": [
+          "弱場、線性自旋。實際天球位移另依自旋方向與視線投影。"
+        ],
+        "sourceIds": [
+          "G09-025-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "團隊辨識出暗星 S301，週期約 8.7 年。兩個軌道朝向的擬合偏心率約為 0.9832 和 0.9821。",
+        "limits": "幾何分支及銀河中心參考系誤差需保留在聯合推斷中。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-025-P"
+        ]
+      },
+      {
+        "claim": "作者推估近心距約為 136 或 142 個史瓦西半徑，峰速約 25,000 km/s，因而對自旋敏感。",
+        "limits": "這些數字描述軌道與量測潛力，黑洞自旋值仍待多期觀測約束。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-025-P"
+        ]
+      }
+    ],
+    "methods": [
+      "先用週期估長度",
+      "以能量守恆核對峰速",
+      "比較拖曳造成的節點進動"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "若允許分布式暗質量和鄰星擾動，哪幾個觀測時段最能縮小自旋方向的可信區間？",
+        "sourceIds": [
+          "G09-025-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "僅新增一次高精度徑向速度時，何時最有助於判別兩個朝向？",
+        "sourceIds": [
+          "G09-025-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 銀河中心黑洞自旋",
+      "inputs": "圖 2 天球位置、延伸表 2 的兩組軌道解及論文列出的 ESO 觀測計畫。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "固定單位並各自保留兩個軌道分支，核對近心距和峰速。",
+        "分別擬合史瓦西及加入線性自旋的軌道，傳播中心位置共變異。",
+        "加入其他恆星的質量與距離先驗，檢查分支權重改變。",
+        "依觀測年份比較兩模型在天球與視向速度上的預測差和儀器誤差。"
+      ],
+      "baseline": "圖 1–3 與延伸資料表 2。團隊辨識出暗星 S301，週期約 8.7 年。兩個軌道朝向的擬合偏心率約為 0.9832 和 0.9821。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "取原文其中一個分支的取整參數，用克卜勒近似重算近心距、峰速及單位自旋下的主階節點進動。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "加入其他恆星的質量與距離先驗，檢查分支權重改變。",
+        "依觀測年份比較兩模型在天球與視向速度上的預測差和儀器誤差。"
+      ],
+      "deliverables": [
+        "銀河中心黑洞自旋的參數、單位與輸入版本表",
+        "圖 1–3 與延伸資料表 2的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "取原文其中一個分支的取整參數，用克卜勒近似重算近心距、峰速及單位自旋下的主階節點進動。 程式輸出 rp 136.13 Rs, speed 25586 km/s, node 0.0574 deg/orbit for unit spin。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-025/check.py",
+          "sha256": "1bbafc05e4213a2d757b92f23da056475fc0960f8091791f95e8aaf31fc07e91"
+        },
+        "summary": "取原文其中一個分支的取整參數，用克卜勒近似重算近心距、峰速及單位自旋下的主階節點進動。 程式輸出 rp 136.13 Rs, speed 25586 km/s, node 0.0574 deg/orbit for unit spin。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-025-P",
+        "type": "paper",
+        "title": "Discovery of a star sensitive to the spin of Sagittarius A*",
+        "url": "https://doi.org/10.1038/s41586-026-10894-w",
+        "authors": [
+          "GRAVITY Collaboration",
+          "K. Abd El Dayem",
+          "R. Abuter",
+          "N. Aimar",
+          "P. Amaro-Seoane 等"
+        ],
+        "year": 2026,
+        "status": "Nature 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 1–3 與延伸資料表 2與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1038/s41586-026-10894-w",
+        "date": "2026-08-19"
+      },
+      {
+        "id": "G09-025-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Discovery of a star sensitive to the spin of Sagittarius A*",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13558046/",
+        "authors": [
+          "GRAVITY Collaboration",
+          "K. Abd El Dayem",
+          "R. Abuter",
+          "N. Aimar",
+          "P. Amaro-Seoane 等"
+        ],
+        "year": 2026,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。GRAVITY 合作團隊作者 A. Burkert 與 J. Stadler 等列 LMU 物理學院大學天文臺。研究結合歐洲南方天文臺的干涉觀測。",
+        "doi": "10.1038/s41586-026-10894-w"
+      },
+      {
+        "id": "G09-025-A",
+        "type": "paper",
+        "title": "Detection of the gravitational redshift in the orbit of the star S2 near the Galactic centre massive black hole",
+        "url": "https://doi.org/10.1051/0004-6361/201833718",
+        "authors": [
+          "GRAVITY Collaboration",
+          "R. Abuter",
+          "A. Amorim",
+          "N. Anugu 等"
+        ],
+        "year": 2018,
+        "status": "Astronomy & Astrophysics · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 6 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1051/0004-6361/201833718"
+      },
+      {
+        "id": "G09-025-B",
+        "type": "paper",
+        "title": "Detection of the Schwarzschild precession in the orbit of the star S2 near the Galactic centre massive black hole",
+        "url": "https://doi.org/10.1051/0004-6361/202037813",
+        "authors": [
+          "GRAVITY Collaboration",
+          "R. Abuter",
+          "A. Amorim",
+          "M. Bauböck 等"
+        ],
+        "year": 2020,
+        "status": "Astronomy & Astrophysics · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 8 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1051/0004-6361/202037813"
+      }
+    ],
+    "tags": [
+      "克卜勒軌道",
+      "後牛頓展開",
+      "天體測量",
+      "銀河中心黑洞自旋"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-025-P",
+        "purpose": "先看圖 1–3 與延伸資料表 2，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-025-I",
+        "purpose": "對照署名、方法與圖說。固定單位並各自保留兩個軌道分支，核對近心距和峰速。"
+      },
+      {
+        "sourceId": "G09-025-A",
+        "purpose": "追溯主文的背景文獻「Detection of the gravitational redshift in the orbit of the star S2 near the Galactic centre massive black hole」。"
+      },
+      {
+        "sourceId": "G09-025-B",
+        "purpose": "追溯主文的背景文獻「Detection of the Schwarzschild precession in the orbit of the star S2 near the Galactic centre massive black hole」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "為何週期 8.7 年的恆星 S301 能幫助測量銀河中心黑洞的自旋？",
+      "answer": "S301 軌道極扁長，近心點附近速度約為光速的 8%。黑洞自旋拖曳參考系，會改變軌道平面方向。多期天體位置配合徑向速度，可把這個小效應和較大的質量進動分開。",
+      "reasoning": [
+        "從週期和約 430 萬太陽質量估得半長軸約 688 天文單位。取其中一個偏心率 0.9832，近心距只剩半長軸的 1.68%。",
+        "這個分支的近心距約為 136 個史瓦西半徑。把它代入軌道能量守恆，可得約每秒 2.56 萬公里的近心峰速。",
+        "球對稱質量會讓近心方向在軌道面內進動。自旋還會改變節點方向，因此長期追蹤軌道平面提供另一項觀測約束。"
+      ],
+      "boundary": "幾何分支及銀河中心參考系誤差需保留在聯合推斷中。這些數字描述軌道與量測潛力，黑洞自旋值仍待多期觀測約束。",
+      "recallQuestion": "固定半長軸，把半通徑 p 減半，兩種主階進動如何改變？",
+      "recallAnswer": "面內史瓦西進動乘 2，固定自旋的節點進動乘 2^(3/2) 約 2.83。",
+      "sourceIds": [
+        "G09-025-P",
+        "G09-025-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-026",
+    "collectionId": "G09",
+    "title": "歐洲造林為何可能讓盛夏升溫，改變樹種後又可能降溫？",
+    "titleEn": "Conversion from coniferous to broadleaved trees can make European forests more climate-effective",
+    "focusDisciplineId": "E03",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E03",
+      "X04",
+      "L04"
+    ],
+    "institutionKey": "ni2026-105",
+    "institutionIds": [
+      "ni2026-105"
+    ],
+    "institutionName": "慕尼黑大學（LMU）",
+    "institutionRelation": "Meri Räty、Julia Pongratz 列 LMU。研究以歐洲區域氣候情境評估森林組成的生物地球物理效應。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-105",
+        "relation": "Meri Räty、Julia Pongratz 列 LMU。研究以歐洲區域氣候情境評估森林組成的生物地球物理效應。",
+        "sourceIds": [
+          "G09-026-P",
+          "G09-026-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "在作者區域模式中，僅把現有林地的針葉改為闊葉，歐洲大陸型區域七月日最高近地氣溫的月平均約降低 0.6 °C。 樹冠會改變反射率、蒸散及近地面湍流。在相同面積下換樹種，吸收的短波和分配到潛熱的比例都可能改變。估計降溫時要指定區域、季節與溫度量測高度。",
+    "researchQuestion": "歐洲造林為何可能讓盛夏升溫，改變樹種後又可能降溫？",
+    "whyFrontier": "地表溫度與人體所在的兩公尺氣溫甚至可能反向變動。將兩者混用，會改變對森林調節熱極端的判讀。",
+    "prerequisites": [
+      "地表能量平衡",
+      "區域氣候模式",
+      "情境差分"
+    ],
+    "formalism": {
+      "equation": "(T_B−T₀)−(T_A−T₀)=T_B−T_A≈−1.0 °C",
+      "interpretation": "將摘要的 −0.7 與 +0.3 相減，可得兩情境之差。只轉換既有林地的 −0.6 對應另一組比較。",
+      "notation": [
+        "S↓ 是入射短波，α 是反射率，R_n 是淨輻射。",
+        "H、LE、G 分別是感熱、潛熱和地表儲熱或向下導熱項。"
+      ],
+      "assumptions": [
+        "使用同一時間窗與通量正方向。",
+        "相同地區、月份、變數與權重，數字來自已取整的模式摘要。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "拆解短波吸收",
+        "equation": "S_net=(1−α)S↓",
+        "reason": "相同日照下反射率升高會減少吸收，雲量改變也會改變 S↓。",
+        "assumptions": [
+          "使用同一時間窗與通量正方向。"
+        ],
+        "sourceIds": [
+          "G09-026-P"
+        ]
+      },
+      {
+        "title": "寫出情境間的一階差",
+        "equation": "ΔS_net≈(1−α)ΔS↓−S↓Δα",
+        "reason": "把短波變化分成大氣入射和地表反射兩項，完整差另有乘積修正。",
+        "assumptions": [
+          "兩個擾動乘積夠小，或另行記帳。"
+        ],
+        "sourceIds": [
+          "G09-026-P"
+        ]
+      },
+      {
+        "title": "把輻射差分配到通量",
+        "equation": "ΔH=ΔR_n−ΔLE−ΔG",
+        "reason": "即使吸收增加，只要更多能量轉入蒸散，感熱也可能下降。",
+        "assumptions": [
+          "時間平均後能量近似閉合，儲熱併入 G。"
+        ],
+        "sourceIds": [
+          "G09-026-P"
+        ]
+      },
+      {
+        "title": "辨認地表與空氣溫差",
+        "equation": "H≈ρ c_p (T_s−T_a)/r_a",
+        "reason": "樹冠粗糙度會改變空氣動力阻力 r_a，因此同一感熱變化可對應不同垂直溫差。",
+        "assumptions": [
+          "簡化整體傳輸模型，輻射地表溫度和空氣動力溫度可能有差異。"
+        ],
+        "sourceIds": [
+          "G09-026-P"
+        ]
+      },
+      {
+        "title": "以共用基準消去參考場",
+        "equation": "(T_B−T₀)−(T_A−T₀)=T_B−T_A≈−1.0 °C",
+        "reason": "將摘要的 −0.7 與 +0.3 相減，可得兩情境之差。只轉換既有林地的 −0.6 對應另一組比較。",
+        "assumptions": [
+          "相同地區、月份、變數與權重，數字來自已取整的模式摘要。"
+        ],
+        "sourceIds": [
+          "G09-026-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "在作者區域模式中，僅把現有林地的針葉改為闊葉，歐洲大陸型區域七月日最高近地氣溫的月平均約降低 0.6 °C。",
+        "limits": "結果依賴模式邊界、土地覆蓋與水分供應情境。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-026-P"
+        ]
+      },
+      {
+        "claim": "摘要報告相同區域與月份的兩個造林相關情境，相對基準的溫差從約 +0.3 °C 變為 −0.7 °C。",
+        "limits": "此情境差涵蓋不同土地配置，不能直接當成每公頃效益，也未包含全部碳循環回饋。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-026-P"
+        ]
+      }
+    ],
+    "methods": [
+      "拆解短波吸收",
+      "把輻射差分配到通量",
+      "以共用基準消去參考場"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "在土壤水分接近耗盡的年份，闊葉林的蒸散優勢是否消失？",
+        "sourceIds": [
+          "G09-026-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "若同時調整樹齡結構與林地分布，哪項通量主導地表和兩公尺氣溫的反向變化？",
+        "sourceIds": [
+          "G09-026-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 森林組成",
+      "inputs": "Figshare 29995021 的彙整資料與作者分析腳本。完整原始輸出需洽作者，COSMO–CLM² 模式取得受限。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "固定歐洲大陸型區域遮罩及 2025–2059 年期間。",
+        "先逐日取最高兩公尺氣溫，再算七月均值及同格情境差。",
+        "對照地表、兩公尺和大氣溫度，並列短波與湍流收支殘差。",
+        "以年份成組重抽樣，分乾濕年比較平均降溫及反號區域。"
+      ],
+      "baseline": "圖 2–6 的情境差與能量通量。在作者區域模式中，僅把現有林地的針葉改為闊葉，歐洲大陸型區域七月日最高近地氣溫的月平均約降低 0.6 °C。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "核對摘要中共同基準的溫差，另用自訂短波通量檢查一階近似漏掉的交叉項。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "對照地表、兩公尺和大氣溫度，並列短波與湍流收支殘差。",
+        "以年份成組重抽樣，分乾濕年比較平均降溫及反號區域。"
+      ],
+      "deliverables": [
+        "森林組成的參數、單位與輸入版本表",
+        "圖 2–6 的情境差與能量通量的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "核對摘要中共同基準的溫差，另用自訂短波通量檢查一階近似漏掉的交叉項。 程式輸出 published scenario contrast -1.0 C, illustrative correction 0.15 W/m2。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-026/check.py",
+          "sha256": "4bb92e9e78ad04811cdfcdfcc6fc0a79cc1b56c0f0ed3989908b51f88ec2c765"
+        },
+        "summary": "核對摘要中共同基準的溫差，另用自訂短波通量檢查一階近似漏掉的交叉項。 程式輸出 published scenario contrast -1.0 C, illustrative correction 0.15 W/m2。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-026-P",
+        "type": "paper",
+        "title": "Conversion from coniferous to broadleaved trees can make European forests more climate-effective",
+        "url": "https://doi.org/10.1038/s41467-025-64580-y",
+        "authors": [
+          "Yi Yao",
+          "Petra Sieber",
+          "Mathias Hauser",
+          "Jonas Schwaab 等"
+        ],
+        "year": 2025,
+        "status": "Nature Communications 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 2–6 的情境差與能量通量與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1038/s41467-025-64580-y",
+        "date": "2025-10-29"
+      },
+      {
+        "id": "G09-026-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Conversion from coniferous to broadleaved trees can make European forests more climate-effective",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12572288/",
+        "authors": [
+          "Yi Yao",
+          "Petra Sieber",
+          "Mathias Hauser",
+          "Jonas Schwaab 等"
+        ],
+        "year": 2025,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Meri Räty、Julia Pongratz 列 LMU。研究以歐洲區域氣候情境評估森林組成的生物地球物理效應。",
+        "doi": "10.1038/s41467-025-64580-y"
+      },
+      {
+        "id": "G09-026-A",
+        "type": "paper",
+        "title": "Europe’s forest management did not mitigate climate warming",
+        "url": "https://doi.org/10.1126/science.aad7270",
+        "authors": [
+          "Kim Naudts",
+          "Yiying Chen",
+          "Matthew J. McGrath",
+          "James Ryder 等"
+        ],
+        "year": 2016,
+        "status": "Science · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 22 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1126/science.aad7270"
+      },
+      {
+        "id": "G09-026-B",
+        "type": "paper",
+        "title": "Trade-offs in using European forests to meet climate objectives",
+        "url": "https://doi.org/10.1038/s41586-018-0577-1",
+        "authors": [
+          "Sebastiaan Luyssaert",
+          "Guillaume Marie",
+          "Aude Valade",
+          "Yi-Ying Chen 等"
+        ],
+        "year": 2018,
+        "status": "Nature · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 23 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1038/s41586-018-0577-1"
+      },
+      {
+        "id": "G09-026-D1",
+        "type": "data",
+        "title": "森林組成情境的彙整輸出",
+        "url": "https://figshare.com/articles/dataset/Yao_et_al_2025_Conversion_from_coniferous_to_broadleaved_trees_can_make_European_forests_more_climate-effective/29995021",
+        "authors": [
+          "Yi Yao",
+          "Petra Sieber",
+          "Mathias Hauser",
+          "Jonas Schwaab 等"
+        ],
+        "year": null,
+        "status": "論文所列公開入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依主文資料或程式可用性聲明定位。未驗收外部檔案，版本與授權以典藏為準。"
+      },
+      {
+        "id": "G09-026-D2",
+        "type": "code",
+        "title": "Yao 等的森林情境比較程式",
+        "url": "https://github.com/YiYao1995/Yao-et-al-2025_Conversion_from_coniferous_to_broadleaved",
+        "authors": [],
+        "year": null,
+        "status": "論文所列公開入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依主文資料或程式可用性聲明定位。未驗收外部檔案，版本與授權以典藏為準。"
+      }
+    ],
+    "tags": [
+      "地表能量平衡",
+      "區域氣候模式",
+      "情境差分",
+      "森林組成"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-026-P",
+        "purpose": "先看圖 2–6 的情境差與能量通量，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-026-I",
+        "purpose": "對照署名、方法與圖說。固定歐洲大陸型區域遮罩及 2025–2059 年期間。"
+      },
+      {
+        "sourceId": "G09-026-A",
+        "purpose": "追溯主文的背景文獻「Europe’s forest management did not mitigate climate warming」。"
+      },
+      {
+        "sourceId": "G09-026-B",
+        "purpose": "追溯主文的背景文獻「Trade-offs in using European forests to meet climate objectives」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "歐洲造林為何可能讓盛夏升溫，改變樹種後又可能降溫？",
+      "answer": "樹冠會改變反射率、蒸散及近地面湍流。在相同面積下換樹種，吸收的短波和分配到潛熱的比例都可能改變。估計降溫時要指定區域、季節與溫度量測高度。",
+      "reasoning": [
+        "較亮的樹冠能反射更多短波，但雲量也可能改變入射日照。要一起核對向下及向上的短波通量。",
+        "地表收到的淨能量還要分給蒸散、顯熱和儲熱。樹冠粗糙度也能改變地表與近地空氣之間的溫差。",
+        "同一區域七月的兩種造林相關情境，摘要分別報告約 +0.3 和 −0.7 °C。共用基準相減得 −1.0 °C，與只轉換原有林地的比較範圍不同。"
+      ],
+      "boundary": "結果依賴模式邊界、土地覆蓋與水分供應情境。此情境差涵蓋不同土地配置，不能直接當成每公頃效益，也未包含全部碳循環回饋。",
+      "recallQuestion": "兩造林情境相差約 −1 °C，為何不能直接減去既有林地轉換的 −0.6 °C，說剩餘全由新增林地造成？",
+      "recallAnswer": "兩者可有交互作用，新增林地也會改變周邊的雲和水分。需要固定其他因子的完整因子設計。",
+      "sourceIds": [
+        "G09-026-P",
+        "G09-026-I"
+      ]
+    }
+  },
+  {
+    "id": "G09-027",
+    "collectionId": "G09",
+    "title": "鈣鈦礦太陽能電池經過 16 次冷熱循環仍保有 84% 效能，怎麼判斷受損來自溫差還是時間？",
+    "titleEn": "Perovskite solar cells with enhanced thermal fatigue resistance under extreme temperature cycling",
+    "focusDisciplineId": "C05",
+    "group": "化學",
+    "disciplineIds": [
+      "C05",
+      "P01",
+      "C03"
+    ],
+    "institutionKey": "ni2026-105",
+    "institutionIds": [
+      "ni2026-105"
+    ],
+    "institutionName": "慕尼黑大學（LMU）",
+    "institutionRelation": "Cem Yilmaz、Ali Buyruk 等署名 LMU 化學系。研究將界面力學量測與元件熱循環測試相連。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-105",
+        "relation": "Cem Yilmaz、Ali Buyruk 等署名 LMU 化學系。研究將界面力學量測與元件熱循環測試相連。",
+        "sourceIds": [
+          "G09-027-P",
+          "G09-027-I"
+        ]
+      }
+    ],
+    "level": "博士／研究",
+    "checkedOn": "2026-12-05",
+    "status": "已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。",
+    "summary": "在 −80 至 +80 °C 的試驗下，封裝且加入 DMSLA 的電池經 16 次循環保有初始效能的 84%，對照組為 79%。 玻璃與吸收層的熱膨脹係數不同，溫度改變會在薄膜累積應變。若只增加循環次數，總暴露時間也會增加。要分辨循環疲勞與時間老化，必須在相同總時間下改變循環數，並量界面和晶界的損傷。",
+    "researchQuestion": "鈣鈦礦太陽能電池經過 16 次冷熱循環仍保有 84% 效能，怎麼判斷受損來自溫差還是時間？",
+    "whyFrontier": "界面黏附與晶界內聚可能各自限制壽命。同片元件的多個像素共享製程，需要跨元件重複才能估計批次變異。",
+    "prerequisites": [
+      "薄膜彈性",
+      "疲勞力學",
+      "光電轉換"
+    ],
+    "formalism": {
+      "equation": "ΔR=0.84−0.79=0.05，損失減幅=(0.21−0.16)/0.21",
+      "interpretation": "保持率提高 5 個百分點，若以對照組損失為分母，損失相對減少約 23.8%。",
+      "notation": [
+        "α_s 與 α_f 是基板及薄膜的線膨脹係數，T₀ 為無應力參考溫度。",
+        "E、ν、h 分別為薄膜楊氏模數、蒲松比及厚度。η 表示轉換效率。"
+      ],
+      "assumptions": [
+        "膨脹係數近似常數，初始完全黏合。",
+        "比較各自初始值正規化的同一循環終點。"
+      ]
+    },
+    "derivation": [
+      {
+        "title": "求受拘束的熱應變",
+        "equation": "ε_m≈(α_s−α_f)(T−T₀)",
+        "reason": "薄膜被厚玻璃約束時，實際伸縮與自由熱伸縮之差形成機械應變。",
+        "assumptions": [
+          "膨脹係數近似常數，初始完全黏合。"
+        ],
+        "sourceIds": [
+          "G09-027-P"
+        ]
+      },
+      {
+        "title": "轉換為等雙軸應力",
+        "equation": "σ=E ε_m/(1−ν)",
+        "reason": "由平面應力胡克定律，兩個面內主應力相等，橫向耦合提高有效模數。",
+        "assumptions": [
+          "薄膜各向同性、線彈性且尚未顯著鬆弛。"
+        ],
+        "sourceIds": [
+          "G09-027-P"
+        ]
+      },
+      {
+        "title": "估算單位面積儲能",
+        "equation": "U_A=hσε_m=hE ε_m²/(1−ν)",
+        "reason": "兩個面內方向各貢獻一半應力乘應變，總能量隨失配溫差平方增加。",
+        "assumptions": [
+          "裂縫只釋放部分儲能，實際能量釋放率另依幾何。"
+        ],
+        "sourceIds": [
+          "G09-027-P"
+        ]
+      },
+      {
+        "title": "設計時間與圈數的辨識試驗",
+        "equation": "−ln(η/η₀)=a t+b N",
+        "reason": "若每圈時間固定，t 與 N 成比例，兩係數不可分辨。改變停留時間可打破共線性。",
+        "assumptions": [
+          "這是局部識別示意，早期快速衰退需另加非線性或分段項。"
+        ],
+        "sourceIds": [
+          "G09-027-P"
+        ]
+      },
+      {
+        "title": "用兩個分母表達改良",
+        "equation": "ΔR=0.84−0.79=0.05，損失減幅=(0.21−0.16)/0.21",
+        "reason": "保持率提高 5 個百分點，若以對照組損失為分母，損失相對減少約 23.8%。",
+        "assumptions": [
+          "比較各自初始值正規化的同一循環終點。"
+        ],
+        "sourceIds": [
+          "G09-027-P"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "在 −80 至 +80 °C 的試驗下，封裝且加入 DMSLA 的電池經 16 次循環保有初始效能的 84%，對照組為 79%。",
+        "limits": "該循環比較每條件一個元件、各六個像素。跨批次推論仍需更多獨立元件。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-027-P"
+        ]
+      },
+      {
+        "claim": "作者把改良與界面黏附及晶界內聚連結，並觀察到衰退集中在早期，暴露時間對結果很重要。",
+        "limits": "標準照明下的穩態效率與循環後的相對保持率是兩個指標，跨樣本相乘可能失真。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-027-P"
+        ]
+      }
+    ],
+    "methods": [
+      "求受拘束的熱應變",
+      "估算單位面積儲能",
+      "用兩個分母表達改良"
+    ],
+    "openQuestions": [
+      {
+        "kind": "editorial-proposal",
+        "question": "在相同累計熱暴露下，升降溫速率對晶界裂紋與界面剝離各有多少影響？",
+        "sourceIds": [
+          "G09-027-P"
+        ]
+      },
+      {
+        "kind": "editorial-proposal",
+        "question": "獨立改變界面黏附和晶界內聚後，哪一項最能預測首次循環的不可逆損失？",
+        "sourceIds": [
+          "G09-027-P"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "從局部核算到原文檢驗 · 鈣鈦礦太陽能電池",
+      "inputs": "圖 4、Source Data 與補充資訊中的溫程、像素效率和封裝條件。",
+      "steps": [
+        "先以 Python 3 執行隨附的 check.py，核對本頁算例。以下為延伸實作設計。",
+        "依元件分組，逐像素用本身初值正規化，再彙整各圈保持率。",
+        "按實際溫程積分高低溫停留時間，檢查與圈數的共線性。",
+        "比較早期與後期衰退斜率，另列元件內像素變異。",
+        "設計總時間相同而圈數不同的跨批次對照，檢查模型外推誤差。"
+      ],
+      "baseline": "圖 1–4 的力學與熱疲勞對照。在 −80 至 +80 °C 的試驗下，封裝且加入 DMSLA 的電池經 16 次循環保有初始效能的 84%，對照組為 79%。",
+      "compute": "附檔僅需 Python 3 標準函式庫。延伸實作另依所列資料與求解方法準備環境。",
+      "scope": "依圖 4 報告值換算總測試時間、保持率差及相對損失減幅。 其餘研究流程尚待執行。",
+      "diagnostics": [
+        "比較早期與後期衰退斜率，另列元件內像素變異。",
+        "設計總時間相同而圈數不同的跨批次對照，檢查模型外推誤差。"
+      ],
+      "deliverables": [
+        "鈣鈦礦太陽能電池的參數、單位與輸入版本表",
+        "圖 1–4 的力學與熱疲勞對照的結果對照與敏感度分析"
+      ],
+      "expectedOutcome": "依圖 4 報告值換算總測試時間、保持率差及相對損失減幅。 程式輸出 about 24 h, 5.0 percentage points, relative loss reduction 23.81%。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-027/check.py",
+          "sha256": "e88cb9887318bcec45308449095f820e5a152427aebdb9b5898b97451de0821a"
+        },
+        "summary": "依圖 4 報告值換算總測試時間、保持率差及相對損失減幅。 程式輸出 about 24 h, 5.0 percentage points, relative loss reduction 23.81%。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-027-P",
+        "type": "paper",
+        "title": "Perovskite solar cells with enhanced thermal fatigue resistance under extreme temperature cycling",
+        "url": "https://doi.org/10.1038/s41467-026-70293-7",
+        "authors": [
+          "Cem Yilmaz",
+          "Ali Buyruk",
+          "Yating Shi",
+          "Sergej Levashov 等"
+        ],
+        "year": 2026,
+        "status": "Nature Communications 原始研究",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀期刊全文的研究設計、圖 1–4 的力學與熱疲勞對照與作者對結果的限制。下列公式含本院為解釋機制所作的簡化推導及自訂算例。",
+        "doi": "10.1038/s41467-026-70293-7",
+        "date": "2026-03-09"
+      },
+      {
+        "id": "G09-027-I",
+        "type": "institution",
+        "title": "作者與機構署名 · Perovskite solar cells with enhanced thermal fatigue resistance under extreme temperature cycling",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13100044/",
+        "authors": [
+          "Cem Yilmaz",
+          "Ali Buyruk",
+          "Yating Shi",
+          "Sergej Levashov 等"
+        ],
+        "year": 2026,
+        "status": "PubMed Central 典藏的同篇期刊全文",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "依 XML 作者標記對照機構編號。Cem Yilmaz、Ali Buyruk 等署名 LMU 化學系。研究將界面力學量測與元件熱循環測試相連。",
+        "doi": "10.1038/s41467-026-70293-7"
+      },
+      {
+        "id": "G09-027-A",
+        "type": "paper",
+        "title": "Strained hybrid perovskite thin films and their impact on the intrinsic stability of perovskite solar cells",
+        "url": "https://doi.org/10.1126/sciadv.aao5616",
+        "authors": [
+          "Jingjing Zhao",
+          "Yehao Deng",
+          "Haotong Wei",
+          "Xiaopeng Zheng 等"
+        ],
+        "year": 2017,
+        "status": "Science Advances · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 4 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1126/sciadv.aao5616"
+      },
+      {
+        "id": "G09-027-B",
+        "type": "paper",
+        "title": "Perovskite Grain‐Boundary Manipulation Using Room‐Temperature Dynamic Self‐Healing “Ligaments” for Developing Highly Stable Flexible Perovskite Solar Cells with 23.8% Efficiency",
+        "url": "https://doi.org/10.1002/adma.202300513",
+        "authors": [
+          "Ziyuan Chen",
+          "Qinrong Cheng",
+          "Haiyang Chen",
+          "Yeyong Wu 等"
+        ],
+        "year": 2023,
+        "status": "Advanced Materials · 延伸文獻",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "由主文參考資料第 20 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。",
+        "doi": "10.1002/adma.202300513"
+      }
+    ],
+    "tags": [
+      "薄膜彈性",
+      "疲勞力學",
+      "光電轉換",
+      "鈣鈦礦太陽能電池"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-027-P",
+        "purpose": "先看圖 1–4 的力學與熱疲勞對照，找出直接量測、模型輸出和假設的分界。"
+      },
+      {
+        "sourceId": "G09-027-I",
+        "purpose": "對照署名、方法與圖說。依元件分組，逐像素用本身初值正規化，再彙整各圈保持率。"
+      },
+      {
+        "sourceId": "G09-027-A",
+        "purpose": "追溯主文的背景文獻「Strained hybrid perovskite thin films and their impact on the intrinsic stability of perovskite solar cells」。"
+      },
+      {
+        "sourceId": "G09-027-B",
+        "purpose": "追溯主文的背景文獻「Perovskite Grain‐Boundary Manipulation Using Room‐Temperature Dynamic Self‐Healing “Ligaments” for Developing Highly Stable Flexible Perovskite Solar Cells with 23.8% Efficiency」。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "鈣鈦礦太陽能電池經過 16 次冷熱循環仍保有 84% 效能，怎麼判斷受損來自溫差還是時間？",
+      "answer": "玻璃與吸收層的熱膨脹係數不同，溫度改變會在薄膜累積應變。若只增加循環次數，總暴露時間也會增加。要分辨循環疲勞與時間老化，必須在相同總時間下改變循環數，並量界面和晶界的損傷。",
+      "reasoning": [
+        "玻璃限制薄膜自由伸縮。線彈性近似下，熱失配應變隨溫差增加，儲存能量則隨失配應變平方增加。",
+        "16 圈、每圈約 90 分鐘，總時間約一天。若所有試驗每圈同樣長，時間與圈數完全共線，單靠終點無法拆分兩項係數。",
+        "改良組與對照組各損失 16% 和 21%。保持率提高 5 個百分點，以原損失為分母則減少約 23.8%。要再加入獨立元件，才能估計批次差異。"
+      ],
+      "boundary": "該循環比較每條件一個元件、各六個像素。跨批次推論仍需更多獨立元件。標準照明下的穩態效率與循環後的相對保持率是兩個指標，跨樣本相乘可能失真。",
+      "recallQuestion": "若每圈約 90 分鐘，16 圈約多久？能用終點反推固定每圈損耗嗎？",
+      "recallAnswer": "約 24 小時。終點可算等效平均，但早期損失較大，固定衰退率缺乏逐圈證據。",
+      "sourceIds": [
+        "G09-027-P",
+        "G09-027-I"
+      ]
+    }
+  }
+]

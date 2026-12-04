@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-047",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-047/check.py",
+      "sha256": "23656b0f5a912a897e9cf431a5f203796f6d04c7bd8a6934f3addd5830f35a4e"
+    },
+    "summary": "基頻場強約 357–536 G。取 1.25 GHz 和示例速度，得到沿路徑尺度約 4688 km。"
+  },
+  "notes": [
+    "讀電子迴旋頻率關係、動態譜漂移及尺度高度與偶極場比較。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

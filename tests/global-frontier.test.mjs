@@ -35,6 +35,13 @@ test('New topic selections do not claim an unexecuted original reproduction',()=
 });
 
 const editions={
+  G09:[
+    ...Array(6).fill('ni2026-021'),...Array(6).fill('ni2026-025'),
+    ...Array(5).fill('ip-paris'),...Array(5).fill('ni2026-083'),...Array(5).fill('ni2026-105'),
+    ...Array(6).fill('ni2026-016'),...Array(6).fill('ni2026-094'),
+    ...Array(5).fill('ni2026-008'),...Array(5).fill('ni2026-006'),
+    'ni2026-029','ni2026-027','ni2026-065','ni2026-199','ni2026-045','ni2026-008'
+  ],
   G08:['ni2026-119','ni2026-232','ni2026-410','ni2026-019'],
   G07:['ni2026-161','ni2026-063','ni2026-146','ni2026-029','ni2026-022','ni2026-074','ni2026-038'],
   G06:['ni2026-415','ni2026-056','ni2026-266','ni2026-087','ni2026-168','ni2026-347','ni2026-042'],

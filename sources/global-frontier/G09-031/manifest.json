@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-031",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-031/check.py",
+      "sha256": "b479d4f3a2357508bc1642860bba5ed31005daaa46d100a91367d11efb4c83f0"
+    },
+    "summary": "核對測站組合數、頻率範圍與名義格距"
+  },
+  "notes": [
+    "核對期刊方法、圖 4 頻帶、第 3.2 節測站配對數及相關性的空間依賴。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "820 pairs; 780 retained. Band 0.008333–0.040000 cycles/day, spacing 0.002841."
+  ]
+}

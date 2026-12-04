@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-022",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-022/check.py",
+      "sha256": "761b6c2f5464ecb9fe4c3c83458e0affc386de856c7967f8d38b56efe1168cb4"
+    },
+    "summary": "核對兩個分母下的季節比例，並把公開平均範圍換成單諧波示意振幅。 程式輸出 group 62.32%, all 57.72%, harmonic amplitude 51 m。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。核對兩個分母下的季節比例，並把公開平均範圍換成單諧波示意振幅。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

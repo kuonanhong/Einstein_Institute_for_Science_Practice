@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-010",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-010/check.py",
+      "sha256": "4b2df6e93f9563e1cfa6c8b9daeb08138dec89e3d7a6622bbdd07068577aabd1"
+    },
+    "summary": "從 4.79 mas 與 0.10 重得最大光心偏移 1.69 mas，代入質量約 5.88 個太陽質量。"
+  },
+  "notes": [
+    "已換算表列角尺度與質量量級。尚未從底片重做測位。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

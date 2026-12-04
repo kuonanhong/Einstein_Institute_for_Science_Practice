@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-008",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-008/check.py",
+      "sha256": "106d8e741fb8ee558ace6cae043267cefff727f1782d406ea46caa4d04f16aba"
+    },
+    "summary": "等角三粒子教學模型以解析解與數值掃描交叉檢查，曲率增八倍時半徑減半。"
+  },
+  "notes": [
+    "已算等向經典變分半徑，影像分析與量子多體求解仍待做。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

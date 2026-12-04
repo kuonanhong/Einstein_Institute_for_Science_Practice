@@ -1,0 +1,2820 @@
+[
+  {
+    "id": "G09-040",
+    "collectionId": "G09",
+    "title": "量子反常霍爾平台上，電阻與電導為何差了一點？",
+    "titleEn": "Experimental Observation of the Quantum Anomalous Hall Effect in a Magnetic Topological Insulator",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P05",
+      "M02"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionName": "北京清華大學與中國科學院物理研究所",
+    "institutionRelation": "Chang、Xue 等作者列清華物理系，另有中科院與史丹佛合作者。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "Chang、Xue 等作者列清華物理系，另有中科院與史丹佛合作者。",
+        "sourceIds": [
+          "G09-040-A",
+          "G09-040-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "在約 30 mK 與電中性閘壓附近，作者量到零場縱向片電阻約 0.098 h/e²，霍爾角約 84.4°，並報告約 0.987 e²/h 的橫向電導平台。 薄膜沿電流方向仍有耗散。兩個方向的電場同時參與矩陣反演，縱向電阻的平方會進入分母。即使橫向值恰為一個電阻量子，仍會留下二階修正。",
+    "researchQuestion": "零外加磁場時霍爾電阻已接近 h/e²，為什麼霍爾電導仍低於 e²/h？",
+    "whyFrontier": "平台支持手徵邊緣輸運。單一電阻比值無法區分殘餘體導電、磁疇與接點混合。 能否藉非局域電阻與樣品寬度依賴分離邊緣與體傳導？",
+    "prerequisites": [
+      "線性響應",
+      "二階矩陣反演",
+      "拓樸能帶"
+    ],
+    "formalism": {
+      "equation": "gₓᵧ=y/(x²+y²)",
+      "notation": [
+        "x、y 分別是以 h/e² 正規化的縱向與橫向片電阻",
+        "g 是以 e²/h 正規化的片電導，角度取絕對值"
+      ],
+      "assumptions": [
+        "面內近似等向，取正磁化方向。",
+        "張量可逆。"
+      ],
+      "interpretation": "由 E=ρJ 解回 J，得到橫向電導。"
+    },
+    "derivation": [
+      {
+        "title": "寫出橫向響應",
+        "equation": "ρ=[[x,−y],[y,x]]",
+        "reason": "磁化破壞時間反演，允許反對稱的橫向項。",
+        "assumptions": [
+          "面內近似等向，取正磁化方向。"
+        ],
+        "sourceIds": [
+          "G09-040-P",
+          "G09-040-A"
+        ]
+      },
+      {
+        "title": "求行列式",
+        "equation": "det ρ=x²+y²",
+        "reason": "兩個非對角元異號，因此相乘後在行列式中貢獻正項。",
+        "assumptions": [
+          "電流與電場採同一座標。"
+        ],
+        "sourceIds": [
+          "G09-040-P",
+          "G09-040-A"
+        ]
+      },
+      {
+        "title": "反演片電阻",
+        "equation": "gₓᵧ=y/(x²+y²)",
+        "reason": "由 E=ρJ 解回 J，得到橫向電導。",
+        "assumptions": [
+          "張量可逆。"
+        ],
+        "sourceIds": [
+          "G09-040-P",
+          "G09-040-A"
+        ]
+      },
+      {
+        "title": "量化偏差",
+        "equation": "y=1 時 gₓᵧ=1−x²+O(x⁴)",
+        "reason": "小耗散使平台偏離整數，首項與縱向電阻平方成正比。",
+        "assumptions": [
+          "固定橫向值且 x 遠小於一。"
+        ],
+        "sourceIds": [
+          "G09-040-P",
+          "G09-040-A"
+        ]
+      },
+      {
+        "title": "核對角度",
+        "equation": "θ=atan(y/x)≈84.4°",
+        "reason": "橫向電壓遠大於縱向電壓，仍與理想直角相差數度。",
+        "assumptions": [
+          "取 x=0.098、y≈1。"
+        ],
+        "sourceIds": [
+          "G09-040-P",
+          "G09-040-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "在約 30 mK 與電中性閘壓附近，作者量到零場縱向片電阻約 0.098 h/e²，霍爾角約 84.4°，並報告約 0.987 e²/h 的橫向電導平台。",
+        "limits": "平台支持手徵邊緣輸運。單一電阻比值無法區分殘餘體導電、磁疇與接點混合。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-040-P",
+          "G09-040-A"
+        ]
+      },
+      {
+        "claim": "以取整橫向值算得 gₓᵧ 約 0.9905，霍爾角約 84.4°。保留與原文平台相差約 0.0035 的結果。",
+        "limits": "學院依列出的條件獨立計算。橫向值取整會改變反演結果。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-040-A"
+        ]
+      }
+    ],
+    "methods": [
+      "求行列式。兩個非對角元異號，因此相乘後在行列式中貢獻正項。",
+      "反演片電阻。由 E=ρJ 解回 J，得到橫向電導。",
+      "量化偏差。小耗散使平台偏離整數，首項與縱向電阻平方成正比。"
+    ],
+    "openQuestions": [
+      {
+        "question": "能否藉非局域電阻與樣品寬度依賴分離邊緣與體傳導？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-040-A"
+        ]
+      },
+      {
+        "question": "若以閘壓改變載子密度，理論中的交換能隙與耗散極小值是否對齊？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-040-A",
+          "G09-040-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "縱向 0.098，橫向取理想近似 1。",
+      "steps": [
+        "對照作者稿。對照圖 2A–D 的零場閘壓掃描與電導換算，並讀高場耗散討論。",
+        "兩個非對角元異號，因此相乘後在行列式中貢獻正項。 先核算 det ρ=x²+y²，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。橫向值取整會改變反演結果。",
+        "進一步改變假設。用逐點讀取的兩分量重算並比較磁化反轉前後的符號。"
+      ],
+      "baseline": "與作者平台 0.987 及霍爾角 84.4° 比較。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "橫向值取整會改變反演結果。",
+        "用逐點讀取的兩分量重算並比較磁化反轉前後的符號。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "以取整橫向值算得 gₓᵧ 約 0.9905，霍爾角約 84.4°。保留與原文平台相差約 0.0035 的結果。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-040/check.py",
+          "sha256": "d24b79b0a274f474fedf3a27c36e96c187228d781ee5baf5f3091ab3c5f0709e"
+        },
+        "summary": "以取整橫向值算得 gₓᵧ 約 0.9905，霍爾角約 84.4°。保留與原文平台相差約 0.0035 的結果。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-040-P",
+        "type": "paper",
+        "title": "Experimental Observation of the Quantum Anomalous Hall Effect in a Magnetic Topological Insulator",
+        "url": "https://doi.org/10.1126/science.1234414",
+        "authors": [
+          "Cui-Zu Chang",
+          "Jinsong Zhang",
+          "Xiao Feng 等"
+        ],
+        "year": 2013,
+        "status": "Science",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。",
+        "doi": "10.1126/science.1234414"
+      },
+      {
+        "id": "G09-040-A",
+        "type": "manuscript",
+        "title": "Experimental Observation of the Quantum Anomalous Hall Effect in a Magnetic Topological Insulator（作者稿）",
+        "url": "https://arxiv.org/pdf/1605.08829",
+        "authors": [
+          "Cui-Zu Chang",
+          "Jinsong Zhang",
+          "Xiao Feng 等"
+        ],
+        "year": 2016,
+        "status": "arXiv 1605.08829，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "對照圖 2A–D 的零場閘壓掃描與電導換算，並讀高場耗散討論。"
+      },
+      {
+        "id": "G09-040-I",
+        "type": "institution",
+        "title": "The Experimental Realization of the Quantum Anomalous Hall Effect",
+        "url": "https://www.tsinghua.edu.cn/en/info/1418/14914.htm",
+        "authors": [
+          "北京清華大學"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "Chang、Xue 等作者列清華物理系，另有中科院與史丹佛合作者。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-040-R",
+        "type": "paper",
+        "title": "Quantized Anomalous Hall Effect in Magnetic Topological Insulators",
+        "url": "https://doi.org/10.1126/science.1187485",
+        "authors": [
+          "Rui Yu",
+          "Wei Zhang",
+          "Hai-Jun Zhang 等"
+        ],
+        "year": 2010,
+        "status": "Science",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對篇名與書目，供比較相關方法及測量背景。",
+        "doi": "10.1126/science.1187485"
+      }
+    ],
+    "tags": [
+      "量子反常霍爾",
+      "磁性拓樸絕緣體",
+      "張量反演"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-040-A",
+        "purpose": "對照圖 2A–D 的零場閘壓掃描與電導換算，並讀高場耗散討論。"
+      },
+      {
+        "sourceId": "G09-040-R",
+        "purpose": "核對篇名與書目，供比較相關方法及測量背景。"
+      },
+      {
+        "sourceId": "G09-040-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "零外加磁場時霍爾電阻已接近 h/e²，為什麼霍爾電導仍低於 e²/h？",
+      "answer": "薄膜沿電流方向仍有耗散。兩個方向的電場同時參與矩陣反演，縱向電阻的平方會進入分母。即使橫向值恰為一個電阻量子，仍會留下二階修正。",
+      "reasoning": [
+        "磁化破壞時間反演，允許反對稱的橫向項。 ρ=[[x,−y],[y,x]]。",
+        "由 E=ρJ 解回 J，得到橫向電導。 gₓᵧ=y/(x²+y²)。",
+        "以取整橫向值算得 gₓᵧ 約 0.9905，霍爾角約 84.4°。保留與原文平台相差約 0.0035 的結果。"
+      ],
+      "boundary": "平台支持手徵邊緣輸運。單一電阻比值無法區分殘餘體導電、磁疇與接點混合。",
+      "recallQuestion": "若 x 減半且 y 固定為 1，電導偏差約剩多少？",
+      "recallAnswer": "首階偏差隨 x² 變化，約剩四分之一。",
+      "sourceIds": [
+        "G09-040-P",
+        "G09-040-A",
+        "G09-040-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-041",
+    "collectionId": "G09",
+    "title": "擴散取樣為何能跳過許多小步？從半對數訊噪比推導 DPM-Solver",
+    "titleEn": "DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps",
+    "focusDisciplineId": "X01",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X01",
+      "M07",
+      "X02"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionName": "北京清華大學與中國人民大學",
+    "institutionRelation": "Lu、Zhu 等作者列清華大學電腦科學與技術系，合作者另列中國人民大學。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "Lu、Zhu 等作者列清華大學電腦科學與技術系，合作者另列中國人民大學。",
+        "sourceIds": [
+          "G09-041-A",
+          "G09-041-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "作者在 CIFAR-10 報告呼叫 10 與 20 次的 FID 分別為 4.70 與 2.87。論文用不同階數配置分配有限呼叫次數。 先把狀態除以訊號尺度，再用半對數訊噪比當時間。線性傳播與指數權重可解析積分，只需近似沿途的網路輸出。",
+    "researchQuestion": "如何把擴散常微分方程中可以精確處理的部分抽出來，節省神經網路呼叫？",
+    "whyFrontier": "FID 反映整個生成樣本分布。積分階數描述局部數值誤差，兩者之間還隔著模型偏差與評估樣本量。 固定呼叫預算時，能否以局部曲率分配步長並改善最壞誤差？",
+    "prerequisites": [
+      "常微分方程",
+      "變數變換",
+      "泰勒展開"
+    ],
+    "formalism": {
+      "equation": "xₜ/αₜ=xₛ/αₛ−∫[λₛ, λₜ] exp(−λ) ε(λ) dλ",
+      "notation": [
+        "α 是訊號尺度，σ 是擾動標準差",
+        "λ 是半對數訊噪比，ε 是模型預測的噪音",
+        "s、t 分別是本步起點、終點"
+      ],
+      "assumptions": [
+        "α、σ 為正且 λ 單調。",
+        "解在區間內存在。"
+      ],
+      "interpretation": "積分上下限為兩端的 λ 值，網路輸出隨軌跡改變。"
+    },
+    "derivation": [
+      {
+        "title": "改寫時間",
+        "equation": "λ=ln(α/σ)，h=λₜ−λₛ",
+        "reason": "反向取樣由低訊噪比走向高訊噪比。",
+        "assumptions": [
+          "α、σ 為正且 λ 單調。"
+        ],
+        "sourceIds": [
+          "G09-041-P",
+          "G09-041-A"
+        ]
+      },
+      {
+        "title": "移除線性項",
+        "equation": "d(x/α)/dλ=−exp(−λ)ε",
+        "reason": "商數微分消去與 x 成正比的漂移，再用噪音參數化改寫分數函數。",
+        "assumptions": [
+          "採論文的機率流 ODE。"
+        ],
+        "sourceIds": [
+          "G09-041-P",
+          "G09-041-A"
+        ]
+      },
+      {
+        "title": "沿解軌跡積分",
+        "equation": "xₜ/αₜ=xₛ/αₛ−∫[λₛ, λₜ] exp(−λ) ε(λ) dλ",
+        "reason": "積分上下限為兩端的 λ 值，網路輸出隨軌跡改變。",
+        "assumptions": [
+          "解在區間內存在。"
+        ],
+        "sourceIds": [
+          "G09-041-P",
+          "G09-041-A"
+        ]
+      },
+      {
+        "title": "凍結噪音預測",
+        "equation": "xₜ≈(αₜ/αₛ)xₛ−σₜ expm1(h)εₛ",
+        "reason": "對指數權重精確積分，在小步長時用 expm1 避免相消。",
+        "assumptions": [
+          "把 ε 近似為起點值。"
+        ],
+        "sourceIds": [
+          "G09-041-P",
+          "G09-041-A"
+        ]
+      },
+      {
+        "title": "估算截斷誤差",
+        "equation": "∫₀ʰ exp(−u)u du=1−(1+h)exp(−h)",
+        "reason": "被略去的一次變化乘上這個矩，其小步長首項為 h²/2。",
+        "assumptions": [
+          "沿解的一階導數有界，尺度固定。"
+        ],
+        "sourceIds": [
+          "G09-041-P",
+          "G09-041-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者在 CIFAR-10 報告呼叫 10 與 20 次的 FID 分別為 4.70 與 2.87。論文用不同階數配置分配有限呼叫次數。",
+        "limits": "FID 反映整個生成樣本分布。積分階數描述局部數值誤差，兩者之間還隔著模型偏差與評估樣本量。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-041-P",
+          "G09-041-A"
+        ]
+      },
+      {
+        "claim": "教學例得到 1.8。論文兩個 FID 相差 1.83，較低值相對下降約 38.94%。",
+        "limits": "學院依列出的條件獨立計算。範例只測一階更新和分數的算術差。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-041-A"
+        ]
+      }
+    ],
+    "methods": [
+      "移除線性項。商數微分消去與 x 成正比的漂移，再用噪音參數化改寫分數函數。",
+      "沿解軌跡積分。積分上下限為兩端的 λ 值，網路輸出隨軌跡改變。",
+      "凍結噪音預測。對指數權重精確積分，在小步長時用 expm1 避免相消。"
+    ],
+    "openQuestions": [
+      {
+        "question": "固定呼叫預算時，能否以局部曲率分配步長並改善最壞誤差？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-041-A"
+        ]
+      },
+      {
+        "question": "強引導下的噪音預測變化較快時，多步歷史值會累積多少偏差？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-041-A",
+          "G09-041-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "令 α 恆為一、σ 由 1 降至 0.5，取 xₛ=2、ε=0.4。另讀作者兩個 FID。",
+      "steps": [
+        "對照作者稿。讀命題中的擴散 ODE 積分表示、第一階更新、CIFAR-10 摘要指標。",
+        "商數微分消去與 x 成正比的漂移，再用噪音參數化改寫分數函數。 先核算 d(x/α)/dλ=−exp(−λ)ε，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。範例只測一階更新和分數的算術差。",
+        "進一步改變假設。令噪音對 λ 呈線性，再把步長減半觀察誤差比例。"
+      ],
+      "baseline": "常數噪音下的精確積分。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "範例只測一階更新和分數的算術差。",
+        "令噪音對 λ 呈線性，再把步長減半觀察誤差比例。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "教學例得到 1.8。論文兩個 FID 相差 1.83，較低值相對下降約 38.94%。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-041/check.py",
+          "sha256": "e3462d13c240d9b0668aec8bb1d5f85c868c3560909dc46ba8191c77b9cfdf74"
+        },
+        "summary": "教學例得到 1.8。論文兩個 FID 相差 1.83，較低值相對下降約 38.94%。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-041-P",
+        "type": "paper",
+        "title": "DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/260a14acce2a89dad36adc8eefe7c59e-Abstract-Conference.html",
+        "authors": [
+          "Cheng Lu",
+          "Yuhao Zhou",
+          "Fan Bao 等"
+        ],
+        "year": 2022,
+        "status": "NeurIPS 2022",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。"
+      },
+      {
+        "id": "G09-041-A",
+        "type": "manuscript",
+        "title": "DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps（作者稿）",
+        "url": "https://arxiv.org/pdf/2206.00927v3",
+        "authors": [
+          "Cheng Lu",
+          "Yuhao Zhou",
+          "Fan Bao 等"
+        ],
+        "year": 2022,
+        "status": "arXiv 2206.00927v3，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "讀命題中的擴散 ODE 積分表示、第一階更新、CIFAR-10 摘要指標。"
+      },
+      {
+        "id": "G09-041-I",
+        "type": "institution",
+        "title": "TSAIL publications",
+        "url": "https://ml.cs.tsinghua.edu.cn/publications.html",
+        "authors": [
+          "北京清華大學 TSAIL"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "Lu、Zhu 等作者列清華大學電腦科學與技術系，合作者另列中國人民大學。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-041-R",
+        "type": "code",
+        "title": "LuChengTHU/dpm-solver 作者程式",
+        "url": "https://github.com/LuChengTHU/dpm-solver",
+        "authors": [
+          "LuChengTHU"
+        ],
+        "year": null,
+        "status": "作者專案入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "延伸對讀。比較單步與多步更新的模型呼叫次數。"
+      }
+    ],
+    "tags": [
+      "擴散模型",
+      "指數積分器",
+      "DPM-Solver"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-041-A",
+        "purpose": "讀命題中的擴散 ODE 積分表示、第一階更新、CIFAR-10 摘要指標。"
+      },
+      {
+        "sourceId": "G09-041-R",
+        "purpose": "延伸對讀。比較單步與多步更新的模型呼叫次數。"
+      },
+      {
+        "sourceId": "G09-041-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "如何把擴散常微分方程中可以精確處理的部分抽出來，節省神經網路呼叫？",
+      "answer": "先把狀態除以訊號尺度，再用半對數訊噪比當時間。線性傳播與指數權重可解析積分，只需近似沿途的網路輸出。",
+      "reasoning": [
+        "反向取樣由低訊噪比走向高訊噪比。 λ=ln(α/σ)，h=λₜ−λₛ。",
+        "積分上下限為兩端的 λ 值，網路輸出隨軌跡改變。 xₜ/αₜ=xₛ/αₛ−∫[λₛ, λₜ] exp(−λ) ε(λ) dλ。",
+        "教學例得到 1.8。論文兩個 FID 相差 1.83，較低值相對下降約 38.94%。"
+      ],
+      "boundary": "FID 反映整個生成樣本分布。積分階數描述局部數值誤差，兩者之間還隔著模型偏差與評估樣本量。",
+      "recallQuestion": "若 h=ln 2，指數積分中的 expm1(h) 等於多少？",
+      "recallAnswer": "等於 1，所以第一階噪音修正項是 −σₜ εₛ。",
+      "sourceIds": [
+        "G09-041-P",
+        "G09-041-A",
+        "G09-041-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-042",
+    "collectionId": "G09",
+    "title": "Autoformer 如何從頻域找出值得重用的時間延遲？",
+    "titleEn": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+    "focusDisciplineId": "X02",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X02",
+      "X01",
+      "M06"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionName": "北京清華大學軟體學院",
+    "institutionRelation": "Wu、Xu、Wang、Long 的作者稿列清華軟體學院與 BNRist。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "Wu、Xu、Wang、Long 的作者稿列清華軟體學院與 BNRist。",
+        "sourceIds": [
+          "G09-042-A",
+          "G09-042-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "作者把趨勢分解放進模型。在多變量預測表的 ETT、預測長度 96 一列，Autoformer 與 Informer 的均方誤差為 0.255 和 0.365。 重複波形讓相關函數在週期倍數處產生峰。模型以快速傅立葉變換一次算出所有循環延遲的分數，再選少數峰對整段序列做加權平移。",
+    "researchQuestion": "長序列預測中，為什麼週期訊號可以用少量延遲來聚合？",
+    "whyFrontier": "循環平移會把視窗兩端接起來。若資料含突發轉折，延遲峰也可能來自端點或諧波。 用零填充線性相關替代循環相關，靠近端點的預測會改善多少？",
+    "prerequisites": [
+      "離散傅立葉變換",
+      "循環相關",
+      "時間序列分解"
+    ],
+    "formalism": {
+      "equation": "R=IFFT(FFT(Q)·FFT(K)*)",
+      "notation": [
+        "L 是視窗長度，τ 是離散延遲",
+        "Q、K、V 是查詢、鍵、值序列，星號代表複共軛"
+      ],
+      "assumptions": [
+        "邊界採固定補值規則。",
+        "採正向不縮放、反向除以 L 的約定。"
+      ],
+      "interpretation": "把延遲和式代入離散變換，移位因子分離後得到逐頻相乘。"
+    },
+    "derivation": [
+      {
+        "title": "移除緩變成分",
+        "equation": "S=X−AvgPool(X)",
+        "reason": "移動平均提供局部趨勢，剩餘波動較容易顯出重複結構。",
+        "assumptions": [
+          "邊界採固定補值規則。"
+        ],
+        "sourceIds": [
+          "G09-042-P",
+          "G09-042-A"
+        ]
+      },
+      {
+        "title": "定義延遲分數",
+        "equation": "R(τ)=Σₜ Qₜ K₍ₜ₋τ₎",
+        "reason": "逐點內積沿時間相加，共同位移可跨整段累積。",
+        "assumptions": [
+          "以單通道、實數與循環索引說明。"
+        ],
+        "sourceIds": [
+          "G09-042-P",
+          "G09-042-A"
+        ]
+      },
+      {
+        "title": "利用相關定理",
+        "equation": "R=IFFT(FFT(Q)·FFT(K)*)",
+        "reason": "把延遲和式代入離散變換，移位因子分離後得到逐頻相乘。",
+        "assumptions": [
+          "採正向不縮放、反向除以 L 的約定。"
+        ],
+        "sourceIds": [
+          "G09-042-P",
+          "G09-042-A"
+        ]
+      },
+      {
+        "title": "保留強峰",
+        "equation": "wⱼ=exp Rⱼ / Σₖ exp Rₖ",
+        "reason": "只在所選延遲集合內正規化，使多種週期可以並存。",
+        "assumptions": [
+          "固定選峰數與分數尺度。"
+        ],
+        "sourceIds": [
+          "G09-042-P",
+          "G09-042-A"
+        ]
+      },
+      {
+        "title": "聚合平移",
+        "equation": "Yₜ=Σⱼ wⱼ V₍ₜ₋τⱼ₎",
+        "reason": "同一延遲的權重沿整個視窗共用。取對數級峰數時，平移成本與 FFT 同階。",
+        "assumptions": [
+          "延遲正負與前面定義一致。"
+        ],
+        "sourceIds": [
+          "G09-042-P",
+          "G09-042-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者把趨勢分解放進模型。在多變量預測表的 ETT、預測長度 96 一列，Autoformer 與 Informer 的均方誤差為 0.255 和 0.365。",
+        "limits": "循環平移會把視窗兩端接起來。若資料含突發轉折，延遲峰也可能來自端點或諧波。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-042-P",
+          "G09-042-A"
+        ]
+      },
+      {
+        "claim": "教學例在延遲 4 得到 4，在延遲 2 得到 −4。原表該列 MSE 相對減少 30.14%。",
+        "limits": "學院依列出的條件獨立計算。單列相對改善不同於跨資料集平均。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-042-A"
+        ]
+      }
+    ],
+    "methods": [
+      "定義延遲分數。逐點內積沿時間相加，共同位移可跨整段累積。",
+      "利用相關定理。把延遲和式代入離散變換，移位因子分離後得到逐頻相乘。",
+      "保留強峰。只在所選延遲集合內正規化，使多種週期可以並存。"
+    ],
+    "openQuestions": [
+      {
+        "question": "用零填充線性相關替代循環相關，靠近端點的預測會改善多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-042-A"
+        ]
+      },
+      {
+        "question": "固定參數量時，趨勢分解和延遲稀疏化各貢獻多少增益？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-042-A",
+          "G09-042-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "長度八的週期例與 ETT 表中同一列的兩個 MSE。",
+      "steps": [
+        "對照作者稿。查讀序列分解、自相關機制與多變量預測表 ETT 的 96 步列。",
+        "逐點內積沿時間相加，共同位移可跨整段累積。 先核算 R(τ)=Σₜ Qₜ K₍ₜ₋τ₎，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。單列相對改善不同於跨資料集平均。",
+        "進一步改變假設。加入非週期趨勢後，比較分解前後的峰位置。"
+      ],
+      "baseline": "逐延遲直接相乘求和，另用 Informer 作誤差分母。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "單列相對改善不同於跨資料集平均。",
+        "加入非週期趨勢後，比較分解前後的峰位置。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "教學例在延遲 4 得到 4，在延遲 2 得到 −4。原表該列 MSE 相對減少 30.14%。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-042/check.py",
+          "sha256": "cc618121b81dd9ceacc272dcf00f9d8ce2c0236c8124f4adf2677706ce9d96ad"
+        },
+        "summary": "教學例在延遲 4 得到 4，在延遲 2 得到 −4。原表該列 MSE 相對減少 30.14%。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-042-P",
+        "type": "paper",
+        "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+        "url": "https://proceedings.neurips.cc/paper/2021/hash/bcc0d400288793e8bdcd7c19a8ac0c2b-Abstract.html",
+        "authors": [
+          "Haixu Wu",
+          "Jiehui Xu",
+          "Jianmin Wang",
+          "Mingsheng Long"
+        ],
+        "year": 2021,
+        "status": "NeurIPS 2021",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。"
+      },
+      {
+        "id": "G09-042-A",
+        "type": "manuscript",
+        "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting（作者稿）",
+        "url": "https://arxiv.org/pdf/2106.13008v5",
+        "authors": [
+          "Haixu Wu",
+          "Jiehui Xu",
+          "Jianmin Wang",
+          "Mingsheng Long"
+        ],
+        "year": 2021,
+        "status": "arXiv 2106.13008v5，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀序列分解、自相關機制與多變量預測表 ETT 的 96 步列。"
+      },
+      {
+        "id": "G09-042-I",
+        "type": "institution",
+        "title": "Mingsheng Long 研究與著作",
+        "url": "https://ise.thss.tsinghua.edu.cn/~mlong/",
+        "authors": [
+          "清華大學軟體學院"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "Wu、Xu、Wang、Long 的作者稿列清華軟體學院與 BNRist。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-042-R",
+        "type": "code",
+        "title": "thuml/Autoformer 作者程式",
+        "url": "https://github.com/thuml/Autoformer",
+        "authors": [
+          "thuml"
+        ],
+        "year": null,
+        "status": "作者專案入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "延伸對讀。檢視移動平均兩端如何補值及延遲方向。"
+      }
+    ],
+    "tags": [
+      "Autoformer",
+      "自相關",
+      "傅立葉變換"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-042-A",
+        "purpose": "查讀序列分解、自相關機制與多變量預測表 ETT 的 96 步列。"
+      },
+      {
+        "sourceId": "G09-042-R",
+        "purpose": "延伸對讀。檢視移動平均兩端如何補值及延遲方向。"
+      },
+      {
+        "sourceId": "G09-042-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "長序列預測中，為什麼週期訊號可以用少量延遲來聚合？",
+      "answer": "重複波形讓相關函數在週期倍數處產生峰。模型以快速傅立葉變換一次算出所有循環延遲的分數，再選少數峰對整段序列做加權平移。",
+      "reasoning": [
+        "移動平均提供局部趨勢，剩餘波動較容易顯出重複結構。 S=X−AvgPool(X)。",
+        "把延遲和式代入離散變換，移位因子分離後得到逐頻相乘。 R=IFFT(FFT(Q)·FFT(K)*)。",
+        "教學例在延遲 4 得到 4，在延遲 2 得到 −4。原表該列 MSE 相對減少 30.14%。"
+      ],
+      "boundary": "循環平移會把視窗兩端接起來。若資料含突發轉折，延遲峰也可能來自端點或諧波。",
+      "recallQuestion": "序列 1,0,−1,0 重複兩次，其延遲 4 和 2 的未正規化自相關各是多少？",
+      "recallAnswer": "延遲 4 對齊同號，得 4。延遲 2 對齊相反號，得 −4。",
+      "sourceIds": [
+        "G09-042-P",
+        "G09-042-A",
+        "G09-042-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-043",
+    "collectionId": "G09",
+    "title": "TimesNet 把時間折成平面後，卷積看見了什麼？",
+    "titleEn": "TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis",
+    "focusDisciplineId": "X02",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X02",
+      "X01",
+      "M01"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionName": "北京清華大學軟體學院",
+    "institutionRelation": "Wu、Hu、Liu 等作者列清華軟體學院與 BNRist。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "Wu、Hu、Liu 等作者列清華軟體學院與 BNRist。",
+        "sourceIds": [
+          "G09-043-A",
+          "G09-043-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "作者把二維表徵用於預測、插補、異常偵測、分類等任務。在長期預測彙總表 Traffic 列，TimesNet 的 MSE 為 0.620、MAE 為 0.336。 先用頻譜峰估計週期，再按週期折疊序列。沿一個軸移動一步對應相鄰時刻，沿另一軸移動一步對應下一週期的相同相位。多個峰產生多種折法。",
+    "researchQuestion": "單一時間軸上的相鄰採樣，如何同時呈現同一天內與相鄰兩天同一時刻的變化？",
+    "whyFrontier": "若週期隨時間漂移，固定折疊會使相位逐列錯開。補零還可能影響邊界卷積。 若同一頻段含兩個相近峰，週期取整造成的相位偏差如何隨列數累積？",
+    "prerequisites": [
+      "傅立葉幅度",
+      "離散取整",
+      "卷積感受野"
+    ],
+    "formalism": {
+      "equation": "q=ceil(T/p)，補點數=qp−T",
+      "notation": [
+        "T 為時間點數，f 為每個視窗內的週期數",
+        "p 是折疊寬度，q 為所需列數，X 是原序列"
+      ],
+      "assumptions": [
+        "忽略直流項。",
+        "此處採每列一個週期的等價軸序。"
+      ],
+      "interpretation": "最後一列不足時補零，讓所有列長相同。"
+    },
+    "derivation": [
+      {
+        "title": "抽出顯著頻率",
+        "equation": "A(f)=mean通道 abs(FFT(X)ᶠ)",
+        "reason": "各通道先取幅度再平均，避免相位相反直接抵消。",
+        "assumptions": [
+          "忽略直流項。"
+        ],
+        "sourceIds": [
+          "G09-043-P",
+          "G09-043-A"
+        ]
+      },
+      {
+        "title": "換成整數週期",
+        "equation": "p=ceil(T/f)",
+        "reason": "頻率索引表示整段走了幾圈，每圈約含 T/f 個樣本。",
+        "assumptions": [
+          "採樣均勻，取正頻索引。"
+        ],
+        "sourceIds": [
+          "G09-043-P",
+          "G09-043-A"
+        ]
+      },
+      {
+        "title": "鋪成矩形",
+        "equation": "q=ceil(T/p)，補點數=qp−T",
+        "reason": "最後一列不足時補零，讓所有列長相同。",
+        "assumptions": [
+          "依週期長度補到最小整倍數，以每列一個週期作圖。"
+        ],
+        "sourceIds": [
+          "G09-043-P",
+          "G09-043-A"
+        ]
+      },
+      {
+        "title": "讀取鄰域",
+        "equation": "Y[a,b]=X[ap+b]",
+        "reason": "同欄相鄰兩格的時間差為 p，同列相鄰兩格相差一個樣本。",
+        "assumptions": [
+          "零起始，避開補值區。"
+        ],
+        "sourceIds": [
+          "G09-043-P",
+          "G09-043-A"
+        ]
+      },
+      {
+        "title": "合併多個尺度",
+        "equation": "Z=Σⱼ softmax(A)ⱼ Zⱼ",
+        "reason": "卷積結果攤回時間軸並裁去補值，再以頻譜強度整合。",
+        "assumptions": [
+          "各分支輸出長度相同，此式省略殘差。"
+        ],
+        "sourceIds": [
+          "G09-043-P",
+          "G09-043-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者把二維表徵用於預測、插補、異常偵測、分類等任務。在長期預測彙總表 Traffic 列，TimesNet 的 MSE 為 0.620、MAE 為 0.336。",
+        "limits": "若週期隨時間漂移，固定折疊會使相位逐列錯開。補零還可能影響邊界卷積。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-043-P",
+          "G09-043-A"
+        ]
+      },
+      {
+        "claim": "教學例補三點。Traffic 上 TimesNet 的 MSE 比 FEDformer 高 0.010，MAE 低 0.040，兩個指標的排序相反。",
+        "limits": "學院依列出的條件獨立計算。取整示例是理想等間隔訊號。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-043-A"
+        ]
+      }
+    ],
+    "methods": [
+      "換成整數週期。頻率索引表示整段走了幾圈，每圈約含 T/f 個樣本。",
+      "鋪成矩形。最後一列不足時補零，讓所有列長相同。",
+      "讀取鄰域。同欄相鄰兩格的時間差為 p，同列相鄰兩格相差一個樣本。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若同一頻段含兩個相近峰，週期取整造成的相位偏差如何隨列數累積？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-043-A"
+        ]
+      },
+      {
+        "question": "以遮罩卷積處理補零區，是否能改善短視窗下的異常定位？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-043-A",
+          "G09-043-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "用 97 個樣本與第 4 頻格示範，另取 Traffic 的 TimesNet 與 FEDformer 兩組誤差。",
+      "steps": [
+        "對照作者稿。讀週期擷取、二維重排、振幅加權公式及長期預測彙總表。",
+        "頻率索引表示整段走了幾圈，每圈約含 T/f 個樣本。 先核算 p=ceil(T/f)，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。取整示例是理想等間隔訊號。",
+        "進一步改變假設。把 T 改為 96，檢查相位偏差消失的條件。"
+      ],
+      "baseline": "比較同一表內 MSE 與 MAE 排序。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "取整示例是理想等間隔訊號。",
+        "把 T 改為 96，檢查相位偏差消失的條件。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "教學例補三點。Traffic 上 TimesNet 的 MSE 比 FEDformer 高 0.010，MAE 低 0.040，兩個指標的排序相反。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-043/check.py",
+          "sha256": "81cf95ff9991219a973ef8c1e317e4be2f6cfa356e23b0883bcc9893ad6d4ddd"
+        },
+        "summary": "教學例補三點。Traffic 上 TimesNet 的 MSE 比 FEDformer 高 0.010，MAE 低 0.040，兩個指標的排序相反。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-043-P",
+        "type": "paper",
+        "title": "TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis",
+        "url": "https://openreview.net/forum?id=ju_Uqw384Oq",
+        "authors": [
+          "Haixu Wu",
+          "Tengge Hu",
+          "Yong Liu 等"
+        ],
+        "year": 2023,
+        "status": "ICLR 2023",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。"
+      },
+      {
+        "id": "G09-043-A",
+        "type": "manuscript",
+        "title": "TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis（作者稿）",
+        "url": "https://arxiv.org/pdf/2210.02186v3",
+        "authors": [
+          "Haixu Wu",
+          "Tengge Hu",
+          "Yong Liu 等"
+        ],
+        "year": 2022,
+        "status": "arXiv 2210.02186v3，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "讀週期擷取、二維重排、振幅加權公式及長期預測彙總表。"
+      },
+      {
+        "id": "G09-043-I",
+        "type": "institution",
+        "title": "Mingsheng Long 研究與著作",
+        "url": "https://ise.thss.tsinghua.edu.cn/~mlong/",
+        "authors": [
+          "清華大學軟體學院"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "Wu、Hu、Liu 等作者列清華軟體學院與 BNRist。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-043-R",
+        "type": "code",
+        "title": "thuml/TimesNet 作者程式",
+        "url": "https://github.com/thuml/TimesNet",
+        "authors": [
+          "thuml"
+        ],
+        "year": null,
+        "status": "作者專案入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "延伸對讀。檢視週期選擇與二維卷積的實作入口。"
+      }
+    ],
+    "tags": [
+      "TimesNet",
+      "多週期",
+      "頻譜"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-043-A",
+        "purpose": "讀週期擷取、二維重排、振幅加權公式及長期預測彙總表。"
+      },
+      {
+        "sourceId": "G09-043-R",
+        "purpose": "延伸對讀。檢視週期選擇與二維卷積的實作入口。"
+      },
+      {
+        "sourceId": "G09-043-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "單一時間軸上的相鄰採樣，如何同時呈現同一天內與相鄰兩天同一時刻的變化？",
+      "answer": "先用頻譜峰估計週期，再按週期折疊序列。沿一個軸移動一步對應相鄰時刻，沿另一軸移動一步對應下一週期的相同相位。多個峰產生多種折法。",
+      "reasoning": [
+        "各通道先取幅度再平均，避免相位相反直接抵消。 A(f)=mean通道 abs(FFT(X)ᶠ)。",
+        "最後一列不足時補零，讓所有列長相同。 q=ceil(T/p)，補點數=qp−T。",
+        "教學例補三點。Traffic 上 TimesNet 的 MSE 比 FEDformer 高 0.010，MAE 低 0.040，兩個指標的排序相反。"
+      ],
+      "boundary": "若週期隨時間漂移，固定折疊會使相位逐列錯開。補零還可能影響邊界卷積。",
+      "recallQuestion": "若 T=97、f=4，折疊寬度與補點數是多少？",
+      "recallAnswer": "寬度為 25，需要四列，最後補三點。跨列實際位移比理想週期 24.25 多 0.75 點。",
+      "sourceIds": [
+        "G09-043-P",
+        "G09-043-A",
+        "G09-043-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-044",
+    "collectionId": "G09",
+    "title": "iTransformer 將注意力轉向變量，計算成本何時下降？",
+    "titleEn": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+    "focusDisciplineId": "X02",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X02",
+      "M02",
+      "X01"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionName": "北京清華大學軟體學院與螞蟻集團",
+    "institutionRelation": "Liu、Hu、Zhang 等列清華軟體學院，論文另列螞蟻集團合作者。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "Liu、Hu、Zhang 等列清華軟體學院，論文另列螞蟻集團合作者。",
+        "sourceIds": [
+          "G09-044-A",
+          "G09-044-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "作者的長期預測表在 ECL 上列出 iTransformer 的平均 MSE 0.178、TimesNet 0.192。兩者在該表使用相同的評估任務。 注意力矩陣改為比較變量的歷史表徵。變量數比時間長度少時，分數矩陣縮小。若有大量感測器且只看短視窗，成本關係會倒轉。",
+    "researchQuestion": "把每個變量的一整段歷史當成一個 token，會怎樣改變注意力的意義與成本？",
+    "whyFrontier": "注意力權重隨輸入改變，還受正規化與其他變量影響。僅憑高權重無法識別因果方向。 在觀測缺失率差異很大的變量之間，注意力是否偏好缺失模式相近者？",
+    "prerequisites": [
+      "張量形狀",
+      "矩陣乘法",
+      "條件預測"
+    ],
+    "formalism": {
+      "equation": "A=softmax列(QKᵀ/√dₖ)∈ℝ^(N×N)",
+      "notation": [
+        "T、N、d 分別為視窗長度、變量數和隱層寬度",
+        "H 是預測長度，dₖ 是每頭鍵維度"
+      ],
+      "assumptions": [
+        "各通道有一致的觀測格點。",
+        "此處列指橫列，單頭且無遮罩。"
+      ],
+      "interpretation": "兩個變量的歷史先各自投影，再做內積，每一列在所有鍵上正規化。"
+    },
+    "derivation": [
+      {
+        "title": "沿變量切片",
+        "equation": "X∈ℝ^(T×N)，xᵢ=X[:,i]",
+        "reason": "每個變量保留完整時間順序。",
+        "assumptions": [
+          "各通道有一致的觀測格點。"
+        ],
+        "sourceIds": [
+          "G09-044-P",
+          "G09-044-A"
+        ]
+      },
+      {
+        "title": "共用嵌入",
+        "equation": "hᵢ=φ(xᵢ)∈ℝᵈ",
+        "reason": "時間方向的線性映射可為每個滯後位置分配不同係數。",
+        "assumptions": [
+          "同一次前向傳播採固定 T。"
+        ],
+        "sourceIds": [
+          "G09-044-P",
+          "G09-044-A"
+        ]
+      },
+      {
+        "title": "建立變量間權重",
+        "equation": "A=softmax列(QKᵀ/√dₖ)∈ℝ^(N×N)",
+        "reason": "兩個變量的歷史先各自投影，再做內積，每一列在所有鍵上正規化。",
+        "assumptions": [
+          "此處列指橫列，單頭且無遮罩。"
+        ],
+        "sourceIds": [
+          "G09-044-P",
+          "G09-044-A"
+        ]
+      },
+      {
+        "title": "還原預測形狀",
+        "equation": "ŷᵢ=ψ(h′ᵢ)∈ℝᴴ",
+        "reason": "注意力混合資訊後，前饋層與輸出投影按變量共用。",
+        "assumptions": [
+          "略去正規化和殘差的書寫。"
+        ],
+        "sourceIds": [
+          "G09-044-P",
+          "G09-044-A"
+        ]
+      },
+      {
+        "title": "比較分數矩陣",
+        "equation": "元素數比=N²/T²",
+        "reason": "把時間 token 換成變量 token，兩個索引同時改變長度。",
+        "assumptions": [
+          "同頭數、同批次，僅計密集分數元素。"
+        ],
+        "sourceIds": [
+          "G09-044-P",
+          "G09-044-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者的長期預測表在 ECL 上列出 iTransformer 的平均 MSE 0.178、TimesNet 0.192。兩者在該表使用相同的評估任務。",
+        "limits": "注意力權重隨輸入改變，還受正規化與其他變量影響。僅憑高權重無法識別因果方向。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-044-P",
+          "G09-044-A"
+        ]
+      },
+      {
+        "claim": "N=24、T=96 時元素比為 1/16，N=192 時為 4。ECL 表列 MSE 相對下降 7.29%。",
+        "limits": "學院依列出的條件獨立計算。矩陣元素比只描述注意力的其中一項成本。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-044-A"
+        ]
+      }
+    ],
+    "methods": [
+      "共用嵌入。時間方向的線性映射可為每個滯後位置分配不同係數。",
+      "建立變量間權重。兩個變量的歷史先各自投影，再做內積，每一列在所有鍵上正規化。",
+      "還原預測形狀。注意力混合資訊後，前饋層與輸出投影按變量共用。"
+    ],
+    "openQuestions": [
+      {
+        "question": "在觀測缺失率差異很大的變量之間，注意力是否偏好缺失模式相近者？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-044-A"
+        ]
+      },
+      {
+        "question": "若新測站具有不同的尺度與延遲，共用投影能否在留站驗證中維持準確度？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-044-A",
+          "G09-044-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "比較兩組教學形狀，再取 ECL 平均 MSE 0.178 與 0.192。",
+      "steps": [
+        "對照作者稿。讀倒置嵌入與注意力模組、ECL 長期預測表及多變量實驗討論。",
+        "時間方向的線性映射可為每個滯後位置分配不同係數。 先核算 hᵢ=φ(xᵢ)∈ℝᵈ，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。矩陣元素比只描述注意力的其中一項成本。",
+        "進一步改變假設。固定 N、逐步拉長 T，實測記憶體並另記投影耗時。"
+      ],
+      "baseline": "時間 token 的密集矩陣及 TimesNet 誤差。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "矩陣元素比只描述注意力的其中一項成本。",
+        "固定 N、逐步拉長 T，實測記憶體並另記投影耗時。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "N=24、T=96 時元素比為 1/16，N=192 時為 4。ECL 表列 MSE 相對下降 7.29%。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-044/check.py",
+          "sha256": "dd4bbf8165c2a97e0182ab5025c13b5923c8545187a017d047c5ccc21602dd52"
+        },
+        "summary": "N=24、T=96 時元素比為 1/16，N=192 時為 4。ECL 表列 MSE 相對下降 7.29%。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-044-P",
+        "type": "paper",
+        "title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/2ea18fdc667e0ef2ad82b2b4d65147ad-Abstract-Conference.html",
+        "authors": [
+          "Yong Liu",
+          "Tengge Hu",
+          "Haoran Zhang 等"
+        ],
+        "year": 2024,
+        "status": "ICLR 2024",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。"
+      },
+      {
+        "id": "G09-044-A",
+        "type": "manuscript",
+        "title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting（作者稿）",
+        "url": "https://arxiv.org/pdf/2310.06625v4",
+        "authors": [
+          "Yong Liu",
+          "Tengge Hu",
+          "Haoran Zhang 等"
+        ],
+        "year": 2023,
+        "status": "arXiv 2310.06625v4，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "讀倒置嵌入與注意力模組、ECL 長期預測表及多變量實驗討論。"
+      },
+      {
+        "id": "G09-044-I",
+        "type": "institution",
+        "title": "Mingsheng Long 研究與著作",
+        "url": "https://ise.thss.tsinghua.edu.cn/~mlong/",
+        "authors": [
+          "清華大學軟體學院"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "Liu、Hu、Zhang 等列清華軟體學院，論文另列螞蟻集團合作者。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-044-R",
+        "type": "code",
+        "title": "thuml/iTransformer 作者程式",
+        "url": "https://github.com/thuml/iTransformer",
+        "authors": [
+          "thuml"
+        ],
+        "year": null,
+        "status": "作者專案入口",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "延伸對讀。檢視變量嵌入與跨變量注意力的程式入口。"
+      }
+    ],
+    "tags": [
+      "iTransformer",
+      "多變量預測",
+      "注意力矩陣"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-044-A",
+        "purpose": "讀倒置嵌入與注意力模組、ECL 長期預測表及多變量實驗討論。"
+      },
+      {
+        "sourceId": "G09-044-R",
+        "purpose": "延伸對讀。檢視變量嵌入與跨變量注意力的程式入口。"
+      },
+      {
+        "sourceId": "G09-044-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "把每個變量的一整段歷史當成一個 token，會怎樣改變注意力的意義與成本？",
+      "answer": "注意力矩陣改為比較變量的歷史表徵。變量數比時間長度少時，分數矩陣縮小。若有大量感測器且只看短視窗，成本關係會倒轉。",
+      "reasoning": [
+        "每個變量保留完整時間順序。 X∈ℝ^(T×N)，xᵢ=X[:,i]。",
+        "兩個變量的歷史先各自投影，再做內積，每一列在所有鍵上正規化。 A=softmax列(QKᵀ/√dₖ)∈ℝ^(N×N)。",
+        "N=24、T=96 時元素比為 1/16，N=192 時為 4。ECL 表列 MSE 相對下降 7.29%。"
+      ],
+      "boundary": "注意力權重隨輸入改變，還受正規化與其他變量影響。僅憑高權重無法識別因果方向。",
+      "recallQuestion": "T=96、N=192 時，倒置後的分數矩陣有多大？",
+      "recallAnswer": "每頭有 36,864 個元素，是原來 9,216 個的四倍。總執行時間還包含投影等成本。",
+      "sourceIds": [
+        "G09-044-P",
+        "G09-044-A",
+        "G09-044-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-045",
+    "collectionId": "G09",
+    "title": "紅移 6.30 的類星體如何得到百億太陽質量？",
+    "titleEn": "An ultraluminous quasar with a twelve-billion-solar-mass black hole at redshift 6.30",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P06",
+      "M06"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionName": "北京大學科維理天文與天體物理研究所及合作者",
+    "institutionRelation": "Wu、Wang 等作者列北京大學天文系與科維理研究所。多個觀測團隊共同取得光譜。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "Wu、Wang 等作者列北京大學天文系與科維理研究所。多個觀測團隊共同取得光譜。",
+        "sourceIds": [
+          "G09-045-A",
+          "G09-045-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "原文從 Mg II 寬線估得約 1.24×10¹⁰ 個太陽質量，線寬為 5,130±150 km/s。假定恰在愛丁頓極限發光也得到相近質量。 紫外連續譜可估總輻射功率，配合電子散射的輻射壓給出愛丁頓尺度。寬線法另用氣體速度與經驗半徑估重力質量。兩條途徑共用光度，因此誤差相關。",
+    "researchQuestion": "J0100+2802 的黑洞質量估計中，光度與譜線寬度各自提供什麼資訊？",
+    "whyFrontier": "寬線區幾何、維里係數與輻射各向異性都會影響質量。只傳播光譜測量誤差會低估系統不確定度。 若極亮端的半徑與光度關係變平，估出的愛丁頓比如何移動？",
+    "prerequisites": [
+      "輻射壓",
+      "維里定理",
+      "誤差傳播"
+    ],
+    "formalism": {
+      "equation": "LEdd≈1.26×10³⁸(M/M☉) erg/s",
+      "notation": [
+        "L₃₀₀₀ 指靜止系 λLλ，Lbol 是總輻射光度",
+        "σT 是湯姆森截面，mp 為質子質量，v 為線寬速度"
+      ],
+      "assumptions": [
+        "固定經驗光度修正。",
+        "忽略自轉改變的輻射角分布。"
+      ],
+      "interpretation": "將常數合併後，極限光度與質量呈線性。"
+    },
+    "derivation": [
+      {
+        "title": "轉換總光度",
+        "equation": "Lbol=5.15 L₃₀₀₀",
+        "reason": "代入 3.15×10⁴⁷ erg/s，得到約 1.62×10⁴⁸ erg/s。",
+        "assumptions": [
+          "固定經驗光度修正。"
+        ],
+        "sourceIds": [
+          "G09-045-P",
+          "G09-045-A"
+        ]
+      },
+      {
+        "title": "平衡每對質子與電子所受的力",
+        "equation": "GMmp/r²=σT L/(4πr²c)",
+        "reason": "電子承受輻射推力，質子主導重力。兩項皆隨距離平方反比衰減。",
+        "assumptions": [
+          "完全電離氫，球對稱且散射主導。"
+        ],
+        "sourceIds": [
+          "G09-045-P",
+          "G09-045-A"
+        ]
+      },
+      {
+        "title": "消去半徑",
+        "equation": "LEdd≈1.26×10³⁸(M/M☉) erg/s",
+        "reason": "將常數合併後，極限光度與質量呈線性。",
+        "assumptions": [
+          "忽略自轉改變的輻射角分布。"
+        ],
+        "sourceIds": [
+          "G09-045-P",
+          "G09-045-A"
+        ]
+      },
+      {
+        "title": "加入線寬",
+        "equation": "Mvir=f R v²/G，R∝L₃₀₀₀^β",
+        "reason": "寬線區用經驗半徑與速度平方估重，傾角與結構藏在係數 f。 例如固定光度與幾何時，線寬增大 10% 會使維里質量增大 21%。",
+        "assumptions": [
+          "速度主要由中心引力決定。"
+        ],
+        "sourceIds": [
+          "G09-045-P",
+          "G09-045-A"
+        ]
+      },
+      {
+        "title": "比較兩種質量尺度",
+        "equation": "λEdd=Lbol/LEdd(Mvir)≈1.04",
+        "reason": "用寬線質量求極限光度，再與實測總光度相除，得到接近一的比值。",
+        "assumptions": [
+          "使用原文中心值，忽略校準散布。"
+        ],
+        "sourceIds": [
+          "G09-045-P",
+          "G09-045-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "原文從 Mg II 寬線估得約 1.24×10¹⁰ 個太陽質量，線寬為 5,130±150 km/s。假定恰在愛丁頓極限發光也得到相近質量。",
+        "limits": "寬線區幾何、維里係數與輻射各向異性都會影響質量。只傳播光譜測量誤差會低估系統不確定度。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-045-P",
+          "G09-045-A"
+        ]
+      },
+      {
+        "claim": "由光度重算極限質量 1.2875×10¹⁰ 個太陽質量，按寬線質量算得愛丁頓比約 1.038。",
+        "limits": "學院依列出的條件獨立計算。檢查光度單位為 erg/s。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-045-A"
+        ]
+      }
+    ],
+    "methods": [
+      "平衡每對質子與電子所受的力。電子承受輻射推力，質子主導重力。兩項皆隨距離平方反比衰減。",
+      "消去半徑。將常數合併後，極限光度與質量呈線性。",
+      "加入線寬。寬線區用經驗半徑與速度平方估重，傾角與結構藏在係數 f。 例如固定光度與幾何時，線寬增大 10% 會使維里質量增大 21%。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若極亮端的半徑與光度關係變平，估出的愛丁頓比如何移動？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-045-A"
+        ]
+      },
+      {
+        "question": "EIGER 的 Hβ 與 Mg II 若給出不同質量，能否由同一幾何模型解釋？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-045-A",
+          "G09-045-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "原文連續譜光度 3.15×10⁴⁷、修正 5.15、寬線質量 1.24×10¹⁰。",
+      "steps": [
+        "對照作者稿。查讀 Mg II 擬合、3000 Å 連續譜、總光度修正及文中質量誤差說明。",
+        "電子承受輻射推力，質子主導重力。兩項皆隨距離平方反比衰減。 先核算 GMmp/r²=σT L/(4πr²c)，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。檢查光度單位為 erg/s。",
+        "進一步改變假設。讓光度修正與維里係數同時改變，畫出比值等高線。"
+      ],
+      "baseline": "原文按極限光度取整的 1.3×10¹⁰ 個太陽質量。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "檢查光度單位為 erg/s。",
+        "讓光度修正與維里係數同時改變，畫出比值等高線。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "由光度重算極限質量 1.2875×10¹⁰ 個太陽質量，按寬線質量算得愛丁頓比約 1.038。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-045/check.py",
+          "sha256": "7c29a2874cb160e7619a186ec86e7f32b5ac08aee5b61e68027ee39104069a32"
+        },
+        "summary": "由光度重算極限質量 1.2875×10¹⁰ 個太陽質量，按寬線質量算得愛丁頓比約 1.038。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-045-P",
+        "type": "paper",
+        "title": "An ultraluminous quasar with a twelve-billion-solar-mass black hole at redshift 6.30",
+        "url": "https://doi.org/10.1038/nature14241",
+        "authors": [
+          "Xue-Bing Wu",
+          "Feige Wang",
+          "Xiaohui Fan 等"
+        ],
+        "year": 2015,
+        "status": "Nature",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。",
+        "doi": "10.1038/nature14241"
+      },
+      {
+        "id": "G09-045-A",
+        "type": "manuscript",
+        "title": "An ultraluminous quasar with a twelve-billion-solar-mass black hole at redshift 6.30（作者稿）",
+        "url": "https://arxiv.org/pdf/1502.07418v2",
+        "authors": [
+          "Xue-Bing Wu",
+          "Feige Wang",
+          "Xiaohui Fan 等"
+        ],
+        "year": 2015,
+        "status": "arXiv 1502.07418v2，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀 Mg II 擬合、3000 Å 連續譜、總光度修正及文中質量誤差說明。"
+      },
+      {
+        "id": "G09-045-I",
+        "type": "institution",
+        "title": "J0100+2802 論文典藏",
+        "url": "https://kiaa.pku.edu.cn/info/1076/5499.htm",
+        "authors": [
+          "北京大學科維理天文與天體物理研究所"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "Wu、Wang 等作者列北京大學天文系與科維理研究所。多個觀測團隊共同取得光譜。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-045-R",
+        "type": "preprint",
+        "title": "EIGER III. JWST/NIRCam observations of the ultra-luminous high-redshift quasar J0100+2802",
+        "url": "https://arxiv.org/abs/2211.16261",
+        "authors": [
+          "Anna-Christina Eilers 等"
+        ],
+        "year": 2022,
+        "status": "arXiv 首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "延伸對讀。摘要以靜止系光學 Hβ 提供另一種估質量途徑。"
+      }
+    ],
+    "tags": [
+      "類星體",
+      "J0100+2802",
+      "愛丁頓光度",
+      "MgⅡ"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-045-A",
+        "purpose": "查讀 Mg II 擬合、3000 Å 連續譜、總光度修正及文中質量誤差說明。"
+      },
+      {
+        "sourceId": "G09-045-R",
+        "purpose": "延伸對讀。摘要以靜止系光學 Hβ 提供另一種估質量途徑。"
+      },
+      {
+        "sourceId": "G09-045-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "J0100+2802 的黑洞質量估計中，光度與譜線寬度各自提供什麼資訊？",
+      "answer": "紫外連續譜可估總輻射功率，配合電子散射的輻射壓給出愛丁頓尺度。寬線法另用氣體速度與經驗半徑估重力質量。兩條途徑共用光度，因此誤差相關。",
+      "reasoning": [
+        "代入 3.15×10⁴⁷ erg/s，得到約 1.62×10⁴⁸ erg/s。 Lbol=5.15 L₃₀₀₀。",
+        "將常數合併後，極限光度與質量呈線性。 LEdd≈1.26×10³⁸(M/M☉) erg/s。",
+        "由光度重算極限質量 1.2875×10¹⁰ 個太陽質量，按寬線質量算得愛丁頓比約 1.038。"
+      ],
+      "boundary": "寬線區幾何、維里係數與輻射各向異性都會影響質量。只傳播光譜測量誤差會低估系統不確定度。",
+      "recallQuestion": "若實際愛丁頓比只有 0.5，給定相同總光度，所需質量變多少？",
+      "recallAnswer": "M 與比值成反比，因此變成恰達極限時的兩倍，約 2.58×10¹⁰ 個太陽質量。",
+      "sourceIds": [
+        "G09-045-P",
+        "G09-045-A",
+        "G09-045-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-046",
+    "collectionId": "G09",
+    "title": "GN-z11 的早期紅移為何被修訂？重查三條候選譜線",
+    "titleEn": "Evidence for GN-z11 as a luminous galaxy at redshift 10.957",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P03",
+      "M06"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionName": "北京大學、日本與美國合作團隊",
+    "institutionRelation": "Jiang 等作者列北京大學科維理研究所與天文系。研究使用 Keck 的 MOSFIRE 光譜。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "Jiang 等作者列北京大學科維理研究所與天文系。研究使用 Keck 的 MOSFIRE 光譜。",
+        "sourceIds": [
+          "G09-046-A",
+          "G09-046-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "Jiang 等以 19,922、22,797、22,823 Å 三個峰提出 z=10.957±0.001，個別顯著度為 3.3、2.6、5.3σ。後續 Bunker 等用 JADES 得到 10.603，閱讀時採此更新的系統紅移。 峰中心的誤差是在指定線種後估算的。若峰來自噪音或線種配錯，條件誤差便無法代表全部可能性。韋伯更寬波段的多線結果可直接檢查早期指認。",
+    "researchQuestion": "早期的三條候選線可以給出很小的紅移誤差，為何後續 JADES 仍把 GN-z11 的紅移改為 10.603？",
+    "whyFrontier": "早期峰值可用來重建當時推論。判斷每個峰的成因還需要二維光譜、天空背景與獨立曝光。 若在相同波段抽取空白狹縫，出現同等峰組合的頻率有多高？",
+    "prerequisites": [
+      "光譜紅移",
+      "加權最小平方法",
+      "條件推論"
+    ],
+    "formalism": {
+      "equation": "1+ẑ=Σ(wᵢλ₀ᵢλobs,ᵢ)/Σ(wᵢλ₀ᵢ²)",
+      "notation": [
+        "λ₀ 為靜止真空波長，λobs 為觀測值",
+        "z 表示紅移，σᵢ 是第 i 個峰心的波長誤差"
+      ],
+      "assumptions": [
+        "忽略線種間的本地速度差。",
+        "wᵢ=1/σᵢ²，峰心獨立且線種已定。"
+      ],
+      "interpretation": "將加權殘差平方和對伸長因子微分並設為零。"
+    },
+    "derivation": [
+      {
+        "title": "建立波長映射",
+        "equation": "λobs=(1+z)λ₀",
+        "reason": "所有靜止系譜線共享同一伸長因子。",
+        "assumptions": [
+          "忽略線種間的本地速度差。"
+        ],
+        "sourceIds": [
+          "G09-046-P",
+          "G09-046-A"
+        ]
+      },
+      {
+        "title": "反推候選線",
+        "equation": "λ₀=λobs/11.957",
+        "reason": "三峰回推出約 1666.1、1906.6、1908.9 Å，說明早期配線的依據。",
+        "assumptions": [
+          "暫採當年提出的紅移。"
+        ],
+        "sourceIds": [
+          "G09-046-P",
+          "G09-046-A"
+        ]
+      },
+      {
+        "title": "對固定配線估計尺度",
+        "equation": "1+ẑ=Σ(wᵢλ₀ᵢλobs,ᵢ)/Σ(wᵢλ₀ᵢ²)",
+        "reason": "將加權殘差平方和對伸長因子微分並設為零。",
+        "assumptions": [
+          "wᵢ=1/σᵢ²，峰心獨立且線種已定。"
+        ],
+        "sourceIds": [
+          "G09-046-P",
+          "G09-046-A"
+        ]
+      },
+      {
+        "title": "用新紅移作外部預測",
+        "equation": "λ′=1908.73×11.603 Å",
+        "reason": "同一碳線應出現在約 22147 Å，距 22823 Å 約 676 Å。",
+        "assumptions": [
+          "指定靜止線 1908.73 Å。"
+        ],
+        "sourceIds": [
+          "G09-046-P",
+          "G09-046-A",
+          "G09-046-R"
+        ]
+      },
+      {
+        "title": "回到配線的不確定性",
+        "equation": "p(z∣D)=Σₘ p(z∣D,m)p(m∣D)",
+        "reason": "把各種配線及假峰模型的後驗混合，可容納相隔很遠的紅移解。",
+        "assumptions": [
+          "模型清單須含噪音與非偵測情況。"
+        ],
+        "sourceIds": [
+          "G09-046-P",
+          "G09-046-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "Jiang 等以 19,922、22,797、22,823 Å 三個峰提出 z=10.957±0.001，個別顯著度為 3.3、2.6、5.3σ。後續 Bunker 等用 JADES 得到 10.603，閱讀時採此更新的系統紅移。",
+        "limits": "早期峰值可用來重建當時推論。判斷每個峰的成因還需要二維光譜、天空背景與獨立曝光。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-046-P",
+          "G09-046-A",
+          "G09-046-R"
+        ]
+      },
+      {
+        "claim": "按早期紅移換回三個靜止波長，再按 JADES 紅移預測 1908.73 Å 線的位置約 22147 Å。",
+        "limits": "學院依列出的條件獨立計算。候選峰的顯著度不能直接當峰心權重。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-046-A"
+        ]
+      }
+    ],
+    "methods": [
+      "反推候選線。三峰回推出約 1666.1、1906.6、1908.9 Å，說明早期配線的依據。",
+      "對固定配線估計尺度。將加權殘差平方和對伸長因子微分並設為零。",
+      "用新紅移作外部預測。同一碳線應出現在約 22147 Å，距 22823 Å 約 676 Å。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若在相同波段抽取空白狹縫，出現同等峰組合的頻率有多高？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-046-A"
+        ]
+      },
+      {
+        "question": "加入 JADES 所見其他譜線的非偵測上限，早期各配線模型的後驗會改變多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-046-A",
+          "G09-046-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "三條候選線、兩次紅移與 C III] 1908.73 Å。",
+      "steps": [
+        "對照作者稿。讀早期文獻圖 1、候選線波長與辨識，並對讀 Bunker 等摘要和多線結果（本輯 G09-050）。",
+        "三峰回推出約 1666.1、1906.6、1908.9 Å，說明早期配線的依據。 先核算 λ₀=λobs/11.957，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。候選峰的顯著度不能直接當峰心權重。",
+        "進一步改變假設。把每一條候選線依次移除，檢查共同紅移的穩定性。"
+      ],
+      "baseline": "早期與後續研究各自採用的系統紅移。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "候選峰的顯著度不能直接當峰心權重。",
+        "把每一條候選線依次移除，檢查共同紅移的穩定性。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "按早期紅移換回三個靜止波長，再按 JADES 紅移預測 1908.73 Å 線的位置約 22147 Å。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-046/check.py",
+          "sha256": "3632f49388919ade54dbafd19072f2c781442662e5b4fb9b0a4cb0802fdfa4ce"
+        },
+        "summary": "按早期紅移換回三個靜止波長，再按 JADES 紅移預測 1908.73 Å 線的位置約 22147 Å。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-046-P",
+        "type": "paper",
+        "title": "Evidence for GN-z11 as a luminous galaxy at redshift 10.957",
+        "url": "https://doi.org/10.1038/s41550-020-01275-y",
+        "authors": [
+          "Linhua Jiang",
+          "Nobunari Kashikawa",
+          "Shu Wang 等"
+        ],
+        "year": 2020,
+        "status": "Nature Astronomy",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。",
+        "doi": "10.1038/s41550-020-01275-y"
+      },
+      {
+        "id": "G09-046-A",
+        "type": "manuscript",
+        "title": "Evidence for GN-z11 as a luminous galaxy at redshift 10.957（作者稿）",
+        "url": "https://arxiv.org/pdf/2012.06936",
+        "authors": [
+          "Linhua Jiang",
+          "Nobunari Kashikawa",
+          "Shu Wang 等"
+        ],
+        "year": 2020,
+        "status": "arXiv 2012.06936，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "讀早期文獻圖 1、候選線波長與辨識，並對讀 Bunker 等摘要和多線結果（本輯 G09-050）。"
+      },
+      {
+        "id": "G09-046-I",
+        "type": "institution",
+        "title": "GN-z11 早期光譜研究",
+        "url": "https://english.phy.pku.edu.cn/info/1031/4665.htm",
+        "authors": [
+          "北京大學物理學院"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "Jiang 等作者列北京大學科維理研究所與天文系。研究使用 Keck 的 MOSFIRE 光譜。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-046-R",
+        "type": "paper",
+        "title": "JADES NIRSpec Spectroscopy of GN-z11: Lyman-α emission and possible enhanced nitrogen abundance in a z = 10.60 luminous galaxy",
+        "url": "https://doi.org/10.1051/0004-6361/202346159",
+        "authors": [
+          "Andrew J. Bunker",
+          "Aayush Saxena",
+          "Alex J. Cameron 等"
+        ],
+        "year": 2023,
+        "status": "Astronomy & Astrophysics",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "對讀兩篇 GN-z11 的波長、線種指認與系統紅移。",
+        "doi": "10.1051/0004-6361/202346159"
+      }
+    ],
+    "tags": [
+      "GN-z11",
+      "紅移",
+      "譜線辨識",
+      "Keck"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-046-A",
+        "purpose": "讀早期文獻圖 1、候選線波長與辨識，並對讀 Bunker 等摘要和多線結果（本輯 G09-050）。"
+      },
+      {
+        "sourceId": "G09-046-R",
+        "purpose": "對讀兩篇 GN-z11 的波長、線種指認與系統紅移。"
+      },
+      {
+        "sourceId": "G09-046-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "早期的三條候選線可以給出很小的紅移誤差，為何後續 JADES 仍把 GN-z11 的紅移改為 10.603？",
+      "answer": "峰中心的誤差是在指定線種後估算的。若峰來自噪音或線種配錯，條件誤差便無法代表全部可能性。韋伯更寬波段的多線結果可直接檢查早期指認。",
+      "reasoning": [
+        "所有靜止系譜線共享同一伸長因子。 λobs=(1+z)λ₀。",
+        "將加權殘差平方和對伸長因子微分並設為零。 1+ẑ=Σ(wᵢλ₀ᵢλobs,ᵢ)/Σ(wᵢλ₀ᵢ²)。",
+        "按早期紅移換回三個靜止波長，再按 JADES 紅移預測 1908.73 Å 線的位置約 22147 Å。"
+      ],
+      "boundary": "早期峰值可用來重建當時推論。判斷每個峰的成因還需要二維光譜、天空背景與獨立曝光。",
+      "recallQuestion": "若原先採用的靜止波長增加 1%，觀測波長固定，1+z 如何改變？",
+      "recallAnswer": "新伸長因子是原值除以 1.01，約下降 0.99%。",
+      "sourceIds": [
+        "G09-046-P",
+        "G09-046-A",
+        "G09-046-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-047",
+    "collectionId": "G09",
+    "title": "FAST 毫秒射電暴能量出恆星黑子上空的磁場梯度嗎？",
+    "titleEn": "Starspots as the origin of ultrafast drifting radio bursts from an active M dwarf",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P02",
+      "P03"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionName": "北京大學地球與空間科學學院及 FAST 合作團隊",
+    "institutionRelation": "Zhang、Tian 等列北京大學地球與空間科學學院。團隊分析活躍紅矮星 AD Leo 的射電動態譜。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "Zhang、Tian 等列北京大學地球與空間科學學院。團隊分析活躍紅矮星 AD Leo 的射電動態譜。",
+        "sourceIds": [
+          "G09-047-A",
+          "G09-047-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "FAST 在 1.0–1.5 GHz 觀測到毫秒級快速漂移結構。作者在其源運動模型下推得磁場尺度高度小於恆星半徑的 0.15，支持局部強磁結構。 若訊號追蹤局部電子迴旋頻率，頻率的相對漂移就是磁場的相對變化率。除以沿磁場梯度的速度即可估空間梯度。速度與諧波假設都要寫明。",
+    "researchQuestion": "AD Leo 的射電暴每秒漂移約 8 GHz，怎麼把這個速率換成磁場結構的長度尺度？",
+    "whyFrontier": "不同諧波會改變場強。若傳播延遲改寫時間軸，或同時看到不同發射區，單一移動源的梯度換算會偏移。 若由其他波段限制電子速度，短尺度結論對投影角有多敏感？",
+    "prerequisites": [
+      "洛倫茲力",
+      "鏈式法則",
+      "動態頻譜"
+    ],
+    "formalism": {
+      "equation": "d ln ν/dt=v d ln B/ds",
+      "notation": [
+        "s 是沿路徑距離，v 是路徑速度，n 是諧波階數",
+        "B 用高斯表示，H 是沿路徑磁場變化尺度"
+      ],
+      "assumptions": [
+        "弱相對論修正，B 在此式用特斯拉。",
+        "單一發射區沿穩定場移動。"
+      ],
+      "interpretation": "頻率與場強成正比，比例常數在微分後消去。"
+    },
+    "derivation": [
+      {
+        "title": "從迴旋運動起算",
+        "equation": "νB=eB/(2πmₑ)",
+        "reason": "在 SI 制下將角頻率除以 2π 得每秒圈數。",
+        "assumptions": [
+          "弱相對論修正，B 在此式用特斯拉。"
+        ],
+        "sourceIds": [
+          "G09-047-P",
+          "G09-047-A"
+        ]
+      },
+      {
+        "title": "換算觀測場強",
+        "equation": "ν/MHz≈2.80 n B/G",
+        "reason": "把 1,000 至 1,500 MHz 除以 2.80n 即得場強範圍。",
+        "assumptions": [
+          "訊號來自固定的第 n 諧波。"
+        ],
+        "sourceIds": [
+          "G09-047-P",
+          "G09-047-A"
+        ]
+      },
+      {
+        "title": "對時間取對數導數",
+        "equation": "d ln ν/dt=v d ln B/ds",
+        "reason": "頻率與場強成正比，比例常數在微分後消去。",
+        "assumptions": [
+          "單一發射區沿穩定場移動。"
+        ],
+        "sourceIds": [
+          "G09-047-P",
+          "G09-047-A"
+        ]
+      },
+      {
+        "title": "反解尺度高度",
+        "equation": "H=abs(v)ν/abs(dν/dt)",
+        "reason": "1.25 GHz 除以每秒 8 GHz 得 0.15625 秒，乘速度才是長度。",
+        "assumptions": [
+          "局部斜率在短時段近似穩定。"
+        ],
+        "sourceIds": [
+          "G09-047-P",
+          "G09-047-A"
+        ]
+      },
+      {
+        "title": "與簡單幾何比較",
+        "equation": "B∝r⁻³ ⇒ Hᵣ=r/3",
+        "reason": "徑向偶極標度給出恆星表面約三分之一個星半徑的尺度，較作者估計大。",
+        "assumptions": [
+          "只比較固定磁緯的徑向變化。"
+        ],
+        "sourceIds": [
+          "G09-047-P",
+          "G09-047-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "FAST 在 1.0–1.5 GHz 觀測到毫秒級快速漂移結構。作者在其源運動模型下推得磁場尺度高度小於恆星半徑的 0.15，支持局部強磁結構。",
+        "limits": "不同諧波會改變場強。若傳播延遲改寫時間軸，或同時看到不同發射區，單一移動源的梯度換算會偏移。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-047-P",
+          "G09-047-A"
+        ]
+      },
+      {
+        "claim": "基頻場強約 357–536 G。取 1.25 GHz 和示例速度，得到沿路徑尺度約 4688 km。",
+        "limits": "學院依列出的條件獨立計算。示例速度是教學假設。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-047-A"
+        ]
+      }
+    ],
+    "methods": [
+      "換算觀測場強。把 1,000 至 1,500 MHz 除以 2.80n 即得場強範圍。",
+      "對時間取對數導數。頻率與場強成正比，比例常數在微分後消去。",
+      "反解尺度高度。1.25 GHz 除以每秒 8 GHz 得 0.15625 秒，乘速度才是長度。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若由其他波段限制電子速度，短尺度結論對投影角有多敏感？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-047-A"
+        ]
+      },
+      {
+        "question": "不同觀測夜的漂移符號與圓偏振，能否由同一共轉磁區解釋？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-047-A",
+          "G09-047-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "1,000–1,500 MHz、漂移絕對值 8 GHz/s 與示例速度 30,000 km/s。",
+      "steps": [
+        "對照作者稿。讀電子迴旋頻率關係、動態譜漂移及尺度高度與偶極場比較。",
+        "把 1,000 至 1,500 MHz 除以 2.80n 即得場強範圍。 先核算 ν/MHz≈2.80 n B/G，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。示例速度是教學假設。",
+        "進一步改變假設。逐步改變速度，將 H 對速度作圖並加入漂移誤差。"
+      ],
+      "baseline": "基頻與二次諧波，以及純徑向偶極場。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "示例速度是教學假設。",
+        "逐步改變速度，將 H 對速度作圖並加入漂移誤差。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "基頻場強約 357–536 G。取 1.25 GHz 和示例速度，得到沿路徑尺度約 4688 km。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-047/check.py",
+          "sha256": "23656b0f5a912a897e9cf431a5f203796f6d04c7bd8a6934f3addd5830f35a4e"
+        },
+        "summary": "基頻場強約 357–536 G。取 1.25 GHz 和示例速度，得到沿路徑尺度約 4688 km。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-047-P",
+        "type": "paper",
+        "title": "Starspots as the origin of ultrafast drifting radio bursts from an active M dwarf",
+        "url": "https://doi.org/10.1126/sciadv.adw6116",
+        "authors": [
+          "Jiale Zhang",
+          "Hui Tian",
+          "Stefano Bellotti 等"
+        ],
+        "year": 2025,
+        "status": "Science Advances",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。",
+        "doi": "10.1126/sciadv.adw6116"
+      },
+      {
+        "id": "G09-047-A",
+        "type": "manuscript",
+        "title": "Starspots as the origin of ultrafast drifting radio bursts from an active M dwarf（作者稿）",
+        "url": "https://arxiv.org/pdf/2510.17547v1",
+        "authors": [
+          "Jiale Zhang",
+          "Hui Tian",
+          "Stefano Bellotti 等"
+        ],
+        "year": 2025,
+        "status": "arXiv 2510.17547v1，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "讀電子迴旋頻率關係、動態譜漂移及尺度高度與偶極場比較。"
+      },
+      {
+        "id": "G09-047-I",
+        "type": "institution",
+        "title": "PKU Researchers Discovered Radio Bursts from Starspots with the FAST Telescope",
+        "url": "https://newsen.pku.edu.cn/news_events/news/research/15264.html",
+        "authors": [
+          "北京大學"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "Zhang、Tian 等列北京大學地球與空間科學學院。團隊分析活躍紅矮星 AD Leo 的射電動態譜。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-047-R",
+        "type": "preprint",
+        "title": "Fine structures of radio bursts from flare star AD Leo with FAST observations",
+        "url": "https://arxiv.org/abs/2306.00895",
+        "authors": [
+          "Jiale Zhang 等"
+        ],
+        "year": 2023,
+        "status": "arXiv 首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "延伸對讀。對照較早的 AD Leo 動態譜研究與時間解析度。"
+      }
+    ],
+    "tags": [
+      "FAST",
+      "AD-Leo",
+      "恆星黑子",
+      "電子迴旋脈澤"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-047-A",
+        "purpose": "讀電子迴旋頻率關係、動態譜漂移及尺度高度與偶極場比較。"
+      },
+      {
+        "sourceId": "G09-047-R",
+        "purpose": "延伸對讀。對照較早的 AD Leo 動態譜研究與時間解析度。"
+      },
+      {
+        "sourceId": "G09-047-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "AD Leo 的射電暴每秒漂移約 8 GHz，怎麼把這個速率換成磁場結構的長度尺度？",
+      "answer": "若訊號追蹤局部電子迴旋頻率，頻率的相對漂移就是磁場的相對變化率。除以沿磁場梯度的速度即可估空間梯度。速度與諧波假設都要寫明。",
+      "reasoning": [
+        "在 SI 制下將角頻率除以 2π 得每秒圈數。 νB=eB/(2πmₑ)。",
+        "頻率與場強成正比，比例常數在微分後消去。 d ln ν/dt=v d ln B/ds。",
+        "基頻場強約 357–536 G。取 1.25 GHz 和示例速度，得到沿路徑尺度約 4688 km。"
+      ],
+      "boundary": "不同諧波會改變場強。若傳播延遲改寫時間軸，或同時看到不同發射區，單一移動源的梯度換算會偏移。",
+      "recallQuestion": "若訊號來自二次諧波，推回的磁場與相對梯度各怎麼變？",
+      "recallAnswer": "場強減半。只要諧波階數沿路徑固定，對數梯度不變。",
+      "sourceIds": [
+        "G09-047-P",
+        "G09-047-A",
+        "G09-047-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-048",
+    "collectionId": "G09",
+    "title": "把石墨烯量子點拉成橢圓，為何 s 與 d 軌域開始混合？",
+    "titleEn": "Orbital hybridization in graphene-based artificial atoms",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P05",
+      "M03"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionName": "北京大學與北京師範大學",
+    "institutionRelation": "Mao 等列北京大學量子材料科學中心，論文另列北京師範大學的共同研究團隊。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "Mao 等列北京大學量子材料科學中心，論文另列北京師範大學的共同研究團隊。",
+        "sourceIds": [
+          "G09-048-A",
+          "G09-048-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "作者以掃描穿隧量測觀察石墨烯人造原子的準束縛態。隨侷限勢各向異性增加，混成態的能量分裂增大，並伴有可辨識的空間重分布。 橢圓形變的最低角向分量帶有兩倍方位角。它能把相差兩個角動量單位的分量連起來。靠近簡併時，小耦合就能明顯改變空間圖樣。",
+    "researchQuestion": "圓形侷限勢變成橢圓後，哪些原本被對稱性排除的軌域耦合會出現？",
+    "whyFrontier": "二態模型展示選擇律與避交叉。真實石墨烯還有贗自旋、漏逸線寬及多軌域耦合，單看能量間距無法唯一反推耦合。 能否以空間態密度的節線移動，獨立估出失諧與混成角？",
+    "prerequisites": [
+      "角動量選擇律",
+      "簡併微擾",
+      "局域態密度"
+    ],
+    "formalism": {
+      "equation": "⟨m′∣cos(2φ)∣m⟩=(δₘ′,ₘ₊₂+δₘ′,ₘ₋₂)/2",
+      "notation": [
+        "r₁、r₂ 是短與長半徑，φ 是方位角",
+        "V 是有效混成矩陣元，δ 是未耦合能量差"
+      ],
+      "assumptions": [
+        "半徑取正且 r₂≥r₁。",
+        "只展示純角向基底，徑向重疊另計。"
+      ],
+      "interpretation": "把餘弦拆成兩個指數並用角向正交性，s 型分量因此可連到 d 型分量。"
+    },
+    "derivation": [
+      {
+        "title": "建立形變量",
+        "equation": "η=(r₂−r₁)/(r₂+r₁)",
+        "reason": "同時放大兩個半徑不改變 η，可在不同大小的量子點間比較形狀。",
+        "assumptions": [
+          "半徑取正且 r₂≥r₁。"
+        ],
+        "sourceIds": [
+          "G09-048-P",
+          "G09-048-A"
+        ]
+      },
+      {
+        "title": "展開角向勢",
+        "equation": "δU≈u₂(r)cos(2φ)",
+        "reason": "橢圓旋轉半圈後重合，取最低非平凡角向諧波。",
+        "assumptions": [
+          "弱形變，座標軸沿主軸。"
+        ],
+        "sourceIds": [
+          "G09-048-P",
+          "G09-048-A"
+        ]
+      },
+      {
+        "title": "計算選擇律",
+        "equation": "⟨m′∣cos(2φ)∣m⟩=(δₘ′,ₘ₊₂+δₘ′,ₘ₋₂)/2",
+        "reason": "把餘弦拆成兩個指數並用角向正交性，s 型分量因此可連到 d 型分量。",
+        "assumptions": [
+          "只展示純角向基底，徑向重疊另計。"
+        ],
+        "sourceIds": [
+          "G09-048-P",
+          "G09-048-A"
+        ]
+      },
+      {
+        "title": "對角化二態矩陣",
+        "equation": "ΔE=√(δ²+4 abs(V)²)",
+        "reason": "由兩個對角能量與共軛非對角耦合寫出特徵多項式，兩根差即為分裂。",
+        "assumptions": [
+          "附近只有兩個主導態。"
+        ],
+        "sourceIds": [
+          "G09-048-P",
+          "G09-048-A"
+        ]
+      },
+      {
+        "title": "判斷可辨識性",
+        "equation": "δ=0 ⇒ ΔE=2 abs(V)",
+        "reason": "只有在裸能級對齊時，間距的一半才直接給出耦合大小。",
+        "assumptions": [
+          "線寬小於可辨間距。"
+        ],
+        "sourceIds": [
+          "G09-048-P",
+          "G09-048-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者以掃描穿隧量測觀察石墨烯人造原子的準束縛態。隨侷限勢各向異性增加，混成態的能量分裂增大，並伴有可辨識的空間重分布。",
+        "limits": "二態模型展示選擇律與避交叉。真實石墨烯還有贗自旋、漏逸線寬及多軌域耦合，單看能量間距無法唯一反推耦合。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-048-P",
+          "G09-048-A"
+        ]
+      },
+      {
+        "claim": "原圖半徑給 η≈0.158。教學例反推耦合 4 meV，若忽略失諧會估成 5 meV。",
+        "limits": "學院依列出的條件獨立計算。半徑比直接取自圖說近似值，能量例為假設。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-048-A"
+        ]
+      }
+    ],
+    "methods": [
+      "展開角向勢。橢圓旋轉半圈後重合，取最低非平凡角向諧波。",
+      "計算選擇律。把餘弦拆成兩個指數並用角向正交性，s 型分量因此可連到 d 型分量。",
+      "對角化二態矩陣。由兩個對角能量與共軛非對角耦合寫出特徵多項式，兩根差即為分裂。"
+    ],
+    "openQuestions": [
+      {
+        "question": "能否以空間態密度的節線移動，獨立估出失諧與混成角？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-048-A"
+        ]
+      },
+      {
+        "question": "若穿隧造成兩態線寬不同，複數極點與實測峰值的避交叉如何偏離？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-048-A",
+          "G09-048-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "原圖示例半徑約 8、11 nm。能量另採 6、10 meV 的教學例。",
+      "steps": [
+        "對照作者稿。查讀量子點半徑、歸一化各向異性定義、掃描穿隧圖樣與能級分裂。下列是簡化角向投影。",
+        "橢圓旋轉半圈後重合，取最低非平凡角向諧波。 先核算 δU≈u₂(r)cos(2φ)，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。半徑比直接取自圖說近似值，能量例為假設。",
+        "進一步改變假設。固定耦合掃描失諧，對照最小間距與線寬。"
+      ],
+      "baseline": "圓形極限與零失諧極限。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "半徑比直接取自圖說近似值，能量例為假設。",
+        "固定耦合掃描失諧，對照最小間距與線寬。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "原圖半徑給 η≈0.158。教學例反推耦合 4 meV，若忽略失諧會估成 5 meV。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-048/check.py",
+          "sha256": "ae04011906fd80e265c8ecd0cc9986af9e7d8503ee9a8fcd0bb0e14307bdafa2"
+        },
+        "summary": "原圖半徑給 η≈0.158。教學例反推耦合 4 meV，若忽略失諧會估成 5 meV。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-048-P",
+        "type": "paper",
+        "title": "Orbital hybridization in graphene-based artificial atoms",
+        "url": "https://doi.org/10.1038/s41586-025-08620-z",
+        "authors": [
+          "Yue Mao",
+          "Hui-Ying Ren",
+          "Xiao-Feng Zhou 等"
+        ],
+        "year": 2025,
+        "status": "Nature",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。",
+        "doi": "10.1038/s41586-025-08620-z"
+      },
+      {
+        "id": "G09-048-A",
+        "type": "manuscript",
+        "title": "Orbital hybridization in graphene-based artificial atoms（作者稿）",
+        "url": "https://arxiv.org/pdf/2509.04012",
+        "authors": [
+          "Yue Mao",
+          "Hui-Ying Ren",
+          "Xiao-Feng Zhou 等"
+        ],
+        "year": 2025,
+        "status": "arXiv 2509.04012，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀量子點半徑、歸一化各向異性定義、掃描穿隧圖樣與能級分裂。下列是簡化角向投影。"
+      },
+      {
+        "id": "G09-048-I",
+        "type": "institution",
+        "title": "Quantum leap: graphene unlocks orbital hybridization",
+        "url": "https://newsen.pku.edu.cn/news_events/news/research/14784.html",
+        "authors": [
+          "北京大學"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "Mao 等列北京大學量子材料科學中心，論文另列北京師範大學的共同研究團隊。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-048-R",
+        "type": "paper",
+        "title": "Chiral tunnelling and the Klein paradox in graphene",
+        "url": "https://doi.org/10.1038/nphys384",
+        "authors": [
+          "M. I. Katsnelson",
+          "K. S. Novoselov",
+          "A. K. Geim"
+        ],
+        "year": 2006,
+        "status": "Nature Physics",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "延伸對讀。閱讀石墨烯穿隧的角度依賴，追問準束縛態為何有有限線寬。",
+        "doi": "10.1038/nphys384"
+      }
+    ],
+    "tags": [
+      "石墨烯",
+      "人造原子",
+      "軌域混成",
+      "避交叉"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-048-A",
+        "purpose": "查讀量子點半徑、歸一化各向異性定義、掃描穿隧圖樣與能級分裂。下列是簡化角向投影。"
+      },
+      {
+        "sourceId": "G09-048-R",
+        "purpose": "延伸對讀。閱讀石墨烯穿隧的角度依賴，追問準束縛態為何有有限線寬。"
+      },
+      {
+        "sourceId": "G09-048-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "圓形侷限勢變成橢圓後，哪些原本被對稱性排除的軌域耦合會出現？",
+      "answer": "橢圓形變的最低角向分量帶有兩倍方位角。它能把相差兩個角動量單位的分量連起來。靠近簡併時，小耦合就能明顯改變空間圖樣。",
+      "reasoning": [
+        "同時放大兩個半徑不改變 η，可在不同大小的量子點間比較形狀。 η=(r₂−r₁)/(r₂+r₁)。",
+        "把餘弦拆成兩個指數並用角向正交性，s 型分量因此可連到 d 型分量。 ⟨m′∣cos(2φ)∣m⟩=(δₘ′,ₘ₊₂+δₘ′,ₘ₋₂)/2。",
+        "原圖半徑給 η≈0.158。教學例反推耦合 4 meV，若忽略失諧會估成 5 meV。"
+      ],
+      "boundary": "二態模型展示選擇律與避交叉。真實石墨烯還有贗自旋、漏逸線寬及多軌域耦合，單看能量間距無法唯一反推耦合。",
+      "recallQuestion": "若裸失諧為 6 meV、實測分裂為 10 meV，二態模型給出的耦合是多少？",
+      "recallAnswer": "由平方差開根號再除二，得到 4 meV。",
+      "sourceIds": [
+        "G09-048-P",
+        "G09-048-A",
+        "G09-048-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-049",
+    "collectionId": "G09",
+    "title": "兩顆小紅點同時發出強 X 光，足以證明它們正在變成類星體嗎？",
+    "titleEn": "The discovery of two little red dots in transition into quasars",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P02",
+      "M06"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionName": "北京大學科維理研究所與國際合作團隊",
+    "institutionRelation": "Fu、Zhang、Jiang 等列北京大學天文系與科維理研究所。團隊對照 JWST 光譜、影像及其他波段。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "Fu、Zhang、Jiang 等列北京大學天文系與科維理研究所。團隊對照 JWST 光譜、影像及其他波段。",
+        "sourceIds": [
+          "G09-049-A",
+          "G09-049-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "Fu 等研究兩個具有小紅點光譜特徵、同時有 X 光、電波及中紅外訊號的天體。作者稿列出兩者的 2–10 keV 觀測光度為 2.6×10⁴⁴ 與 8.9×10⁴⁴ erg/s。 先把空間上延展的光與點源分開，再以寬線及高能輻射檢查中心吸積。多波段觀測支持正在顯露的活動星系核。要驗證演化順序還需要母體樣本與選擇函數。",
+    "researchQuestion": "如何在兩個小紅點中區分宿主星光、被遮蔽的吸積源與可能的演化階段？",
+    "whyFrontier": "兩個特選天體能支持過渡階段假說。若視線傾角或吸收柱密度不同，同類系統也可能展現不同光譜，樣本本身無法給出演化壽命。 能否用多時段 X 光硬度與寬線變化的時間延遲區分吸收層散去和吸積率上升？",
+    "prerequisites": [
+      "光譜能量分布",
+      "點擴散函數",
+      "輻射傳輸"
+    ],
+    "formalism": {
+      "equation": "Fobs(E)=Fint(E) exp[−Nᴴσ(E)]",
+      "notation": [
+        "F 是波段通量，Dᴸ 是光度距離，K 將觀測帶換到指定靜止帶",
+        "Nᴴ 是氫柱密度，σ 是能量相關的有效截面"
+      ],
+      "assumptions": [
+        "每個波段獨立校準 Pλ。",
+        "簡化為前景吸收屏，忽略散射回填。"
+      ],
+      "interpretation": "吸收隨能量改變，光譜曲率因此能限制柱密度。"
+    },
+    "derivation": [
+      {
+        "title": "拆開空間分量",
+        "equation": "Iλ=Pλ∗(aλδ+Gλ)+噪音",
+        "reason": "點源和延展宿主都要先與相同的點擴散函數卷積才能比較。",
+        "assumptions": [
+          "每個波段獨立校準 Pλ。"
+        ],
+        "sourceIds": [
+          "G09-049-P",
+          "G09-049-A"
+        ]
+      },
+      {
+        "title": "把通量換成光度",
+        "equation": "L=4πDᴸ² F K",
+        "reason": "距離平方修正幾何稀釋，帶通修正取決於光譜形狀。",
+        "assumptions": [
+          "採各向同性等效光度。"
+        ],
+        "sourceIds": [
+          "G09-049-P",
+          "G09-049-A"
+        ]
+      },
+      {
+        "title": "追蹤吸收",
+        "equation": "Fobs(E)=Fint(E) exp[−Nᴴσ(E)]",
+        "reason": "吸收隨能量改變，光譜曲率因此能限制柱密度。",
+        "assumptions": [
+          "簡化為前景吸收屏，忽略散射回填。"
+        ],
+        "sourceIds": [
+          "G09-049-P",
+          "G09-049-A"
+        ]
+      },
+      {
+        "title": "比較同帶光度",
+        "equation": "L₂/L₁=8.9/2.6≈3.42",
+        "reason": "相同單位與十的冪次相消，得到觀測亮度經距離校正後的比值。",
+        "assumptions": [
+          "同用作者稿的觀測光度定義。"
+        ],
+        "sourceIds": [
+          "G09-049-P",
+          "G09-049-A"
+        ]
+      },
+      {
+        "title": "檢查內禀比值",
+        "equation": "L₂,int/L₁,int=(L₂/L₁)exp(τ₂−τ₁)",
+        "reason": "若有效光深不同，觀測比值還須乘上差分吸收修正。",
+        "assumptions": [
+          "用單一有效光深近似整個波段。"
+        ],
+        "sourceIds": [
+          "G09-049-P",
+          "G09-049-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "Fu 等研究兩個具有小紅點光譜特徵、同時有 X 光、電波及中紅外訊號的天體。作者稿列出兩者的 2–10 keV 觀測光度為 2.6×10⁴⁴ 與 8.9×10⁴⁴ erg/s。",
+        "limits": "兩個特選天體能支持過渡階段假說。若視線傾角或吸收柱密度不同，同類系統也可能展現不同光譜，樣本本身無法給出演化壽命。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-049-P",
+          "G09-049-A"
+        ]
+      },
+      {
+        "claim": "依作者稿重算觀測光度比為 3.423。若第二源多承受 ln 2 的光深，模型中的內禀比為 6.846。",
+        "limits": "學院依列出的條件獨立計算。光深差是敏感度例，未由光譜擬合。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-049-A"
+        ]
+      }
+    ],
+    "methods": [
+      "把通量換成光度。距離平方修正幾何稀釋，帶通修正取決於光譜形狀。",
+      "追蹤吸收。吸收隨能量改變，光譜曲率因此能限制柱密度。",
+      "比較同帶光度。相同單位與十的冪次相消，得到觀測亮度經距離校正後的比值。"
+    ],
+    "openQuestions": [
+      {
+        "question": "能否用多時段 X 光硬度與寬線變化的時間延遲區分吸收層散去和吸積率上升？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-049-A"
+        ]
+      },
+      {
+        "question": "把典型亮類星體與小紅點放入同一通量限制樣本後，過渡候選體所占比例如何改變？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-049-A",
+          "G09-049-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "作者稿兩個觀測光度，另設有效光深差為 ln 2。",
+      "steps": [
+        "對照作者稿。查讀作者稿影像分解、Chandra 光度與吸收柱密度段落，並核對 2026 年正式篇名。算例沿用作者稿第一版的數值。",
+        "距離平方修正幾何稀釋，帶通修正取決於光譜形狀。 先核算 L=4πDᴸ² F K，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。光深差是敏感度例，未由光譜擬合。",
+        "進一步改變假設。把有效光深換成能量相依截面並對能帶積分。"
+      ],
+      "baseline": "兩源受到同樣衰減時的光度比。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "光深差是敏感度例，未由光譜擬合。",
+        "把有效光深換成能量相依截面並對能帶積分。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "依作者稿重算觀測光度比為 3.423。若第二源多承受 ln 2 的光深，模型中的內禀比為 6.846。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-049/check.py",
+          "sha256": "5e7955c89b9c17fcd0d70c6c06231da2fac7f032b47e6803b7ee1998461f9842"
+        },
+        "summary": "依作者稿重算觀測光度比為 3.423。若第二源多承受 ln 2 的光深，模型中的內禀比為 6.846。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-049-P",
+        "type": "paper",
+        "title": "The discovery of two little red dots in transition into quasars",
+        "url": "https://doi.org/10.1038/s41550-026-02885-8",
+        "authors": [
+          "Shuqi Fu",
+          "Zijian Zhang",
+          "Danyang Jiang 等"
+        ],
+        "year": 2026,
+        "status": "Nature Astronomy",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。",
+        "doi": "10.1038/s41550-026-02885-8"
+      },
+      {
+        "id": "G09-049-A",
+        "type": "manuscript",
+        "title": "Discovery of two little red dots transitioning into quasars（作者稿第一版）",
+        "url": "https://arxiv.org/pdf/2512.02096v1",
+        "authors": [
+          "Shuqi Fu",
+          "Zijian Zhang",
+          "Danyang Jiang 等"
+        ],
+        "year": 2025,
+        "status": "arXiv 2512.02096v1，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀作者稿影像分解、Chandra 光度與吸收柱密度段落，並核對 2026 年正式篇名。算例沿用作者稿第一版的數值。"
+      },
+      {
+        "id": "G09-049-I",
+        "type": "institution",
+        "title": "Observations Reveal Little Red Dots as Growing Supermassive Black Holes",
+        "url": "https://kiaa.pku.edu.cn/info/1031/12032.htm",
+        "authors": [
+          "北京大學科維理天文與天體物理研究所"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "Fu、Zhang、Jiang 等列北京大學天文系與科維理研究所。團隊對照 JWST 光譜、影像及其他波段。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-049-R",
+        "type": "paper",
+        "title": "An ultraluminous quasar with a twelve-billion-solar-mass black hole at redshift 6.30",
+        "url": "https://doi.org/10.1038/nature14241",
+        "authors": [
+          "Xue-Bing Wu",
+          "Feige Wang",
+          "Xiaohui Fan 等"
+        ],
+        "year": 2015,
+        "status": "Nature",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對篇名與書目，供比較相關方法及測量背景。",
+        "doi": "10.1038/nature14241"
+      }
+    ],
+    "tags": [
+      "小紅點",
+      "JWST",
+      "活動星系核",
+      "X射線"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-049-A",
+        "purpose": "查讀作者稿影像分解、Chandra 光度與吸收柱密度段落，並核對 2026 年正式篇名。算例沿用作者稿第一版的數值。"
+      },
+      {
+        "sourceId": "G09-049-R",
+        "purpose": "核對篇名與書目，供比較相關方法及測量背景。"
+      },
+      {
+        "sourceId": "G09-049-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "如何在兩個小紅點中區分宿主星光、被遮蔽的吸積源與可能的演化階段？",
+      "answer": "先把空間上延展的光與點源分開，再以寬線及高能輻射檢查中心吸積。多波段觀測支持正在顯露的活動星系核。要驗證演化順序還需要母體樣本與選擇函數。",
+      "reasoning": [
+        "點源和延展宿主都要先與相同的點擴散函數卷積才能比較。 Iλ=Pλ∗(aλδ+Gλ)+噪音。",
+        "吸收隨能量改變，光譜曲率因此能限制柱密度。 Fobs(E)=Fint(E) exp[−Nᴴσ(E)]。",
+        "依作者稿重算觀測光度比為 3.423。若第二源多承受 ln 2 的光深，模型中的內禀比為 6.846。"
+      ],
+      "boundary": "兩個特選天體能支持過渡階段假說。若視線傾角或吸收柱密度不同，同類系統也可能展現不同光譜，樣本本身無法給出演化壽命。",
+      "recallQuestion": "若第二個天體的有效光深多 ln 2，內禀光度比是多少？",
+      "recallAnswer": "需要把觀測比值再乘二，約為 6.85。",
+      "sourceIds": [
+        "G09-049-P",
+        "G09-049-A",
+        "G09-049-R"
+      ]
+    }
+  }
+]

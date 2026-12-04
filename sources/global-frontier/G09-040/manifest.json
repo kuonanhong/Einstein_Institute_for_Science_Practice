@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-040",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-040/check.py",
+      "sha256": "d24b79b0a274f474fedf3a27c36e96c187228d781ee5baf5f3091ab3c5f0709e"
+    },
+    "summary": "以取整橫向值算得 gₓᵧ 約 0.9905，霍爾角約 84.4°。保留與原文平台相差約 0.0035 的結果。"
+  },
+  "notes": [
+    "對照圖 2A–D 的零場閘壓掃描與電導換算，並讀高場耗散討論。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

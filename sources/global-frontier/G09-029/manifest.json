@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-029",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-029/check.py",
+      "sha256": "5826968ad79ef332b4e75932ee379ac12f70327a868d0fc917eea48c0af7a096"
+    },
+    "summary": "從作者稿的 Q 範圍計算薄盤線性增長率"
+  },
+  "notes": [
+    "核對期刊摘要、作者稿摘要與校方說明。以下 Q 範圍採作者稿的薄盤估計。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "Q=0.2, growth/kappa=4.89898\nQ=0.3, growth/kappa=3.17980"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-019",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-019/check.py",
+      "sha256": "fc69f0f5911d036b90ae6e7499b84e2c8741b68392ec02306ba583f38c45e0f9"
+    },
+    "summary": "枚舉三位重複碼全部錯誤，檢驗同症候的兩個邏輯解。這是二元通道教學例。 程式輸出 syndrome 10 [(0, 1, 1), (1, 0, 0)]。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。枚舉三位重複碼全部錯誤，檢驗同症候的兩個邏輯解。這是二元通道教學例。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

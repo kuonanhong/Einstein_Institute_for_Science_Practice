@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-032",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-032/check.py",
+      "sha256": "ce2e1d2ede77b24eeabcc269dd3789765eda70e3273043e54b60878d4d7ff477"
+    },
+    "summary": "以合成角掃描驗證奇偶分解與一、三次係數"
+  },
+  "notes": [
+    "核對公開正文圖 2、圖 3、方位角反對稱化及零場剩磁訊號。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "Synthetic harmonic amplitudes: [0.2, 0.0, 1.0]"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-026",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-026/check.py",
+      "sha256": "4bb92e9e78ad04811cdfcdfcc6fc0a79cc1b56c0f0ed3989908b51f88ec2c765"
+    },
+    "summary": "核對摘要中共同基準的溫差，另用自訂短波通量檢查一階近似漏掉的交叉項。 程式輸出 published scenario contrast -1.0 C, illustrative correction 0.15 W/m2。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。核對摘要中共同基準的溫差，另用自訂短波通量檢查一階近似漏掉的交叉項。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

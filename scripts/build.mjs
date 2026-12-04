@@ -34,6 +34,17 @@ with ZipFile('exports/xiaoguo-knowledge-cards.zip','w') as z:
 const anthology=ds=>ds.map(d=>R.markdown(d,data.practiceResults,data.originalReproductions)).join('\n\n---\n\n');
 for(const {id,label} of data.globalCollections){
   const dossiers=globalDossiers.filter(d=>d.collectionId===id);
+  const site='https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/';
+  const readingList=dossiers.map(d=>{
+    const paper=d.sources.find(s=>['paper','preprint'].includes(s.type));
+    return {
+      id:d.id,institution:d.institutionName,year:paper.year,paper:paper.title,authors:paper.authors,
+      doi:paper.doi,url:paper.url,question:d.researchQuestion,guide:site+'#/frontier/'+d.id,
+      card:d.knowledgeCard?site+'#/cards/'+d.id:'',check:d.reproduction.tableCheck?.summary,
+      steps:d.derivation.length,references:d.sources.length
+    };
+  });
+  write(`exports/global-${id}-papers.csv`,C.csv(readingList,Object.keys(readingList[0])));
   const references=dossiers.flatMap(d=>d.sources.map(source=>({
     dossierId:d.id,dossierTitle:d.title,institution:d.institutionName,...source,
     derivationSteps:d.derivation.flatMap((step,i)=>step.sourceIds.includes(source.id)?[i+1]:[]),

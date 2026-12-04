@@ -1,0 +1,24 @@
+{
+  "dossierId": "G09-009",
+  "checkedOn": "2026-12-05",
+  "files": [
+    {
+      "path": "sources/global-frontier/G09-009/wbm-inventory.json",
+      "sha256": "478970a41198b8ea021b714eaadc3c6e5909d813c6ab66c7a0ee44412c65f3e9",
+      "url": "https://ndownloader.figshare.com/files/50005317",
+      "license": "本站獨立計算的統計摘要，原始資料請依 Figshare 作者條款取得。",
+      "description": "依 Bowen Deng 的 WBM high energy states 逐材料彙整構形數、力分量數及力平方和。從 Figshare 下載檔案 50005317，MD5 f55bff9e1ca3fda509d75d0184788099 與作者紀錄相符。SHA-256 為 d474db258b4038f4d58294d7a297b2181262dd7a988926826f00b5a0a92f9019。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-009/check.py",
+      "sha256": "55406541a3389a2bb13f271c8a63924164b79a476b87fee4e1177bba2370596d"
+    },
+    "summary": "已核對作者公開檔案，讀得 979 個材料鍵、9,308 個構形與 214,554 個 DFT 力分量。原檔沒有三模型的預測力。"
+  },
+  "notes": [
+    "原文圖五描述抽樣 1,000 種材料、各 10 個高能態。公開檔案中有 821 個鍵含十個構形，其餘鍵各有一至九個。差異原因及模型實際納入筆數須另查。",
+    "以 python3 check.py 檢查隨附摘要。從 Figshare 取得原 JSON 後，另執行 python3 check.py --source WBM_high_energy_states.json 比對雜湊、欄位、原子與力的數量及逐材料平方和。"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-024",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-024/check.py",
+      "sha256": "7cb54e5f150ec0b977af2d0d4ceb12673bb761ab7d595c73a6e186908de2646c"
+    },
+    "summary": "對兩組自訂滑速時間序列做梯形積分，檢驗相同總滑移對應不同時序。 程式輸出 one pulse 4.0 m, two pulses 4.0 m。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。對兩組自訂滑速時間序列做梯形積分，檢驗相同總滑移對應不同時序。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

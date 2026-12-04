@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-004",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-004/check.py",
+      "sha256": "dacee802e97ecdd25304f24a875defff854d3ffcae1c9c1d2ce9a9cbca3a4742"
+    },
+    "summary": "用無因次負載掃描核對匹配點。若維持 350 mW/m² 十小時，條件能量為 3.50 Wh/m²。"
+  },
+  "notes": [
+    "已算固定溫差的負載最適值與條件能量。未重建戶外時序。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

@@ -4,6 +4,468 @@
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；MIT／Apache 程式授權全文隨相應目錄保存。其他權利聲明以原來源為準。
 
+## G09-001 伴星最暗時的幾個測點，怎麼縮小中子星質量的誤差？
+
+Roger W. Romani, Maya Beleznay, Alexei V. Filippenko, Thomas G. Brink, WeiKang Zheng. [PSR J0952-0607: Tightening a Record-high Neutron Star Mass](https://doi.org/10.3847/1538-4357/ae28c5). 2026.
+
+Roger W. Romani 等. [PSR J0952-0607: Tightening a Record-High Neutron Star Mass](https://arxiv.org/html/2512.05099v1). 2025.
+
+Roger W. Romani 等. [PSR J0952-0607: The Fastest and Heaviest Known Galactic Neutron Star](https://arxiv.org/abs/2207.05124). 2022.
+
+[材料清單與 SHA-256](G09-001/manifest.json)
+
+## G09-002 預測區間連續失準時，該調得多快？
+
+Isaac Gibbs, Emmanuel Candès. [Conformal Inference for Online Prediction with Arbitrary Distribution Shifts](https://www.jmlr.org/papers/v25/22-1218.html). 2024.
+
+Isaac Gibbs, Emmanuel Candès. [Conformal Inference for Online Prediction with Arbitrary Distribution Shifts](https://arxiv.org/abs/2208.08401). 2022.
+
+Isaac Gibbs, Emmanuel Candès. [Adaptive Conformal Inference Under Distribution Shift](https://papers.neurips.cc/paper_files/paper/2021/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf). 2021.
+
+[材料清單與 SHA-256](G09-002/manifest.json)
+
+## G09-003 把氣溫地圖換成「距離升溫兩度還有幾年」
+
+Elizabeth A Barnes, Noah S Diffenbaugh, Sonia I Seneviratne. [Combining climate models and observations to predict the time remaining until regional warming thresholds are reached](https://doi.org/10.1088/1748-9326/ad91ca). 2025.
+
+[材料清單與 SHA-256](G09-003/manifest.json)
+
+## G09-004 朝夜空散熱，怎樣同時保住溫差和電流？
+
+Sid Assawaworrarit, Ming Zhou, Lingling Fan, Shanhui Fan. [Nighttime electric power generation at a density of 350 mW/m² via radiative cooling](https://doi.org/10.1016/j.xcrp.2024.102362). 2025.
+
+Zunaid Omair 等. [Radiative-cooling-based nighttime electricity generation with power density exceeding 100 mW/m²](https://doi.org/10.1016/j.isci.2022.104858). 2022.
+
+Lingling Fan, Wei Li, Weiliang Jin, Meir Orenstein, Shanhui Fan. [Maximal nighttime electrical power generation via optimal radiative cooling](https://doi.org/10.1364/OE.397714). 2020.
+
+[材料清單與 SHA-256](G09-004/manifest.json)
+
+## G09-005 圓偏振度 0.5，能從中讀出多少能谷動力學？
+
+Feng Pan, Xin Li, Amalya C. Johnson, Scott Dhuey, Ashley Saunders, Meng-Xia Hu, Jefferson P. Dixon, Sahil Dagli, Sze-Cheung Lau, Tingting Weng, Chih-Yi Chen, Jun-Hao Zeng, Rajas Apte, Tony F. Heinz, Fang Liu, Zi-Lan Deng, Jennifer A. Dionne. [Room-temperature valley-selective emission in Si-MoSe₂ heterostructures enabled by high-quality-factor chiroptical cavities](https://doi.org/10.1038/s41467-025-66502-4). 2025.
+
+[材料清單與 SHA-256](G09-005/manifest.json)
+
+## G09-006 光能在兩面鏡間往返幾百萬次，怎樣從衰減曲線讀出來？
+
+Tony Zhang, Michelle Wu, Sam R. Cohen, Lin Xin, Debadri Das, Kevin K.S. Multani, Nolan Peard, Anne-Marie Valente-Feliciano, Paul B. Welander, Amir H. Safavi-Naeini, Emilio A. Nanni, Monika Schleier-Smith. [Optically accessible high-finesse millimeter-wave resonator for cavity quantum electrodynamics with atom arrays](https://doi.org/10.1103/4b8v-qdcj). 2025.
+
+Tony Zhang 等. [Optically accessible high-finesse millimeter-wave resonator for cavity quantum electrodynamics with atom arrays](https://arxiv.org/html/2506.05804v1). 2025.
+
+[材料清單與 SHA-256](G09-006/manifest.json)
+
+## G09-007 一種螢幕畫不出的顏色，怎樣用配色實驗檢驗？
+
+James Fong, Hannah K. Doyle, Congli Wang, Alexandra E. Boehm, Sofie R. Herbeck, Vimal Prabhu Pandiyan, Brian P. Schmidt, Pavan Tiruveedhula, John E. Vanston, William S. Tuten, Ramkumar Sabesan, Austin Roorda, Ren Ng. [Novel color via stimulation of individual photoreceptors at population scale](https://doi.org/10.1126/sciadv.adu1052). 2025.
+
+[材料清單與 SHA-256](G09-007/manifest.json)
+
+## G09-008 勢阱中心能量最低，三個電子為什麼在外圍排成三角形？
+
+Hongyuan Li, Ziyu Xiang, Aidan P. Reddy, Trithep Devakul, Renee Sailus, Rounak Banerjee, Takashi Taniguchi, Kenji Watanabe, Sefaattin Tongay, Alex Zettl, Liang Fu, Michael F. Crommie, Feng Wang. [Wigner molecular crystals from multielectron moiré artificial atoms](https://doi.org/10.1126/science.adk1348). 2024.
+
+Aidan P. Reddy, Trithep Devakul, Liang Fu. [Artificial atoms, Wigner molecules, and emergent Kagome lattice in semiconductor moiré superlattices](https://arxiv.org/abs/2301.00799). 2023.
+
+[材料清單與 SHA-256](G09-008/manifest.json)
+
+## G09-009 原子力預測偏小，為何高頻聲子也可能偏低？
+
+Bowen Deng, Yunyeong Choi, Peichen Zhong, Janosh Riebesell, Shashwat Anand, Zhuohan Li, KyuJung Jun, Kristin A. Persson, Gerbrand Ceder. [Systematic softening in universal machine learning interatomic potentials](https://doi.org/10.1038/s41524-024-01500-6). 2025.
+
+[材料清單與 SHA-256](G09-009/manifest.json)
+
+## G09-010 鄰星造成的一毫角秒偏差，怎樣改變孤立黑洞的質量估計？
+
+Casey Y. Lam, Jessica R. Lu. [A Reanalysis of the Isolated Black Hole Candidate OGLE-2011-BLG-0462/MOA-2011-BLG-191](https://doi.org/10.3847/1538-4357/aced4a). 2023.
+
+Casey Y. Lam, Jessica R. Lu. [A re-analysis of the isolated black hole candidate OGLE-2011-BLG-0462/MOA-2011-BLG-191](https://arxiv.org/pdf/2308.03302). 2023.
+
+Kailash C. Sahu 等. [OGLE-2011-BLG-0462: An Isolated Stellar-Mass Black Hole Confirmed Using New HST Astrometry and Updated Photometry](https://arxiv.org/abs/2503.07820). 2025.
+
+Casey Y. Lam 等. [An isolated mass gap black hole or neutron star detected with astrometric microlensing](https://arxiv.org/abs/2202.01903). 2022.
+
+[材料清單與 SHA-256](G09-010/manifest.json)
+
+## G09-011 只看校準樣本，怎樣替下一筆資料預留風險？
+
+Anastasios N. Angelopoulos, Stephen Bates, Adam Fisch, Lihua Lei, Tal Schuster. [Conformal Risk Control](https://openreview.net/forum?id=33XGfHLtZg). 2024.
+
+Anastasios N. Angelopoulos. [Conformal Risk Control for Non-Monotonic Losses](https://arxiv.org/abs/2602.20151). 2026.
+
+[材料清單與 SHA-256](G09-011/manifest.json)
+
+## G09-012 八十一萬個小地震機制解，能反推出地殼承受幾兆帕嗎？
+
+Yifang Cheng, Roland Bürgmann, Taka'aki Taira, Zonghu Liao, Richard M. Allen. [Stress Model of California: Fault-Stress Interactions Across a Complex Plate Boundary System From Focal Mechanisms of Small Earthquakes](https://doi.org/10.1029/2025JB032164). 2026.
+
+[材料清單與 SHA-256](G09-012/manifest.json)
+
+## G09-013 鋨氧化物摻入電子後仍然絕緣，核磁共振怎麼辨認局域電荷的跳遷？
+
+Lorenzo Celiberti, Dario Fiore Mosca, Giuseppe Allodi, Leonid V Pourovskii 等. [Spin-orbital Jahn-Teller bipolarons](https://doi.org/10.1038/s41467-024-46621-0). 2024.
+
+Jagadesh Kopula Kesavan, Dario Fiore Mosca, Samuele Sanna, Francesco Borgatti 等. [Doping Evolution of the Local Electronic and Structural Properties of the Double Perovskite Ba2Na1–xCaxOsO6](https://doi.org/10.1021/acs.jpcc.0c04807). 2020.
+
+Rong Cong, Erick Garcia, Paola C. Forino, Anna Tassetti 等. [Effects of charge doping on Mott insulator with strong spin-orbit coupling, Ba2Na1−xCaxOsO6](https://doi.org/10.1103/PhysRevMaterials.7.084409). 2023.
+
+[材料清單與 SHA-256](G09-013/manifest.json)
+
+## G09-014 關掉磁場後，怎麼判斷籠目超導體的橫向溫差來自時間反演對稱破缺？
+
+Hiroki Yoshida, Hikaru Takeda, Jian Yan, Yui Kanemori 等. [Observation of anomalous thermal Hall effect in a Kagome superconductor](https://doi.org/10.1126/sciadv.adu2973). 2025.
+
+Vudtiwat Ngampruetikorn, J. A. Sauls. [Impurity-Induced Anomalous Thermal Hall Effect in Chiral Superconductors](https://doi.org/10.1103/PhysRevLett.124.157002). 2020.
+
+Brenden R. Ortiz, Samuel M. L. Teicher, Yong Hu, Julia L. Zuo 等. [Cs V 3 Sb 5 : A Z 2 Topological Kagome Metal with a Superconducting Ground State](https://doi.org/10.1103/PhysRevLett.125.247002). 2020.
+
+[材料清單與 SHA-256](G09-014/manifest.json)
+
+## G09-015 相機只有一張散斑影像，怎麼分辨不同顏色的波前斜率？
+
+Baptiste Blochet, Nathalie Lebas, Pascal Berto, Dimitrios Papadopoulos 等. [Single-shot hyperspectral wavefront imaging](https://doi.org/10.1038/s41467-025-66847-w). 2025.
+
+Brandon Redding, Sebastien M. Popoff, Hui Cao. [All-fiber spectrometer based on speckle pattern reconstruction](https://doi.org/10.1364/OE.21.006584). 2013.
+
+Rebecca French, Sylvain Gigan, Otto L. Muskens. [Speckle-based hyperspectral imaging combining multiple scattering and compressive sensing in nanowire mats](https://doi.org/10.1364/OL.42.001820). 2017.
+
+[材料清單與 SHA-256](G09-015/manifest.json)
+
+## G09-016 反鐵磁體的淨磁矩很小，為什麼微波驅動仍會產生直流共振峰？
+
+Yongjian Zhou, Tingwen Guo, Lei Han, Liyang Liao 等. [Spin-torque–driven antiferromagnetic resonance](https://doi.org/10.1126/sciadv.adk7935). 2024.
+
+Priyanka Vaidya, Sophie A. Morley, Johan van Tol, Yan Liu 等. [Subterahertz spin pumping from an insulating antiferromagnet](https://doi.org/10.1126/science.aaz4247). 2020.
+
+Hailong Wang, Yuxuan Xiao, Mingda Guo, Eric Lee-Wong 等. [Spin Pumping of an Easy-Plane Antiferromagnet Enhanced by Dzyaloshinskii–Moriya Interaction](https://doi.org/10.1103/PhysRevLett.127.117202). 2021.
+
+[材料清單與 SHA-256](G09-016/manifest.json)
+
+## G09-017 兩片拍翼能鎖定間距，為什麼排成長隊反而會撞在一起？
+
+Joel W Newbolt, Nickolas Lewis, Mathilde Bleu, Jiajie Wu 等. [Flow interactions lead to self-organized flight formations disrupted by self-amplifying waves](https://doi.org/10.1038/s41467-024-47525-9). 2024.
+
+Joel W. Newbolt, Jun Zhang, Leif Ristroph. [Flow interactions between uncoordinated flapping swimmers give rise to group cohesion](https://doi.org/10.1073/pnas.1816098116). 2019.
+
+Silas Alben. [Collective locomotion of two-dimensional lattices of flapping plates. Part 2. Lattice flows and propulsive efficiency](https://doi.org/10.1017/jfm.2021.43). 2021.
+
+[材料清單與 SHA-256](G09-017/manifest.json)
+
+## G09-018 里德堡鏈裡少了一條譜線，怎麼區分能級缺失與奇偶選擇定則？
+
+Xiangkai Sun, Yuan Le, Stephen Naus, Richard Bing-Shiun Tsai 等. [Observation of conformal field theory spectra in a quantum simulator](https://doi.org/10.1038/s41586-026-10904-x). 2026.
+
+Alexander Keesling, Ahmed Omran, Harry Levine, Hannes Bernien 等. [Quantum Kibble–Zurek mechanism and critical dynamics on a programmable Rydberg simulator](https://doi.org/10.1038/s41586-019-1070-1). 2019.
+
+Chengshu Li, Shang Liu, Hanteng Wang, Wenjun Zhang 等. [Uncovering Emergent Spacetime Supersymmetry with Rydberg Atom Arrays](https://doi.org/10.1103/PhysRevLett.133.223401). 2024.
+
+[材料清單與 SHA-256](G09-018/manifest.json)
+
+## G09-019 量子錯誤更正何時能把一個大矩陣拆成許多小問題，同時保住邏輯資訊？
+
+Timo Hillmann, Lucas Berent, Armanda O. Quintavalle, Jens Eisert 等. [Localized statistics decoding for quantum low-density parity-check codes](https://doi.org/10.1038/s41467-025-63214-7). 2025.
+
+Sergey Bravyi, Andrew W. Cross, Jay M. Gambetta, Dmitri Maslov 等. [High-threshold and low-overhead fault-tolerant quantum memory](https://doi.org/10.1038/s41586-024-07107-7). 2024.
+
+Luka Skoric, Dan E. Browne, Kenton M. Barnes, Neil I. Gillespie 等. [Parallel window decoding enables scalable fault tolerant quantum computation](https://doi.org/10.1038/s41467-023-42482-1). 2023.
+
+[材料清單與 SHA-256](G09-019/manifest.json)
+
+## G09-020 超導奈米弦的共振頻率突然跳動，能讀出單一渦旋的釘扎能嗎？
+
+Thomas Luschmann, Tahereh Sadat Parvini, Lukas Niekamp, Achim Marx 等. [Resolving Abrikosov vortex entry in superconducting nanostring resonators via displacement-noise spectroscopy in cavity optomechanics](https://doi.org/10.1038/s41467-026-75676-4). 2026.
+
+L. Embon, Y. Anahory, A. Suhov, D. Halbertal 等. [Probing dynamics and pinning of single vortices in superconductors at nanometer scales](https://doi.org/10.1038/srep07598). 2015.
+
+C. A. Bolle, V. Aksyuk, F. Pardo, P. L. Gammel 等. [Observation of mesoscopic vortex physics using micromechanical oscillators](https://doi.org/10.1038/19924). 1999.
+
+[材料清單與 SHA-256](G09-020/manifest.json)
+
+## G09-021 歷史氣溫缺測大片海域，怎麼檢驗深度學習補出的聖嬰事件？
+
+Nils Bochow, Anna Poltronieri, Martin Rypdal, Niklas Boers. [Reconstructing historical climate fields with deep learning](https://doi.org/10.1126/sciadv.adp0558). 2025.
+
+Maya Ben-Yami, Vanessa Skiba, Sebastian Bathiany, Niklas Boers. [Uncertainties in critical slowing down indicators of observation-based fingerprints of the Atlantic Overturning Circulation](https://doi.org/10.1038/s41467-023-44046-9). 2023.
+
+Ian Harris, Timothy J. Osborn, Phil Jones, David Lister. [Version 4 of the CRU TS monthly high-resolution gridded multivariate climate dataset](https://doi.org/10.1038/s41597-020-0453-3). 2020.
+
+[材料清單與 SHA-256](G09-021/manifest.json)
+
+## G09-022 斯瓦爾巴冰川每年都可能先進後退，怎麼判斷數十年的退縮趨勢？
+
+Tian Li, Stefan Hofer, Geir Moholdt, Adam Igneczi 等. [Pervasive glacier retreats across Svalbard from 1985 to 2023](https://doi.org/10.1038/s41467-025-55948-1). 2025.
+
+C. Nuth, J. Kohler, M. König, A. von Deschwanden 等. [Decadal changes from a multi-temporal glacier inventory of Svalbard](https://doi.org/10.5194/tc-7-1603-2013). 2013.
+
+Thomas V. Schuler, Jack Kohler, Nelly Elagina, Jon Ove M. Hagen 等. [Reconciling Svalbard Glacier Mass Balance](https://doi.org/10.3389/feart.2020.00156). 2020.
+
+[材料清單與 SHA-256](G09-022/manifest.json)
+
+## G09-023 兩個費米原子各有一半機率交換位置，怎麼知道它們真的形成糾纏？
+
+Petar Bojović, Timon Hilker, Si Wang, Johannes Obermeyer 等. [High-fidelity collisional quantum gates with fermionic atoms](https://doi.org/10.1038/s41586-026-10356-3). 2026.
+
+D. González-Cuadra, D. Bluvstein, M. Kalinowski, R. Kaubruegger 等. [Fermionic quantum processing with programmable neutral atom arrays](https://doi.org/10.1073/pnas.2304294120). 2023.
+
+Fotios Gkritsis, Daniel Dux, Jin Zhang, Naman Jain 等. [Simulating Chemistry with Fermionic Optical Superlattices](https://doi.org/10.1103/PRXQuantum.6.010318). 2025.
+
+[材料清單與 SHA-256](G09-023/manifest.json)
+
+## G09-024 同一段斷層在一次大地震中為何能停下又重新滑動？
+
+Jeremy Wing Ching Wong, Alice-Agnes Gabriel, Wenyuan Fan. [Dynamic restrengthening and fault heterogeneity explain megathrust earthquake complexity](https://doi.org/10.1038/s41467-026-71722-3). 2026.
+
+Satoshi Ide, Annemarie Baltay, Gregory C. Beroza. [Shallow Dynamic Overshoot and Energetic Deep Rupture in the 2011 M w 9.0 Tohoku-Oki Earthquake](https://doi.org/10.1126/science.1207020). 2011.
+
+Kohtaro Ujiie, Hanae Tanaka, Tsubasa Saito, Akito Tsutsumi 等. [Low Coseismic Shear Stress on the Tohoku-Oki Megathrust Determined from Laboratory Experiments](https://doi.org/10.1126/science.1243485). 2013.
+
+[材料清單與 SHA-256](G09-024/manifest.json)
+
+## G09-025 為何週期 8.7 年的恆星 S301 能幫助測量銀河中心黑洞的自旋？
+
+GRAVITY Collaboration, K. Abd El Dayem, R. Abuter, N. Aimar, P. Amaro-Seoane 等. [Discovery of a star sensitive to the spin of Sagittarius A*](https://doi.org/10.1038/s41586-026-10894-w). 2026.
+
+GRAVITY Collaboration, R. Abuter, A. Amorim, N. Anugu 等. [Detection of the gravitational redshift in the orbit of the star S2 near the Galactic centre massive black hole](https://doi.org/10.1051/0004-6361/201833718). 2018.
+
+GRAVITY Collaboration, R. Abuter, A. Amorim, M. Bauböck 等. [Detection of the Schwarzschild precession in the orbit of the star S2 near the Galactic centre massive black hole](https://doi.org/10.1051/0004-6361/202037813). 2020.
+
+[材料清單與 SHA-256](G09-025/manifest.json)
+
+## G09-026 歐洲造林為何可能讓盛夏升溫，改變樹種後又可能降溫？
+
+Yi Yao, Petra Sieber, Mathias Hauser, Jonas Schwaab 等. [Conversion from coniferous to broadleaved trees can make European forests more climate-effective](https://doi.org/10.1038/s41467-025-64580-y). 2025.
+
+Kim Naudts, Yiying Chen, Matthew J. McGrath, James Ryder 等. [Europe’s forest management did not mitigate climate warming](https://doi.org/10.1126/science.aad7270). 2016.
+
+Sebastiaan Luyssaert, Guillaume Marie, Aude Valade, Yi-Ying Chen 等. [Trade-offs in using European forests to meet climate objectives](https://doi.org/10.1038/s41586-018-0577-1). 2018.
+
+[材料清單與 SHA-256](G09-026/manifest.json)
+
+## G09-027 鈣鈦礦太陽能電池經過 16 次冷熱循環仍保有 84% 效能，怎麼判斷受損來自溫差還是時間？
+
+Cem Yilmaz, Ali Buyruk, Yating Shi, Sergej Levashov 等. [Perovskite solar cells with enhanced thermal fatigue resistance under extreme temperature cycling](https://doi.org/10.1038/s41467-026-70293-7). 2026.
+
+Jingjing Zhao, Yehao Deng, Haotong Wei, Xiaopeng Zheng 等. [Strained hybrid perovskite thin films and their impact on the intrinsic stability of perovskite solar cells](https://doi.org/10.1126/sciadv.aao5616). 2017.
+
+Ziyuan Chen, Qinrong Cheng, Haiyang Chen, Yeyong Wu 等. [Perovskite Grain‐Boundary Manipulation Using Room‐Temperature Dynamic Self‐Healing “Ligaments” for Developing Highly Stable Flexible Perovskite Solar Cells with 23.8% Efficiency](https://doi.org/10.1002/adma.202300513). 2023.
+
+[材料清單與 SHA-256](G09-027/manifest.json)
+
+## G09-028 星系棒每年送進約六百個太陽質量，足夠補上新生恆星消耗的氣體嗎？
+
+Shuo Huang, Ryohei Kawabe, Hideki Umehata, Kotaro Kohno, Yoichi Tamura, Toshiki Saito. [Large gas inflow driven by a matured galactic bar in the early Universe](https://doi.org/10.1038/s41586-025-08914-2). 2025.
+
+Shuo Huang, Ryohei Kawabe, Hideki Umehata, Kotaro Kohno, Yoichi Tamura, Toshiki Saito. [Large gas inflow driven by a matured galactic bar in the early Universe](https://arxiv.org/abs/2511.16078). 2025.
+
+[材料清單與 SHA-256](G09-028/manifest.json)
+
+## G09-029 宇宙葡萄星系的氣體平順旋轉，為什麼還能碎裂成至少十五個恆星形成團塊？
+
+Seiji Fujimoto 等. [Primordial rotating disk composed of at least 15 dense star-forming clumps at cosmic dawn](https://doi.org/10.1038/s41550-025-02592-w). 2025.
+
+Seiji Fujimoto 等. [Primordial Rotating Disk Composed of ≥15 Dense Star-Forming Clumps at Cosmic Dawn](https://arxiv.org/abs/2402.18543). 2024.
+
+P. Goldreich, D. Lynden-Bell. [I. Gravitational Stability of Uniformly Rotating Disks](https://doi.org/10.1093/mnras/130.2.97). 1965.
+
+[材料清單與 SHA-256](G09-029/manifest.json)
+
+## G09-030 看不清一條吸收線，如何限制早期宇宙的氟富集？
+
+Akiyoshi Tsujita, Chiaki Kobayashi, Yuki Yoshimura, Kotaro Kohno, Ken-ichi Tadaki, Fumiya Maeda, Hideki Umehata, Shuo Huang, Bunyo Hatsukade, Fumi Egusa, Kana Morokuma-Matsui, Yoichi Tamura, Yuri Nishimura. [Upper Limit on HF(1–0) Absorption in a Dusty Star-forming Galaxy at z = 6: Constraints on Early Fluorine Enrichment](https://doi.org/10.3847/2041-8213/ae36a2). 2026.
+
+Akiyoshi Tsujita, Chiaki Kobayashi, Yuki Yoshimura, Kotaro Kohno, Ken-ichi Tadaki, Fumiya Maeda, Hideki Umehata, Shuo Huang, Bunyo Hatsukade, Fumi Egusa, Kana Morokuma-Matsui, Yoichi Tamura, Yuri Nishimura. [Upper limit on HF(1-0) absorption in a dusty star-forming galaxy at z = 6: Constraints on early fluorine enrichment](https://arxiv.org/abs/2602.12885). 2026.
+
+M. Franco 等. [The ramp-up of interstellar medium enrichment at z > 4](https://doi.org/10.1038/s41550-021-01515-9). 2021.
+
+[材料清單與 SHA-256](G09-030/manifest.json)
+
+## G09-031 相隔百公里的海底溫度同步起伏，水深差為什麼比水平距離更有解釋力？
+
+Tomohiro Inoue, Yusuke Yokota, Tatsuya Kubota. [In-phase variation along the Nankai trough in the ocean bottom temperature records of DONET](https://doi.org/10.1007/s10872-025-00770-y). 2025.
+
+P. D. Welch. [The use of fast Fourier transform for the estimation of power spectra: A method based on time averaging over short, modified periodograms](https://doi.org/10.1109/TAU.1967.1161901). 1967.
+
+[材料清單與 SHA-256](G09-031/manifest.json)
+
+## G09-032 磁化在膜面內，為什麼轉過六十度就能翻轉霍爾電壓？
+
+Shinichi Nishihaya, Yuta Matsuki, Haruto Kaminakamura, Hiroki Sugeno, Ming‐Chun Jiang, Yoshiya Murakami, Ryotaro Arita, Hiroaki Ishizuka, Masaki Uchida. [Spontaneous In‐Plane Anomalous Hall Response Observed in a Ferromagnetic Oxide](https://doi.org/10.1002/adma.202502624). 2025.
+
+[材料清單與 SHA-256](G09-032/manifest.json)
+
+## G09-033 140 皮秒電流脈衝如何區分反鐵磁切換與加熱後重新排序？
+
+Kazuma Ogawa, Hanshen Tsai, Naotaka Yoshikawa, Takumi Matsuo, Yutaro Tsushima, Mihiro Asakura, Hanyi Peng, Takuya Matsuda, Tomoya Higo, Satoru Nakatsuji, Ryo Shimano. [Ultrafast time-resolved observation of non-thermal current-induced switching in an antiferromagnetic Weyl semimetal](https://doi.org/10.1038/s41563-025-02402-8). 2025.
+
+H. Tsai 等. [Electrical manipulation of a topological antiferromagnetic state](https://doi.org/10.1038/s41586-020-2211-2). 2020.
+
+[材料清單與 SHA-256](G09-033/manifest.json)
+
+## G09-034 磁通子偏移半個量子，電阻振盪的週期也會減半嗎？
+
+Masashi Tokuda, Fumiya Matsumoto, Noriaki Maeda, Tomo Higashihara, Mai Nakao, Mori Watanabe, Sanghyun Lee, Ryoya Nakamura, Masaki Maeda, Nan Jiang, Di Yue, Hideki Narita, Kazushi Aoyama, Takeshi Mizushima, Jun-ichiro Ohe, Teruo Ono, Xiaofeng Jin, Kensuke Kobayashi, Yasuhiro Niimi. [Observation of the crossover from quantum fluxoid to half-quantum fluxoid in a chiral superconducting device](https://doi.org/10.1126/sciadv.adw6625). 2025.
+
+W. A. Little, R. D. Parks. [Observation of Quantum Periodicity in the Transition Temperature of a Superconducting Cylinder](https://doi.org/10.1103/PhysRevLett.9.9). 1962.
+
+[材料清單與 SHA-256](G09-034/manifest.json)
+
+## G09-035 超導二極體效率 15%，正反向臨界電流究竟差多少？
+
+Yusuke Kobayashi, Junichi Shiogai, Tsutomu Nojima, Jobu Matsuno. [A scaling relation of vortex-induced rectification effects in a superconducting thin-film heterostructure](https://doi.org/10.1038/s42005-025-02118-w). 2025.
+
+Yusuke Kobayashi, Junichi Shiogai, Tsutomu Nojima, Jobu Matsuno. [A scaling relation of vortex-induced rectification effects in a superconducting thin-film heterostructure](https://arxiv.org/abs/2504.12853). 2025.
+
+F. Ando 等. [Observation of superconducting diode effect](https://doi.org/10.1038/s41586-020-2590-4). 2020.
+
+[材料清單與 SHA-256](G09-035/manifest.json)
+
+## G09-036 不同溫度的光譜何時能疊成一條曲線？CeRhSn 的兩個晶軸給出不同答案
+
+Shin-ichi Kimura, Muhammad Frassetia Lubis, Hiroshi Watanabe, Yasuyuki Shimura, Toshiro Takabatake. [Anisotropic non-Fermi liquid and dynamical Planckian scaling of a quasi-kagome Kondo lattice system](https://doi.org/10.1038/s41535-025-00797-w). 2025.
+
+Shin-ichi Kimura, Muhammad Frassetia Lubis, Hiroshi Watanabe, Yasuyuki Shimura, Toshiro Takabatake. [Anisotropic Non-Fermi Liquid and Dynamical Planckian Scaling of a Quasi-Kagome Kondo Lattice System](https://arxiv.org/abs/2402.18176). 2024.
+
+S. A. Hartnoll, A. P. Mackenzie. [Colloquium: Planckian dissipation in metals](https://doi.org/10.1103/RevModPhys.94.041002). 2022.
+
+[材料清單與 SHA-256](G09-036/manifest.json)
+
+## G09-037 十路原子光子介面中，偵測率、耦合率和串擾各代表什麼？
+
+Yuya Maeda, Toshiki Kobayashi, Takuma Ueno, Kentaro Shibata, Shinichi Takenaka, Kazuki Ito, Yuma Fujiwara, Shigehito Miki, Hirotaka Terai, Tsuyoshi Kodama, Hideki Shimoi, Rikizo Ikuta, Makoto Yamashita, Shuta Nakajima, Takashi Yamamoto. [Waveguide-array-based multiplexed photonic interface for an atom array](https://doi.org/10.1364/OPTICA.588749). 2026.
+
+Yuya Maeda, Toshiki Kobayashi, Takuma Ueno, Kentaro Shibata, Shinichi Takenaka, Kazuki Ito, Yuma Fujiwara, Shigehito Miki, Hirotaka Terai, Tsuyoshi Kodama, Hideki Shimoi, Rikizo Ikuta, Makoto Yamashita, Shuta Nakajima, Takashi Yamamoto. [Waveguide-array-based multiplexed photonic interface for atom array](https://arxiv.org/abs/2512.21533). 2025.
+
+[材料清單與 SHA-256](G09-037/manifest.json)
+
+## G09-038 把晶體從藍光壓到黃光，37.4 奈米每吉帕相當於多少能量變化？
+
+Ryusei Oketani, Kaisei Niibori, Hikaru Sotome, Yuki Nakamoto, Naohisa Hirao, Hirokazu Kadobayashi, Ryoya Kamiyama, Hiroyasu Sato, Ichiro Hisaki. [Pressure-induced fluorescence enhancement and highly sensitive colour change of anthracene-introduced phenacene derivatives in solid state](https://doi.org/10.1039/D6TC01401A). 2026.
+
+[材料清單與 SHA-256](G09-038/manifest.json)
+
+## G09-039 近紅外放光量子產率達 0.66，能否只靠一個壽命推回輻射速率？
+
+Yumi Yakiyama, Junyi Han, Hayato Sakai, Taku Hasobe, Youhei Takeda, Ryohei Kishi, Kei Ohkubo, Hidehiro Sakurai. [High quantum yield NIR emission via charge transfer states in buckybowl-TPA based D–A systems](https://doi.org/10.1039/D5QM00818B). 2026.
+
+[材料清單與 SHA-256](G09-039/manifest.json)
+
+## G09-040 量子反常霍爾平台上，電阻與電導為何差了一點？
+
+Cui-Zu Chang, Jinsong Zhang, Xiao Feng 等. [Experimental Observation of the Quantum Anomalous Hall Effect in a Magnetic Topological Insulator](https://doi.org/10.1126/science.1234414). 2013.
+
+Rui Yu, Wei Zhang, Hai-Jun Zhang 等. [Quantized Anomalous Hall Effect in Magnetic Topological Insulators](https://doi.org/10.1126/science.1187485). 2010.
+
+[材料清單與 SHA-256](G09-040/manifest.json)
+
+## G09-041 擴散取樣為何能跳過許多小步？從半對數訊噪比推導 DPM-Solver
+
+Cheng Lu, Yuhao Zhou, Fan Bao 等. [DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps](https://proceedings.neurips.cc/paper_files/paper/2022/hash/260a14acce2a89dad36adc8eefe7c59e-Abstract-Conference.html). 2022.
+
+[材料清單與 SHA-256](G09-041/manifest.json)
+
+## G09-042 Autoformer 如何從頻域找出值得重用的時間延遲？
+
+Haixu Wu, Jiehui Xu, Jianmin Wang, Mingsheng Long. [Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting](https://proceedings.neurips.cc/paper/2021/hash/bcc0d400288793e8bdcd7c19a8ac0c2b-Abstract.html). 2021.
+
+[材料清單與 SHA-256](G09-042/manifest.json)
+
+## G09-043 TimesNet 把時間折成平面後，卷積看見了什麼？
+
+Haixu Wu, Tengge Hu, Yong Liu 等. [TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis](https://openreview.net/forum?id=ju_Uqw384Oq). 2023.
+
+[材料清單與 SHA-256](G09-043/manifest.json)
+
+## G09-044 iTransformer 將注意力轉向變量，計算成本何時下降？
+
+Yong Liu, Tengge Hu, Haoran Zhang 等. [iTransformer: Inverted Transformers Are Effective for Time Series Forecasting](https://proceedings.iclr.cc/paper_files/paper/2024/hash/2ea18fdc667e0ef2ad82b2b4d65147ad-Abstract-Conference.html). 2024.
+
+[材料清單與 SHA-256](G09-044/manifest.json)
+
+## G09-045 紅移 6.30 的類星體如何得到百億太陽質量？
+
+Xue-Bing Wu, Feige Wang, Xiaohui Fan 等. [An ultraluminous quasar with a twelve-billion-solar-mass black hole at redshift 6.30](https://doi.org/10.1038/nature14241). 2015.
+
+Anna-Christina Eilers 等. [EIGER III. JWST/NIRCam observations of the ultra-luminous high-redshift quasar J0100+2802](https://arxiv.org/abs/2211.16261). 2022.
+
+[材料清單與 SHA-256](G09-045/manifest.json)
+
+## G09-046 GN-z11 的早期紅移為何被修訂？重查三條候選譜線
+
+Linhua Jiang, Nobunari Kashikawa, Shu Wang 等. [Evidence for GN-z11 as a luminous galaxy at redshift 10.957](https://doi.org/10.1038/s41550-020-01275-y). 2020.
+
+Andrew J. Bunker, Aayush Saxena, Alex J. Cameron 等. [JADES NIRSpec Spectroscopy of GN-z11: Lyman-α emission and possible enhanced nitrogen abundance in a z = 10.60 luminous galaxy](https://doi.org/10.1051/0004-6361/202346159). 2023.
+
+[材料清單與 SHA-256](G09-046/manifest.json)
+
+## G09-047 FAST 毫秒射電暴能量出恆星黑子上空的磁場梯度嗎？
+
+Jiale Zhang, Hui Tian, Stefano Bellotti 等. [Starspots as the origin of ultrafast drifting radio bursts from an active M dwarf](https://doi.org/10.1126/sciadv.adw6116). 2025.
+
+Jiale Zhang 等. [Fine structures of radio bursts from flare star AD Leo with FAST observations](https://arxiv.org/abs/2306.00895). 2023.
+
+[材料清單與 SHA-256](G09-047/manifest.json)
+
+## G09-048 把石墨烯量子點拉成橢圓，為何 s 與 d 軌域開始混合？
+
+Yue Mao, Hui-Ying Ren, Xiao-Feng Zhou 等. [Orbital hybridization in graphene-based artificial atoms](https://doi.org/10.1038/s41586-025-08620-z). 2025.
+
+M. I. Katsnelson, K. S. Novoselov, A. K. Geim. [Chiral tunnelling and the Klein paradox in graphene](https://doi.org/10.1038/nphys384). 2006.
+
+[材料清單與 SHA-256](G09-048/manifest.json)
+
+## G09-049 兩顆小紅點同時發出強 X 光，足以證明它們正在變成類星體嗎？
+
+Shuqi Fu, Zijian Zhang, Danyang Jiang 等. [The discovery of two little red dots in transition into quasars](https://doi.org/10.1038/s41550-026-02885-8). 2026.
+
+Xue-Bing Wu, Feige Wang, Xiaohui Fan 等. [An ultraluminous quasar with a twelve-billion-solar-mass black hole at redshift 6.30](https://doi.org/10.1038/nature14241). 2015.
+
+[材料清單與 SHA-256](G09-049/manifest.json)
+
+## G09-050 韋伯怎樣用多條譜線固定 GN-z11 的紅移，再量出萊曼 α 的速度偏移？
+
+Andrew J. Bunker, Aayush Saxena, Alex J. Cameron 等. [JADES NIRSpec Spectroscopy of GN-z11: Lyman-α emission and possible enhanced nitrogen abundance in a z = 10.60 luminous galaxy](https://doi.org/10.1051/0004-6361/202346159). 2023.
+
+Linhua Jiang, Nobunari Kashikawa, Shu Wang 等. [Evidence for GN-z11 as a luminous galaxy at redshift 10.957](https://doi.org/10.1038/s41550-020-01275-y). 2020.
+
+[材料清單與 SHA-256](G09-050/manifest.json)
+
+## G09-051 Planck 精密量到聲學角尺度後，還需要哪些假設才能推回哈伯常數？
+
+Planck Collaboration. [Planck 2018 results. VI. Cosmological parameters](https://doi.org/10.1051/0004-6361/201833910). 2020.
+
+Adam G. Riess, Wenlong Yuan, Lucas M. Macri 等. [A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km s −1 Mpc −1 Uncertainty from the Hubble Space Telescope and the SH0ES Team](https://doi.org/10.3847/2041-8213/ac5c5b). 2022.
+
+[材料清單與 SHA-256](G09-051/manifest.json)
+
+## G09-052 韋伯把造父變星看得更清楚，能解釋哈伯常數差異嗎？
+
+Adam G. Riess, Gagandeep S. Anand, Wenlong Yuan 等. [JWST Observations Reject Unrecognized Crowding of Cepheid Photometry as an Explanation for the Hubble Tension at 8σ Confidence](https://doi.org/10.3847/2041-8213/ad1ddd). 2024.
+
+Planck Collaboration. [Planck 2018 results. VI. Cosmological parameters](https://doi.org/10.1051/0004-6361/201833910). 2020.
+
+[材料清單與 SHA-256](G09-052/manifest.json)
+
+## G09-053 銀河中心亮環的直徑，怎麼換成黑洞質量？
+
+Event Horizon Telescope Collaboration. [First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way](https://doi.org/10.3847/2041-8213/ac6674). 2022.
+
+Event Horizon Telescope Collaboration. [First Sagittarius A* Event Horizon Telescope Results. VI. Testing the Black Hole Metric](https://doi.org/10.3847/2041-8213/ac6756). 2022.
+
+[材料清單與 SHA-256](G09-053/manifest.json)
+
+## G09-054 GW231123 的兩個黑洞有多重？先分清源端與探測器的時間尺度
+
+LIGO Scientific Collaboration、Virgo Collaboration、KAGRA Collaboration. [GW231123: A Binary Black Hole Merger with Total Mass 190–265 M☉](https://doi.org/10.3847/2041-8213/ae0c9c). 2025.
+
+LIGO Scientific Collaboration、Virgo Collaboration. [Observation of Gravitational Waves from a Binary Black Hole Merger](https://doi.org/10.1103/physrevlett.116.061102). 2016.
+
+[材料清單與 SHA-256](G09-054/manifest.json)
+
+## G09-055 仙女座星系的 118 個超級氣泡，能維持中性氫湍流嗎？
+
+Fanyi Meng, Chao-Wei Tsai, Jingwen Wu 等. [Supernova origin of galactic turbulence revealed by superbubbles](https://doi.org/10.1038/s41550-026-02981-9). 2026.
+
+[材料清單與 SHA-256](G09-055/manifest.json)
+
 ## G08-001 TRAPPIST-1 b 的日面亮溫約 500 K，怎樣檢驗它是否有大氣？
 
 Thomas P. Greene, Taylor J. Bell, Elsa Ducrot, Achrène Dyrek, Pierre-Olivier Lagage, Jonathan J. Fortney. [Thermal emission from the Earth-sized exoplanet TRAPPIST-1 b using JWST](https://doi.org/10.1038/s41586-023-05951-7). 2023.

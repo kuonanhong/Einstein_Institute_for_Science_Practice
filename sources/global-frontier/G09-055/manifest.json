@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-055",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-055/check.py",
+      "sha256": "c1124093160face4b4bc3c6c570693565a22d722597cfbc1e9f7e29c013e0cb9"
+    },
+    "summary": "示例年齡約 11.73 Myr，供能率約 7.11×10⁻²⁸ erg cm⁻³ s⁻¹。初稿樣本中有投影重疊的比例約 35.6%。"
+  },
+  "notes": [
+    "查讀 2026 年作者初稿式 (1)、圖 2–3 與重疊討論，核對正式出版摘要與資料入口。數值例依初稿模型。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

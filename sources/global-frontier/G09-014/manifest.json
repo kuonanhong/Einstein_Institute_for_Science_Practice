@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-014",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-014/check.py",
+      "sha256": "feb6e81e96c52d4c12979a44c207acdc2e2a99575ace8f7b1d3324d77ffab201"
+    },
+    "summary": "以自訂梯度比檢驗半差及固定接點偏移抵消。 程式輸出 odd ratio 0.003, conductivity 0.012 W/(m K)。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。以自訂梯度比檢驗半差及固定接點偏移抵消。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

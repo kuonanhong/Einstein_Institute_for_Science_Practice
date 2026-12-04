@@ -1,0 +1,1689 @@
+[
+  {
+    "id": "G09-050",
+    "collectionId": "G09",
+    "title": "韋伯怎樣用多條譜線固定 GN-z11 的紅移，再量出萊曼 α 的速度偏移？",
+    "titleEn": "JADES NIRSpec Spectroscopy of GN-z11: Lyman-α emission and possible enhanced nitrogen abundance in a z = 10.60 luminous galaxy",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P03",
+      "M06"
+    ],
+    "institutionKey": "ni2026-029",
+    "institutionIds": [
+      "ni2026-029"
+    ],
+    "institutionName": "牛津大學與 JADES 團隊",
+    "institutionRelation": "第一作者 Bunker 列牛津大學物理系。JADES 合作團隊使用韋伯 NIRSpec 取得跨波段光譜。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-029",
+        "relation": "第一作者 Bunker 列牛津大學物理系。JADES 合作團隊使用韋伯 NIRSpec 取得跨波段光譜。",
+        "sourceIds": [
+          "G09-050-A",
+          "G09-050-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "JADES 從 0.8–5.3 μm 光譜得到系統紅移 10.603，萊曼 α 相對向紅端偏移約 555 km/s。這組多線結果修訂了先前地面觀測的指認。 萊曼 α 會被中性氫反覆共振散射，逃逸時的峰位會隨氣體分布而變。先用多條其他星雲線定出共同紅移，才能量出這條線相對星系的速度差。",
+    "researchQuestion": "為什麼推算 GN-z11 的系統紅移時，要先把萊曼 α 的峰位置留出來？",
+    "whyFrontier": "線峰位移混合源內氣體運動、共振轉移及星系際吸收，無法單憑偏移量解出中性氫比例。 若以空間分辨光譜量出線峰隨位置的變化，能否區分外流與星系際吸收？",
+    "prerequisites": [
+      "宇宙紅移",
+      "共振散射",
+      "光譜解析度"
+    ],
+    "formalism": {
+      "equation": "Δλ/λref≈Δv/c",
+      "notation": [
+        "zsys 為星系系統紅移，λα 為萊曼 α 靜止真空波長",
+        "Δv 是扣除宇宙伸長後的局部速度等效量"
+      ],
+      "assumptions": [
+        "選取可代表系統速度的線。",
+        "先除去宇宙伸長，不對整個紅移作低速展開。"
+      ],
+      "interpretation": "局部速度小，可對相對論都卜勒因子保留一階。"
+    },
+    "derivation": [
+      {
+        "title": "固定星系基準",
+        "equation": "λᵢ,obs≈(1+zsys)λᵢ,0",
+        "reason": "不同線種應能由同一個伸長量解釋，離群線要檢查物理位移。",
+        "assumptions": [
+          "選取可代表系統速度的線。"
+        ],
+        "sourceIds": [
+          "G09-050-P",
+          "G09-050-A"
+        ]
+      },
+      {
+        "title": "預測未偏移位置",
+        "equation": "λref=1215.67×11.603 Å",
+        "reason": "把實驗室波長搬到觀測框架，得到約 1.4105 μm。",
+        "assumptions": [
+          "採用 zsys=10.603。"
+        ],
+        "sourceIds": [
+          "G09-050-P",
+          "G09-050-A"
+        ]
+      },
+      {
+        "title": "將紅端偏移換成波長",
+        "equation": "Δλ/λref≈Δv/c",
+        "reason": "局部速度小，可對相對論都卜勒因子保留一階。",
+        "assumptions": [
+          "先除去宇宙伸長，不對整個紅移作低速展開。"
+        ],
+        "sourceIds": [
+          "G09-050-P",
+          "G09-050-A"
+        ]
+      },
+      {
+        "title": "估算偏移大小",
+        "equation": "Δλ≈26.1 Å",
+        "reason": "以每秒 555 公里乘上基準波長再除以光速。",
+        "assumptions": [
+          "將線峰視為可定位的單一特徵。"
+        ],
+        "sourceIds": [
+          "G09-050-P",
+          "G09-050-A"
+        ]
+      },
+      {
+        "title": "換回紅移差",
+        "equation": "Δz≈(1+zsys)Δv/c≈0.0215",
+        "reason": "峰位對應的紅移約 10.6245，相對系統紅移只增加約 0.0215，無法解釋兩次系統紅移估計相差的 0.354。",
+        "assumptions": [
+          "只做尺度比較，兩次分析涉及不同線種。"
+        ],
+        "sourceIds": [
+          "G09-050-P",
+          "G09-050-A",
+          "G09-050-R"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "JADES 從 0.8–5.3 μm 光譜得到系統紅移 10.603，萊曼 α 相對向紅端偏移約 555 km/s。這組多線結果修訂了先前地面觀測的指認。",
+        "limits": "線峰位移混合源內氣體運動、共振轉移及星系際吸收，無法單憑偏移量解出中性氫比例。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-050-P",
+          "G09-050-A",
+          "G09-050-R"
+        ]
+      },
+      {
+        "claim": "由作者的速度偏移換得約 26.11 Å，等效紅移增量約 0.02148。",
+        "limits": "學院依列出的條件獨立計算。推算的是給定速度的等效峰位。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-050-A"
+        ]
+      }
+    ],
+    "methods": [
+      "預測未偏移位置。把實驗室波長搬到觀測框架，得到約 1.4105 μm。",
+      "將紅端偏移換成波長。局部速度小，可對相對論都卜勒因子保留一階。",
+      "估算偏移大小。以每秒 555 公里乘上基準波長再除以光速。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若以空間分辨光譜量出線峰隨位置的變化，能否區分外流與星系際吸收？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-050-A"
+        ]
+      },
+      {
+        "question": "將新紅移固定後重新擷取 Keck 光譜，哪些原候選峰能在分時曝光中重現？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-050-A",
+          "G09-050-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "1215.67 Å、z=10.603、Δv=555 km/s，光速 299792.458 km/s。",
+      "steps": [
+        "對照作者稿。查讀系統紅移、多線辨識及萊曼 α 速度偏移，與 G09-046 的早期三峰對照。",
+        "把實驗室波長搬到觀測框架，得到約 1.4105 μm。 先核算 λref=1215.67×11.603 Å，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。推算的是給定速度的等效峰位。",
+        "進一步改變假設。把系統紅移與峰位的協方差傳到速度差。"
+      ],
+      "baseline": "與無局部位移時的觀測波長比較。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "推算的是給定速度的等效峰位。",
+        "把系統紅移與峰位的協方差傳到速度差。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "由作者的速度偏移換得約 26.11 Å，等效紅移增量約 0.02148。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-050/check.py",
+          "sha256": "1d16c25aac547cf028a1e1be724ea405b3e9e624dfd9f41e684f4ae746227f9b"
+        },
+        "summary": "由作者的速度偏移換得約 26.11 Å，等效紅移增量約 0.02148。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-050-P",
+        "type": "paper",
+        "title": "JADES NIRSpec Spectroscopy of GN-z11: Lyman-α emission and possible enhanced nitrogen abundance in a z = 10.60 luminous galaxy",
+        "url": "https://doi.org/10.1051/0004-6361/202346159",
+        "authors": [
+          "Andrew J. Bunker",
+          "Aayush Saxena",
+          "Alex J. Cameron 等"
+        ],
+        "year": 2023,
+        "status": "Astronomy & Astrophysics",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。",
+        "doi": "10.1051/0004-6361/202346159"
+      },
+      {
+        "id": "G09-050-A",
+        "type": "manuscript",
+        "title": "JADES NIRSpec Spectroscopy of GN-z11: Lyman-α emission and possible enhanced nitrogen abundance in a z = 10.60 luminous galaxy（作者稿）",
+        "url": "https://arxiv.org/pdf/2302.07256v2",
+        "authors": [
+          "Andrew J. Bunker",
+          "Aayush Saxena",
+          "Alex J. Cameron 等"
+        ],
+        "year": 2023,
+        "status": "arXiv 2302.07256v2，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀系統紅移、多線辨識及萊曼 α 速度偏移，與 G09-046 的早期三峰對照。"
+      },
+      {
+        "id": "G09-050-I",
+        "type": "institution",
+        "title": "Professor Andrew Bunker",
+        "url": "https://www.physics.ox.ac.uk/our-people/bunker",
+        "authors": [
+          "牛津大學物理系"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "第一作者 Bunker 列牛津大學物理系。JADES 合作團隊使用韋伯 NIRSpec 取得跨波段光譜。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-050-R",
+        "type": "paper",
+        "title": "Evidence for GN-z11 as a luminous galaxy at redshift 10.957",
+        "url": "https://doi.org/10.1038/s41550-020-01275-y",
+        "authors": [
+          "Linhua Jiang",
+          "Nobunari Kashikawa",
+          "Shu Wang 等"
+        ],
+        "year": 2020,
+        "status": "Nature Astronomy",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "對讀兩篇 GN-z11 的波長、線種指認與系統紅移。",
+        "doi": "10.1038/s41550-020-01275-y"
+      }
+    ],
+    "tags": [
+      "JADES",
+      "GN-z11",
+      "萊曼α",
+      "韋伯"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-050-A",
+        "purpose": "查讀系統紅移、多線辨識及萊曼 α 速度偏移，與 G09-046 的早期三峰對照。"
+      },
+      {
+        "sourceId": "G09-050-R",
+        "purpose": "對讀兩篇 GN-z11 的波長、線種指認與系統紅移。"
+      },
+      {
+        "sourceId": "G09-050-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "為什麼推算 GN-z11 的系統紅移時，要先把萊曼 α 的峰位置留出來？",
+      "answer": "萊曼 α 會被中性氫反覆共振散射，逃逸時的峰位會隨氣體分布而變。先用多條其他星雲線定出共同紅移，才能量出這條線相對星系的速度差。",
+      "reasoning": [
+        "不同線種應能由同一個伸長量解釋，離群線要檢查物理位移。 λᵢ,obs≈(1+zsys)λᵢ,0。",
+        "局部速度小，可對相對論都卜勒因子保留一階。 Δλ/λref≈Δv/c。",
+        "由作者的速度偏移換得約 26.11 Å，等效紅移增量約 0.02148。"
+      ],
+      "boundary": "線峰位移混合源內氣體運動、共振轉移及星系際吸收，無法單憑偏移量解出中性氫比例。",
+      "recallQuestion": "若忽略 1+zsys，直接令 Δz=Δv/c，會少算多少倍？",
+      "recallAnswer": "正確的紅移差約為這個近似的 11.603 倍。",
+      "sourceIds": [
+        "G09-050-P",
+        "G09-050-A",
+        "G09-050-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-051",
+    "collectionId": "G09",
+    "title": "Planck 精密量到聲學角尺度後，還需要哪些假設才能推回哈伯常數？",
+    "titleEn": "Planck 2018 results. VI. Cosmological parameters",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P06",
+      "M07"
+    ],
+    "institutionKey": "ni2026-027",
+    "institutionIds": [
+      "ni2026-027"
+    ],
+    "institutionName": "劍橋大學參與的 Planck 國際合作組",
+    "institutionRelation": "劍橋大學典藏收錄本篇，合作組署名包含劍橋大學研究人員。參數來自整個 Planck 合作組。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-027",
+        "relation": "劍橋大學典藏收錄本篇，合作組署名包含劍橋大學研究人員。參數來自整個 Planck 合作組。",
+        "sourceIds": [
+          "G09-051-A",
+          "G09-051-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "Planck 報告 100θ*=1.0411±0.0003。在基準平坦 ΛCDM 模型下，推得 H₀=67.4±0.5 km/s/Mpc 與 Ωm=0.315±0.007。 天空中的角度固定的是一把標準尺與距離的比值。尺長受早期膨脹和聲速控制，距離又積分了後期膨脹史。不同參數組合可以給出幾乎相同的角度。",
+    "researchQuestion": "聲學角尺度的相對誤差只有約 0.03%，為什麼 H₀ 的相對誤差大得多？",
+    "whyFrontier": "放寬曲率或改變復合前膨脹史會改變參數退化。聲學尺度本身不能決定所有宇宙學參數。 若增加早期輻射密度並保持 θ*，阻尼尾能在多大程度上打破退化？",
+    "prerequisites": [
+      "弗里德曼方程",
+      "共動距離",
+      "參數退化"
+    ],
+    "formalism": {
+      "equation": "θ*=rₛ/Dᴹ",
+      "notation": [
+        "z* 是最後散射附近的紅移，rₛ 和 Dᴹ 均採共動長度",
+        "H 是膨脹率，cₛ 是重子與光子流體聲速"
+      ],
+      "assumptions": [
+        "採緊耦合流體描述聲速。",
+        "使用最後散射時的聲學尺。"
+      ],
+      "interpretation": "兩項長度採同一座標約定，尺度因子相消，得到弧度。"
+    },
+    "derivation": [
+      {
+        "title": "算聲波能走多遠",
+        "equation": "rₛ(z*)=∫[z*,∞] cₛ(z)/H(z) dz",
+        "reason": "用紅移取代時間後，積分給出復合前累積的共動聲程。",
+        "assumptions": [
+          "採緊耦合流體描述聲速。"
+        ],
+        "sourceIds": [
+          "G09-051-P",
+          "G09-051-A"
+        ]
+      },
+      {
+        "title": "算光走過的共動距離",
+        "equation": "Dᴹ(z*)=∫[0,z*] c/H(z) dz",
+        "reason": "平坦空間中徑向共動距離就是橫向共動距離。",
+        "assumptions": [
+          "空間曲率為零。"
+        ],
+        "sourceIds": [
+          "G09-051-P",
+          "G09-051-A"
+        ]
+      },
+      {
+        "title": "取兩個共動量的比",
+        "equation": "θ*=rₛ/Dᴹ",
+        "reason": "兩項長度採同一座標約定，尺度因子相消，得到弧度。",
+        "assumptions": [
+          "使用最後散射時的聲學尺。"
+        ],
+        "sourceIds": [
+          "G09-051-P",
+          "G09-051-A"
+        ]
+      },
+      {
+        "title": "寫出退化方向",
+        "equation": "δ ln θ*=δ ln rₛ−δ ln Dᴹ",
+        "reason": "尺長和距離若等比例改變，觀測角度保持固定。",
+        "assumptions": [
+          "對小變化線性化。"
+        ],
+        "sourceIds": [
+          "G09-051-P",
+          "G09-051-A"
+        ]
+      },
+      {
+        "title": "換成多極尺度",
+        "equation": "ℓA=π/θ*≈301.76",
+        "reason": "這是聲學振盪的特徵多極間距。個別峰位還會受相位移影響。",
+        "assumptions": [
+          "先將表中的 100θ* 除以 100。"
+        ],
+        "sourceIds": [
+          "G09-051-P",
+          "G09-051-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "Planck 報告 100θ*=1.0411±0.0003。在基準平坦 ΛCDM 模型下，推得 H₀=67.4±0.5 km/s/Mpc 與 Ωm=0.315±0.007。",
+        "limits": "放寬曲率或改變復合前膨脹史會改變參數退化。聲學尺度本身不能決定所有宇宙學參數。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-051-P",
+          "G09-051-A"
+        ]
+      },
+      {
+        "claim": "重算 ℓA 約 301.76。角尺度與 H₀ 的相對誤差分別約 0.0288% 和 0.742%。",
+        "limits": "學院依列出的條件獨立計算。ℓA 是特徵間距，直接當成第一峰位置會出錯。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-051-A"
+        ]
+      }
+    ],
+    "methods": [
+      "算光走過的共動距離。平坦空間中徑向共動距離就是橫向共動距離。",
+      "取兩個共動量的比。兩項長度採同一座標約定，尺度因子相消，得到弧度。",
+      "寫出退化方向。尺長和距離若等比例改變，觀測角度保持固定。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若增加早期輻射密度並保持 θ*，阻尼尾能在多大程度上打破退化？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-051-A"
+        ]
+      },
+      {
+        "question": "與本地距離梯隊比較時，哪些校準量真正獨立，哪些需要共同建模？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-051-A",
+          "G09-051-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "取 100θ* 與 H₀ 的中心值及一倍標準差。",
+      "steps": [
+        "對照作者稿。閱讀摘要、基準 ΛCDM 參數表與聲學尺度討論，核對 θ* 與晚期推論所用假設。",
+        "平坦空間中徑向共動距離就是橫向共動距離。 先核算 Dᴹ(z*)=∫[0,z*] c/H(z) dz，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。ℓA 是特徵間距，直接當成第一峰位置會出錯。",
+        "進一步改變假設。加入曲率時，把徑向距離換成對應的橫向距離。"
+      ],
+      "baseline": "比較兩個無量綱相對誤差。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "ℓA 是特徵間距，直接當成第一峰位置會出錯。",
+        "加入曲率時，把徑向距離換成對應的橫向距離。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "重算 ℓA 約 301.76。角尺度與 H₀ 的相對誤差分別約 0.0288% 和 0.742%。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-051/check.py",
+          "sha256": "eb8bde345f238dd8173f869d4ac43eb5448d9ea6e09ffd344964507ec04bee70"
+        },
+        "summary": "重算 ℓA 約 301.76。角尺度與 H₀ 的相對誤差分別約 0.0288% 和 0.742%。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-051-P",
+        "type": "paper",
+        "title": "Planck 2018 results. VI. Cosmological parameters",
+        "url": "https://doi.org/10.1051/0004-6361/201833910",
+        "authors": [
+          "Planck Collaboration"
+        ],
+        "year": 2020,
+        "status": "Astronomy & Astrophysics",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。",
+        "doi": "10.1051/0004-6361/201833910"
+      },
+      {
+        "id": "G09-051-A",
+        "type": "manuscript",
+        "title": "Planck 2018 results. VI. Cosmological parameters（作者稿）",
+        "url": "https://arxiv.org/pdf/1807.06209v4",
+        "authors": [
+          "Planck Collaboration"
+        ],
+        "year": 2018,
+        "status": "arXiv 1807.06209v4，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "閱讀摘要、基準 ΛCDM 參數表與聲學尺度討論，核對 θ* 與晚期推論所用假設。"
+      },
+      {
+        "id": "G09-051-I",
+        "type": "institution",
+        "title": "Planck 2018 results VI 典藏",
+        "url": "https://www.repository.cam.ac.uk/items/13afa496-7458-438a-b3a1-1354471b2bff",
+        "authors": [
+          "劍橋大學"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "劍橋大學典藏收錄本篇，合作組署名包含劍橋大學研究人員。參數來自整個 Planck 合作組。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-051-R",
+        "type": "paper",
+        "title": "A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km s −1 Mpc −1 Uncertainty from the Hubble Space Telescope and the SH0ES Team",
+        "url": "https://doi.org/10.3847/2041-8213/ac5c5b",
+        "authors": [
+          "Adam G. Riess",
+          "Wenlong Yuan",
+          "Lucas M. Macri 等"
+        ],
+        "year": 2022,
+        "status": "The Astrophysical Journal Letters",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對篇名與書目，供比較相關方法及測量背景。",
+        "doi": "10.3847/2041-8213/ac5c5b"
+      }
+    ],
+    "tags": [
+      "Planck",
+      "宇宙微波背景",
+      "聲學尺度",
+      "哈伯常數"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-051-A",
+        "purpose": "閱讀摘要、基準 ΛCDM 參數表與聲學尺度討論，核對 θ* 與晚期推論所用假設。"
+      },
+      {
+        "sourceId": "G09-051-R",
+        "purpose": "核對篇名與書目，供比較相關方法及測量背景。"
+      },
+      {
+        "sourceId": "G09-051-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "聲學角尺度的相對誤差只有約 0.03%，為什麼 H₀ 的相對誤差大得多？",
+      "answer": "天空中的角度固定的是一把標準尺與距離的比值。尺長受早期膨脹和聲速控制，距離又積分了後期膨脹史。不同參數組合可以給出幾乎相同的角度。",
+      "reasoning": [
+        "用紅移取代時間後，積分給出復合前累積的共動聲程。 rₛ(z*)=∫[z*,∞] cₛ(z)/H(z) dz。",
+        "兩項長度採同一座標約定，尺度因子相消，得到弧度。 θ*=rₛ/Dᴹ。",
+        "重算 ℓA 約 301.76。角尺度與 H₀ 的相對誤差分別約 0.0288% 和 0.742%。"
+      ],
+      "boundary": "放寬曲率或改變復合前膨脹史會改變參數退化。聲學尺度本身不能決定所有宇宙學參數。",
+      "recallQuestion": "若 rₛ 縮短 4% 而 θ* 固定，Dᴹ 要怎麼變？",
+      "recallAnswer": "Dᴹ 也縮短 4%。若要進一步換成 H₀，須指定其餘膨脹參數。",
+      "sourceIds": [
+        "G09-051-P",
+        "G09-051-A",
+        "G09-051-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-052",
+    "collectionId": "G09",
+    "title": "韋伯把造父變星看得更清楚，能解釋哈伯常數差異嗎？",
+    "titleEn": "JWST Observations Reject Unrecognized Crowding of Cepheid Photometry as an Explanation for the Hubble Tension at 8σ Confidence",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "M06",
+      "X06"
+    ],
+    "institutionKey": "ni2026-065",
+    "institutionIds": [
+      "ni2026-065"
+    ],
+    "institutionName": "約翰霍普金斯大學與太空望遠鏡科學研究所",
+    "institutionRelation": "Riess 等作者列約翰霍普金斯大學與太空望遠鏡科學研究所。NASA 公開對照兩部望遠鏡分離擁擠星場的影像。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-065",
+        "relation": "Riess 等作者列約翰霍普金斯大學與太空望遠鏡科學研究所。NASA 公開對照兩部望遠鏡分離擁擠星場的影像。",
+        "sourceIds": [
+          "G09-052-A",
+          "G09-052-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "Riess 等比較幾何錨點 NGC 4258 與五個超新星宿主的千餘顆造父變星，兩套距離模數的平均差約 −0.01±0.03 星等。 額外光會讓星變亮，使推算距離變短。但距離梯隊比較宿主和錨點，兩邊共有的零點會抵消。真正需要量的是兩邊受擁擠影響的差額。",
+    "researchQuestion": "若哈伯望遠鏡把鄰星的光算進造父變星，這個偏差要多大才足以解釋兩種 H₀ 估計？",
+    "whyFrontier": "作者針對特定隨距離增加的擁擠假說進行檢定。簡單星等比值無法重建其完整顯著度，也無法排除所有距離梯隊系統誤差。 若讓擁擠偏差依局部表面亮度及週期共同變化，各宿主仍給出一致截距嗎？",
+    "prerequisites": [
+      "星等定義",
+      "距離梯隊",
+      "共同誤差"
+    ],
+    "formalism": {
+      "equation": "D₂/D₁=10^(Δμ/5)",
+      "notation": [
+        "f 是混入通量占真實通量的比例，μ 為距離模數",
+        "D 用秒差距表示，Z 為週期光度關係的截距"
+      ],
+      "assumptions": [
+        "先把混光視為相加的恆定通量。",
+        "兩次採用相同光度標尺。"
+      ],
+      "interpretation": "對兩次 μ=5 log₁₀(D/10 pc) 相減再取反函數。"
+    },
+    "derivation": [
+      {
+        "title": "加入鄰星光",
+        "equation": "δm=−2.5 log₁₀(1+f)",
+        "reason": "總通量增加，星等數值減小。",
+        "assumptions": [
+          "先把混光視為相加的恆定通量。"
+        ],
+        "sourceIds": [
+          "G09-052-P",
+          "G09-052-A"
+        ]
+      },
+      {
+        "title": "用錨點消去共同零點",
+        "equation": "μhost=μanchor+Zhost−Zanchor",
+        "reason": "若兩個截距都多同一偏差，差分後抵消。",
+        "assumptions": [
+          "共同斜率，已做金屬量與消光修正。"
+        ],
+        "sourceIds": [
+          "G09-052-P",
+          "G09-052-A"
+        ]
+      },
+      {
+        "title": "把星等差換成距離比",
+        "equation": "D₂/D₁=10^(Δμ/5)",
+        "reason": "對兩次 μ=5 log₁₀(D/10 pc) 相減再取反函數。",
+        "assumptions": [
+          "兩次採用相同光度標尺。"
+        ],
+        "sourceIds": [
+          "G09-052-P",
+          "G09-052-A"
+        ]
+      },
+      {
+        "title": "傳到膨脹率",
+        "equation": "H₀,₂/H₀,₁=10^(−Δμ/5)",
+        "reason": "固定退行速度尺度，重新校準的距離與 H₀ 成反比。",
+        "assumptions": [
+          "只改變整體距離標定。"
+        ],
+        "sourceIds": [
+          "G09-052-P",
+          "G09-052-A"
+        ]
+      },
+      {
+        "title": "做量級比較",
+        "equation": "5 log₁₀(73/67.4)≈0.173 mag",
+        "reason": "將示例 73 降到 67.4 需要把距離模數整體上調約 0.17 星等，超過雙望遠鏡平均差的尺度。",
+        "assumptions": [
+          "73 是取整的教學基準，沒有對兩條完整後驗作檢定。"
+        ],
+        "sourceIds": [
+          "G09-052-P",
+          "G09-052-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "Riess 等比較幾何錨點 NGC 4258 與五個超新星宿主的千餘顆造父變星，兩套距離模數的平均差約 −0.01±0.03 星等。",
+        "limits": "作者針對特定隨距離增加的擁擠假說進行檢定。簡單星等比值無法重建其完整顯著度，也無法排除所有距離梯隊系統誤差。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-052-P",
+          "G09-052-A"
+        ]
+      },
+      {
+        "claim": "0.03 星等對應約 1.39% 的距離變動。示例所需修正約 0.173 星等。",
+        "limits": "學院依列出的條件獨立計算。平均差和隨距離變化的斜率是不同統計量。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-052-A"
+        ]
+      }
+    ],
+    "methods": [
+      "用錨點消去共同零點。若兩個截距都多同一偏差，差分後抵消。",
+      "把星等差換成距離比。對兩次 μ=5 log₁₀(D/10 pc) 相減再取反函數。",
+      "傳到膨脹率。固定退行速度尺度，重新校準的距離與 H₀ 成反比。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若讓擁擠偏差依局部表面亮度及週期共同變化，各宿主仍給出一致截距嗎？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-052-A"
+        ]
+      },
+      {
+        "question": "加入獨立錨點後，哪一部分距離協方差能縮小兩種 H₀ 推論的比較誤差？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-052-A",
+          "G09-052-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "0.03 星等、示例 73 與 Planck 的 67.4 km/s/Mpc。",
+      "steps": [
+        "對照作者稿。讀摘要、距離模數差分式與測光敏感度比較。另對照 Planck 基準模型結果。",
+        "若兩個截距都多同一偏差，差分後抵消。 先核算 μhost=μanchor+Zhost−Zanchor，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。平均差和隨距離變化的斜率是不同統計量。",
+        "進一步改變假設。加入宿主共用錨點引起的非對角協方差再估斜率。"
+      ],
+      "baseline": "固定速度，僅調整光度標定。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "平均差和隨距離變化的斜率是不同統計量。",
+        "加入宿主共用錨點引起的非對角協方差再估斜率。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "0.03 星等對應約 1.39% 的距離變動。示例所需修正約 0.173 星等。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-052/check.py",
+          "sha256": "0e6e449378e36dd301b0f47cf1cebdabc0dfc4636eca88925443934a8fd549d5"
+        },
+        "summary": "0.03 星等對應約 1.39% 的距離變動。示例所需修正約 0.173 星等。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-052-P",
+        "type": "paper",
+        "title": "JWST Observations Reject Unrecognized Crowding of Cepheid Photometry as an Explanation for the Hubble Tension at 8σ Confidence",
+        "url": "https://doi.org/10.3847/2041-8213/ad1ddd",
+        "authors": [
+          "Adam G. Riess",
+          "Gagandeep S. Anand",
+          "Wenlong Yuan 等"
+        ],
+        "year": 2024,
+        "status": "The Astrophysical Journal Letters",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。",
+        "doi": "10.3847/2041-8213/ad1ddd"
+      },
+      {
+        "id": "G09-052-A",
+        "type": "manuscript",
+        "title": "JWST Observations Reject Unrecognized Crowding of Cepheid Photometry as an Explanation for the Hubble Tension at 8σ Confidence（作者稿）",
+        "url": "https://arxiv.org/pdf/2401.04773v1",
+        "authors": [
+          "Adam G. Riess",
+          "Gagandeep S. Anand",
+          "Wenlong Yuan 等"
+        ],
+        "year": 2024,
+        "status": "arXiv 2401.04773v1，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "讀摘要、距離模數差分式與測光敏感度比較。另對照 Planck 基準模型結果。"
+      },
+      {
+        "id": "G09-052-I",
+        "type": "institution",
+        "title": "Uncrowding Cepheids in the Near Infrared",
+        "url": "https://science.nasa.gov/asset/webb/uncrowding-cepheids-in-the-near-infrared/",
+        "authors": [
+          "NASA 與韋伯團隊"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "NASA 圖片對照兩部望遠鏡的星場分辨能力。約翰霍普金斯大學署名見作者稿首頁。"
+      },
+      {
+        "id": "G09-052-R",
+        "type": "paper",
+        "title": "Planck 2018 results. VI. Cosmological parameters",
+        "url": "https://doi.org/10.1051/0004-6361/201833910",
+        "authors": [
+          "Planck Collaboration"
+        ],
+        "year": 2020,
+        "status": "Astronomy & Astrophysics",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對篇名與書目，供比較相關方法及測量背景。",
+        "doi": "10.1051/0004-6361/201833910"
+      }
+    ],
+    "tags": [
+      "造父變星",
+      "距離梯隊",
+      "SH0ES",
+      "哈伯張力"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-052-A",
+        "purpose": "讀摘要、距離模數差分式與測光敏感度比較。另對照 Planck 基準模型結果。"
+      },
+      {
+        "sourceId": "G09-052-R",
+        "purpose": "核對篇名與書目，供比較相關方法及測量背景。"
+      },
+      {
+        "sourceId": "G09-052-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "若哈伯望遠鏡把鄰星的光算進造父變星，這個偏差要多大才足以解釋兩種 H₀ 估計？",
+      "answer": "額外光會讓星變亮，使推算距離變短。但距離梯隊比較宿主和錨點，兩邊共有的零點會抵消。真正需要量的是兩邊受擁擠影響的差額。",
+      "reasoning": [
+        "總通量增加，星等數值減小。 δm=−2.5 log₁₀(1+f)。",
+        "對兩次 μ=5 log₁₀(D/10 pc) 相減再取反函數。 D₂/D₁=10^(Δμ/5)。",
+        "0.03 星等對應約 1.39% 的距離變動。示例所需修正約 0.173 星等。"
+      ],
+      "boundary": "作者針對特定隨距離增加的擁擠假說進行檢定。簡單星等比值無法重建其完整顯著度，也無法排除所有距離梯隊系統誤差。",
+      "recallQuestion": "距離模數增加 0.03 星等，距離增加百分之多少？",
+      "recallAnswer": "10^(0.03/5)−1 約為 1.39%，固定速度下 H₀ 會往相反方向變動。",
+      "sourceIds": [
+        "G09-052-P",
+        "G09-052-A",
+        "G09-052-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-053",
+    "collectionId": "G09",
+    "title": "銀河中心亮環的直徑，怎麼換成黑洞質量？",
+    "titleEn": "First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way",
+    "focusDisciplineId": "P06",
+    "group": "物理",
+    "disciplineIds": [
+      "P06",
+      "E05",
+      "P03"
+    ],
+    "institutionKey": "ni2026-199",
+    "institutionIds": [
+      "ni2026-199"
+    ],
+    "institutionName": "亞利桑那大學參與的事件視界望遠鏡合作組",
+    "institutionRelation": "合作組署名含亞利桑那大學，校方紀錄說明當地望遠鏡與成像研究人員的參與。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-199",
+        "relation": "合作組署名含亞利桑那大學，校方紀錄說明當地望遠鏡與成像研究人員的參與。",
+        "sourceIds": [
+          "G09-053-A",
+          "G09-053-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "合作組在 1.3 mm 得到亮環直徑 51.8±2.3 微角秒。經校準的角重力半徑中心值為 4.8 微角秒，陰影直徑估計為 48.7±7.0 微角秒。 光線的臨界撞擊參數有解析解。望遠鏡看到的亮度峰還受發光電漿、散射及成像方法影響。必須用模擬校準亮環與重力半徑的關係，再配合距離估質量。",
+    "researchQuestion": "事件視界望遠鏡量到 51.8 微角秒的亮環，為什麼仍需模擬才能推算銀河中心的黑洞質量？",
+    "whyFrontier": "亮環、理想臨界曲線及事件視界各有自己的尺度。源在單次觀測中變動，也會影響靜態影像的解讀。 時間變動若與望遠鏡基線取樣相關，校準係數的可信區間會增寬多少？",
+    "prerequisites": [
+      "零測地線",
+      "有效位勢",
+      "干涉成像"
+    ],
+    "formalism": {
+      "equation": "bcrit=3√3 r_g，dcrit=6√3 θ_g",
+      "notation": [
+        "r_g=GM/c²，D 是距離，b 是無窮遠所見的撞擊參數",
+        "θ_g=r_g/D，d 是角直徑"
+      ],
+      "assumptions": [
+        "史瓦西時空與真空幾何光學。",
+        "觀測者遠離黑洞。"
+      ],
+      "interpretation": "代回轉向條件，乘二並除以距離便得到角直徑。"
+    },
+    "derivation": [
+      {
+        "title": "寫出轉向條件",
+        "equation": "1/b²=(1−2r_g/r)/r²",
+        "reason": "將球對稱時空的能量與角動量守恆代入光線徑向方程，在轉向點消去徑向速度。",
+        "assumptions": [
+          "史瓦西時空與真空幾何光學。"
+        ],
+        "sourceIds": [
+          "G09-053-P",
+          "G09-053-A"
+        ]
+      },
+      {
+        "title": "找臨界軌道",
+        "equation": "d(r⁻²−2r_gr⁻³)/dr=0 ⇒ r=3r_g",
+        "reason": "有效位勢在外部的極大值對應不穩定圓形光子軌道。",
+        "assumptions": [
+          "只取視界外正根。"
+        ],
+        "sourceIds": [
+          "G09-053-P",
+          "G09-053-A"
+        ]
+      },
+      {
+        "title": "算遠處臨界直徑",
+        "equation": "bcrit=3√3 r_g，dcrit=6√3 θ_g",
+        "reason": "代回轉向條件，乘二並除以距離便得到角直徑。",
+        "assumptions": [
+          "觀測者遠離黑洞。"
+        ],
+        "sourceIds": [
+          "G09-053-P",
+          "G09-053-A"
+        ]
+      },
+      {
+        "title": "引入成像校準",
+        "equation": "α=d亮環/θ_g",
+        "reason": "以數值模型及合成觀測估計比例分布，才能傳播發射結構的不確定度。",
+        "assumptions": [
+          "模型須涵蓋合理的吸積流。"
+        ],
+        "sourceIds": [
+          "G09-053-P",
+          "G09-053-A"
+        ]
+      },
+      {
+        "title": "帶入距離",
+        "equation": "M=c²Dθ_g/G",
+        "reason": "固定角尺度時，質量正比於外部距離估計。",
+        "assumptions": [
+          "角度須換成弧度。"
+        ],
+        "sourceIds": [
+          "G09-053-P",
+          "G09-053-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "合作組在 1.3 mm 得到亮環直徑 51.8±2.3 微角秒。經校準的角重力半徑中心值為 4.8 微角秒，陰影直徑估計為 48.7±7.0 微角秒。",
+        "limits": "亮環、理想臨界曲線及事件視界各有自己的尺度。源在單次觀測中變動，也會影響靜態影像的解讀。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-053-P",
+          "G09-053-A"
+        ]
+      },
+      {
+        "claim": "非旋轉臨界角直徑約 49.88 微角秒。換用示例距離與作者角重力半徑得約 399 萬太陽質量。",
+        "limits": "學院依列出的條件獨立計算。中心值之比只供量級檢查。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-053-A"
+        ]
+      }
+    ],
+    "methods": [
+      "找臨界軌道。有效位勢在外部的極大值對應不穩定圓形光子軌道。",
+      "算遠處臨界直徑。代回轉向條件，乘二並除以距離便得到角直徑。",
+      "引入成像校準。以數值模型及合成觀測估計比例分布，才能傳播發射結構的不確定度。"
+    ],
+    "openQuestions": [
+      {
+        "question": "時間變動若與望遠鏡基線取樣相關，校準係數的可信區間會增寬多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-053-A"
+        ]
+      },
+      {
+        "question": "在固定恆星軌道給出的質距比後，哪些亮環偏移仍可由電漿發射高度解釋？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-053-A",
+          "G09-053-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "角重力半徑 4.8、亮環直徑 51.8 微角秒，示例距離 8.2 kpc。",
+      "steps": [
+        "對照作者稿。查讀環直徑、角重力半徑與陰影校準的結果表，對讀第六篇度規檢驗的書目。以下推導非旋轉極限。",
+        "有效位勢在外部的極大值對應不穩定圓形光子軌道。 先核算 d(r⁻²−2r_gr⁻³)/dr=0 ⇒ r=3r_g，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。中心值之比只供量級檢查。",
+        "進一步改變假設。在同一距離下改變模擬給出的校準係數，傳播到質量分布。"
+      ],
+      "baseline": "史瓦西真空臨界曲線。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "中心值之比只供量級檢查。",
+        "在同一距離下改變模擬給出的校準係數，傳播到質量分布。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "非旋轉臨界角直徑約 49.88 微角秒。換用示例距離與作者角重力半徑得約 399 萬太陽質量。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-053/check.py",
+          "sha256": "5dbe298167e91d22099e1df19f0e312e11d4adb2a96b8a8064a681b44d689423"
+        },
+        "summary": "非旋轉臨界角直徑約 49.88 微角秒。換用示例距離與作者角重力半徑得約 399 萬太陽質量。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-053-P",
+        "type": "paper",
+        "title": "First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way",
+        "url": "https://doi.org/10.3847/2041-8213/ac6674",
+        "authors": [
+          "Event Horizon Telescope Collaboration"
+        ],
+        "year": 2022,
+        "status": "The Astrophysical Journal Letters",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。",
+        "doi": "10.3847/2041-8213/ac6674"
+      },
+      {
+        "id": "G09-053-A",
+        "type": "manuscript",
+        "title": "First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way（作者稿）",
+        "url": "https://arxiv.org/pdf/2311.08680v2",
+        "authors": [
+          "Event Horizon Telescope Collaboration"
+        ],
+        "year": 2023,
+        "status": "arXiv 2311.08680v2，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀環直徑、角重力半徑與陰影校準的結果表，對讀第六篇度規檢驗的書目。以下推導非旋轉極限。"
+      },
+      {
+        "id": "G09-053-I",
+        "type": "institution",
+        "title": "UArizona astronomers lead efforts that reveal the black hole at the heart of our galaxy",
+        "url": "https://news.arizona.edu/news/uarizona-astronomers-lead-efforts-reveal-black-hole-heart-our-galaxy",
+        "authors": [
+          "亞利桑那大學"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "合作組署名含亞利桑那大學，校方紀錄說明當地望遠鏡與成像研究人員的參與。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-053-R",
+        "type": "paper",
+        "title": "First Sagittarius A* Event Horizon Telescope Results. VI. Testing the Black Hole Metric",
+        "url": "https://doi.org/10.3847/2041-8213/ac6756",
+        "authors": [
+          "Event Horizon Telescope Collaboration"
+        ],
+        "year": 2022,
+        "status": "The Astrophysical Journal Letters",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對篇名與書目，供比較相關方法及測量背景。",
+        "doi": "10.3847/2041-8213/ac6756"
+      }
+    ],
+    "tags": [
+      "事件視界望遠鏡",
+      "Sgr-A*",
+      "黑洞陰影",
+      "廣義相對論"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-053-A",
+        "purpose": "查讀環直徑、角重力半徑與陰影校準的結果表，對讀第六篇度規檢驗的書目。以下推導非旋轉極限。"
+      },
+      {
+        "sourceId": "G09-053-R",
+        "purpose": "核對篇名與書目，供比較相關方法及測量背景。"
+      },
+      {
+        "sourceId": "G09-053-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "事件視界望遠鏡量到 51.8 微角秒的亮環，為什麼仍需模擬才能推算銀河中心的黑洞質量？",
+      "answer": "光線的臨界撞擊參數有解析解。望遠鏡看到的亮度峰還受發光電漿、散射及成像方法影響。必須用模擬校準亮環與重力半徑的關係，再配合距離估質量。",
+      "reasoning": [
+        "將球對稱時空的能量與角動量守恆代入光線徑向方程，在轉向點消去徑向速度。 1/b²=(1−2r_g/r)/r²。",
+        "代回轉向條件，乘二並除以距離便得到角直徑。 bcrit=3√3 r_g，dcrit=6√3 θ_g。",
+        "非旋轉臨界角直徑約 49.88 微角秒。換用示例距離與作者角重力半徑得約 399 萬太陽質量。"
+      ],
+      "boundary": "亮環、理想臨界曲線及事件視界各有自己的尺度。源在單次觀測中變動，也會影響靜態影像的解讀。",
+      "recallQuestion": "取 θ_g=4.8 微角秒，非旋轉模型給出的臨界角直徑是多少？",
+      "recallAnswer": "6√3×4.8 約為 49.88 微角秒。與實測亮環比較還須考慮成像校準。",
+      "sourceIds": [
+        "G09-053-P",
+        "G09-053-A",
+        "G09-053-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-054",
+    "collectionId": "G09",
+    "title": "GW231123 的兩個黑洞有多重？先分清源端與探測器的時間尺度",
+    "titleEn": "GW231123: A Binary Black Hole Merger with Total Mass 190–265 M☉",
+    "focusDisciplineId": "P06",
+    "group": "物理",
+    "disciplineIds": [
+      "P06",
+      "E05",
+      "M06"
+    ],
+    "institutionKey": "ni2026-045",
+    "institutionIds": [
+      "ni2026-045"
+    ],
+    "institutionName": "加州理工學院 LIGO 實驗室與 LIGO、Virgo、KAGRA 合作組",
+    "institutionRelation": "論文列加州理工學院 LIGO 實驗室等機構，訊號由兩座 LIGO 觀測站記錄。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-045",
+        "relation": "論文列加州理工學院 LIGO 實驗室等機構，訊號由兩座 LIGO 觀測站記錄。",
+        "sourceIds": [
+          "G09-054-A",
+          "G09-054-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "合作組報告源端分量質量中心值約為 137 與 101 個太陽質量，紅移中心值約 0.40。論文給出的總質量範圍為 190–265 個太陽質量。 宇宙膨脹拉長到達時間，波形中的質量時間尺度也乘上 1+z。要估源端質量須結合距離與宇宙學。總質量的可信區間還要保留兩個分量的後驗相關。",
+    "researchQuestion": "為什麼重力波形先約束帶紅移的質量？把兩個分量質量的中位數相加，又會漏掉什麼？",
+    "whyFrontier": "這類大質量訊號在可觀測頻帶的旋近段短，進動、自旋與合併波形的模型差異會影響推論。下列最低階公式只用於說明尺度。 不同波形家族若改用相同自旋先驗，質量範圍的差距會縮小多少？",
+    "prerequisites": [
+      "重力波相位",
+      "紅移變換",
+      "聯合後驗"
+    ],
+    "formalism": {
+      "equation": "df/dt=(96/5)π^(8/3)(Gℳ/c³)^(5/3) f^(11/3)",
+      "notation": [
+        "M 是兩質量之和，η 是對稱質量比，ℳ 是啁啾質量",
+        "f 為重力波頻率，下標 det 表探測器框架"
+      ],
+      "assumptions": [
+        "兩質量為正，η 至多 1/4。",
+        "本式先把時間、質量與頻率置於相同框架。"
+      ],
+      "interpretation": "係數的質量冪次決定時間伸長如何映射到質量。"
+    },
+    "derivation": [
+      {
+        "title": "把質量拆成尺度和形狀",
+        "equation": "M=m₁+m₂，η=m₁m₂/M²",
+        "reason": "兩分量同乘一個常數時，η 保持不變。",
+        "assumptions": [
+          "兩質量為正，η 至多 1/4。"
+        ],
+        "sourceIds": [
+          "G09-054-P",
+          "G09-054-A"
+        ]
+      },
+      {
+        "title": "組合啁啾質量",
+        "equation": "ℳ=Mη^(3/5)",
+        "reason": "牛頓束縛能配上四極輻射能流，頻率演變係數含 ηM^(5/3)。",
+        "assumptions": [
+          "準圓軌道、最低階旋近。"
+        ],
+        "sourceIds": [
+          "G09-054-P",
+          "G09-054-A"
+        ]
+      },
+      {
+        "title": "寫出觀測頻率變化",
+        "equation": "df/dt=(96/5)π^(8/3)(Gℳ/c³)^(5/3) f^(11/3)",
+        "reason": "係數的質量冪次決定時間伸長如何映射到質量。",
+        "assumptions": [
+          "本式先把時間、質量與頻率置於相同框架。"
+        ],
+        "sourceIds": [
+          "G09-054-P",
+          "G09-054-A"
+        ]
+      },
+      {
+        "title": "變換到觀測者",
+        "equation": "fdet=f/(1+z)，tdet=(1+z)t ⇒ ℳdet=(1+z)ℳ",
+        "reason": "左側除以伸長因子的平方，右側頻率項除以其 11/3 次方，餘下由質量吸收。",
+        "assumptions": [
+          "事件期間紅移固定。"
+        ],
+        "sourceIds": [
+          "G09-054-P",
+          "G09-054-A"
+        ]
+      },
+      {
+        "title": "保留後驗配對",
+        "equation": "M⁽ⁱ⁾=m₁⁽ⁱ⁾+m₂⁽ⁱ⁾",
+        "reason": "應逐筆相加再取分位數，才能保留相關性。用中心值相加只能做算術檢查。",
+        "assumptions": [
+          "樣本必須來自同一聯合後驗。"
+        ],
+        "sourceIds": [
+          "G09-054-P",
+          "G09-054-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "合作組報告源端分量質量中心值約為 137 與 101 個太陽質量，紅移中心值約 0.40。論文給出的總質量範圍為 190–265 個太陽質量。",
+        "limits": "這類大質量訊號在可觀測頻帶的旋近段短，進動、自旋與合併波形的模型差異會影響推論。下列最低階公式只用於說明尺度。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-054-P",
+          "G09-054-A"
+        ]
+      },
+      {
+        "claim": "兩個中心值相加為 238 個太陽質量。對應探測器總質量約 333.2 個太陽質量，對稱質量比約 0.244。",
+        "limits": "學院依列出的條件獨立計算。中心值代入不會產生可信區間。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-054-A"
+        ]
+      }
+    ],
+    "methods": [
+      "組合啁啾質量。牛頓束縛能配上四極輻射能流，頻率演變係數含 ηM^(5/3)。",
+      "寫出觀測頻率變化。係數的質量冪次決定時間伸長如何映射到質量。",
+      "變換到觀測者。左側除以伸長因子的平方，右側頻率項除以其 11/3 次方，餘下由質量吸收。"
+    ],
+    "openQuestions": [
+      {
+        "question": "不同波形家族若改用相同自旋先驗，質量範圍的差距會縮小多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-054-A"
+        ]
+      },
+      {
+        "question": "與頻帶內旋近較長的事件比較，移除低頻資料後哪些質量組合最不穩定？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-054-A",
+          "G09-054-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "分量質量中心值 137、101 個太陽質量，z=0.40。",
+      "steps": [
+        "對照作者稿。讀摘要、源端參數與波形系統誤差討論。比較同組早期 GW150914 論文的質量標示。",
+        "牛頓束縛能配上四極輻射能流，頻率演變係數含 ηM^(5/3)。 先核算 ℳ=Mη^(3/5)，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。中心值代入不會產生可信區間。",
+        "進一步改變假設。下載聯合後驗，分波形模型逐筆換算並比較分位數。"
+      ],
+      "baseline": "固定一組參數，對照源端與探測器框架。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "中心值代入不會產生可信區間。",
+        "下載聯合後驗，分波形模型逐筆換算並比較分位數。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "兩個中心值相加為 238 個太陽質量。對應探測器總質量約 333.2 個太陽質量，對稱質量比約 0.244。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-054/check.py",
+          "sha256": "bd621884b0622f68486ead23b8c9f54bec8b515d862e305b39c9d5786bdeb33a"
+        },
+        "summary": "兩個中心值相加為 238 個太陽質量。對應探測器總質量約 333.2 個太陽質量，對稱質量比約 0.244。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-054-P",
+        "type": "paper",
+        "title": "GW231123: A Binary Black Hole Merger with Total Mass 190–265 M☉",
+        "url": "https://doi.org/10.3847/2041-8213/ae0c9c",
+        "authors": [
+          "LIGO Scientific Collaboration、Virgo Collaboration、KAGRA Collaboration"
+        ],
+        "year": 2025,
+        "status": "The Astrophysical Journal Letters",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。",
+        "doi": "10.3847/2041-8213/ae0c9c"
+      },
+      {
+        "id": "G09-054-A",
+        "type": "manuscript",
+        "title": "GW231123: A Binary Black Hole Merger with Total Mass 190–265 M☉（作者稿）",
+        "url": "https://arxiv.org/pdf/2507.08219v3",
+        "authors": [
+          "LIGO Scientific Collaboration、Virgo Collaboration、KAGRA Collaboration"
+        ],
+        "year": 2025,
+        "status": "arXiv 2507.08219v3，年份採首版",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "讀摘要、源端參數與波形系統誤差討論。比較同組早期 GW150914 論文的質量標示。"
+      },
+      {
+        "id": "G09-054-I",
+        "type": "institution",
+        "title": "GW231123 研究文件",
+        "url": "https://dcc.ligo-wa.caltech.edu/LIGO-P2500026-v6/public",
+        "authors": [
+          "LIGO 科學合作組"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "論文列加州理工學院 LIGO 實驗室等機構，訊號由兩座 LIGO 觀測站記錄。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-054-R",
+        "type": "paper",
+        "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+        "url": "https://doi.org/10.1103/physrevlett.116.061102",
+        "authors": [
+          "LIGO Scientific Collaboration、Virgo Collaboration"
+        ],
+        "year": 2016,
+        "status": "Physical Review Letters",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "核對篇名與書目，供比較相關方法及測量背景。",
+        "doi": "10.1103/physrevlett.116.061102"
+      }
+    ],
+    "tags": [
+      "GW231123",
+      "LIGO",
+      "重力波",
+      "啁啾質量"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-054-A",
+        "purpose": "讀摘要、源端參數與波形系統誤差討論。比較同組早期 GW150914 論文的質量標示。"
+      },
+      {
+        "sourceId": "G09-054-R",
+        "purpose": "核對篇名與書目，供比較相關方法及測量背景。"
+      },
+      {
+        "sourceId": "G09-054-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "為什麼重力波形先約束帶紅移的質量？把兩個分量質量的中位數相加，又會漏掉什麼？",
+      "answer": "宇宙膨脹拉長到達時間，波形中的質量時間尺度也乘上 1+z。要估源端質量須結合距離與宇宙學。總質量的可信區間還要保留兩個分量的後驗相關。",
+      "reasoning": [
+        "兩分量同乘一個常數時，η 保持不變。 M=m₁+m₂，η=m₁m₂/M²。",
+        "係數的質量冪次決定時間伸長如何映射到質量。 df/dt=(96/5)π^(8/3)(Gℳ/c³)^(5/3) f^(11/3)。",
+        "兩個中心值相加為 238 個太陽質量。對應探測器總質量約 333.2 個太陽質量，對稱質量比約 0.244。"
+      ],
+      "boundary": "這類大質量訊號在可觀測頻帶的旋近段短，進動、自旋與合併波形的模型差異會影響推論。下列最低階公式只用於說明尺度。",
+      "recallQuestion": "若只知道探測器質量 333.2 個太陽質量，紅移從 0.40 改為 0.70，源端總質量會是多少？",
+      "recallAnswer": "333.2 除以 1.70 得 196 個太陽質量。這說明紅移推斷會連動改變源端尺度。",
+      "sourceIds": [
+        "G09-054-P",
+        "G09-054-A",
+        "G09-054-R"
+      ]
+    }
+  },
+  {
+    "id": "G09-055",
+    "collectionId": "G09",
+    "title": "仙女座星系的 118 個超級氣泡，能維持中性氫湍流嗎？",
+    "titleEn": "Supernova origin of galactic turbulence revealed by superbubbles",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P01",
+      "M07"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionName": "北京清華大學天文系與 FAST、JVLA 研究團隊",
+    "institutionRelation": "作者稿列清華大學天文系，校方說明李菂團隊與多機構合作分析仙女座星系的中性氫。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "作者稿列清華大學天文系，校方說明李菂團隊與多機構合作分析仙女座星系的中性氫。",
+        "sourceIds": [
+          "G09-055-A",
+          "G09-055-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-05",
+    "level": "博士／研究",
+    "status": "查讀作者稿指定段落，已執行局部數值核對。",
+    "summary": "研究團隊合併 FAST 與 JVLA 的中性氫資料，辨識 118 個超級氣泡。作者比較膨脹動能注入與湍流耗散的徑向分布，發現成群超新星具有維持所見湍流的能量規模。 速度同時決定氣體動能和膨脹時間。若半徑遵循連續供能解，兩者合起來讓注入率正比於速度三次方。比較不同星系半徑的能量收支時，須同時處理密度與速度選樣。",
+    "researchQuestion": "用氣泡半徑和膨脹速度估算單位體積的能量注入率時，為什麼速度的誤差特別重要？",
+    "whyFrontier": "能量充足仍須說明膨脹運動轉成隨機湍流的效率。氣泡互相投影重疊、盤厚與小氣泡漏檢都會改變估計。 以人工氣泡注入資料立方體後，能否量化外盤低速氣泡的漏檢率？",
+    "prerequisites": [
+      "自相似解",
+      "動能密度",
+      "對數誤差傳播"
+    ],
+    "formalism": {
+      "equation": "ė=(Mv²/2)/(Vt)=μnv²/(2t)",
+      "notation": [
+        "r 是氣泡半徑，v 是膨脹速度，n 為氫原子數密度",
+        "μ=2.34×10⁻²⁴ g 是計入氦後每個氫原子所代表的質量"
+      ],
+      "assumptions": [
+        "連續供能且周圍介質近似均勻。",
+        "只計殼層整體膨脹動能。"
+      ],
+      "interpretation": "質量正比於體積，除以體積時幾何因子消去。"
+    },
+    "derivation": [
+      {
+        "title": "由膨脹律估年齡",
+        "equation": "r∝t^(3/5) ⇒ t=0.6r/v",
+        "reason": "對時間微分得到 v=0.6r/t，再反解年齡。",
+        "assumptions": [
+          "連續供能且周圍介質近似均勻。"
+        ],
+        "sourceIds": [
+          "G09-055-P",
+          "G09-055-A"
+        ]
+      },
+      {
+        "title": "估掃過質量",
+        "equation": "M=μnV，V=4πr³/3",
+        "reason": "把氣泡外圍估出的密度當成原先填滿體積的平均密度。",
+        "assumptions": [
+          "球對稱，足夠掌握盤厚。"
+        ],
+        "sourceIds": [
+          "G09-055-P",
+          "G09-055-A"
+        ]
+      },
+      {
+        "title": "算單位體積供能率",
+        "equation": "ė=(Mv²/2)/(Vt)=μnv²/(2t)",
+        "reason": "質量正比於體積，除以體積時幾何因子消去。",
+        "assumptions": [
+          "只計殼層整體膨脹動能。"
+        ],
+        "sourceIds": [
+          "G09-055-P",
+          "G09-055-A"
+        ]
+      },
+      {
+        "title": "代回年齡",
+        "equation": "ė=μnv³/(1.2r)",
+        "reason": "速度除了平方動能項，還透過較短的膨脹時間再多貢獻一次。",
+        "assumptions": [
+          "相同自相似指數。"
+        ],
+        "sourceIds": [
+          "G09-055-P",
+          "G09-055-A"
+        ]
+      },
+      {
+        "title": "估敏感度",
+        "equation": "δ ln ė=δ ln n+3δ ln v−δ ln r",
+        "reason": "速度的對數偏差放大三倍。若直接提高 10%，精確乘數為 1.331。",
+        "assumptions": [
+          "單獨變動速度時固定密度與半徑。"
+        ],
+        "sourceIds": [
+          "G09-055-P",
+          "G09-055-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "研究團隊合併 FAST 與 JVLA 的中性氫資料，辨識 118 個超級氣泡。作者比較膨脹動能注入與湍流耗散的徑向分布，發現成群超新星具有維持所見湍流的能量規模。",
+        "limits": "能量充足仍須說明膨脹運動轉成隨機湍流的效率。氣泡互相投影重疊、盤厚與小氣泡漏檢都會改變估計。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-055-P",
+          "G09-055-A"
+        ]
+      },
+      {
+        "claim": "示例年齡約 11.73 Myr，供能率約 7.11×10⁻²⁸ erg cm⁻³ s⁻¹。初稿樣本中有投影重疊的比例約 35.6%。",
+        "limits": "學院依列出的條件獨立計算。教學例代表單一理想氣泡。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G09-055-A"
+        ]
+      }
+    ],
+    "methods": [
+      "估掃過質量。把氣泡外圍估出的密度當成原先填滿體積的平均密度。",
+      "算單位體積供能率。質量正比於體積，除以體積時幾何因子消去。",
+      "代回年齡。速度除了平方動能項，還透過較短的膨脹時間再多貢獻一次。"
+    ],
+    "openQuestions": [
+      {
+        "question": "以人工氣泡注入資料立方體後，能否量化外盤低速氣泡的漏檢率？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-055-A"
+        ]
+      },
+      {
+        "question": "若把投影重疊的氣泡視為同一供能區，徑向能量平衡還能維持嗎？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G09-055-A",
+          "G09-055-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "教學例取半徑 300 pc、速度 15 km/s、密度 0.1 cm⁻³。另用作者初稿投影重疊數 42/118。",
+      "steps": [
+        "對照作者稿。查讀 2026 年作者初稿式 (1)、圖 2–3 與重疊討論，核對正式出版摘要與資料入口。數值例依初稿模型。",
+        "把氣泡外圍估出的密度當成原先填滿體積的平均密度。 先核算 M=μnV，V=4πr³/3，檢查條件是否成立。",
+        "執行 python3 check.py，記下輸出並與下列預期結果比對。教學例代表單一理想氣泡。",
+        "進一步改變假設。對真實氣泡逐個傳播密度與速度協方差，再按星系半徑分箱。"
+      ],
+      "baseline": "比較先算動能密度再除以年齡，與直接代入速度三次方兩條途徑。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "教學例代表單一理想氣泡。",
+        "對真實氣泡逐個傳播密度與速度協方差，再按星系半徑分箱。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "示例年齡約 11.73 Myr，供能率約 7.11×10⁻²⁸ erg cm⁻³ s⁻¹。初稿樣本中有投影重疊的比例約 35.6%。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G09-055/check.py",
+          "sha256": "c1124093160face4b4bc3c6c570693565a22d722597cfbc1e9f7e29c013e0cb9"
+        },
+        "summary": "示例年齡約 11.73 Myr，供能率約 7.11×10⁻²⁸ erg cm⁻³ s⁻¹。初稿樣本中有投影重疊的比例約 35.6%。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G09-055-P",
+        "type": "paper",
+        "title": "Supernova origin of galactic turbulence revealed by superbubbles",
+        "url": "https://doi.org/10.1038/s41550-026-02981-9",
+        "authors": [
+          "Fanyi Meng",
+          "Chao-Wei Tsai",
+          "Jingwen Wu 等"
+        ],
+        "year": 2026,
+        "status": "Nature Astronomy",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "正式出版紀錄。技術導讀依下列作者稿，年份採正式上線或會議年。",
+        "doi": "10.1038/s41550-026-02981-9"
+      },
+      {
+        "id": "G09-055-A",
+        "type": "manuscript",
+        "title": "Supernova origin of galactic turbulence revealed by superbubbles（作者稿）",
+        "url": "https://arxiv.org/pdf/2609.21854v1v1",
+        "authors": [
+          "Fanyi Meng",
+          "Chao-Wei Tsai",
+          "Jingwen Wu 等"
+        ],
+        "year": 2026,
+        "status": "arXiv 2609.21854v1，2026 年公開的初投版本",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "查讀 2026 年作者初稿式 (1)、圖 2–3 與重疊討論，核對正式出版摘要與資料入口。數值例依初稿模型。"
+      },
+      {
+        "id": "G09-055-I",
+        "type": "institution",
+        "title": "Tsinghua-led team finds that superbubbles drive turbulence in the Andromeda galaxy",
+        "url": "https://astro.tsinghua.edu.cn/en/info/1026/2866.htm",
+        "authors": [
+          "北京清華大學天文系"
+        ],
+        "year": null,
+        "status": "研究機構或團隊資料",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "作者稿列清華大學天文系，校方說明李菂團隊與多機構合作分析仙女座星系的中性氫。 作者單位以論文署名為準。"
+      },
+      {
+        "id": "G09-055-R",
+        "type": "data",
+        "title": "M31 FAST + JVLA H I FITS data cube",
+        "url": "https://cloud.tsinghua.edu.cn/d/459ac2c2c8c847e68781/",
+        "authors": [
+          "M31 研究團隊"
+        ],
+        "year": 2026,
+        "status": "期刊資料可用性聲明所列典藏",
+        "verifiedOn": "2026-12-05",
+        "verificationScope": "延伸對讀。期刊提供的資料立方體入口，可供逐泡量測。此次核算採公式與摘要數字。"
+      }
+    ],
+    "tags": [
+      "仙女座星系",
+      "FAST",
+      "JVLA",
+      "超級氣泡",
+      "湍流",
+      "超新星"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G09-055-A",
+        "purpose": "查讀 2026 年作者初稿式 (1)、圖 2–3 與重疊討論，核對正式出版摘要與資料入口。數值例依初稿模型。"
+      },
+      {
+        "sourceId": "G09-055-R",
+        "purpose": "延伸對讀。期刊提供的資料立方體入口，可供逐泡量測。此次核算採公式與摘要數字。"
+      },
+      {
+        "sourceId": "G09-055-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "用氣泡半徑和膨脹速度估算單位體積的能量注入率時，為什麼速度的誤差特別重要？",
+      "answer": "速度同時決定氣體動能和膨脹時間。若半徑遵循連續供能解，兩者合起來讓注入率正比於速度三次方。比較不同星系半徑的能量收支時，須同時處理密度與速度選樣。",
+      "reasoning": [
+        "對時間微分得到 v=0.6r/t，再反解年齡。 r∝t^(3/5) ⇒ t=0.6r/v。",
+        "質量正比於體積，除以體積時幾何因子消去。 ė=(Mv²/2)/(Vt)=μnv²/(2t)。",
+        "示例年齡約 11.73 Myr，供能率約 7.11×10⁻²⁸ erg cm⁻³ s⁻¹。初稿樣本中有投影重疊的比例約 35.6%。"
+      ],
+      "boundary": "能量充足仍須說明膨脹運動轉成隨機湍流的效率。氣泡互相投影重疊、盤厚與小氣泡漏檢都會改變估計。",
+      "recallQuestion": "只把速度估低 20%，注入率會估低多少？",
+      "recallAnswer": "0.8³=0.512，估計值只剩 51.2%，低估 48.8%。",
+      "sourceIds": [
+        "G09-055-P",
+        "G09-055-A",
+        "G09-055-R"
+      ]
+    }
+  }
+]

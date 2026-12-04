@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-053",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-053/check.py",
+      "sha256": "5dbe298167e91d22099e1df19f0e312e11d4adb2a96b8a8064a681b44d689423"
+    },
+    "summary": "非旋轉臨界角直徑約 49.88 微角秒。換用示例距離與作者角重力半徑得約 399 萬太陽質量。"
+  },
+  "notes": [
+    "查讀環直徑、角重力半徑與陰影校準的結果表，對讀第六篇度規檢驗的書目。以下推導非旋轉極限。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

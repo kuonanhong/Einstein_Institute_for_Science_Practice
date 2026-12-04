@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-049",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-049/check.py",
+      "sha256": "5e7955c89b9c17fcd0d70c6c06231da2fac7f032b47e6803b7ee1998461f9842"
+    },
+    "summary": "依作者稿重算觀測光度比為 3.423。若第二源多承受 ln 2 的光深，模型中的內禀比為 6.846。"
+  },
+  "notes": [
+    "查讀作者稿影像分解、Chandra 光度與吸收柱密度段落，並核對 2026 年正式篇名。算例沿用作者稿第一版的數值。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

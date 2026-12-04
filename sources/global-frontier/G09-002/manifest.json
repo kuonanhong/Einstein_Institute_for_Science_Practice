@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-002",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-002/check.py",
+      "sha256": "3c778f68a5da74ddc67ad5d7a48dba5154ec2351931ebee573000c4254daf9b5"
+    },
+    "summary": "教學算例執行兩種步長的單輪更新，核對錯失後的名目水準與分享機率。"
+  },
+  "notes": [
+    "只執行一次合成更新。作者實驗及其長序列保證另見原文。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

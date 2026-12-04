@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-013",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-013/check.py",
+      "sha256": "ab9b691f5301125cd584883c0ced21302b37373a904cd4b8599217af258e5fe0"
+    },
+    "summary": "將圖 2 的 74 ± 2 meV 代入熱活化式，換算 100 K 與 130 K 的時間比及端點。 程式輸出 72 meV gives ratio 6.877  74 meV gives ratio 7.255  76 meV gives ratio 7.654。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。將圖 2 的 74 ± 2 meV 代入熱活化式，換算 100 K 與 130 K 的時間比及端點。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

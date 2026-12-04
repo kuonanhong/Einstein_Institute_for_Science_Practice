@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-021",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-021/check.py",
+      "sha256": "1c090282e35c52a80e673b7427427e83737726d9025ca4915f03b70b97444cf7"
+    },
+    "summary": "按表 1 已取整的兩組 RMSE 重算相對改善。 程式輸出 20.988%  16.807%。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。按表 1 已取整的兩組 RMSE 重算相對改善。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

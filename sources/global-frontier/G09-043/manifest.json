@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-043",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-043/check.py",
+      "sha256": "81cf95ff9991219a973ef8c1e317e4be2f6cfa356e23b0883bcc9893ad6d4ddd"
+    },
+    "summary": "教學例補三點。Traffic 上 TimesNet 的 MSE 比 FEDformer 高 0.010，MAE 低 0.040，兩個指標的排序相反。"
+  },
+  "notes": [
+    "讀週期擷取、二維重排、振幅加權公式及長期預測彙總表。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

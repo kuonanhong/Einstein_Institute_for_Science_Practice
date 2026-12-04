@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-016",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-016/check.py",
+      "sha256": "17916e2669fb5118f677e9b398b95b0ca7878a82e8169ad038ed1863dfa0e61a"
+    },
+    "summary": "對自訂正弦訊號做一週期離散平均並與解析混頻式比對。 程式輸出 50.00 microvolt。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。對自訂正弦訊號做一週期離散平均並與解析混頻式比對。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

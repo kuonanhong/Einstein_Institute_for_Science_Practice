@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-033",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-033/check.py",
+      "sha256": "5aee1643ab33e6d6967bba5c1514e58f5f78aa6b6c8f7ee14d345564bc737e28"
+    },
+    "summary": "以兩個假設脈寬檢查等能量脈衝的峰溫差"
+  },
+  "notes": [
+    "核對 Nature Materials 摘要、圖說、140 ps 驅動脈衝與兩種機制的判準。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "Illustrative normalized peaks 0.95163, 0.63212; ratio 1.5054"
+  ]
+}

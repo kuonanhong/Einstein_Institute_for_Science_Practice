@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-028",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-028/check.py",
+      "sha256": "d0293bd11caa03cf99c8b321403b389b66164019e653f0ecbd52b65c6aace800"
+    },
+    "summary": "核對棒區質量收支的中央值與上下端點"
+  },
+  "notes": [
+    "核對作者稿前兩節、圖 2 的力矩說明、含誤差的流入率與棒區恆星形成率。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "Net supply (solar masses/year): [-95, 79, 267] ratios: [0.81, 1.158, 1.534]"
+  ]
+}

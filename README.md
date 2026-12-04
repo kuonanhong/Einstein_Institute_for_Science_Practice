@@ -1,8 +1,22 @@
 # 愛因斯坦理科實踐學院 · 全球前沿研究與 GitHub 發布版
 
-Einstein Science Academy — Frontiers of Science · **4.8.0 / 2026-12-03**
+Einstein Science Academy — Frontiers of Science · **4.9.0 / 2026-12-05**
 
 以原始論文、核心推導、未解問題及可執行實作建立理學知識體系。網站、研究資料、實作紀錄與匯出文件由同一批來源建置。
+
+## 第九輯 · 55 篇博士級論文導讀
+
+本輯新增 55 篇主論文、278 步推導、235 筆逐篇來源紀錄、110 個未解或延伸問題與 55 張自測卡。45 篇主論文發表於 2024–2026 年。每篇附一支已執行的 Python 程式，核算範圍列在各篇「數值核對」中。全站累計 208 份研究檔案，含 131 篇全球前沿導讀與 85 張知識卡。
+
+[線上選讀第九輯](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/global/G09) · [55 篇閱讀清單](exports/global-G09-papers.csv) · [235 筆來源與引用位置](exports/global-G09-sources.csv) · [本輯完整導讀](exports/global-G09.md) · [下載全站知識卡](exports/xiaoguo-knowledge-cards.zip)
+
+史丹佛、加州大學柏克萊分校、東京、大阪、北京清華各 6 篇。巴黎理工、慕尼黑工業大學、慕尼黑大學及北京大學各 5 篇。另收錄牛津、劍橋、約翰霍普金斯、亞利桑那大學與加州理工參與的五篇國際合作研究。可在網頁依主機構、作者、關鍵字或 DOI 選讀。
+
+### 三組可接續閱讀的問題
+
+- **觀測如何修正舊結論？** 先從[北京大學的三條候選譜線](exports/dossiers/G09-046.md)反推紅移，再用[牛津與 JADES 的多線結果](exports/dossiers/G09-050.md)預測同一條碳線應落在哪個波長。
+- **距離標定如何影響宇宙膨脹率？** 比較 [Planck 聲學角尺度](exports/dossiers/G09-051.md)與[韋伯的造父變星測光](exports/dossiers/G09-052.md)，列出兩條推論各自需要的獨立校準量。
+- **時間序列中的鄰近如何定義？** 依次比較 [Autoformer 的延遲](exports/dossiers/G09-042.md)、[TimesNet 的週期折疊](exports/dossiers/G09-043.md)及 [iTransformer 的變量注意力](exports/dossiers/G09-044.md)，檢查週期漂移和測站數改變時的限制。
 
 ## 小郭知識卡與全球前沿第八輯
 

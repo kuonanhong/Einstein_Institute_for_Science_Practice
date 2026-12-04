@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-051",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-051/check.py",
+      "sha256": "eb8bde345f238dd8173f869d4ac43eb5448d9ea6e09ffd344964507ec04bee70"
+    },
+    "summary": "重算 ℓA 約 301.76。角尺度與 H₀ 的相對誤差分別約 0.0288% 和 0.742%。"
+  },
+  "notes": [
+    "閱讀摘要、基準 ΛCDM 參數表與聲學尺度討論，核對 θ* 與晚期推論所用假設。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

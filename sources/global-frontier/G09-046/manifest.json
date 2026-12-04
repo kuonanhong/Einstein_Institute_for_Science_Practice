@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-046",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-046/check.py",
+      "sha256": "3632f49388919ade54dbafd19072f2c781442662e5b4fb9b0a4cb0802fdfa4ce"
+    },
+    "summary": "按早期紅移換回三個靜止波長，再按 JADES 紅移預測 1908.73 Å 線的位置約 22147 Å。"
+  },
+  "notes": [
+    "讀早期文獻圖 1、候選線波長與辨識，並對讀 Bunker 等摘要和多線結果（本輯 G09-050）。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

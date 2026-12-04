@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-017",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-017/check.py",
+      "sha256": "9210d1c45a01e6e7be8dbc4146e2f93f15992a0d2fe36fcdc5fa302448c80766"
+    },
+    "summary": "比較自訂六片鏈的解析乘積與複數傳遞，驗證純延遲只改變單節相位。 程式輸出 sixth / first = 2.48832。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。比較自訂六片鏈的解析乘積與複數傳遞，驗證純延遲只改變單節相位。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

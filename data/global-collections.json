@@ -1,5 +1,19 @@
 [
   {
+    "id": "G09",
+    "label": "第九輯",
+    "count": 55,
+    "filePrefix": "global-round9-",
+    "regions": [
+      "americas",
+      "europe",
+      "japan",
+      "china",
+      "international"
+    ],
+    "description": "九所指定大學共 50 篇，另有牛津、劍橋、約翰霍普金斯、亞利桑那大學及加州理工參與的五篇研究。可依機構選讀，或搜尋紅移、氣候補值、量子糾錯等主題。"
+  },
+  {
     "id": "G08",
     "label": "第八輯",
     "count": 4,

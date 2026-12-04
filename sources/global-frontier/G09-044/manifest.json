@@ -1,0 +1,16 @@
+{
+  "dossierId": "G09-044",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-044/check.py",
+      "sha256": "dd4bbf8165c2a97e0182ab5025c13b5923c8545187a017d047c5ccc21602dd52"
+    },
+    "summary": "N=24、T=96 時元素比為 1/16，N=192 時為 4。ECL 表列 MSE 相對下降 7.29%。"
+  },
+  "notes": [
+    "讀倒置嵌入與注意力模組、ECL 長期預測表及多變量實驗討論。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-036",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-036/check.py",
+      "sha256": "d162577bf3a00db74dcea5445c1ac915436af9f7545f82610dc1515cb64e26ca"
+    },
+    "summary": "核對熱時間與作者稿指數給出的固定尺度振幅比"
+  },
+  "notes": [
+    "核對作者稿圖 3、4 及尺度指數的擬合方式。指數與溫度範圍採所讀作者稿。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "Thermal times (fs) [190.956, 95.478] predicted ratio 0.49312"
+  ]
+}

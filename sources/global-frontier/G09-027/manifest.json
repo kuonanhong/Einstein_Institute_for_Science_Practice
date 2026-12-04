@@ -1,0 +1,17 @@
+{
+  "dossierId": "G09-027",
+  "checkedOn": "2026-12-05",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G09-027/check.py",
+      "sha256": "e88cb9887318bcec45308449095f820e5a152427aebdb9b5898b97451de0821a"
+    },
+    "summary": "依圖 4 報告值換算總測試時間、保持率差及相對損失減幅。 程式輸出 about 24 h, 5.0 percentage points, relative loss reduction 23.81%。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "執行 python3 check.py 可重算以下範圍。依圖 4 報告值換算總測試時間、保持率差及相對損失減幅。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

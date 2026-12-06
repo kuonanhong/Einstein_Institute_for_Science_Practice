@@ -1,0 +1,3066 @@
+[
+  {
+    "id": "G10-042",
+    "collectionId": "G10",
+    "title": "霍爾電荷為何會隨頻率回到量子化值？",
+    "titleEn": "Observation of quantized charge accumulation in a quantum anomalous Hall system",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P02"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionName": "清華大學（北京）",
+    "institutionRelation": "原文作者列有 State Key Laboratory of Low Dimensional Quantum Physics, Department of Physics, Tsinghua University, Beijing, People’s Republic of China。此處按共同署名歸類。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "原文作者列有 State Key Laboratory of Low Dimensional Quantum Physics, Department of Physics, Tsinghua University, Beijing, People’s Republic of China。此處按共同署名歸類。",
+        "sourceIds": [
+          "G10-042-A",
+          "G10-042-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "查讀公開全文指定段落，已執行局部數值核對。",
+    "summary": "圖 4 的同相響應在 19.7777 Hz 約為量子值的七成，在 477.777 Hz 接近量子值。 縱向導電會讓累積電荷鬆弛。逐頻同時看同相和正交響應，才能分辨漏電與內禀斜率改變。 在量子反常霍爾平台，以電容讀出面電荷並同步追蹤相位，可直接檢驗斜率 e²/h。若只量振幅，正交分量也會進入讀值。",
+    "researchQuestion": "磁場振幅相同，低頻測得較少電荷，是否代表拓樸量子化消失？",
+    "whyFrontier": "單一鬆弛時間是教學近似。接觸幾何和寄生電容也可能改變相位。 在不同圓盤半徑下，擬合出的 τ 是否按分布式電阻電容模型縮放？",
+    "prerequisites": [
+      "法拉第定律",
+      "霍爾電導",
+      "複數阻抗"
+    ],
+    "formalism": {
+      "equation": "dQ/dt+Q/τ=dQ₀/dt",
+      "notation": [
+        "A 是感應面積",
+        "G 是霍爾電導大小",
+        "τ 是鬆弛時間",
+        "ω 是角頻率"
+      ],
+      "assumptions": [
+        "圓對稱且場均勻",
+        "線性單極點"
+      ],
+      "interpretation": "電荷守恆要求扣掉流走的部分。"
+    },
+    "derivation": [
+      {
+        "title": "環路積分",
+        "equation": "2πr Eθ=−πr² dB/dt",
+        "reason": "磁通變化產生環向電場。",
+        "assumptions": [
+          "圓對稱且場均勻"
+        ],
+        "sourceIds": [
+          "G10-042-P",
+          "G10-042-A"
+        ]
+      },
+      {
+        "title": "積分徑向電流",
+        "equation": "dQ₀/dt=A G dB/dt",
+        "reason": "霍爾電流垂直於環向場，沿圓周積分後半徑平方化為面積。",
+        "assumptions": [
+          "正號依電極方向選取，G=e²/h"
+        ],
+        "sourceIds": [
+          "G10-042-P",
+          "G10-042-A"
+        ]
+      },
+      {
+        "title": "加入漏電",
+        "equation": "dQ/dt+Q/τ=dQ₀/dt",
+        "reason": "電荷守恆要求扣掉流走的部分。",
+        "assumptions": [
+          "線性單極點"
+        ],
+        "sourceIds": [
+          "G10-042-P",
+          "G10-042-A"
+        ]
+      },
+      {
+        "title": "分離兩個通道",
+        "equation": "H=Q/Q₀=ix/(1+ix)，x=ωτ",
+        "reason": "代入簡諧解，同相為 x²/(1+x²)，正交為 x/(1+x²)。",
+        "assumptions": [
+          "採 exp(iωt)"
+        ],
+        "sourceIds": [
+          "G10-042-P",
+          "G10-042-A"
+        ]
+      },
+      {
+        "title": "反推並外推",
+        "equation": "τ=√[Re H/(1−Re H)]/(2πf)",
+        "reason": "低頻點定出時間尺度，再預測高頻的飽和程度。",
+        "assumptions": [
+          "跨頻率共用 τ"
+        ],
+        "sourceIds": [
+          "G10-042-P",
+          "G10-042-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "圖 4 的同相響應在 19.7777 Hz 約為量子值的七成，在 477.777 Hz 接近量子值。 在量子反常霍爾平台，以電容讀出面電荷並同步追蹤相位，可直接檢驗斜率 e²/h。若只量振幅，正交分量也會進入讀值。",
+        "limits": "單一鬆弛時間是教學近似。接觸幾何和寄生電容也可能改變相位。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-042-P",
+          "G10-042-A"
+        ]
+      },
+      {
+        "claim": "單極點外推得到 τ 約 12.3 ms，高頻同相約 0.9993。",
+        "limits": "學院依列出的條件獨立計算。低頻讀值經過取整，估計值沒有擬合誤差棒。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-042-A"
+        ]
+      }
+    ],
+    "methods": [
+      "比較縱向導電率與頻率兩條掃描，分離拓樸響應和漏電。",
+      "用低頻同相分量估算時間常數，保留高頻資料作外部核對。",
+      "把同相對正交作圖，檢查是否落在單極點半圓。"
+    ],
+    "openQuestions": [
+      {
+        "question": "在不同圓盤半徑下，擬合出的 τ 是否按分布式電阻電容模型縮放？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-042-A"
+        ]
+      },
+      {
+        "question": "若量到的複數響應偏離單極點半圓，如何區分兩個鬆弛通道與儀器延遲？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-042-A",
+          "G10-042-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "圖 4 兩頻率與約 0.7 的低頻讀值。",
+      "steps": [
+        "對照公開全文。圖 1 的感應電場、圖 3 耗散擬合、圖 4 低耗散頻掃。下列用集總漏電近似。",
+        "核對輸入。圖 4 兩頻率與約 0.7 的低頻讀值。",
+        "執行 python3 check.py，逐項對照上述推導。",
+        "進一步改變假設。把 0.7 改成 0.65 或 0.75，再量正交分量驗證。"
+      ],
+      "baseline": "理想無漏電時兩頻率的同相值都為 1。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "低頻讀值經過取整，估計值沒有擬合誤差棒。",
+        "把 0.7 改成 0.65 或 0.75，再量正交分量驗證。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "單極點外推得到 τ 約 12.3 ms，高頻同相約 0.9993。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G10-042/check.py",
+          "sha256": "61be0398532000a7b60fe5ca928f5d274a37cd2a5c92f777e3672f0d7642710c"
+        },
+        "summary": "單極點外推得到 τ 約 12.3 ms，高頻同相約 0.9993。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G10-042-P",
+        "type": "paper",
+        "title": "Observation of quantized charge accumulation in a quantum anomalous Hall system",
+        "url": "https://doi.org/10.1038/s41467-026-78306-1",
+        "year": 2026,
+        "authors": [
+          "Li Y, Chen J, Wang R 等"
+        ],
+        "status": "Nature Communications",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原始研究，出版版本與正文圖表對讀。",
+        "doi": "10.1038/s41467-026-78306-1"
+      },
+      {
+        "id": "G10-042-A",
+        "type": "manuscript",
+        "title": "Observation of quantized charge accumulation in a quantum anomalous Hall system（公開全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13816906/",
+        "year": 2026,
+        "authors": [
+          "Li Y, Chen J, Wang R 等"
+        ],
+        "status": "PubMed Central",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "圖 1 的感應電場、圖 3 耗散擬合、圖 4 低耗散頻掃。下列用集總漏電近似。"
+      },
+      {
+        "id": "G10-042-I",
+        "type": "institution",
+        "title": "清華大學（北京）｜原文署名與機構",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43108110/",
+        "year": 2026,
+        "authors": [
+          "Li Y, Chen J, Wang R 等"
+        ],
+        "status": "PubMed 作者單位",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原文作者列有 State Key Laboratory of Low Dimensional Quantum Physics, Department of Physics, Tsinghua University, Beijing, People’s Republic of China。此處按共同署名歸類。"
+      },
+      {
+        "id": "G10-042-R",
+        "type": "paper",
+        "title": "Quantized Anomalous Hall Effect in Magnetic Topological Insulators",
+        "url": "https://doi.org/10.1126/science.1187485",
+        "year": 2010,
+        "authors": [
+          "Rui Yu, Wei Zhang, Hai-Jun Zhang 等"
+        ],
+        "status": "Science",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1126/science.1187485"
+      },
+      {
+        "id": "G10-042-S",
+        "type": "paper",
+        "title": "Experimental Observation of the Quantum Anomalous Hall Effect in a Magnetic Topological Insulator",
+        "url": "https://doi.org/10.1126/science.1234414",
+        "year": 2013,
+        "authors": [
+          "Cui-Zu Chang, Jinsong Zhang, Xiao Feng 等"
+        ],
+        "status": "Science",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1126/science.1234414"
+      }
+    ],
+    "tags": [
+      "量子反常霍爾",
+      "電荷泵浦",
+      "相位"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-042-A",
+        "purpose": "圖 1 的感應電場、圖 3 耗散擬合、圖 4 低耗散頻掃。下列用集總漏電近似。"
+      },
+      {
+        "sourceId": "G10-042-R",
+        "purpose": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。"
+      },
+      {
+        "sourceId": "G10-042-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "磁場振幅相同，低頻測得較少電荷，是否代表拓樸量子化消失？",
+      "answer": "縱向導電會讓累積電荷鬆弛。逐頻同時看同相和正交響應，才能分辨漏電與內禀斜率改變。",
+      "reasoning": [
+        "在量子反常霍爾平台，以電容讀出面電荷並同步追蹤相位，可直接檢驗斜率 e²/h。若只量振幅，正交分量也會進入讀值。",
+        "磁通變化產生環向電場。 2πr Eθ=−πr² dB/dt。",
+        "電荷守恆要求扣掉流走的部分。 dQ/dt+Q/τ=dQ₀/dt。",
+        "單極點外推得到 τ 約 12.3 ms，高頻同相約 0.9993。"
+      ],
+      "boundary": "單一鬆弛時間是教學近似。接觸幾何和寄生電容也可能改變相位。",
+      "recallQuestion": "何時正交分量最大？",
+      "recallAnswer": "x=1，此時兩個分量均為一半，可用於獨立估計 τ。",
+      "sourceIds": [
+        "G10-042-P",
+        "G10-042-A",
+        "G10-042-R"
+      ]
+    }
+  },
+  {
+    "id": "G10-043",
+    "collectionId": "G10",
+    "title": "把量子糾錯碼放進三維空間，邏輯容量與碼距怎麼一起縮放？",
+    "titleEn": "Almost optimal geometrically local quantum LDPC codes in any dimension",
+    "focusDisciplineId": "X05",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X05",
+      "M08",
+      "M04"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionName": "清華大學（北京）",
+    "institutionRelation": "原文作者列有 Department of Computer Science and Technology, Tsinghua University, Beijing, People’s Republic of China。此處按共同署名歸類。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "原文作者列有 Department of Computer Science and Technology, Tsinghua University, Beijing, People’s Republic of China。此處按共同署名歸類。",
+        "sourceIds": [
+          "G10-043-A",
+          "G10-043-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "查讀公開全文指定段落，已執行局部數值核對。",
+    "summary": "作者從三項鏈複形建構方格複形，再細分並嵌入 D 維格點。對 D≥3，從線性容量及線性碼距的良好量子 LDPC 碼出發，所得兩項尺度在忽略多對數因子時接近幾何上界。 稀疏只限制每項檢查的支撐數。要把相鄰檢查落在固定維度的短距離內，還須控制嵌入擁擠度。細分方格會增加物理位元，同時拉長非平凡邏輯算符。",
+    "researchQuestion": "每個檢查只涉及少量量子位元，為何還需要額外的幾何構造？",
+    "whyFrontier": "這是碼族的漸近結果。有限尺寸常數、解碼時間與噪聲閾值仍須另外分析。能障結論另需原複形的小集合擴張條件。 在有限晶格中，嵌入擁擠度的常數何時會抵銷漸近碼距優勢？",
+    "prerequisites": [
+      "CSS 穩定子碼",
+      "鏈複形與同調",
+      "漸近估計"
+    ],
+    "formalism": {
+      "equation": "L∼n^(1/(D−2))，N∼n^(D/(D−2))",
+      "notation": [
+        "n 是原物理位元數",
+        "N 是細分後總數",
+        "L 是每邊細分尺度",
+        "K 是新邏輯位元數",
+        "δ 是新碼距",
+        "下列 ∼ 只比較冪次，省略多對數因子"
+      ],
+      "assumptions": [
+        "CSS 碼且穩定子相容",
+        "固定整數 D≥3"
+      ],
+      "interpretation": "用定理 4 的尺度控制相鄰頂點距離和每格承載數，再代入面積成本。"
+    },
+    "derivation": [
+      {
+        "title": "把對易條件寫成邊界",
+        "equation": "H_X H_Zᵀ=0，k=dim ker H_X−rank H_Z",
+        "reason": "在二元域上，Z 邏輯類是閉鏈除以邊界。這給出細分前後應比較的同調量。",
+        "assumptions": [
+          "CSS 碼且穩定子相容"
+        ],
+        "sourceIds": [
+          "G10-043-P",
+          "G10-043-A"
+        ]
+      },
+      {
+        "title": "套用細分定理",
+        "equation": "N∼nL²，K=k∼n，δ∼nL",
+        "reason": "方格面積按 L² 增加。維數由鏈映射保持，碼距線性放大則需要對非平凡代表另作上下界。",
+        "assumptions": [
+          "定理 3 的良好輸入碼和指定細分"
+        ],
+        "sourceIds": [
+          "G10-043-P",
+          "G10-043-A"
+        ]
+      },
+      {
+        "title": "代入嵌入尺度",
+        "equation": "L∼n^(1/(D−2))，N∼n^(D/(D−2))",
+        "reason": "用定理 4 的尺度控制相鄰頂點距離和每格承載數，再代入面積成本。",
+        "assumptions": [
+          "固定整數 D≥3"
+        ],
+        "sourceIds": [
+          "G10-043-P",
+          "G10-043-A"
+        ]
+      },
+      {
+        "title": "改用最終硬體規模",
+        "equation": "K∼N^((D−2)/D)，δ∼N^((D−1)/D)",
+        "reason": "先反解 n，再利用 δ∼nL。若直接用原 n 描述硬體，會高估碼率。",
+        "assumptions": [
+          "只追蹤冪指數"
+        ],
+        "sourceIds": [
+          "G10-043-P",
+          "G10-043-A"
+        ]
+      },
+      {
+        "title": "對照局域權衡",
+        "equation": "K δ^(2/(D−1))∼N^((D−2)/D+2/D)=N",
+        "reason": "乘積與局域碼上界同次，說明兩個量同時接近允許尺度。",
+        "assumptions": [
+          "未消去多對數損失"
+        ],
+        "sourceIds": [
+          "G10-043-P",
+          "G10-043-A"
+        ]
+      },
+      {
+        "title": "反查碼率代價",
+        "equation": "K/N∼N^(−2/D)",
+        "reason": "即使距離快速增長，固定維度下碼率仍遞減。",
+        "assumptions": [
+          "保持同一維度再令規模增大"
+        ],
+        "sourceIds": [
+          "G10-043-P",
+          "G10-043-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者從三項鏈複形建構方格複形，再細分並嵌入 D 維格點。對 D≥3，從線性容量及線性碼距的良好量子 LDPC 碼出發，所得兩項尺度在忽略多對數因子時接近幾何上界。",
+        "limits": "這是碼族的漸近結果。有限尺寸常數、解碼時間與噪聲閾值仍須另外分析。能障結論另需原複形的小集合擴張條件。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-043-P",
+          "G10-043-A"
+        ]
+      },
+      {
+        "claim": "三維容量、碼距指數分別為 1/3、2/3，四維為 1/2、3/4。八個維度的權衡指數均為一。",
+        "limits": "學院依列出的條件獨立計算。程式檢查尺度代數，沒有構建完整碼族。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-043-A"
+        ]
+      }
+    ],
+    "methods": [
+      "將 CSS 對易條件改寫成邊界映射，區分同調類數目與最短代表長度。",
+      "用細分前後鏈映射追蹤邏輯維數，再檢查碼距證明使用的局部結構。",
+      "代入格點嵌入尺度，分別以原碼長和最終物理位元數表示代價。"
+    ],
+    "openQuestions": [
+      {
+        "question": "在有限晶格中，嵌入擁擠度的常數何時會抵銷漸近碼距優勢？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-043-A"
+        ]
+      },
+      {
+        "question": "若局部缺陷迫使部分方格不均勻細分，哪一步最先失去非平凡邏輯算符的長度下界？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-043-A",
+          "G10-043-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "定理 3、4 的冪次，取 D=3 到 10。另比較三維 N 放大八倍。",
+      "steps": [
+        "對照公開全文。先讀定理 1 的目標，再讀圖 1、2 的方格構造、定理 3 的細分參數與定理 4 的嵌入。方法節分別證明維數、距離與能障。",
+        "核對輸入。定理 3、4 的冪次，取 D=3 到 10。另比較三維 N 放大八倍。",
+        "執行 python3 check.py，逐項對照上述推導。",
+        "進一步改變假設。加入假設的對數成本 L 乘 log n，畫出有限尺寸的有效碼率。"
+      ],
+      "baseline": "以有理數精確核對容量與距離的權衡指數和為一。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "程式檢查尺度代數，沒有構建完整碼族。",
+        "加入假設的對數成本 L 乘 log n，畫出有限尺寸的有效碼率。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "三維容量、碼距指數分別為 1/3、2/3，四維為 1/2、3/4。八個維度的權衡指數均為一。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G10-043/check.py",
+          "sha256": "a04431914450b7eda056061d94b910b5842aa04256b2c47b2a8f61b3509a03f6"
+        },
+        "summary": "三維容量、碼距指數分別為 1/3、2/3，四維為 1/2、3/4。八個維度的權衡指數均為一。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G10-043-P",
+        "type": "paper",
+        "title": "Almost optimal geometrically local quantum LDPC codes in any dimension",
+        "url": "https://doi.org/10.1038/s41467-026-69031-w",
+        "year": 2026,
+        "authors": [
+          "Li X, Lin TC, Wills A 等"
+        ],
+        "status": "Nature Communications",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原始研究，出版版本與正文圖表對讀。",
+        "doi": "10.1038/s41467-026-69031-w"
+      },
+      {
+        "id": "G10-043-A",
+        "type": "manuscript",
+        "title": "Almost optimal geometrically local quantum LDPC codes in any dimension（公開全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12982749/",
+        "year": 2026,
+        "authors": [
+          "Li X, Lin TC, Wills A 等"
+        ],
+        "status": "PubMed Central",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "先讀定理 1 的目標，再讀圖 1、2 的方格構造、定理 3 的細分參數與定理 4 的嵌入。方法節分別證明維數、距離與能障。"
+      },
+      {
+        "id": "G10-043-I",
+        "type": "institution",
+        "title": "清華大學（北京）｜原文署名與機構",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41644532/",
+        "year": 2026,
+        "authors": [
+          "Li X, Lin TC, Wills A 等"
+        ],
+        "status": "PubMed 作者單位",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原文作者列有 Department of Computer Science and Technology, Tsinghua University, Beijing, People’s Republic of China。此處按共同署名歸類。"
+      },
+      {
+        "id": "G10-043-R",
+        "type": "paper",
+        "title": "Fault-tolerant quantum computation by anyons",
+        "url": "https://doi.org/10.1016/s0003-4916(02)00018-0",
+        "year": 2003,
+        "authors": [
+          "A.Yu. Kitaev"
+        ],
+        "status": "Annals of Physics",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1016/s0003-4916(02)00018-0"
+      },
+      {
+        "id": "G10-043-S",
+        "type": "paper",
+        "title": "Topological Quantum Distillation",
+        "url": "https://doi.org/10.1103/physrevlett.97.180501",
+        "year": 2006,
+        "authors": [
+          "H. Bombin, M. A. Martin-Delgado"
+        ],
+        "status": "Physical Review Letters",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1103/physrevlett.97.180501"
+      }
+    ],
+    "tags": [
+      "量子糾錯",
+      "LDPC",
+      "鏈複形",
+      "幾何局域性"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-043-A",
+        "purpose": "先讀定理 1 的目標，再讀圖 1、2 的方格構造、定理 3 的細分參數與定理 4 的嵌入。方法節分別證明維數、距離與能障。"
+      },
+      {
+        "sourceId": "G10-043-R",
+        "purpose": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。"
+      },
+      {
+        "sourceId": "G10-043-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "每個檢查只涉及少量量子位元，為何還需要額外的幾何構造？",
+      "answer": "稀疏只限制每項檢查的支撐數。要把相鄰檢查落在固定維度的短距離內，還須控制嵌入擁擠度。細分方格會增加物理位元，同時拉長非平凡邏輯算符。",
+      "reasoning": [
+        "在二元域上，Z 邏輯類是閉鏈除以邊界。這給出細分前後應比較的同調量。 H_X H_Zᵀ=0，k=dim ker H_X−rank H_Z。",
+        "用定理 4 的尺度控制相鄰頂點距離和每格承載數，再代入面積成本。 L∼n^(1/(D−2))，N∼n^(D/(D−2))。",
+        "三維容量、碼距指數分別為 1/3、2/3，四維為 1/2、3/4。八個維度的權衡指數均為一。"
+      ],
+      "boundary": "這是碼族的漸近結果。有限尺寸常數、解碼時間與噪聲閾值仍須另外分析。能障結論另需原複形的小集合擴張條件。",
+      "recallQuestion": "三維中把 N 放大八倍，忽略多對數項後容量和碼距各放大多少？",
+      "recallAnswer": "容量約兩倍，碼距約四倍，碼率降為原來四分之一。這只是主冪次的比較。",
+      "sourceIds": [
+        "G10-043-P",
+        "G10-043-A",
+        "G10-043-R"
+      ]
+    }
+  },
+  {
+    "id": "G10-044",
+    "collectionId": "G10",
+    "title": "縮短光子泵浦晶片時，怎麼區分共振轉移與沿途跟隨？",
+    "titleEn": "Superadiabatic topological pumping on photonic chips",
+    "focusDisciplineId": "P03",
+    "group": "物理",
+    "disciplineIds": [
+      "P03",
+      "P05"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionName": "清華大學（北京）",
+    "institutionRelation": "原文作者列有 State Key Laboratory of Precision Measurement Technology and Instruments, Department of Precision Instrument, Tsinghua University, Beijing, China。此處按共同署名歸類。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "原文作者列有 State Key Laboratory of Precision Measurement Technology and Instruments, Department of Precision Instrument, Tsinghua University, Beijing, China。此處按共同署名歸類。",
+        "sourceIds": [
+          "G10-044-A",
+          "G10-044-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "查讀公開全文指定段落，已執行局部數值核對。",
+    "summary": "作者在調變波導陣列比較三種方案。圖 2 的共振轉移對長度敏感，超絕熱方案在較長樣品仍能把光送到另一端。 共振也能在特定長度完全轉移。改變傳播長度和波長，才能檢查轉移依賴精準脈衝面積還是沿瞬時模態跟隨。 文中報告相對傳統絕熱泵浦約二十倍的尺度縮減，並討論 650 至 920 nm 的高效率區間。比較時應對齊各方案的目標轉移率及參考長度。",
+    "researchQuestion": "在單一長度量到近乎完全的邊緣轉移，足以判定傳輸穩健嗎？",
+    "whyFrontier": "兩模約化忽略體模和損耗，以下的均勻耦合只建立共振對照。論文的高階基底變換須用實際波導參數重建。 若加入空間相關的波導寬度誤差，哪種方案的最低帶內轉移率較高？",
+    "prerequisites": [
+      "耦合模理論",
+      "二能階旋轉",
+      "絕熱定理"
+    ],
+    "formalism": {
+      "equation": "H旋=gσz/2−θ′σy/2",
+      "notation": [
+        "z 是傳播長度",
+        "κ 是模間耦合",
+        "Δ 是傳播常數差",
+        "θ 是混合角的兩倍"
+      ],
+      "assumptions": [
+        "兩個正交模",
+        "繞 y 軸旋轉的慣例"
+      ],
+      "interpretation": "基底本身隨 z 轉動，微分產生非對角耦合。"
+    },
+    "derivation": [
+      {
+        "title": "寫傳播生成元",
+        "equation": "i∂zψ=(Δσz/2+κσx)ψ",
+        "reason": "去掉共同相位後，失諧與耦合決定旋轉軸。",
+        "assumptions": [
+          "兩個正交模"
+        ],
+        "sourceIds": [
+          "G10-044-P",
+          "G10-044-A"
+        ]
+      },
+      {
+        "title": "求瞬時能隙",
+        "equation": "g=√(Δ²+4κ²)，θ=atan2(2κ,Δ)",
+        "reason": "沿局部軸對角化可追蹤邊緣態成分。",
+        "assumptions": [
+          "能隙非零"
+        ],
+        "sourceIds": [
+          "G10-044-P",
+          "G10-044-A"
+        ]
+      },
+      {
+        "title": "辨認漏轉移",
+        "equation": "H旋=gσz/2−θ′σy/2",
+        "reason": "基底本身隨 z 轉動，微分產生非對角耦合。",
+        "assumptions": [
+          "繞 y 軸旋轉的慣例"
+        ],
+        "sourceIds": [
+          "G10-044-P",
+          "G10-044-A"
+        ]
+      },
+      {
+        "title": "構造補償",
+        "equation": "H補=θ′σy/2",
+        "reason": "抵消幾何項給出理想跟隨基準，也說明為何需再換基底以符合實際耦合限制。",
+        "assumptions": [
+          "端點旋轉與讀出基底相容"
+        ],
+        "sourceIds": [
+          "G10-044-P",
+          "G10-044-A"
+        ]
+      },
+      {
+        "title": "建立共振對照",
+        "equation": "P右=sin²(κL)",
+        "reason": "零失諧下直接指數化 σx，第一個峰值後會回落。",
+        "assumptions": [
+          "固定實耦合"
+        ],
+        "sourceIds": [
+          "G10-044-P",
+          "G10-044-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者在調變波導陣列比較三種方案。圖 2 的共振轉移對長度敏感，超絕熱方案在較長樣品仍能把光送到另一端。 文中報告相對傳統絕熱泵浦約二十倍的尺度縮減，並討論 650 至 920 nm 的高效率區間。比較時應對齊各方案的目標轉移率及參考長度。",
+        "limits": "兩模約化忽略體模和損耗，以下的均勻耦合只建立共振對照。論文的高階基底變換須用實際波導參數重建。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-044-P",
+          "G10-044-A"
+        ]
+      },
+      {
+        "claim": "理想共振對照在 40、60 mm 的轉移率分別為 1、0.5。",
+        "limits": "學院依列出的條件獨立計算。計算值只屬對照曲線。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-044-A"
+        ]
+      }
+    ],
+    "methods": [
+      "由耦合模方程抽出兩邊緣模，檢查與體模的能隙。",
+      "在瞬時基底計算導數耦合，與原文迭代換基底對讀。",
+      "同時掃長度和波長，區分單點峰值與寬頻轉移區。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若加入空間相關的波導寬度誤差，哪種方案的最低帶內轉移率較高？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-044-A"
+        ]
+      },
+      {
+        "question": "當體模能隙縮小時，兩模補償首先在哪個傳播位置失準？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-044-A",
+          "G10-044-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "用圖 2 的兩個長度，將理想均勻耦合的首峰校在 40 mm。",
+      "steps": [
+        "對照公開全文。圖 1 邊緣模與基底、圖 2 的 40 和 60 mm 樣品、圖 3 波長掃描。",
+        "核對輸入。用圖 2 的兩個長度，將理想均勻耦合的首峰校在 40 mm。",
+        "執行 python3 check.py，逐項對照上述推導。",
+        "進一步改變假設。改掃 κ 的相對偏差並加入失諧，與圖 3 的波長容差分開比較。"
+      ],
+      "baseline": "以共振首峰為 1，固定 κ 後延長樣品。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "計算值只屬對照曲線。",
+        "改掃 κ 的相對偏差並加入失諧，與圖 3 的波長容差分開比較。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "理想共振對照在 40、60 mm 的轉移率分別為 1、0.5。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G10-044/check.py",
+          "sha256": "3d06a99a8dd84edd6ee34bf867367ec9dc94bcef452639ee5e426796349302d0"
+        },
+        "summary": "理想共振對照在 40、60 mm 的轉移率分別為 1、0.5。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G10-044-P",
+        "type": "paper",
+        "title": "Superadiabatic topological pumping on photonic chips",
+        "url": "https://doi.org/10.1038/s41467-025-67693-6",
+        "year": 2025,
+        "authors": [
+          "Wu JL, Xiao KH, Ni X 等"
+        ],
+        "status": "Nature Communications",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原始研究，出版版本與正文圖表對讀。",
+        "doi": "10.1038/s41467-025-67693-6"
+      },
+      {
+        "id": "G10-044-A",
+        "type": "manuscript",
+        "title": "Superadiabatic topological pumping on photonic chips（公開全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12847713/",
+        "year": 2025,
+        "authors": [
+          "Wu JL, Xiao KH, Ni X 等"
+        ],
+        "status": "PubMed Central",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "圖 1 邊緣模與基底、圖 2 的 40 和 60 mm 樣品、圖 3 波長掃描。"
+      },
+      {
+        "id": "G10-044-I",
+        "type": "institution",
+        "title": "清華大學（北京）｜原文署名與機構",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41457153/",
+        "year": 2025,
+        "authors": [
+          "Wu JL, Xiao KH, Ni X 等"
+        ],
+        "status": "PubMed 作者單位",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原文作者列有 State Key Laboratory of Precision Measurement Technology and Instruments, Department of Precision Instrument, Tsinghua University, Beijing, China。此處按共同署名歸類。"
+      },
+      {
+        "id": "G10-044-R",
+        "type": "paper",
+        "title": "Topological Metamaterials",
+        "url": "https://doi.org/10.1021/acs.chemrev.2c00800",
+        "year": 2023,
+        "authors": [
+          "Xiang Ni, Simon Yves, Alex Krasnok 等"
+        ],
+        "status": "Chemical Reviews",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1021/acs.chemrev.2c00800"
+      },
+      {
+        "id": "G10-044-S",
+        "type": "paper",
+        "title": "Photonic axion insulator",
+        "url": "https://doi.org/10.1126/science.adr5234",
+        "year": 2025,
+        "authors": [
+          "Gui-Geng Liu, Subhaskar Mandal, Xiang Xi 等"
+        ],
+        "status": "Science",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1126/science.adr5234"
+      }
+    ],
+    "tags": [
+      "超絕熱",
+      "拓樸泵浦",
+      "波導"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-044-A",
+        "purpose": "圖 1 邊緣模與基底、圖 2 的 40 和 60 mm 樣品、圖 3 波長掃描。"
+      },
+      {
+        "sourceId": "G10-044-R",
+        "purpose": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。"
+      },
+      {
+        "sourceId": "G10-044-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "在單一長度量到近乎完全的邊緣轉移，足以判定傳輸穩健嗎？",
+      "answer": "共振也能在特定長度完全轉移。改變傳播長度和波長，才能檢查轉移依賴精準脈衝面積還是沿瞬時模態跟隨。",
+      "reasoning": [
+        "文中報告相對傳統絕熱泵浦約二十倍的尺度縮減，並討論 650 至 920 nm 的高效率區間。比較時應對齊各方案的目標轉移率及參考長度。",
+        "去掉共同相位後，失諧與耦合決定旋轉軸。 i∂zψ=(Δσz/2+κσx)ψ。",
+        "基底本身隨 z 轉動，微分產生非對角耦合。 H旋=gσz/2−θ′σy/2。",
+        "理想共振對照在 40、60 mm 的轉移率分別為 1、0.5。"
+      ],
+      "boundary": "兩模約化忽略體模和損耗，以下的均勻耦合只建立共振對照。論文的高階基底變換須用實際波導參數重建。",
+      "recallQuestion": "把整條軌跡壓縮一半，補償項如何變化？",
+      "recallAnswer": "同一歸一化位置的 θ′ 加倍，所需耦合強度也加倍。",
+      "sourceIds": [
+        "G10-044-P",
+        "G10-044-A",
+        "G10-044-R"
+      ]
+    }
+  },
+  {
+    "id": "G10-045",
+    "collectionId": "G10",
+    "title": "十二公里離子光子連線，記憶等得到成功訊號嗎？",
+    "titleEn": "Metropolitan-scale ion-photon entanglement via a quantum network node with hybrid multiplexing enhancements",
+    "focusDisciplineId": "X05",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X05",
+      "P03",
+      "M06"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionName": "清華大學（北京）",
+    "institutionRelation": "原文作者列有 Center for Quantum Information, Institute for Interdisciplinary Information Sciences, Tsinghua University, Beijing, China。此處按共同署名歸類。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "原文作者列有 Center for Quantum Information, Institute for Interdisciplinary Information Sciences, Tsinghua University, Beijing, China。此處按共同署名歸類。",
+        "sourceIds": [
+          "G10-045-A",
+          "G10-045-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "查讀公開全文指定段落，已執行局部數值核對。",
+    "summary": "作者以混合多工產生最多 44 個時間模式，12 km 光纖的成功率為每秒 4.28 次，記憶相干時間為 366 ± 11 ms。 等待時間有長尾，相干也會逐漸衰減。應分別估算指定時間前成功的比例，以及成功時仍保留的平均相干振幅。 12 km 條件下報告糾纏保真度約 89.8 ± 1.1%。它與每秒成功次數有不同分母，不能用其中一項代替另一項。",
+    "researchQuestion": "平均連線時間短於記憶相干時間，能保證每次都及時完成嗎？",
+    "whyFrontier": "固定速率與指數退相干是另外設定的模型。實際批次嘗試、死時間和條件保真度需獨立量測。 多工增加單輪成功率卻拉長輪長時，哪個模式數最大化平均相干？",
+    "prerequisites": [
+      "指數分布",
+      "量子相干",
+      "條件機率"
+    ],
+    "formalism": {
+      "equation": "E[W]=∫P(W>t)dt=1/r",
+      "notation": [
+        "r 是每秒成功事件數",
+        "W 是首次成功時間",
+        "T 是相干時間"
+      ],
+      "assumptions": [
+        "輪長 δ 固定，成功率 p 獨立",
+        "積分從零到無限"
+      ],
+      "interpretation": "積分存活曲線即可得到平均時間。"
+    },
+    "derivation": [
+      {
+        "title": "離散起點",
+        "equation": "P(W>nδ)=(1−p)ⁿ",
+        "reason": "等待超過 n 輪意味每輪都失敗。",
+        "assumptions": [
+          "輪長 δ 固定，成功率 p 獨立"
+        ],
+        "sourceIds": [
+          "G10-045-P",
+          "G10-045-A"
+        ]
+      },
+      {
+        "title": "連續極限",
+        "equation": "P(W>t)→exp(−rt)",
+        "reason": "令 p=rδ 並縮短輪長。",
+        "assumptions": [
+          "稀有且平穩"
+        ],
+        "sourceIds": [
+          "G10-045-P",
+          "G10-045-A"
+        ]
+      },
+      {
+        "title": "計算等待",
+        "equation": "E[W]=∫P(W>t)dt=1/r",
+        "reason": "積分存活曲線即可得到平均時間。",
+        "assumptions": [
+          "積分從零到無限"
+        ],
+        "sourceIds": [
+          "G10-045-P",
+          "G10-045-A"
+        ]
+      },
+      {
+        "title": "計算時間窗",
+        "equation": "P(W≤T)=1−exp(−rT)",
+        "reason": "把 T 當作比較用的時間窗。",
+        "assumptions": [
+          "計時從空閒節點開始"
+        ],
+        "sourceIds": [
+          "G10-045-P",
+          "G10-045-A"
+        ]
+      },
+      {
+        "title": "平均相干",
+        "equation": "E[exp(−W/T)]=rT/(1+rT)",
+        "reason": "用等待密度 r exp(−rt) 加權並積分。",
+        "assumptions": [
+          "單指數振幅衰減"
+        ],
+        "sourceIds": [
+          "G10-045-P",
+          "G10-045-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者以混合多工產生最多 44 個時間模式，12 km 光纖的成功率為每秒 4.28 次，記憶相干時間為 366 ± 11 ms。 12 km 條件下報告糾纏保真度約 89.8 ± 1.1%。它與每秒成功次數有不同分母，不能用其中一項代替另一項。",
+        "limits": "固定速率與指數退相干是另外設定的模型。實際批次嘗試、死時間和條件保真度需獨立量測。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-045-P",
+          "G10-045-A"
+        ]
+      },
+      {
+        "claim": "平均等待約 234 ms，模型給出 366 ms 內成功約 79.1%，平均剩餘相干約 0.610。",
+        "limits": "學院依列出的條件獨立計算。相干振幅不能直接讀成糾纏保真度。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-045-A"
+        ]
+      }
+    ],
+    "methods": [
+      "將短距離、多公里及十二公里的每輪模式數和成功率分表。",
+      "由成功率推等待分布，與獨立量測的記憶衰減相乘。",
+      "分開報告等待、相干和成功後糾纏保真度。"
+    ],
+    "openQuestions": [
+      {
+        "question": "多工增加單輪成功率卻拉長輪長時，哪個模式數最大化平均相干？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-045-A"
+        ]
+      },
+      {
+        "question": "若兩端都需獨立成功，第一端等待第二端的時間分布如何受重置策略影響？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-045-A",
+          "G10-045-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "r=4.28/s，T 取 0.355、0.366、0.377 秒。",
+      "steps": [
+        "對照公開全文。圖 3 短距離多工、圖 4 記憶相干、圖 6 長光纖。勿把短距離計數率代入長距離結果。",
+        "核對輸入。r=4.28/s，T 取 0.355、0.366、0.377 秒。",
+        "執行 python3 check.py，逐項對照上述推導。",
+        "進一步改變假設。用實測時間戳重算存活曲線，檢查批次間隔。"
+      ],
+      "baseline": "原文平均約 234 ms。其餘為指定分布下的推論。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "相干振幅不能直接讀成糾纏保真度。",
+        "用實測時間戳重算存活曲線，檢查批次間隔。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "平均等待約 234 ms，模型給出 366 ms 內成功約 79.1%，平均剩餘相干約 0.610。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G10-045/check.py",
+          "sha256": "020f0dab536579fd597a010c6112bd33ab281bb192451f521401abead9bb183f"
+        },
+        "summary": "平均等待約 234 ms，模型給出 366 ms 內成功約 79.1%，平均剩餘相干約 0.610。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G10-045-P",
+        "type": "paper",
+        "title": "Metropolitan-scale ion-photon entanglement via a quantum network node with hybrid multiplexing enhancements",
+        "url": "https://doi.org/10.1038/s41467-025-67311-5",
+        "year": 2025,
+        "authors": [
+          "Cui ZB, Wang ZQ, Lai PC 等"
+        ],
+        "status": "Nature Communications",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原始研究，出版版本與正文圖表對讀。",
+        "doi": "10.1038/s41467-025-67311-5"
+      },
+      {
+        "id": "G10-045-A",
+        "type": "manuscript",
+        "title": "Metropolitan-scale ion-photon entanglement via a quantum network node with hybrid multiplexing enhancements（公開全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12820163/",
+        "year": 2025,
+        "authors": [
+          "Cui ZB, Wang ZQ, Lai PC 等"
+        ],
+        "status": "PubMed Central",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "圖 3 短距離多工、圖 4 記憶相干、圖 6 長光纖。勿把短距離計數率代入長距離結果。"
+      },
+      {
+        "id": "G10-045-I",
+        "type": "institution",
+        "title": "清華大學（北京）｜原文署名與機構",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41353254/",
+        "year": 2025,
+        "authors": [
+          "Cui ZB, Wang ZQ, Lai PC 等"
+        ],
+        "status": "PubMed 作者單位",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原文作者列有 Center for Quantum Information, Institute for Interdisciplinary Information Sciences, Tsinghua University, Beijing, China。此處按共同署名歸類。"
+      },
+      {
+        "id": "G10-045-R",
+        "type": "paper",
+        "title": "Distributed quantum computing across an optical network link",
+        "url": "https://doi.org/10.1038/s41586-024-08404-x",
+        "year": 2025,
+        "authors": [
+          "D. Main, P. Drmota, D. P. Nadlinger 等"
+        ],
+        "status": "Nature",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1038/s41586-024-08404-x"
+      },
+      {
+        "id": "G10-045-S",
+        "type": "paper",
+        "title": "Long-distance quantum communication with atomic ensembles and linear optics",
+        "url": "https://doi.org/10.1038/35106500",
+        "year": 2001,
+        "authors": [
+          "L.-M. Duan, M. D. Lukin, J. I. Cirac 等"
+        ],
+        "status": "Nature",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1038/35106500"
+      },
+      {
+        "id": "G10-045-D1",
+        "type": "dataset",
+        "title": "離子光子多工原始資料",
+        "url": "https://zenodo.org/records/17590282",
+        "authors": [
+          "原論文所列研究團隊"
+        ],
+        "year": null,
+        "status": "研究材料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      }
+    ],
+    "tags": [
+      "離子光子",
+      "時間多工",
+      "等待時間"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-045-A",
+        "purpose": "圖 3 短距離多工、圖 4 記憶相干、圖 6 長光纖。勿把短距離計數率代入長距離結果。"
+      },
+      {
+        "sourceId": "G10-045-R",
+        "purpose": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。"
+      },
+      {
+        "sourceId": "G10-045-P",
+        "purpose": "引用時查核正式出版版本。"
+      },
+      {
+        "sourceId": "G10-045-D1",
+        "purpose": "離子光子多工原始資料。依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "平均連線時間短於記憶相干時間，能保證每次都及時完成嗎？",
+      "answer": "等待時間有長尾，相干也會逐漸衰減。應分別估算指定時間前成功的比例，以及成功時仍保留的平均相干振幅。",
+      "reasoning": [
+        "12 km 條件下報告糾纏保真度約 89.8 ± 1.1%。它與每秒成功次數有不同分母，不能用其中一項代替另一項。",
+        "等待超過 n 輪意味每輪都失敗。 P(W>nδ)=(1−p)ⁿ。",
+        "積分存活曲線即可得到平均時間。 E[W]=∫P(W>t)dt=1/r。",
+        "平均等待約 234 ms，模型給出 366 ms 內成功約 79.1%，平均剩餘相干約 0.610。"
+      ],
+      "boundary": "固定速率與指數退相干是另外設定的模型。實際批次嘗試、死時間和條件保真度需獨立量測。",
+      "recallQuestion": "為何不能直接把平均等待時間代入衰減式？",
+      "recallAnswer": "指數是凸函數。先平均等待再取指數會低估此模型中的平均剩餘相干。",
+      "sourceIds": [
+        "G10-045-P",
+        "G10-045-A",
+        "G10-045-R"
+      ]
+    }
+  },
+  {
+    "id": "G10-046",
+    "collectionId": "G10",
+    "title": "三個複本徵值相遇，怎樣證明只有一個本徵向量？",
+    "titleEn": "Quantum tomography of a third-order exceptional point in a dissipative trapped ion",
+    "focusDisciplineId": "P05",
+    "group": "物理",
+    "disciplineIds": [
+      "P05",
+      "M02"
+    ],
+    "institutionKey": "ni2026-008",
+    "institutionIds": [
+      "ni2026-008"
+    ],
+    "institutionName": "清華大學（北京）",
+    "institutionRelation": "原文作者列有 Center for Quantum Information, Institute for Interdisciplinary Information Sciences, Tsinghua University, Beijing, PR China。此處按共同署名歸類。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-008",
+        "relation": "原文作者列有 Center for Quantum Information, Institute for Interdisciplinary Information Sciences, Tsinghua University, Beijing, PR China。此處按共同署名歸類。",
+        "sourceIds": [
+          "G10-046-A",
+          "G10-046-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "查讀公開全文指定段落，已執行局部數值核對。",
+    "summary": "受耗散的囚禁離子實驗把吸收光譜、本徵態層析與淬火動力學並列，分別探查有效哈密頓量及 Liouvillian 的退化。 重根只決定代數重數。還要檢查本徵空間維數、廣義本徵向量鏈，並分清條件演化和含量子跳躍的生成元。 在文中定義的耦合與耗散比 Ω/γ=1 處，有效三能階的三個本徵態合併。作者另用密度矩陣演化辨識內禀 Liouvillian 例外點，單看有效哈密頓量會漏掉這種情況。",
+    "researchQuestion": "三條譜線重合為何不足以認定三階例外點？",
+    "whyFrontier": "下列 Jordan 塊示範一般擾動方向。特定對稱路徑可能出現不同冪次，不能據此宣稱實驗量到立方根增益。 若只能量到一個密度矩陣元素，哪些初態能把二次項與兩個相近指數區分？",
+    "prerequisites": [
+      "Jordan 標準形",
+      "密度矩陣",
+      "複數譜"
+    ],
+    "formalism": {
+      "equation": "exp(−iNt)=I−itN−t²N²/2",
+      "notation": [
+        "N 是三階上移矩陣",
+        "E₃₁ 只有第三列第一欄為一",
+        "ε 是無因次擾動"
+      ],
+      "assumptions": [
+        "已在 Jordan 基底",
+        "初態與讀出能看見 N²"
+      ],
+      "interpretation": "冪級數截斷，二次項記錄第三級鏈。"
+    },
+    "derivation": [
+      {
+        "title": "去除共同譜值",
+        "equation": "H=λ₀I+N，N₁₂=N₂₃=1",
+        "reason": "其餘元素置零，保留最短的三級鏈。",
+        "assumptions": [
+          "已在 Jordan 基底"
+        ],
+        "sourceIds": [
+          "G10-046-P",
+          "G10-046-A"
+        ]
+      },
+      {
+        "title": "查核鏈長",
+        "equation": "N³=0，N²≠0，dim ker N=1",
+        "reason": "只有第一個基向量留在核，與三重普通退化可區分。",
+        "assumptions": [
+          "精確退化"
+        ],
+        "sourceIds": [
+          "G10-046-P",
+          "G10-046-A"
+        ]
+      },
+      {
+        "title": "預測時間訊號",
+        "equation": "exp(−iNt)=I−itN−t²N²/2",
+        "reason": "冪級數截斷，二次項記錄第三級鏈。",
+        "assumptions": [
+          "初態與讀出能看見 N²"
+        ],
+        "sourceIds": [
+          "G10-046-P",
+          "G10-046-A"
+        ]
+      },
+      {
+        "title": "閉合鏈",
+        "equation": "det[zI−N−εE₃₁]=z³−ε",
+        "reason": "行列式新增循環置換項。",
+        "assumptions": [
+          "只擾動左下角"
+        ],
+        "sourceIds": [
+          "G10-046-P",
+          "G10-046-A"
+        ]
+      },
+      {
+        "title": "追蹤分支",
+        "equation": "zₖ=ε^(1/3) exp(2πik/3)",
+        "reason": "繞原點一周交換分支，三周回原位。",
+        "assumptions": [
+          "連續跟蹤相位且避開零點"
+        ],
+        "sourceIds": [
+          "G10-046-P",
+          "G10-046-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "受耗散的囚禁離子實驗把吸收光譜、本徵態層析與淬火動力學並列，分別探查有效哈密頓量及 Liouvillian 的退化。 在文中定義的耦合與耗散比 Ω/γ=1 處，有效三能階的三個本徵態合併。作者另用密度矩陣演化辨識內禀 Liouvillian 例外點，單看有效哈密頓量會漏掉這種情況。",
+        "limits": "下列 Jordan 塊示範一般擾動方向。特定對稱路徑可能出現不同冪次，不能據此宣稱實驗量到立方根增益。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-046-P",
+          "G10-046-A"
+        ]
+      },
+      {
+        "claim": "擾動放大千倍，標準形的譜半徑放大十倍。沿連續分支三圈才復原。",
+        "limits": "學院依列出的條件獨立計算。這是解析標準形的數值核對。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-046-A"
+        ]
+      }
+    ],
+    "methods": [
+      "用吸收光譜定位複數譜的靠近區域。",
+      "以層析比較本徵向量是否合併，再檢查淬火訊號的時間依賴。",
+      "將條件哈密頓量與完整密度矩陣生成元分開討論。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若只能量到一個密度矩陣元素，哪些初態能把二次項與兩個相近指數區分？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-046-A"
+        ]
+      },
+      {
+        "question": "加入保持受限對稱的擾動後，特徵多項式哪一項先出現？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-046-A",
+          "G10-046-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "無因次擾動 10⁻⁶、10⁻³，沿複平面連續繞行。",
+      "steps": [
+        "對照公開全文。圖 1 譜、圖 2 態、圖 3 淬火。另讀文末內禀 Liouvillian 例外點的討論。",
+        "核對輸入。無因次擾動 10⁻⁶、10⁻³，沿複平面連續繞行。",
+        "執行 python3 check.py，逐項對照上述推導。",
+        "進一步改變假設。把左下角改為對角擾動並比較根。"
+      ],
+      "baseline": "普通三重簡併 λ₀I 的核維數為三，沒有二次時間項。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "這是解析標準形的數值核對。",
+        "把左下角改為對角擾動並比較根。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "擾動放大千倍，標準形的譜半徑放大十倍。沿連續分支三圈才復原。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G10-046/check.py",
+          "sha256": "5833d6c71e606a71cb6207882ec4c8b5990ba16138d1cc5fe462d2c1ccebcf14"
+        },
+        "summary": "擾動放大千倍，標準形的譜半徑放大十倍。沿連續分支三圈才復原。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G10-046-P",
+        "type": "paper",
+        "title": "Quantum tomography of a third-order exceptional point in a dissipative trapped ion",
+        "url": "https://doi.org/10.1038/s41467-025-62573-5",
+        "year": 2025,
+        "authors": [
+          "Chen YY, Li K, Zhang L 等"
+        ],
+        "status": "Nature Communications",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原始研究，出版版本與正文圖表對讀。",
+        "doi": "10.1038/s41467-025-62573-5"
+      },
+      {
+        "id": "G10-046-A",
+        "type": "manuscript",
+        "title": "Quantum tomography of a third-order exceptional point in a dissipative trapped ion（公開全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12343828/",
+        "year": 2025,
+        "authors": [
+          "Chen YY, Li K, Zhang L 等"
+        ],
+        "status": "PubMed Central",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "圖 1 譜、圖 2 態、圖 3 淬火。另讀文末內禀 Liouvillian 例外點的討論。"
+      },
+      {
+        "id": "G10-046-I",
+        "type": "institution",
+        "title": "清華大學（北京）｜原文署名與機構",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40796773/",
+        "year": 2025,
+        "authors": [
+          "Chen YY, Li K, Zhang L 等"
+        ],
+        "status": "PubMed 作者單位",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原文作者列有 Center for Quantum Information, Institute for Interdisciplinary Information Sciences, Tsinghua University, Beijing, PR China。此處按共同署名歸類。"
+      },
+      {
+        "id": "G10-046-R",
+        "type": "paper",
+        "title": "Single-mode laser by parity-time symmetry breaking",
+        "url": "https://doi.org/10.1126/science.1258479",
+        "year": 2014,
+        "authors": [
+          "Liang Feng, Zi Jing Wong, Ren-Min Ma 等"
+        ],
+        "status": "Science",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1126/science.1258479"
+      },
+      {
+        "id": "G10-046-S",
+        "type": "paper",
+        "title": "Parity-time–symmetric microring lasers",
+        "url": "https://doi.org/10.1126/science.1258480",
+        "year": 2014,
+        "authors": [
+          "Hossein Hodaei, Mohammad-Ali Miri, Matthias Heinrich 等"
+        ],
+        "status": "Science",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1126/science.1258480"
+      },
+      {
+        "id": "G10-046-D1",
+        "type": "dataset",
+        "title": "三階例外點量測資料",
+        "url": "https://doi.org/10.6084/m9.figshare.29301071",
+        "authors": [
+          "原論文所列研究團隊"
+        ],
+        "year": null,
+        "status": "研究材料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      }
+    ],
+    "tags": [
+      "三階例外點",
+      "非厄米",
+      "層析"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-046-A",
+        "purpose": "圖 1 譜、圖 2 態、圖 3 淬火。另讀文末內禀 Liouvillian 例外點的討論。"
+      },
+      {
+        "sourceId": "G10-046-R",
+        "purpose": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。"
+      },
+      {
+        "sourceId": "G10-046-P",
+        "purpose": "引用時查核正式出版版本。"
+      },
+      {
+        "sourceId": "G10-046-D1",
+        "purpose": "三階例外點量測資料。依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "三條譜線重合為何不足以認定三階例外點？",
+      "answer": "重根只決定代數重數。還要檢查本徵空間維數、廣義本徵向量鏈，並分清條件演化和含量子跳躍的生成元。",
+      "reasoning": [
+        "在文中定義的耦合與耗散比 Ω/γ=1 處，有效三能階的三個本徵態合併。作者另用密度矩陣演化辨識內禀 Liouvillian 例外點，單看有效哈密頓量會漏掉這種情況。",
+        "其餘元素置零，保留最短的三級鏈。 H=λ₀I+N，N₁₂=N₂₃=1。",
+        "冪級數截斷，二次項記錄第三級鏈。 exp(−iNt)=I−itN−t²N²/2。",
+        "擾動放大千倍，標準形的譜半徑放大十倍。沿連續分支三圈才復原。"
+      ],
+      "boundary": "下列 Jordan 塊示範一般擾動方向。特定對稱路徑可能出現不同冪次，不能據此宣稱實驗量到立方根增益。",
+      "recallQuestion": "若擾動是 εI，還有立方根分裂嗎？",
+      "recallAnswer": "沒有。所有根一起平移，鏈長保持三。",
+      "sourceIds": [
+        "G10-046-P",
+        "G10-046-A",
+        "G10-046-R"
+      ]
+    }
+  },
+  {
+    "id": "G10-047",
+    "collectionId": "G10",
+    "title": "光子晶片量到的頻峰，何時可以解讀成能隙？",
+    "titleEn": "Generalised quantum computational spectroscopy on a quantum chip",
+    "focusDisciplineId": "X05",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X05",
+      "P05",
+      "X01"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionName": "北京大學",
+    "institutionRelation": "原文作者列有 State Key Laboratory for Mesoscopic Physics, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "原文作者列有 State Key Laboratory for Mesoscopic Physics, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。",
+        "sourceIds": [
+          "G10-047-A",
+          "G10-047-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "查讀公開全文指定段落，已執行局部數值核對。",
+    "summary": "作者在可程式化矽光子晶片量取廣義自相關，涵蓋自旋、非厄米和週期驅動例。圖 3 自旋基準使用 120 個時間點。 可見性由初態權重和算符矩陣元共同決定。有限觀測窗還會把單一頻率分散到多個頻格。 圖 3 每點約使用一千次光子符合計數。增加每點計數能降低抽樣波動，增加總觀測時長則改變頻率解析度，兩者消耗的資源不同。",
+    "researchQuestion": "明明有兩個能級，為何自相關頻譜可能沒有對應的峰？",
+    "whyFrontier": "以下只推封閉、定態混合的相關譜。耗散使譜線展寬，受驅動系統還有準能量分支。 如何聯合設計多個 M，使每條待測躍遷至少在一組資料可見？",
+    "prerequisites": [
+      "譜分解",
+      "離散傅立葉轉換",
+      "量子測量"
+    ],
+    "formalism": {
+      "equation": "D(δ)=Σⱼ exp(ijδ)/N",
+      "notation": [
+        "M 是厄米觀測量",
+        "pₐ 是能量本徵態權重",
+        "Δt 是取樣間距"
+      ],
+      "assumptions": [
+        "ℏ=1 且 ρ 與 H 對易",
+        "矩形窗、等距取樣"
+      ],
+      "interpretation": "每個躍遷對鄰近頻格貢獻幾何級數，δ 為每步相位差。"
+    },
+    "derivation": [
+      {
+        "title": "寫相關函數",
+        "equation": "C(t)=Tr[ρ M(t)M]",
+        "reason": "把量測問題改成時間延遲的函數。",
+        "assumptions": [
+          "ℏ=1 且 ρ 與 H 對易"
+        ],
+        "sourceIds": [
+          "G10-047-P",
+          "G10-047-A"
+        ]
+      },
+      {
+        "title": "插入完備基底",
+        "equation": "C(t)=Σₐᵦ pₐ abs(Mₐᵦ)² exp[i(Eₐ−Eᵦ)t]",
+        "reason": "躍遷權重為零時即使有能隙也不顯峰。",
+        "assumptions": [
+          "使用共同本徵基底"
+        ],
+        "sourceIds": [
+          "G10-047-P",
+          "G10-047-A"
+        ]
+      },
+      {
+        "title": "有限窗求和",
+        "equation": "D(δ)=Σⱼ exp(ijδ)/N",
+        "reason": "每個躍遷對鄰近頻格貢獻幾何級數，δ 為每步相位差。",
+        "assumptions": [
+          "矩形窗、等距取樣"
+        ],
+        "sourceIds": [
+          "G10-047-P",
+          "G10-047-A"
+        ]
+      },
+      {
+        "title": "找第一個零點",
+        "equation": "abs(D)=abs(sin(Nδ/2)/(N sin(δ/2)))",
+        "reason": "第一零點在 2π/N，換回角頻率須再除以 Δt。",
+        "assumptions": [
+          "零相位取連續極限"
+        ],
+        "sourceIds": [
+          "G10-047-P",
+          "G10-047-A"
+        ]
+      },
+      {
+        "title": "檢查混疊",
+        "equation": "ω≡ω+2πm/Δt",
+        "reason": "所有整數 m 都給出相同取樣，延長時間與縮短步距解決不同問題。",
+        "assumptions": [
+          "只使用等距序列"
+        ],
+        "sourceIds": [
+          "G10-047-P",
+          "G10-047-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者在可程式化矽光子晶片量取廣義自相關，涵蓋自旋、非厄米和週期驅動例。圖 3 自旋基準使用 120 個時間點。 圖 3 每點約使用一千次光子符合計數。增加每點計數能降低抽樣波動，增加總觀測時長則改變頻率解析度，兩者消耗的資源不同。",
+        "limits": "以下只推封閉、定態混合的相關譜。耗散使譜線展寬，受驅動系統還有準能量分支。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-047-P",
+          "G10-047-A"
+        ]
+      },
+      {
+        "claim": "偏半格時最近格振幅約 0.637，偏整格時趨近零。",
+        "limits": "學院依列出的條件獨立計算。合成訊號沒有晶片噪聲。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-047-A"
+        ]
+      }
+    ],
+    "methods": [
+      "從受控演化取得自相關的複數分量。",
+      "由初態與量測算符列出可見躍遷，再作有限時間傅立葉分析。",
+      "把封閉系統基準和開放、週期驅動的峰義分開。"
+    ],
+    "openQuestions": [
+      {
+        "question": "如何聯合設計多個 M，使每條待測躍遷至少在一組資料可見？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-047-A"
+        ]
+      },
+      {
+        "question": "若兩模式的衰減時間短於觀測窗，何時增加時間點已無法改善分辨率？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-047-A",
+          "G10-047-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "沿用 N=120，設定 Δt=1，合成落在頻格上和偏半格的單頻訊號。",
+      "steps": [
+        "對照公開全文。圖 1 的受控演化、圖 3 兩自旋基準、圖 4 開放與週期系統。對照有限時間平均留下的非對角項。",
+        "核對輸入。沿用 N=120，設定 Δt=1，合成落在頻格上和偏半格的單頻訊號。",
+        "執行 python3 check.py，逐項對照上述推導。",
+        "進一步改變假設。換 Hann 窗後同時比較主瓣寬度與旁瓣。"
+      ],
+      "baseline": "對齊頻格且振幅歸一時，匹配振幅等於一。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "合成訊號沒有晶片噪聲。",
+        "換 Hann 窗後同時比較主瓣寬度與旁瓣。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "偏半格時最近格振幅約 0.637，偏整格時趨近零。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G10-047/check.py",
+          "sha256": "fa4c7e976b92e2c4b92c689cd5e908df5e48c49d18d527cd4572e859289f7ee9"
+        },
+        "summary": "偏半格時最近格振幅約 0.637，偏整格時趨近零。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G10-047-P",
+        "type": "paper",
+        "title": "Generalised quantum computational spectroscopy on a quantum chip",
+        "url": "https://doi.org/10.1038/s41467-026-74936-7",
+        "year": 2026,
+        "authors": [
+          "Zhai C, Sun J, Huang J 等"
+        ],
+        "status": "Nature Communications",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原始研究，出版版本與正文圖表對讀。",
+        "doi": "10.1038/s41467-026-74936-7"
+      },
+      {
+        "id": "G10-047-A",
+        "type": "manuscript",
+        "title": "Generalised quantum computational spectroscopy on a quantum chip（公開全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13486694/",
+        "year": 2026,
+        "authors": [
+          "Zhai C, Sun J, Huang J 等"
+        ],
+        "status": "PubMed Central",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "圖 1 的受控演化、圖 3 兩自旋基準、圖 4 開放與週期系統。對照有限時間平均留下的非對角項。"
+      },
+      {
+        "id": "G10-047-I",
+        "type": "institution",
+        "title": "北京大學｜原文署名與機構",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42443169/",
+        "year": 2026,
+        "authors": [
+          "Zhai C, Sun J, Huang J 等"
+        ],
+        "status": "PubMed 作者單位",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原文作者列有 State Key Laboratory for Mesoscopic Physics, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。"
+      },
+      {
+        "id": "G10-047-R",
+        "type": "paper",
+        "title": "Emerging ultrafast techniques for studying quantum materials",
+        "url": "https://doi.org/10.1038/s41578-022-00530-0",
+        "year": 2023,
+        "authors": [
+          "Alfred Zong, Bailey R. Nebgen, Sheng-Chih Lin 等"
+        ],
+        "status": "Nature Reviews Materials",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1038/s41578-022-00530-0"
+      },
+      {
+        "id": "G10-047-S",
+        "type": "paper",
+        "title": "Optical excitations in electron microscopy",
+        "url": "https://doi.org/10.1103/revmodphys.82.209",
+        "year": 2010,
+        "authors": [
+          "F. J. García de Abajo"
+        ],
+        "status": "Reviews of Modern Physics",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1103/revmodphys.82.209"
+      },
+      {
+        "id": "G10-047-D1",
+        "type": "code",
+        "title": "含噪量子電路模擬程式",
+        "url": "https://github.com/Celesoar/MindQuantum-for-UQCS",
+        "authors": [
+          "原論文所列研究團隊"
+        ],
+        "year": null,
+        "status": "研究材料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      }
+    ],
+    "tags": [
+      "量子計算光譜",
+      "自相關",
+      "頻譜洩漏"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-047-A",
+        "purpose": "圖 1 的受控演化、圖 3 兩自旋基準、圖 4 開放與週期系統。對照有限時間平均留下的非對角項。"
+      },
+      {
+        "sourceId": "G10-047-R",
+        "purpose": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。"
+      },
+      {
+        "sourceId": "G10-047-P",
+        "purpose": "引用時查核正式出版版本。"
+      },
+      {
+        "sourceId": "G10-047-D1",
+        "purpose": "含噪量子電路模擬程式。依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "明明有兩個能級，為何自相關頻譜可能沒有對應的峰？",
+      "answer": "可見性由初態權重和算符矩陣元共同決定。有限觀測窗還會把單一頻率分散到多個頻格。",
+      "reasoning": [
+        "圖 3 每點約使用一千次光子符合計數。增加每點計數能降低抽樣波動，增加總觀測時長則改變頻率解析度，兩者消耗的資源不同。",
+        "把量測問題改成時間延遲的函數。 C(t)=Tr[ρ M(t)M]。",
+        "每個躍遷對鄰近頻格貢獻幾何級數，δ 為每步相位差。 D(δ)=Σⱼ exp(ijδ)/N。",
+        "偏半格時最近格振幅約 0.637，偏整格時趨近零。"
+      ],
+      "boundary": "以下只推封閉、定態混合的相關譜。耗散使譜線展寬，受驅動系統還有準能量分支。",
+      "recallQuestion": "補零一倍能把兩條靠近的物理譜線分開嗎？",
+      "recallAnswer": "補零只加密取樣頻譜的網格。原時間窗和第一零點位置保持不變。",
+      "sourceIds": [
+        "G10-047-P",
+        "G10-047-A",
+        "G10-047-R"
+      ]
+    }
+  },
+  {
+    "id": "G10-048",
+    "collectionId": "G10",
+    "title": "從動量峰辨認維度跨越時，有限視窗會製造什麼偏差？",
+    "titleEn": "Probing universal phase diagram of dimensional crossover with an atomic quantum simulator",
+    "focusDisciplineId": "P04",
+    "group": "物理",
+    "disciplineIds": [
+      "P04",
+      "P05"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionName": "北京大學",
+    "institutionRelation": "原文作者列有 State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China。此處按共同署名歸類。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "原文作者列有 State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China。此處按共同署名歸類。",
+        "sourceIds": [
+          "G10-048-A",
+          "G10-048-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "查讀公開全文指定段落，已執行局部數值核對。",
+    "summary": "作者調節光晶格與初始溫度，繪出從三維到零維的量子區域，也看到先經較低維量子區域再進入熱區域的路徑。 這個比例同時依賴動量寬度、系統長度和成像解析度。需把各方向的變化與空間關聯函數對讀。 圖 2 以 23、36、199、223 nK 四組初始溫度呈現相圖。圖 3 的特殊路徑提醒讀者，加熱途中觀察到低維特徵時，須同時確認哪些方向仍保有相干。",
+    "researchQuestion": "中央動量窗內的粒子比例下降，是否足以判定某方向失去量子相干？",
+    "whyFrontier": "高斯單峰只是量測偏差的對照。實際相界另用分段擬合及關聯函數，不能由一個比例直接指定。 跨溫度比較時，若以各次實測 L 修正視窗，轉折點移動多少？",
+    "prerequisites": [
+      "玻色凝聚",
+      "高斯積分",
+      "有限尺寸效應"
+    ],
+    "formalism": {
+      "equation": "f=erf[K/(√2 σ)]",
+      "notation": [
+        "L 是指定方向長度",
+        "σ 是動量波數標準差",
+        "s 是成像核寬度"
+      ],
+      "assumptions": [
+        "總粒子數有限",
+        "對稱單峰"
+      ],
+      "interpretation": "把波數除以標準差即可化成標準常態積分。"
+    },
+    "derivation": [
+      {
+        "title": "邊際化",
+        "equation": "p(kᵧ)=∫n(k)d kₓ d k_z /∫n(k)d³k",
+        "reason": "將其他方向積掉，保留一個歸一化分布。",
+        "assumptions": [
+          "總粒子數有限"
+        ],
+        "sourceIds": [
+          "G10-048-P",
+          "G10-048-A"
+        ]
+      },
+      {
+        "title": "設積分窗",
+        "equation": "K=2π/L，f=∫₋ᴷᴷp(k)dk",
+        "reason": "窗寬隨系統尺寸而改變。",
+        "assumptions": [
+          "依正文方向定義"
+        ],
+        "sourceIds": [
+          "G10-048-P",
+          "G10-048-A"
+        ]
+      },
+      {
+        "title": "積分高斯",
+        "equation": "f=erf[K/(√2 σ)]",
+        "reason": "把波數除以標準差即可化成標準常態積分。",
+        "assumptions": [
+          "對稱單峰"
+        ],
+        "sourceIds": [
+          "G10-048-P",
+          "G10-048-A"
+        ]
+      },
+      {
+        "title": "加入解析度",
+        "equation": "σ觀²=σ²+s²",
+        "reason": "獨立高斯卷積使變異數相加。",
+        "assumptions": [
+          "點擴散核已校準"
+        ],
+        "sourceIds": [
+          "G10-048-P",
+          "G10-048-A"
+        ]
+      },
+      {
+        "title": "辨識退化",
+        "equation": "f觀=erf[2π/(L√(2(σ²+s²)))]",
+        "reason": "只看比例只能限制長度乘以有效寬度，兩者無法分別反演。",
+        "assumptions": [
+          "忽略背景與有限像素"
+        ],
+        "sourceIds": [
+          "G10-048-P",
+          "G10-048-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者調節光晶格與初始溫度，繪出從三維到零維的量子區域，也看到先經較低維量子區域再進入熱區域的路徑。 圖 2 以 23、36、199、223 nK 四組初始溫度呈現相圖。圖 3 的特殊路徑提醒讀者，加熱途中觀察到低維特徵時，須同時確認哪些方向仍保有相干。",
+        "limits": "高斯單峰只是量測偏差的對照。實際相界另用分段擬合及關聯函數，不能由一個比例直接指定。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-048-P",
+          "G10-048-A"
+        ]
+      },
+      {
+        "claim": "解析度寬度等於真實寬度時，中央比例由 0.683 降到 0.520。",
+        "limits": "學院依列出的條件獨立計算。這些是儀器效應算例。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-048-A"
+        ]
+      }
+    ],
+    "methods": [
+      "沿各方向積分動量影像，按系統尺寸設定中央窗。",
+      "在晶格深度掃描中分段擬合轉折，與關聯函數的判據對讀。",
+      "依初始溫度分面，比較直接進入熱區域與經低維區域的路徑。"
+    ],
+    "openQuestions": [
+      {
+        "question": "跨溫度比較時，若以各次實測 L 修正視窗，轉折點移動多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-048-A"
+        ]
+      },
+      {
+        "question": "用兩種解析度聯合擬合，能否把熱尾與窄相干峰分離？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-048-A",
+          "G10-048-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "令 K=σ=1，比較 s=0、s=σ 和長度加倍。",
+      "steps": [
+        "對照公開全文。正文式 1 的方向零動量比例與圖 1、2 的轉折判讀。圖 2 使用初始溫度標示不同面板。",
+        "核對輸入。令 K=σ=1，比較 s=0、s=σ 和長度加倍。",
+        "執行 python3 check.py，逐項對照上述推導。",
+        "進一步改變假設。加入寬熱尾並改用固定物理窗口比較。"
+      ],
+      "baseline": "無模糊且積到一個標準差應約為 68.27%。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "這些是儀器效應算例。",
+        "加入寬熱尾並改用固定物理窗口比較。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "解析度寬度等於真實寬度時，中央比例由 0.683 降到 0.520。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G10-048/check.py",
+          "sha256": "e3bf5929033bc45aec8d0b23d173b9ee751612d382931fde45334f168aed2110"
+        },
+        "summary": "解析度寬度等於真實寬度時，中央比例由 0.683 降到 0.520。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G10-048-P",
+        "type": "paper",
+        "title": "Probing universal phase diagram of dimensional crossover with an atomic quantum simulator",
+        "url": "https://doi.org/10.1038/s41467-026-71881-3",
+        "year": 2026,
+        "authors": [
+          "Tian J, Yu Z, Liu J 等"
+        ],
+        "status": "Nature Communications",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原始研究，出版版本與正文圖表對讀。",
+        "doi": "10.1038/s41467-026-71881-3"
+      },
+      {
+        "id": "G10-048-A",
+        "type": "manuscript",
+        "title": "Probing universal phase diagram of dimensional crossover with an atomic quantum simulator（公開全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254326/",
+        "year": 2026,
+        "authors": [
+          "Tian J, Yu Z, Liu J 等"
+        ],
+        "status": "PubMed Central",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "正文式 1 的方向零動量比例與圖 1、2 的轉折判讀。圖 2 使用初始溫度標示不同面板。"
+      },
+      {
+        "id": "G10-048-I",
+        "type": "institution",
+        "title": "北京大學｜原文署名與機構",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41986368/",
+        "year": 2026,
+        "authors": [
+          "Tian J, Yu Z, Liu J 等"
+        ],
+        "status": "PubMed 作者單位",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原文作者列有 State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China。此處按共同署名歸類。"
+      },
+      {
+        "id": "G10-048-R",
+        "type": "paper",
+        "title": "Statistical Mechanics and Quantum Fields on Fractals",
+        "url": "https://doi.org/10.1090/conm/601/11962",
+        "year": 2013,
+        "authors": [
+          "Eric Akkermans"
+        ],
+        "status": "Contemporary Mathematics",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1090/conm/601/11962"
+      },
+      {
+        "id": "G10-048-S",
+        "type": "paper",
+        "title": "The Fibonacci quasicrystal: Case study of hidden dimensions and multifractality",
+        "url": "https://doi.org/10.1103/revmodphys.93.045001",
+        "year": 2021,
+        "authors": [
+          "Anuradha Jagannathan"
+        ],
+        "status": "Reviews of Modern Physics",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1103/revmodphys.93.045001"
+      },
+      {
+        "id": "G10-048-D1",
+        "type": "dataset",
+        "title": "維度跨越圖表資料",
+        "url": "https://doi.org/10.5281/zenodo.17558857",
+        "authors": [
+          "原論文所列研究團隊"
+        ],
+        "year": null,
+        "status": "研究材料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      }
+    ],
+    "tags": [
+      "玻色氣體",
+      "維度跨越",
+      "光晶格"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-048-A",
+        "purpose": "正文式 1 的方向零動量比例與圖 1、2 的轉折判讀。圖 2 使用初始溫度標示不同面板。"
+      },
+      {
+        "sourceId": "G10-048-R",
+        "purpose": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。"
+      },
+      {
+        "sourceId": "G10-048-P",
+        "purpose": "引用時查核正式出版版本。"
+      },
+      {
+        "sourceId": "G10-048-D1",
+        "purpose": "維度跨越圖表資料。依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "中央動量窗內的粒子比例下降，是否足以判定某方向失去量子相干？",
+      "answer": "這個比例同時依賴動量寬度、系統長度和成像解析度。需把各方向的變化與空間關聯函數對讀。",
+      "reasoning": [
+        "圖 2 以 23、36、199、223 nK 四組初始溫度呈現相圖。圖 3 的特殊路徑提醒讀者，加熱途中觀察到低維特徵時，須同時確認哪些方向仍保有相干。",
+        "將其他方向積掉，保留一個歸一化分布。 p(kᵧ)=∫n(k)d kₓ d k_z /∫n(k)d³k。",
+        "把波數除以標準差即可化成標準常態積分。 f=erf[K/(√2 σ)]。",
+        "解析度寬度等於真實寬度時，中央比例由 0.683 降到 0.520。"
+      ],
+      "boundary": "高斯單峰只是量測偏差的對照。實際相界另用分段擬合及關聯函數，不能由一個比例直接指定。",
+      "recallQuestion": "保持真實寬度，將 L 加倍會怎樣？",
+      "recallAnswer": "中央窗減半，比例下降。此變化本身不需要相變。",
+      "sourceIds": [
+        "G10-048-P",
+        "G10-048-A",
+        "G10-048-R"
+      ]
+    }
+  },
+  {
+    "id": "G10-049",
+    "collectionId": "G10",
+    "title": "八公分薄膜的靜壓靈敏度如何約束面張力？",
+    "titleEn": "Highly sensitive microphones based on large freestanding reduced graphene oxide membranes",
+    "focusDisciplineId": "P01",
+    "group": "物理",
+    "disciplineIds": [
+      "P01",
+      "C05",
+      "P03"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionName": "北京大學",
+    "institutionRelation": "原文作者列有 State Key Lab for Mesoscopic Physics, Frontiers Science Centre for Nano-optoelectronics, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "原文作者列有 State Key Lab for Mesoscopic Physics, Frontiers Science Centre for Nano-optoelectronics, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。",
+        "sourceIds": [
+          "G10-049-A",
+          "G10-049-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "查讀公開全文指定段落，已執行局部數值核對。",
+    "summary": "原文報導直徑 8 cm、厚度 80 nm 的大面積薄膜，靜壓響應可達約 500 μm/Pa，另測試動態麥克風。 靜態斜率主要限制張力與口徑的組合，動態頻率另依賴面密度、氣體負載與邊界。兩項量測須分開讀。 原文另報告 1 kHz 下最高約 115 dB 的動態訊噪比。若要換算等效輸入噪聲，還需聲壓振幅、積分頻寬與讀出鏈增益。",
+    "researchQuestion": "大口徑薄膜的高位移響應，能直接推知麥克風頻寬嗎？",
+    "whyFrontier": "把最大尺寸與代表斜率放進同一理想膜，只估等效張力量級。實際裝置的有效懸空半徑、預應力與電極需逐件核實。 用掃描位移直接量到的徑向曲線能否辨認非均勻張力？",
+    "prerequisites": [
+      "連續介質",
+      "軸對稱方程",
+      "量綱分析"
+    ],
+    "formalism": {
+      "equation": "w(r)=p(a²−r²)/(4T)",
+      "notation": [
+        "a 是半徑",
+        "T 是每單位長度張力",
+        "w 是位移",
+        "μ 是面密度"
+      ],
+      "assumptions": [
+        "小斜率，忽略彎曲",
+        "圓形自由跨距"
+      ],
+      "interpretation": "令 w(a)=0 得到拋物線。"
+    },
+    "derivation": [
+      {
+        "title": "平衡環形薄片",
+        "equation": "T(rw′)′/r=−p",
+        "reason": "均勻壓差由面內張力的垂直分量平衡。",
+        "assumptions": [
+          "小斜率，忽略彎曲"
+        ],
+        "sourceIds": [
+          "G10-049-P",
+          "G10-049-A"
+        ]
+      },
+      {
+        "title": "排除奇點",
+        "equation": "w′=−pr/(2T)",
+        "reason": "一次積分後用中心正則條件去掉 1/r 項。",
+        "assumptions": [
+          "張力均勻"
+        ],
+        "sourceIds": [
+          "G10-049-P",
+          "G10-049-A"
+        ]
+      },
+      {
+        "title": "套用固定邊界",
+        "equation": "w(r)=p(a²−r²)/(4T)",
+        "reason": "令 w(a)=0 得到拋物線。",
+        "assumptions": [
+          "圓形自由跨距"
+        ],
+        "sourceIds": [
+          "G10-049-P",
+          "G10-049-A"
+        ]
+      },
+      {
+        "title": "反推面張力",
+        "equation": "S中心=a²/(4T)，S平均=S中心/2",
+        "reason": "面積平均要用 2r/a² 加權，混用會使反演差一倍。",
+        "assumptions": [
+          "線性靜態區間"
+        ],
+        "sourceIds": [
+          "G10-049-P",
+          "G10-049-A"
+        ]
+      },
+      {
+        "title": "連到動態",
+        "equation": "f₀≈2.405√(T/μ)/(2πa)",
+        "reason": "第一個軸對稱貝塞爾零點決定基頻，面密度仍待量測。",
+        "assumptions": [
+          "真空理想膜"
+        ],
+        "sourceIds": [
+          "G10-049-P",
+          "G10-049-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "原文報導直徑 8 cm、厚度 80 nm 的大面積薄膜，靜壓響應可達約 500 μm/Pa，另測試動態麥克風。 原文另報告 1 kHz 下最高約 115 dB 的動態訊噪比。若要換算等效輸入噪聲，還需聲壓振幅、積分頻寬與讀出鏈增益。",
+        "limits": "把最大尺寸與代表斜率放進同一理想膜，只估等效張力量級。實際裝置的有效懸空半徑、預應力與電極需逐件核實。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-049-P",
+          "G10-049-A"
+        ]
+      },
+      {
+        "claim": "徑厚比為百萬。條件推算的張力在中心與平均讀出下分別為 0.8 與 0.4 N/m。",
+        "limits": "學院依列出的條件獨立計算。張力值依賴假定的有效跨距。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-049-A"
+        ]
+      }
+    ],
+    "methods": [
+      "從自由跨距與厚度核算幾何比。",
+      "用壓差對中心位移的局部斜率估面張力，另算面積平均讀出。",
+      "將靜壓、頻率響應和辨識任務分表，避免把不同裝置條件混用。"
+    ],
+    "openQuestions": [
+      {
+        "question": "用掃描位移直接量到的徑向曲線能否辨認非均勻張力？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-049-A"
+        ]
+      },
+      {
+        "question": "若氣隙縮小，電容讀出增益與空氣阻尼如何共同改變有效頻帶？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-049-A",
+          "G10-049-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "直徑 0.08 m、厚 80 nm、斜率 500×10⁻⁶ m/Pa。",
+      "steps": [
+        "對照公開全文。圖 1 幾何模型、圖 3b 壓差位移斜率、圖 4 動態訊噪。先查量的是中心或面積平均。",
+        "核對輸入。直徑 0.08 m、厚 80 nm、斜率 500×10⁻⁶ m/Pa。",
+        "執行 python3 check.py，逐項對照上述推導。",
+        "進一步改變假設。以實測跨距替換直徑，檢查平方敏感度。"
+      ],
+      "baseline": "先驗算直徑厚度比，再比較兩種讀出定義。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "張力值依賴假定的有效跨距。",
+        "以實測跨距替換直徑，檢查平方敏感度。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "徑厚比為百萬。條件推算的張力在中心與平均讀出下分別為 0.8 與 0.4 N/m。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G10-049/check.py",
+          "sha256": "1a509834878e2fc910aff4cc5a8278f60ec5423ce0d7d96098be841bef86c8b2"
+        },
+        "summary": "徑厚比為百萬。條件推算的張力在中心與平均讀出下分別為 0.8 與 0.4 N/m。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G10-049-P",
+        "type": "paper",
+        "title": "Highly sensitive microphones based on large freestanding reduced graphene oxide membranes",
+        "url": "https://doi.org/10.1038/s41467-026-72771-4",
+        "year": 2026,
+        "authors": [
+          "Zhao G, Zheng Y, Liu C 等"
+        ],
+        "status": "Nature Communications",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原始研究，出版版本與正文圖表對讀。",
+        "doi": "10.1038/s41467-026-72771-4"
+      },
+      {
+        "id": "G10-049-A",
+        "type": "manuscript",
+        "title": "Highly sensitive microphones based on large freestanding reduced graphene oxide membranes（公開全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13357591/",
+        "year": 2026,
+        "authors": [
+          "Zhao G, Zheng Y, Liu C 等"
+        ],
+        "status": "PubMed Central",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "圖 1 幾何模型、圖 3b 壓差位移斜率、圖 4 動態訊噪。先查量的是中心或面積平均。"
+      },
+      {
+        "id": "G10-049-I",
+        "type": "institution",
+        "title": "北京大學｜原文署名與機構",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42091605/",
+        "year": 2026,
+        "authors": [
+          "Zhao G, Zheng Y, Liu C 等"
+        ],
+        "status": "PubMed 作者單位",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原文作者列有 State Key Lab for Mesoscopic Physics, Frontiers Science Centre for Nano-optoelectronics, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。"
+      },
+      {
+        "id": "G10-049-R",
+        "type": "paper",
+        "title": "Flexible Piezoelectric Acoustic Sensors and Machine Learning for Speech Processing",
+        "url": "https://doi.org/10.1002/adma.201904020",
+        "year": 2019,
+        "authors": [
+          "Young Hoon Jung, Seong Kwang Hong, Hee Seung Wang 等"
+        ],
+        "status": "Advanced Materials",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1002/adma.201904020"
+      },
+      {
+        "id": "G10-049-S",
+        "type": "paper",
+        "title": "A highly sensitive, self-powered triboelectric auditory sensor for social robotics and hearing aids",
+        "url": "https://doi.org/10.1126/scirobotics.aat2516",
+        "year": 2018,
+        "authors": [
+          "Hengyu Guo, Xianjie Pu, Jie Chen 等"
+        ],
+        "status": "Science Robotics",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1126/scirobotics.aat2516"
+      }
+    ],
+    "tags": [
+      "還原氧化石墨烯",
+      "薄膜聲學",
+      "靜態響應"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-049-A",
+        "purpose": "圖 1 幾何模型、圖 3b 壓差位移斜率、圖 4 動態訊噪。先查量的是中心或面積平均。"
+      },
+      {
+        "sourceId": "G10-049-R",
+        "purpose": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。"
+      },
+      {
+        "sourceId": "G10-049-P",
+        "purpose": "引用時查核正式出版版本。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "大口徑薄膜的高位移響應，能直接推知麥克風頻寬嗎？",
+      "answer": "靜態斜率主要限制張力與口徑的組合，動態頻率另依賴面密度、氣體負載與邊界。兩項量測須分開讀。",
+      "reasoning": [
+        "原文另報告 1 kHz 下最高約 115 dB 的動態訊噪比。若要換算等效輸入噪聲，還需聲壓振幅、積分頻寬與讀出鏈增益。",
+        "均勻壓差由面內張力的垂直分量平衡。 T(rw′)′/r=−p。",
+        "令 w(a)=0 得到拋物線。 w(r)=p(a²−r²)/(4T)。",
+        "徑厚比為百萬。條件推算的張力在中心與平均讀出下分別為 0.8 與 0.4 N/m。"
+      ],
+      "boundary": "把最大尺寸與代表斜率放進同一理想膜，只估等效張力量級。實際裝置的有效懸空半徑、預應力與電極需逐件核實。",
+      "recallQuestion": "若 500 μm/Pa 是面積平均斜率，反推張力如何改變？",
+      "recallAnswer": "中心斜率應加倍，反推張力減半。",
+      "sourceIds": [
+        "G10-049-P",
+        "G10-049-A",
+        "G10-049-R"
+      ]
+    }
+  },
+  {
+    "id": "G10-050",
+    "collectionId": "G10",
+    "title": "森林遇熱又遇旱，怎麼判斷兩種逆境彼此放大？",
+    "titleEn": "Biodiversity buffers forest ecosystems from compound climate extremes",
+    "focusDisciplineId": "L04",
+    "group": "生命科學",
+    "disciplineIds": [
+      "L04",
+      "E03",
+      "M06"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionName": "北京大學",
+    "institutionRelation": "原文作者列有 Institute of Ecology, College of Urban and Environmental Science and Key Laboratory for Earth Surface Processes of the Ministry of Education, Peking University, Beijing, China。此處按共同署名歸類。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "原文作者列有 Institute of Ecology, College of Urban and Environmental Science and Key Laboratory for Earth Surface Processes of the Ministry of Education, Peking University, Beijing, China。此處按共同署名歸類。",
+        "sourceIds": [
+          "G10-050-A",
+          "G10-050-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "查讀公開全文指定段落，已執行局部數值核對。",
+    "summary": "研究發現較高樹種多樣性與較佳抵抗和恢復相關。圖 4 中熱旱協同的樣區比例在當年與後續階段分別約 72% 和 69%。 需要先選擇單獨衝擊相加或相乘的零模型，再分開計算受擾當年和次年的偏差。兩種尺度可能給出不同判定。 熱與過濕共同發生時，兩階段協同比例約為 53% 與 63%。因此以當年損失排序和以隔年殘留影響排序，兩種逆境的差距並不相同。",
+    "researchQuestion": "兩種逆境同時發生時損失更大，是否已足以稱為協同作用？",
+    "whyFrontier": "樣區比例無法給出每區損失幅度，也無法單獨識別植樹干預的因果效果。相鄰樣區與共同氣候驅動需納入。 把正常年改為隨林齡漂移的反事實基線，協同分類有多少翻轉？",
+    "prerequisites": [
+      "反事實比較",
+      "交互作用",
+      "空間自相關"
+    ],
+    "formalism": {
+      "equation": "I乘=L_HD−[1−(1−L_H)(1−L_D)]",
+      "notation": [
+        "Y₀ 是正常年平均",
+        "H、D 表示熱與旱",
+        "L 是用正數表示損失的比例"
+      ],
+      "assumptions": [
+        "基準為正且可比較",
+        "相對保留比例獨立"
+      ],
+      "interpretation": "讓第二次損失作用在剩餘生長量上。"
+    },
+    "derivation": [
+      {
+        "title": "統一方向",
+        "equation": "Lₓ=1−Yₓ/Y₀",
+        "reason": "把負的生長偏差換成正損失，避免判讀符號相反。",
+        "assumptions": [
+          "基準為正且可比較"
+        ],
+        "sourceIds": [
+          "G10-050-P",
+          "G10-050-A"
+        ]
+      },
+      {
+        "title": "相加基準",
+        "equation": "I加=L_HD−L_H−L_D",
+        "reason": "扣掉兩個主效應，正值表示超額損失。",
+        "assumptions": [
+          "同一時間窗"
+        ],
+        "sourceIds": [
+          "G10-050-P",
+          "G10-050-A"
+        ]
+      },
+      {
+        "title": "相乘基準",
+        "equation": "I乘=L_HD−[1−(1−L_H)(1−L_D)]",
+        "reason": "讓第二次損失作用在剩餘生長量上。",
+        "assumptions": [
+          "相對保留比例獨立"
+        ],
+        "sourceIds": [
+          "G10-050-P",
+          "G10-050-A"
+        ]
+      },
+      {
+        "title": "找判別分歧",
+        "equation": "I乘−I加=L_H L_D",
+        "reason": "兩個單獨損失愈大，尺度選擇影響愈大。",
+        "assumptions": [
+          "共用同一正常年基準"
+        ],
+        "sourceIds": [
+          "G10-050-P",
+          "G10-050-A"
+        ]
+      },
+      {
+        "title": "回到樣區比例",
+        "equation": "q=Σₛ 1[Iₛ>0]/N",
+        "reason": "先逐區判定再取比例，不能從平均損失直接得到 q。",
+        "assumptions": [
+          "示意等權且排除缺測"
+        ],
+        "sourceIds": [
+          "G10-050-P",
+          "G10-050-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "研究發現較高樹種多樣性與較佳抵抗和恢復相關。圖 4 中熱旱協同的樣區比例在當年與後續階段分別約 72% 和 69%。 熱與過濕共同發生時，兩階段協同比例約為 53% 與 63%。因此以當年損失排序和以隔年殘留影響排序，兩種逆境的差距並不相同。",
+        "limits": "樣區比例無法給出每區損失幅度，也無法單獨識別植樹干預的因果效果。相鄰樣區與共同氣候驅動需納入。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-050-P",
+          "G10-050-A"
+        ]
+      },
+      {
+        "claim": "熱旱與熱濕的協同比例分別變動 −3、+10 個百分點。算例在相加與相乘基準下分別為 −0.03、+0.03。",
+        "limits": "學院依列出的條件獨立計算。兩階段邊際差沒有配對不確定度。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-050-A"
+        ]
+      }
+    ],
+    "methods": [
+      "以正常年為基準，分別記錄受擾和後續年度生長偏差。",
+      "逐樣區將共同衝擊與兩個單獨衝擊比較。",
+      "把協同的出現比例、幅度和物種豐富度效應分開估計。"
+    ],
+    "openQuestions": [
+      {
+        "question": "把正常年改為隨林齡漂移的反事實基線，協同分類有多少翻轉？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-050-A"
+        ]
+      },
+      {
+        "question": "在同氣候帶內配對樹種豐富度不同的樣區，並按區域封鎖驗證，多樣性效應仍穩定嗎？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-050-A",
+          "G10-050-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "圖 4 的四個百分比，另設熱損失 20%、旱損失 30%、共同損失 47%。",
+      "steps": [
+        "對照公開全文。圖 4 協同比例、圖 5 物種豐富度與方法式 4、5 的正常年參照。下列另設乘法基準作敏感度分析。",
+        "核對輸入。圖 4 的四個百分比，另設熱損失 20%、旱損失 30%、共同損失 47%。",
+        "執行 python3 check.py，逐項對照上述推導。",
+        "進一步改變假設。對共同樣區按氣候區分塊重抽並重算兩種尺度。"
+      ],
+      "baseline": "比較協同比例的百分點差，另以兩種零模型判讀同一教學樣區。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "兩階段邊際差沒有配對不確定度。",
+        "對共同樣區按氣候區分塊重抽並重算兩種尺度。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "熱旱與熱濕的協同比例分別變動 −3、+10 個百分點。算例在相加與相乘基準下分別為 −0.03、+0.03。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G10-050/check.py",
+          "sha256": "f3b885d3aaad7b07f08cad31fa182815ca1de632e4ce4f278362e7f2c06ac91f"
+        },
+        "summary": "熱旱與熱濕的協同比例分別變動 −3、+10 個百分點。算例在相加與相乘基準下分別為 −0.03、+0.03。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G10-050-P",
+        "type": "paper",
+        "title": "Biodiversity buffers forest ecosystems from compound climate extremes",
+        "url": "https://doi.org/10.1038/s41467-026-75370-5",
+        "year": 2026,
+        "authors": [
+          "Qiao X, Zscheischler J, Loreau M 等"
+        ],
+        "status": "Nature Communications",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原始研究，出版版本與正文圖表對讀。",
+        "doi": "10.1038/s41467-026-75370-5"
+      },
+      {
+        "id": "G10-050-A",
+        "type": "manuscript",
+        "title": "Biodiversity buffers forest ecosystems from compound climate extremes（公開全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13486676/",
+        "year": 2026,
+        "authors": [
+          "Qiao X, Zscheischler J, Loreau M 等"
+        ],
+        "status": "PubMed Central",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "圖 4 協同比例、圖 5 物種豐富度與方法式 4、5 的正常年參照。下列另設乘法基準作敏感度分析。"
+      },
+      {
+        "id": "G10-050-I",
+        "type": "institution",
+        "title": "北京大學｜原文署名與機構",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42443190/",
+        "year": 2026,
+        "authors": [
+          "Qiao X, Zscheischler J, Loreau M 等"
+        ],
+        "status": "PubMed 作者單位",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原文作者列有 Institute of Ecology, College of Urban and Environmental Science and Key Laboratory for Earth Surface Processes of the Ministry of Education, Peking University, Beijing, China。此處按共同署名歸類。"
+      },
+      {
+        "id": "G10-050-R",
+        "type": "paper",
+        "title": "Integrated global assessment of the natural forest carbon potential",
+        "url": "https://doi.org/10.1038/s41586-023-06723-z",
+        "year": 2023,
+        "authors": [
+          "Lidong Mo, Constantin M. Zohner, Peter B. Reich 等"
+        ],
+        "status": "Nature",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1038/s41586-023-06723-z"
+      },
+      {
+        "id": "G10-050-S",
+        "type": "paper",
+        "title": "Old-growth forests as global carbon sinks",
+        "url": "https://doi.org/10.1038/nature07276",
+        "year": 2008,
+        "authors": [
+          "Sebastiaan Luyssaert, E. -Detlef Schulze, Annett Börner 等"
+        ],
+        "status": "Nature",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1038/nature07276"
+      },
+      {
+        "id": "G10-050-D1",
+        "type": "dataset",
+        "title": "森林複合極端分析資料",
+        "url": "https://doi.org/10.6084/m9.figshare.29359112",
+        "authors": [
+          "原論文所列研究團隊"
+        ],
+        "year": null,
+        "status": "研究材料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      },
+      {
+        "id": "G10-050-D2",
+        "type": "code",
+        "title": "複合極端分析程式 v1.0.0",
+        "url": "https://github.com/xuetaoqiao/compoundextremes/releases/tag/v1.0.0",
+        "authors": [
+          "原論文所列研究團隊"
+        ],
+        "year": null,
+        "status": "研究材料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      }
+    ],
+    "tags": [
+      "複合極端",
+      "森林多樣性",
+      "交互作用"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-050-A",
+        "purpose": "圖 4 協同比例、圖 5 物種豐富度與方法式 4、5 的正常年參照。下列另設乘法基準作敏感度分析。"
+      },
+      {
+        "sourceId": "G10-050-R",
+        "purpose": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。"
+      },
+      {
+        "sourceId": "G10-050-P",
+        "purpose": "引用時查核正式出版版本。"
+      },
+      {
+        "sourceId": "G10-050-D1",
+        "purpose": "森林複合極端分析資料。依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      },
+      {
+        "sourceId": "G10-050-D2",
+        "purpose": "複合極端分析程式 v1.0.0。依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "兩種逆境同時發生時損失更大，是否已足以稱為協同作用？",
+      "answer": "需要先選擇單獨衝擊相加或相乘的零模型，再分開計算受擾當年和次年的偏差。兩種尺度可能給出不同判定。",
+      "reasoning": [
+        "熱與過濕共同發生時，兩階段協同比例約為 53% 與 63%。因此以當年損失排序和以隔年殘留影響排序，兩種逆境的差距並不相同。",
+        "把負的生長偏差換成正損失，避免判讀符號相反。 Lₓ=1−Yₓ/Y₀。",
+        "讓第二次損失作用在剩餘生長量上。 I乘=L_HD−[1−(1−L_H)(1−L_D)]。",
+        "熱旱與熱濕的協同比例分別變動 −3、+10 個百分點。算例在相加與相乘基準下分別為 −0.03、+0.03。"
+      ],
+      "boundary": "樣區比例無法給出每區損失幅度，也無法單獨識別植樹干預的因果效果。相鄰樣區與共同氣候驅動需納入。",
+      "recallQuestion": "熱濕協同比例從 53% 到 63%，能說有一成樣區新轉為協同嗎？",
+      "recallAnswer": "只能說邊際比例增加十個百分點。需要相同樣區的轉移表才能知道新轉入比例。",
+      "sourceIds": [
+        "G10-050-P",
+        "G10-050-A",
+        "G10-050-R"
+      ]
+    }
+  },
+  {
+    "id": "G10-051",
+    "collectionId": "G10",
+    "title": "室溫下最低朗道帶仍佔多數，單看能隙夠嗎？",
+    "titleEn": "Phonon-scattering-induced linear magnetoresistance in the quantum limit up to room temperature",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P04"
+    ],
+    "institutionKey": "ni2026-006",
+    "institutionIds": [
+      "ni2026-006"
+    ],
+    "institutionName": "北京大學",
+    "institutionRelation": "原文作者列有 International Center for Quantum Materials, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-006",
+        "relation": "原文作者列有 International Center for Quantum Materials, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。",
+        "sourceIds": [
+          "G10-051-A",
+          "G10-051-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "查讀公開全文指定段落，已執行局部數值核對。",
+    "summary": "碲的高場輸運研究提出聲子散射機制。作者數值估計在 300 K、15 T 與 20 T，最低帶分別佔 63.13% 與 70.65%。 能隙控制熱激發尺度，佔據率還要沿磁場方向積分態密度並確定化學勢。要解釋磁阻斜率，還需散射模型。 研究跨 40 至 300 K，磁場最高 60 T。橫向與縱向線性磁阻斜率的逆溫度依賴，是作者判斷聲子散射角色的重要依據。僅看到磁阻對場呈線性，仍容許其他輸運解釋。",
+    "researchQuestion": "最低激發能大於熱能，能否直接算出最低朗道帶的載子比例？",
+    "whyFrontier": "這兩項比例來自論文計算。下列二能階對照省略色散、簡併差與費米統計，偏差可用來診斷簡化程度。 若用實測載子濃度自洽求 μ(B,T)，不同晶向的最低帶比例會如何改變？",
+    "prerequisites": [
+      "朗道能階",
+      "費米分布",
+      "輸運散射"
+    ],
+    "formalism": {
+      "equation": "Nₙ=∫Dₙ(E,B) fFD(E−μ,T)dE",
+      "notation": [
+        "Dₙ 是第 n 帶態密度",
+        "μ 是化學勢",
+        "Δ 是能隙",
+        "Γ 是展寬"
+      ],
+      "assumptions": [
+        "室溫取 300 K",
+        "平衡近似"
+      ],
+      "interpretation": "每個允許能量都要乘上態密度和佔據機率。"
+    },
+    "derivation": [
+      {
+        "title": "建立熱尺度",
+        "equation": "kBT=0.08617333 T meV",
+        "reason": "此式 T 使用開爾文，勿把磁場單位誤代。",
+        "assumptions": [
+          "室溫取 300 K"
+        ],
+        "sourceIds": [
+          "G10-051-P",
+          "G10-051-A"
+        ]
+      },
+      {
+        "title": "檢查兩種展寬",
+        "equation": "Δ/(kBT)≥39/(kBT)，Γ/Δ<3.8/39",
+        "reason": "熱佔據與無序展寬是不同判準。",
+        "assumptions": [
+          "採文中能量估計"
+        ],
+        "sourceIds": [
+          "G10-051-P",
+          "G10-051-A"
+        ]
+      },
+      {
+        "title": "寫出帶佔據",
+        "equation": "Nₙ=∫Dₙ(E,B) fFD(E−μ,T)dE",
+        "reason": "每個允許能量都要乘上態密度和佔據機率。",
+        "assumptions": [
+          "平衡近似"
+        ],
+        "sourceIds": [
+          "G10-051-P",
+          "G10-051-A"
+        ]
+      },
+      {
+        "title": "歸一並約化",
+        "equation": "p₀=N₀/ΣNₙ≈1/(1+exp(−Δ/kBT))",
+        "reason": "右式只留下兩個等簡併離散能級，權重比化為玻爾茲曼因子。",
+        "assumptions": [
+          "稀薄極限"
+        ],
+        "sourceIds": [
+          "G10-051-P",
+          "G10-051-A"
+        ]
+      },
+      {
+        "title": "量化偏差",
+        "equation": "δ=p₀簡化−p₀論文",
+        "reason": "同場同溫比較可揭示單能隙近似漏掉多少結構。",
+        "assumptions": [
+          "以 39 meV 作示意"
+        ],
+        "sourceIds": [
+          "G10-051-P",
+          "G10-051-A"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "碲的高場輸運研究提出聲子散射機制。作者數值估計在 300 K、15 T 與 20 T，最低帶分別佔 63.13% 與 70.65%。 研究跨 40 至 300 K，磁場最高 60 T。橫向與縱向線性磁阻斜率的逆溫度依賴，是作者判斷聲子散射角色的重要依據。僅看到磁阻對場呈線性，仍容許其他輸運解釋。",
+        "limits": "這兩項比例來自論文計算。下列二能階對照省略色散、簡併差與費米統計，偏差可用來診斷簡化程度。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-051-P",
+          "G10-051-A"
+        ]
+      },
+      {
+        "claim": "熱能約 25.85 meV。二能階給出約 81.9%，比 15 T 的原文多約 18.8 個百分點。原文兩場相差 7.52 個百分點。",
+        "limits": "學院依列出的條件獨立計算。簡化模型的偏差無法單獨認定散射機制。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-051-A"
+        ]
+      }
+    ],
+    "methods": [
+      "把不同溫度的磁阻曲線與朗道帶分離尺度並列。",
+      "比較熱能、展寬及激發能，再積分各帶的佔據權重。",
+      "以二能階極限檢查偏差，另讀聲子散射對輸運的影響。"
+    ],
+    "openQuestions": [
+      {
+        "question": "若用實測載子濃度自洽求 μ(B,T)，不同晶向的最低帶比例會如何改變？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-051-A"
+        ]
+      },
+      {
+        "question": "哪個溫度及角度聯合掃描最能區分聲子散射與遷移率不均造成的線性磁阻？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-051-A",
+          "G10-051-R"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "局部核算與敏感度檢查",
+      "inputs": "300 K、39 meV、展寬上界 3.8 meV，圖 4 兩個場強的比例。",
+      "steps": [
+        "對照公開全文。圖 2 磁阻、圖 3 散射、圖 4 佔據分布及補表 S5。39 meV 是 15 T 下文中討論的最低激發尺度下界。",
+        "核對輸入。300 K、39 meV、展寬上界 3.8 meV，圖 4 兩個場強的比例。",
+        "執行 python3 check.py，逐項對照上述推導。",
+        "進一步改變假設。增加具有不同有效質量的連續子帶並固定總濃度。"
+      ],
+      "baseline": "15 T 對照只採等簡併二能階。20 T 僅核對原文比例差。",
+      "compute": "Python 3 標準函式庫。",
+      "scope": "已執行範圍限於程式中列出的數值或教學算例。",
+      "diagnostics": [
+        "簡化模型的偏差無法單獨認定散射機制。",
+        "增加具有不同有效質量的連續子帶並固定總濃度。"
+      ],
+      "deliverables": [
+        "check.py 與計算輸出",
+        "延伸實作可記錄各組假設與偏差"
+      ],
+      "expectedOutcome": "熱能約 25.85 meV。二能階給出約 81.9%，比 15 T 的原文多約 18.8 個百分點。原文兩場相差 7.52 個百分點。",
+      "executionKind": "published-summary-check",
+      "tableCheck": {
+        "script": {
+          "path": "sources/global-frontier/G10-051/check.py",
+          "sha256": "489e4af97f7337ff02688efc515074478444b8de8efce1fe73e7196e4a0a53c0"
+        },
+        "summary": "熱能約 25.85 meV。二能階給出約 81.9%，比 15 T 的原文多約 18.8 個百分點。原文兩場相差 7.52 個百分點。"
+      }
+    },
+    "sources": [
+      {
+        "id": "G10-051-P",
+        "type": "paper",
+        "title": "Phonon-scattering-induced linear magnetoresistance in the quantum limit up to room temperature",
+        "url": "https://doi.org/10.1038/s41467-026-71665-9",
+        "year": 2026,
+        "authors": [
+          "Tang N, Li S, Liu Y 等"
+        ],
+        "status": "Nature Communications",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原始研究，出版版本與正文圖表對讀。",
+        "doi": "10.1038/s41467-026-71665-9"
+      },
+      {
+        "id": "G10-051-A",
+        "type": "manuscript",
+        "title": "Phonon-scattering-induced linear magnetoresistance in the quantum limit up to room temperature（公開全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13249866/",
+        "year": 2026,
+        "authors": [
+          "Tang N, Li S, Liu Y 等"
+        ],
+        "status": "PubMed Central",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "圖 2 磁阻、圖 3 散射、圖 4 佔據分布及補表 S5。39 meV 是 15 T 下文中討論的最低激發尺度下界。"
+      },
+      {
+        "id": "G10-051-I",
+        "type": "institution",
+        "title": "北京大學｜原文署名與機構",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41980978/",
+        "year": 2026,
+        "authors": [
+          "Tang N, Li S, Liu Y 等"
+        ],
+        "status": "PubMed 作者單位",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "原文作者列有 International Center for Quantum Materials, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。"
+      },
+      {
+        "id": "G10-051-R",
+        "type": "paper",
+        "title": "Room-Temperature Quantum Hall Effect in Graphene",
+        "url": "https://doi.org/10.1126/science.1137201",
+        "year": 2007,
+        "authors": [
+          "K. S. Novoselov, Z. Jiang, Y. Zhang 等"
+        ],
+        "status": "Science",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1126/science.1137201"
+      },
+      {
+        "id": "G10-051-S",
+        "type": "paper",
+        "title": "Evidence of a room-temperature quantum spin Hall edge state in a higher-order topological insulator",
+        "url": "https://doi.org/10.1038/s41563-022-01304-3",
+        "year": 2022,
+        "authors": [
+          "Nana Shumiya, Md Shafayat Hossain, Jia-Xin Yin 等"
+        ],
+        "status": "Nature Materials",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。",
+        "doi": "10.1038/s41563-022-01304-3"
+      },
+      {
+        "id": "G10-051-D1",
+        "type": "dataset",
+        "title": "碲磁輸運圖表資料",
+        "url": "https://doi.org/10.6084/m9.figshare.30751175",
+        "authors": [
+          "原論文所列研究團隊"
+        ],
+        "year": null,
+        "status": "研究材料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      }
+    ],
+    "tags": [
+      "碲",
+      "線性磁阻",
+      "朗道量子化",
+      "聲子"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-051-A",
+        "purpose": "圖 2 磁阻、圖 3 散射、圖 4 佔據分布及補表 S5。39 meV 是 15 T 下文中討論的最低激發尺度下界。"
+      },
+      {
+        "sourceId": "G10-051-R",
+        "purpose": "延伸閱讀。此處依主文參考書目與 Crossref 核對書目，推導以主文和明列的教學假設為準。"
+      },
+      {
+        "sourceId": "G10-051-P",
+        "purpose": "引用時查核正式出版版本。"
+      },
+      {
+        "sourceId": "G10-051-D1",
+        "purpose": "碲磁輸運圖表資料。依文章的資料或程式可用性聲明定位，未執行該外部資料包。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "最低激發能大於熱能，能否直接算出最低朗道帶的載子比例？",
+      "answer": "能隙控制熱激發尺度，佔據率還要沿磁場方向積分態密度並確定化學勢。要解釋磁阻斜率，還需散射模型。",
+      "reasoning": [
+        "研究跨 40 至 300 K，磁場最高 60 T。橫向與縱向線性磁阻斜率的逆溫度依賴，是作者判斷聲子散射角色的重要依據。僅看到磁阻對場呈線性，仍容許其他輸運解釋。",
+        "此式 T 使用開爾文，勿把磁場單位誤代。 kBT=0.08617333 T meV。",
+        "每個允許能量都要乘上態密度和佔據機率。 Nₙ=∫Dₙ(E,B) fFD(E−μ,T)dE。",
+        "熱能約 25.85 meV。二能階給出約 81.9%，比 15 T 的原文多約 18.8 個百分點。原文兩場相差 7.52 個百分點。"
+      ],
+      "boundary": "這兩項比例來自論文計算。下列二能階對照省略色散、簡併差與費米統計，偏差可用來診斷簡化程度。",
+      "recallQuestion": "最低帶載子佔七成，是否代表它貢獻七成導電率？",
+      "recallAnswer": "各帶速度、態密度及鬆弛時間共同決定輸運權重，比例通常不同。",
+      "sourceIds": [
+        "G10-051-P",
+        "G10-051-A",
+        "G10-051-R"
+      ]
+    }
+  }
+]

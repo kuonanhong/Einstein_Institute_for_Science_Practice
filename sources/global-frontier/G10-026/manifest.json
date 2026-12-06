@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-026",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-026/check.py",
+      "sha256": "9b29930ef41509312e222ce5e0ffae1dbd73af41c818b39fd2938c5695c7a588"
+    },
+    "summary": "已按式一與二核算理想效率下的功率範圍。"
+  },
+  "notes": [
+    "已按式一與二核算理想效率下的功率範圍。未重跑公開頻譜搜尋。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

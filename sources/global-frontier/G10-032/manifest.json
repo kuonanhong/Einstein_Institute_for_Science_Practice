@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-032",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-032/check.py",
+      "sha256": "21c12fa345e88d091d67cb03d3cae7d6888d8722959669d10da99b86cd82feb3"
+    },
+    "summary": "以圖 4 峰值擬合單一倍率，檢查殘差正交。"
+  },
+  "notes": [
+    "核對圖 4 疊加峰值及兩次小事件的波形比較。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "ratios 1.7083 1.5616 pooled 1.65459 residual mm 0.05159 -0.06785"
+  ]
+}

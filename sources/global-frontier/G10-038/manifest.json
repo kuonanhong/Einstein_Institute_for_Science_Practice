@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-038",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-038/check.py",
+      "sha256": "0681a9238fda06fdc16e3bce9077c22f3bf5237fc2bce52961ea7312b887dce4"
+    },
+    "summary": "用正文密度區間推算固定場形頻率，再以刻意錯配示範物理界限。"
+  },
+  "notes": [
+    "核對紐西蘭站對的共振頻率、質量密度時序與電子密度比對的地點。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "fixed-field mHz 9.859 6.235 deliberately mismatched amu/electron 23.333"
+  ]
+}

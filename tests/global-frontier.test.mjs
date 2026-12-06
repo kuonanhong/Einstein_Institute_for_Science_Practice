@@ -35,6 +35,12 @@ test('New topic selections do not claim an unexecuted original reproduction',()=
 });
 
 const editions={
+  G10:[
+    ...Array(5).fill('ip-paris'),...Array(5).fill('ni2026-083'),...Array(5).fill('ni2026-105'),
+    ...Array(6).fill('ni2026-021'),...Array(6).fill('ni2026-025'),
+    ...Array(7).fill('ni2026-016'),...Array(7).fill('ni2026-094'),
+    ...Array(5).fill('ni2026-008'),...Array(5).fill('ni2026-006'),'ni2026-022','ni2026-027'
+  ],
   G09:[
     ...Array(6).fill('ni2026-021'),...Array(6).fill('ni2026-025'),
     ...Array(5).fill('ip-paris'),...Array(5).fill('ni2026-083'),...Array(5).fill('ni2026-105'),
@@ -81,4 +87,15 @@ test('Published residual plot is present, attributed and matches its checksum',(
   const stale=structuredClone(record);
   stale.exercise.figure.sha256='0'.repeat(64);
   assert.throws(()=>validateSourceArchive(stale,new Set([record.dossierId])),/figure hash mismatch/);
+});
+
+test('G10 comparative readings and independent glacier refit remain accessible',()=>{
+  const edition=data.globalCollections.find(c=>c.id==='G10');
+  assert.ok(edition.seminars.length>=7);
+  const rows=data.researchDossiers.filter(d=>d.collectionId==='G10');
+  const linked=new Set(edition.seminars.flatMap(s=>s.ids));
+  assert.ok(rows.filter(d=>linked.has(d.id)).every(d=>d.knowledgeCard));
+  const glacier=data.sourceArchives.find(a=>a.dossierId==='G10-052');
+  assert.ok(glacier.files.some(f=>f.path.endsWith('/refit.R')));
+  assert.match(rows.find(d=>d.id===glacier.dossierId).reproduction.scope,/glacier\.vel\.count/);
 });

@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-048",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-048/check.py",
+      "sha256": "e3bf5929033bc45aec8d0b23d173b9ee751612d382931fde45334f168aed2110"
+    },
+    "summary": "解析度寬度等於真實寬度時，中央比例由 0.683 降到 0.520。"
+  },
+  "notes": [
+    "正文式 1 的方向零動量比例與圖 1、2 的轉折判讀。圖 2 使用初始溫度標示不同面板。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

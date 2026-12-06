@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-041",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-041/check.py",
+      "sha256": "94b5216bd4e84731360859842bc98bb0d51fcc871e8e2fff990f7f559b9027a6"
+    },
+    "summary": "換算表 1 後三個 AUC 下界的每千對逆序當量，另用自訂平手分數核對秩公式。"
+  },
+  "notes": [
+    "核對 TIP4P/2005 模擬條件、表 1 後的 LSI 與 ζ 分類下界及 ROC-AUC 定義。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "per 1000 upper bounds at reported precision [9, 37, 158] toy tied AUC 0.875"
+  ]
+}

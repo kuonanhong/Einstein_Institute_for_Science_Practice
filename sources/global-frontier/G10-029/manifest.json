@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-029",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-029/check.py",
+      "sha256": "c765827bc0e98c1376142d67a3fdadc5ff8c7c093453ee01f410c6e4d169665a"
+    },
+    "summary": "逐項重算表 1 的層間離子庫存，並回代電荷平衡。"
+  },
+  "notes": [
+    "核對表 1 層間當量比、交換容量與多元素形態限制。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "Na K Mg Ca mmol/kg 264.96 16.56 14.49 51.75 Ca fraction 0.14881"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-053",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-053/check.py",
+      "sha256": "3d0acb9180e585d5e3752c6c46572a44e4f00855e853d5c2b4d4ef808c7d18e1"
+    },
+    "summary": "GaAs 與 InGaAs 的百次未翻轉機率約 0.809 和 0.709，單次分支誤差約 0.023 和 0.033 個百分點。"
+  },
+  "notes": [
+    "圖 1 的散射分支與循環度、圖 2 的共振位移、圖 3 的相干控制。先分清兩種材料的對應順序。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

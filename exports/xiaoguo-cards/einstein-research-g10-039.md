@@ -1,0 +1,56 @@
+# 兩階平台相差約半微安，如何檢驗它們是否對應相同的每週期輸運電荷？
+類別: 參考資料
+來源: https://doi.org/10.1103/p1nh-f6gn
+網頁版: https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-039
+原始碼: https://github.com/kuonanhong/Einstein_Institute_for_Science_Practice/blob/main/sources/global-frontier/G10-039/check.py
+關鍵字: G10-039、大阪大學、NbSe₃、Shapiro階梯、表面聲波、相位鎖定
+消化日期: 2026-12-06
+消化方式: OpenAI Codex 對讀下列原始來源、推導並核對指定數值
+權限: 公開
+
+## 一句話回答
+
+兩階各自除以階數及 296 MHz，都得到約 1.69 飛庫侖。這支持整數同步的尺度，沒有單獨識別驅動來源。
+
+## 研究與證據
+
+大阪大學物理團隊藤原浩司、高田真太郎、新見康洋等研究 NbSe₃ 的集體輸運。
+
+圖 3 在 296 MHz 附近顯示約 0.5 與 1 μA 的前兩階平台。
+
+## 小郭逐步推理
+
+1. 積分微分電阻
+
+2. 扣普通電流
+
+3. 比較每圈電荷
+
+## 可以推到哪裡
+
+切勿把整個截面的有效電荷直接當單一載子電荷。
+
+## 自己算一次
+
+若頻率提高一成且同步和活動截面不變，階距怎麼變？
+
+隨頻率提高一成，階寬則還受驅動強度影響。
+
+## 數值核對
+
+由圖 2、3 近似值核算聲功率比例與兩階有效電荷。
+
+https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/sources/global-frontier/G10-039/check.py
+
+## 來源與查閱範圍
+
+Koji Fujiwara, Takuya Kawada, Natsumi Nikaido, Jihoon Park 等. Observation of Shapiro Steps in the Charge Density Wave State Induced by Strain on a Piezoelectric Substrate (2025)。Physical Review Letters 原始研究。核對圖 2 功率與共振頻率、圖 3 集體電流平台及圖 4 的功率依賴。
+https://doi.org/10.1103/p1nh-f6gn
+
+Koji Fujiwara, Takuya Kawada, Natsumi Nikaido, Jihoon Park 等. arXiv 2511.09888 · 聲波如何把電荷密度波鎖在電流平台 (2025)。同篇作者稿。與主文同一研究，供定位公式與圖表。核對圖 2 功率與共振頻率、圖 3 集體電流平台及圖 4 的功率依賴。
+https://arxiv.org/pdf/2511.09888
+
+S. Shapiro. Josephson Currents in Superconducting Tunneling: The Effect of Microwaves and Other Observations (1963)。延伸論文。比較相位鎖定在不同物理系統中對應的量測量。
+https://doi.org/10.1103/PhysRevLett.11.80
+
+完整推導與未解問題 https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/frontier/G10-039

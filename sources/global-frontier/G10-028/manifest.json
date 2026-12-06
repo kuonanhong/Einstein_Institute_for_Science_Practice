@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-028",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-028/check.py",
+      "sha256": "d8481fda16478bfb07d3446123004ea1cbae6dbffe205c00c0f445946c368973"
+    },
+    "summary": "用兩種排序的中心值與兩條基線核算第一次真空極值能量。"
+  },
+  "notes": [
+    "核對摘要的兩個質量排序條件解、實驗基線及圖 1 雙事件平面。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "dm2, km, peak GeV, nominal sin²: 0.00243 295 0.5782 0.9967\ndm2, km, peak GeV, nominal sin²: 0.00243 810 1.5876 0.8987\ndm2, km, peak GeV, nominal sin²: -0.00248 295 0.5901 0.9993\ndm2, km, peak GeV, nominal sin²: -0.00248 810 1.6203 0.9137"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-022",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-022/check.py",
+      "sha256": "6e8d8380a0c21b07c64c7d3e01be020ba4bd2c95bd128aa154e0bc274455f2bf"
+    },
+    "summary": "已用作者稿式一重算單、雙分量溫標。"
+  },
+  "notes": [
+    "已用作者稿式一重算單、雙分量溫標。未重抽相界。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

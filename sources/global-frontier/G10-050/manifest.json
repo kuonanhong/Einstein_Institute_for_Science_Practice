@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-050",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-050/check.py",
+      "sha256": "f3b885d3aaad7b07f08cad31fa182815ca1de632e4ce4f278362e7f2c06ac91f"
+    },
+    "summary": "熱旱與熱濕的協同比例分別變動 −3、+10 個百分點。算例在相加與相乘基準下分別為 −0.03、+0.03。"
+  },
+  "notes": [
+    "圖 4 協同比例、圖 5 物種豐富度與方法式 4、5 的正常年參照。下列另設乘法基準作敏感度分析。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

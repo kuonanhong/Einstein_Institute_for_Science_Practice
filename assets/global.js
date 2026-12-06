@@ -67,6 +67,13 @@
     search.oninput=select.onchange=update;
     update();
   }
+  function seminars(edition,ds){
+    if(!edition.seminars?.length)return '';
+    const byId=new Map(ds.map(d=>[d.id,d]));
+    return `<details class="panel"><summary>跨論文研讀 · ${edition.seminars.length} 組討論題</summary>
+      ${edition.seminars.map(s=>`<section><h2>${e(s.question)}</h2><p>${e(s.prompt)}</p>
+        <ol>${s.ids.map(id=>`<li><a class="research-link" href="#/frontier/${e(id)}">${e(byId.get(id).title)}</a></li>`).join('')}</ol></section>`).join('')}</details>`;
+  }
   function page(id){
     const edition=D.globalCollections.find(c=>c.id===id)||D.globalCollections[0];
     const collection=edition.id,title=e(edition.label);
@@ -79,6 +86,7 @@
       <a class="button secondary" href="exports/global-${collection}-papers.csv" download>下載 ${ds.length} 篇論文閱讀清單</a>
       <a class="button secondary" href="exports/global-${collection}.md" download>${title}全文 Markdown</a><a class="button secondary" href="exports/global-${collection}-sources.csv" download>${title}逐篇來源 CSV</a>
       ${editionLinks(collection)}</div>
+      ${seminars(edition,ds)}
       <div class="research-grid">${ds.map(card).join('')}</div>
       <div class="form-actions"><a class="button secondary" href="exports/global-frontier.md" download>各輯完整導讀</a><a class="button secondary" href="exports/global-source-materials.zip" download>公開材料與核對程式</a><a class="button secondary" href="sources/global-frontier/manifest.json" download>材料與雜湊清單</a></div>`;
     enableFilters(ds);

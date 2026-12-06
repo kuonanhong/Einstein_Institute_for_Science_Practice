@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-036",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-036/check.py",
+      "sha256": "dba7d78ae73eabbac8a89bcecfab7a2fd33c5d9dacdb52fc77430a5a8507deb5"
+    },
+    "summary": "用表 2 前兩期中心值核算東西雙比與隱含連續譜比。"
+  },
+  "notes": [
+    "核對作者稿表 2 在 2000 年兩次觀測的東西區鐵線通量及等值寬度，對照圖 6 的長期光變。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "double ratio 0.5067 W implied continuum ratio 1.8462"
+  ]
+}

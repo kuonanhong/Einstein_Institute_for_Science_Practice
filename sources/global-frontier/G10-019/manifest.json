@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-019",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-019/check.py",
+      "sha256": "5c1b871567c21720c285d3c8a0adf5cf642f071d9bd12d39bdd411b2fedbcded"
+    },
+    "summary": "已積分作者稿式一至四的比例歷史，採五十億年比較窗。"
+  },
+  "notes": [
+    "已積分作者稿式一至四的比例歷史，採五十億年比較窗。未重跑行星演化。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

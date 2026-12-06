@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-002",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-002/check.py",
+      "sha256": "faa95b936dde9cc5ce3d40b2a7f42ce34170703237b7b2ca7d72205c7280b701"
+    },
+    "summary": "依圖 3 計數重算倍數。區間另假設兩期等暴露及獨立 Poisson 計數，供敏感度教學。 程式輸出 事件數比 2.70，增加 170%，獨立 Poisson 示意區間 1.62–4.51。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "將本題材料存於同一目錄，執行 python3 check.py。依圖 3 計數重算倍數。區間另假設兩期等暴露及獨立 Poisson 計數，供敏感度教學。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

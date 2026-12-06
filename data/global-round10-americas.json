@@ -1,0 +1,3409 @@
+[
+  {
+    "id": "G10-016",
+    "collectionId": "G10",
+    "title": "聽見一顆聲子消失以前，能問幾次奇偶性？",
+    "titleEn": "Quantum jumps of sound",
+    "focusDisciplineId": "X05",
+    "group": "交叉理學",
+    "disciplineIds": [
+      "X05",
+      "P05",
+      "X06"
+    ],
+    "institutionKey": "ni2026-021",
+    "institutionIds": [
+      "ni2026-021"
+    ],
+    "institutionName": "史丹佛大學",
+    "institutionRelation": "Makihara 等署名史丹佛，利用超導量子位元追蹤機械模式。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-021",
+        "relation": "Makihara 等署名史丹佛，利用超導量子位元追蹤機械模式。",
+        "sourceIds": [
+          "G10-016-P",
+          "G10-016-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "已核算聲子奇偶等待時間、兩種壽命的循環數及指數近似。",
+    "summary": "機械共振器每多一顆聲子，就會讓遠離共振的量子位元多積一段相位。把相位映到二值讀出，可逐次追蹤奇偶翻轉。孤立壽命和連續讀取下的壽命給出兩個很不同的觀察窗口。",
+    "researchQuestion": "為何 175 輪和 54 輪都合理？",
+    "whyFrontier": "反覆詢問本身會改變躍遷率。若把兩種壽命混用，會高估可取得的獨立證據，也會把漏讀的短暫佔據當成從未發生。",
+    "prerequisites": [
+      "色散哈密頓量",
+      "Ramsey 干涉",
+      "指數等待時間"
+    ],
+    "formalism": {
+      "equation": "P奇=(1−⟨cos(2χnt)⟩)/2",
+      "notation": [
+        "2χ 是相鄰聲子數的角頻率差，n 是佔據數。",
+        "t 是自由進動時間。"
+      ],
+      "assumptions": [
+        "已扣零聲子相位。",
+        "理想脈衝，有限對比須另校正。"
+      ],
+      "interpretation": "將每顆聲子的相位增量設成 π，偶數與奇數投影到不同讀出。"
+    },
+    "derivation": [
+      {
+        "title": "相位記帳",
+        "equation": "H/ℏ=χnσz",
+        "reason": "兩個量子位元本徵值相反，所以相對相位每秒增加 2χn。",
+        "assumptions": [
+          "在旋轉框架忽略交換激發。"
+        ],
+        "sourceIds": [
+          "G10-016-F"
+        ]
+      },
+      {
+        "title": "投影",
+        "equation": "P奇(n)=sin²(χnt)",
+        "reason": "第二個旋轉把相位差轉回兩能階人口。",
+        "assumptions": [
+          "零相位映到偶數通道。"
+        ],
+        "sourceIds": [
+          "G10-016-F"
+        ]
+      },
+      {
+        "title": "設定等待時間",
+        "equation": "tπ=1/(2×328 kHz)≈1.524 μs",
+        "reason": "此時 n 與 n+2 完全同像，須靠低佔據先驗才能辨識單聲子。",
+        "assumptions": [
+          "色散位移對 n 線性。"
+        ],
+        "sourceIds": [
+          "G10-016-F"
+        ]
+      },
+      {
+        "title": "計入讀取與重設",
+        "equation": "N₀=2100/12=175",
+        "reason": "完整循環比自由進動長，用孤立壽命得到理想循環數。",
+        "assumptions": [
+          "取約 12 μs 固定間距。"
+        ],
+        "sourceIds": [
+          "G10-016-F"
+        ]
+      },
+      {
+        "title": "加入量測作用",
+        "equation": "N讀=649/12≈54.1，p離開=1−exp(−12/649)",
+        "reason": "連讀的有效時間只容納約五十四輪。每輪的條件衰減機率約 1.83%。",
+        "assumptions": [
+          "單指數近似，未計回跳和誤讀。"
+        ],
+        "sourceIds": [
+          "G10-016-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "相鄰峰相差 328 kHz，孤立模式壽命約 2.1 ms。",
+        "limits": "單次相位讀出會受量子位元退相干影響。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-016-P",
+          "G10-016-F"
+        ]
+      },
+      {
+        "claim": "重複量測時有效壽命約 649 μs，作者展示個別軌跡。",
+        "limits": "奇偶軌跡不能單獨排除兩顆同時變化。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-016-F"
+        ]
+      }
+    ],
+    "methods": [
+      "色散頻譜",
+      "Ramsey 奇偶量測",
+      "連續躍遷軌跡"
+    ],
+    "openQuestions": [
+      {
+        "question": "改變查詢間距，能否由總衰減率對查詢頻率的截距分離本徵損失？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-016-F",
+          "G10-016-D"
+        ]
+      },
+      {
+        "question": "加入 n=2 的隱馬可夫態後，留出軌跡對短停留事件的預測如何改變？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-016-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "分離漏讀與量測回作用",
+      "inputs": "作者資料中的奇偶序列與獨立校正",
+      "baseline": "固定壽命二態模型",
+      "compute": "隨附核算用 Python 3 標準函式庫。以下延伸實作另需所列資料與相應分析工具。",
+      "scope": "已核算表 S1 與圖 S6 尺度，尚未重估軌跡。",
+      "expectedOutcome": "比較讀取間隔下可辨的最短停留。",
+      "steps": [
+        "依時間分割序列",
+        "用校正固定讀錯矩陣",
+        "比較二態和三態前向似然",
+        "按軌跡重抽等待時間"
+      ],
+      "diagnostics": [
+        "單輪異常比例",
+        "留出對數似然"
+      ],
+      "deliverables": [
+        "停留分布",
+        "混淆矩陣"
+      ]
+    },
+    "sources": [
+      {
+        "id": "G10-016-P",
+        "type": "paper",
+        "title": "Quantum jumps of sound",
+        "url": "https://doi.org/10.1126/science.aeh7535",
+        "authors": [
+          "Takuma Makihara",
+          "Erik Szakiel 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.1126/science.aeh7535",
+        "status": "Science 期刊論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀量子躍遷的軌跡、態製備及非破壞程度。"
+      },
+      {
+        "id": "G10-016-I",
+        "type": "institution",
+        "title": "Researchers observe first real-time quantum jump in sound",
+        "url": "https://news.stanford.edu/stories/2026/09/first-real-time-quantum-jump-sound",
+        "authors": [
+          "Stanford University"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "機構研究介紹",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對史丹佛團隊與聲學共振器。"
+      },
+      {
+        "id": "G10-016-D",
+        "type": "dataset",
+        "title": "Data and Code for \"Quantum Jumps of Sound\"",
+        "url": "https://doi.org/10.5281/zenodo.20944616",
+        "authors": [
+          "Makihara, Takuma 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.5281/zenodo.20944616",
+        "status": "作者公開資料紀錄",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "查原始軌跡、處理程式與實驗參數。"
+      },
+      {
+        "id": "G10-016-F",
+        "type": "preprint",
+        "title": "Quantum jumps of sound",
+        "url": "https://arxiv.org/pdf/2610.10714",
+        "authors": [
+          "Takuma Makihara",
+          "Erik Szakiel 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "作者稿含補充材料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "對照表 S1、圖四與圖 S6 的頻移、讀取週期和有效壽命。"
+      }
+    ],
+    "tags": [
+      "聲子",
+      "量子躍遷",
+      "非破壞量測",
+      "Ramsey"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-016-P",
+        "purpose": "讀量子躍遷的軌跡、態製備及非破壞程度。"
+      },
+      {
+        "sourceId": "G10-016-I",
+        "purpose": "核對史丹佛團隊與聲學共振器。"
+      },
+      {
+        "sourceId": "G10-016-D",
+        "purpose": "查原始軌跡、處理程式與實驗參數。"
+      },
+      {
+        "sourceId": "G10-016-F",
+        "purpose": "對照表 S1、圖四與圖 S6 的頻移、讀取週期和有效壽命。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "為何 175 輪和 54 輪都合理？",
+      "answer": "前者用孤立壽命，後者用持續讀取時的有效壽命。",
+      "reasoning": [
+        "每顆聲子使量子位元頻率偏移 328 kHz，等約 1.52 μs 可區分奇偶。",
+        "讀出與重設把一輪拉長至約 12 μs。",
+        "孤立時 2.1 ms 容納約 175 輪，連讀時 649 μs 只容納約 54 輪。"
+      ],
+      "boundary": "循環數是時間比，不能當作保真度。",
+      "recallQuestion": "若在等待窗中有兩顆聲子一起消失，理想讀出會變嗎？",
+      "recallAnswer": "不會，差兩顆的相對相位多 2π。",
+      "sourceIds": [
+        "G10-016-P",
+        "G10-016-F"
+      ]
+    }
+  },
+  {
+    "id": "G10-017",
+    "collectionId": "G10",
+    "title": "氧端吸收在數飛秒內衰減，能否唯一辨認電荷遷移？",
+    "titleEn": "Attosecond response of molecules to impulsive ionization",
+    "focusDisciplineId": "C04",
+    "group": "化學",
+    "disciplineIds": [
+      "C04",
+      "P03",
+      "P05"
+    ],
+    "institutionKey": "ni2026-021",
+    "institutionIds": [
+      "ni2026-021"
+    ],
+    "institutionName": "史丹佛大學",
+    "institutionRelation": "Driver 等列 Stanford PULSE、SLAC 與史丹佛應用物理等合作單位。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-021",
+        "relation": "Driver 等列 Stanford PULSE、SLAC 與史丹佛應用物理等合作單位。",
+        "sourceIds": [
+          "G10-017-P",
+          "G10-017-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "已核算圖四經驗衰減項的半衰時間與五飛秒殘餘幅度。",
+    "summary": "對氨基苯酚突然失去價電子後，留下多個離子態的相干疊加。以氧核層躍遷追蹤局域空穴，再把雙陽離子與核運動放回模型，才能理解積分光譜的消退。",
+    "researchQuestion": "6.8 fs 能直接當作電子相干壽命嗎？",
+    "whyFrontier": "同一條衰減線可由相位散失、人口移轉或譜峰移出積分窗產生。關鍵是找到可區分這三者的觀測量。",
+    "prerequisites": [
+      "密度矩陣",
+      "時間卷積",
+      "吸收截面"
+    ],
+    "formalism": {
+      "equation": "S窗(t)=∫窗 [R∗σ](E,t) dE",
+      "notation": [
+        "R 是時間響應，σ 是瞬時吸收。",
+        "τ 是經驗包絡常數。"
+      ],
+      "assumptions": [
+        "線性探測。",
+        "以下將儀器展寬和經驗包絡分開。"
+      ],
+      "interpretation": "積分丟掉峰形資訊，τ 通常欠缺唯一的微觀對應。"
+    },
+    "derivation": [
+      {
+        "title": "建立離子波包",
+        "equation": "ρᵢⱼ(t)=ρᵢⱼ(0)exp[−i(Eᵢ−Eⱼ)t/ℏ]",
+        "reason": "突發游離容許不同能量的分量累積相對相位。",
+        "assumptions": [
+          "先凍結核並忽略衰減。"
+        ],
+        "sourceIds": [
+          "G10-017-F"
+        ]
+      },
+      {
+        "title": "投影到氧",
+        "equation": "hO=Tr(ρĥO)",
+        "reason": "氧端空穴算符的非對角元決定哪些拍頻可見。",
+        "assumptions": [
+          "選定一致的局域投影。"
+        ],
+        "sourceIds": [
+          "G10-017-F"
+        ]
+      },
+      {
+        "title": "限制能窗",
+        "equation": "S=∫₅₂₃⁵²⁹ σ(E,t)dE",
+        "reason": "峰位平移 δE 時，一階變化為兩端譜高之差乘 δE，人口固定也會變。",
+        "assumptions": [
+          "能量單位 eV，峰形平滑。"
+        ],
+        "sourceIds": [
+          "G10-017-F"
+        ]
+      },
+      {
+        "title": "加入雙電荷通道",
+        "equation": "σ=w₁σ₁+w₂σ₂",
+        "reason": "不同電荷態可在相同能區貢獻訊號。",
+        "assumptions": [
+          "電荷扇區間無可觀測干涉。"
+        ],
+        "sourceIds": [
+          "G10-017-F"
+        ]
+      },
+      {
+        "title": "讀出後段時間尺度",
+        "equation": "A(t)/A(0)=exp(−t/6.8 fs)",
+        "reason": "圖四的經驗包絡在 4.71 fs 減半，於 5 fs 餘約 48%。",
+        "assumptions": [
+          "只演算包絡，未卷積或加入背景，時間零點取模型原點。"
+        ],
+        "sourceIds": [
+          "G10-017-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "計算的氧端空穴變化與氧邊下方吸收有相似結構。",
+        "limits": "映射依躍遷矩陣元和能窗而變。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-017-F"
+        ]
+      },
+      {
+        "claim": "作者以第三至第九個延遲點替 ADC 計算估計 6.8 fs 的衰減尺度。",
+        "limits": "不同機制可產生近似指數衰減。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-017-F"
+        ]
+      }
+    ],
+    "methods": [
+      "時間解析吸收",
+      "多電子波包模擬",
+      "經驗包絡擬合"
+    ],
+    "openQuestions": [
+      {
+        "question": "平移能窗邊界後，衰減常數是否跟著邊界譜高差改變？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-017-F",
+          "G10-017-D"
+        ]
+      },
+      {
+        "question": "同步擬合單、雙陽離子貢獻，純退相干模型能否預測未參與擬合的能量區？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-017-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "測試衰減對能窗的依賴",
+      "inputs": "公開外積、範例程式與圖四理論軌跡",
+      "baseline": "固定原窗的單指數包絡",
+      "compute": "隨附核算用 Python 3 標準函式庫。以下延伸實作另需所列資料與相應分析工具。",
+      "scope": "只核算原文包絡的半衰與振幅，未重新擬合量測。",
+      "expectedOutcome": "辨識哪些能窗能分開峰移與人口變化。",
+      "steps": [
+        "重建延遲光譜",
+        "改變上下界並保存積分",
+        "固定脈衝響應比較峰移與幅減模型",
+        "留出連續能區驗證"
+      ],
+      "diagnostics": [
+        "邊界殘差符號",
+        "τ 與峰位相關"
+      ],
+      "deliverables": [
+        "掃窗曲線",
+        "參數共變異表"
+      ]
+    },
+    "sources": [
+      {
+        "id": "G10-017-P",
+        "type": "paper",
+        "title": "Attosecond response of molecules to impulsive ionization",
+        "url": "https://doi.org/10.1038/s41567-026-03360-x",
+        "authors": [
+          "Taran Driver",
+          "Zhaoheng Guo 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.1038/s41567-026-03360-x",
+        "status": "Nature Physics 期刊論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "對照局域吸收與離子態計算。"
+      },
+      {
+        "id": "G10-017-I",
+        "type": "institution",
+        "title": "Researchers make movie of the first steps in a chemical reaction",
+        "url": "https://news.stanford.edu/stories/2026/08/movie-first-steps-chemical-reaction",
+        "authors": [
+          "Stanford University"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "機構研究介紹",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對 PULSE 與合作分工。"
+      },
+      {
+        "id": "G10-017-D",
+        "type": "dataset",
+        "title": "trXAS Measurement Outer Products and Example Computer Code",
+        "url": "https://doi.org/10.6084/m9.figshare.31847485",
+        "authors": [
+          "Taran Driver 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.6084/m9.figshare.31847485",
+        "status": "作者公開資料紀錄",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "提供量測外積與範例程式，核對可重建的處理層次。"
+      },
+      {
+        "id": "G10-017-F",
+        "type": "paper",
+        "title": "Attosecond response of molecules to impulsive ionization",
+        "url": "https://escholarship.org/content/qt9042s753/qt9042s753.pdf",
+        "authors": [
+          "Taran Driver",
+          "Zhaoheng Guo 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.1038/s41567-026-03360-x",
+        "status": "機構典藏全文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀圖二的 523–529 eV 窗與圖四後段延遲擬合。"
+      }
+    ],
+    "tags": [
+      "阿秒",
+      "電荷遷移",
+      "光譜",
+      "退相干"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-017-P",
+        "purpose": "對照局域吸收與離子態計算。"
+      },
+      {
+        "sourceId": "G10-017-I",
+        "purpose": "核對 PULSE 與合作分工。"
+      },
+      {
+        "sourceId": "G10-017-D",
+        "purpose": "提供量測外積與範例程式，核對可重建的處理層次。"
+      },
+      {
+        "sourceId": "G10-017-F",
+        "purpose": "讀圖二的 523–529 eV 窗與圖四後段延遲擬合。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "6.8 fs 能直接當作電子相干壽命嗎？",
+      "answer": "只能作為該模型的包絡尺度，還需排除人口轉移和譜峰漂移。",
+      "reasoning": [
+        "突然游離留下相干疊加，氧端吸收對局部空穴敏感。",
+        "即使總人口不變，譜峰移出 523–529 eV 也會讓積分下降。",
+        "原文擬合的 6.8 fs 包絡約 4.71 fs 減半，還需分能區檢查機制。"
+      ],
+      "boundary": "有限能窗及儀器響應會改變擬合。",
+      "recallQuestion": "如何用能窗測試剛性峰移？",
+      "recallAnswer": "移動兩端，檢查訊號變化是否隨邊界譜高差反號。",
+      "sourceIds": [
+        "G10-017-P",
+        "G10-017-F"
+      ]
+    }
+  },
+  {
+    "id": "G10-018",
+    "collectionId": "G10",
+    "title": "衛星抓到九成甲烷排放，為何仍要追問分母？",
+    "titleEn": "Evaluating space-based methane detection through a one-year blind test",
+    "focusDisciplineId": "E03",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E03",
+      "X04",
+      "M06"
+    ],
+    "institutionKey": "ni2026-021",
+    "institutionIds": [
+      "ni2026-021"
+    ],
+    "institutionName": "史丹佛大學",
+    "institutionRelation": "Reuland 等的史丹佛團隊設計亞利桑那單盲試驗，分開計量排放與團隊判讀。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-021",
+        "relation": "Reuland 等的史丹佛團隊設計亞利桑那單盲試驗，分開計量排放與團隊判讀。",
+        "sourceIds": [
+          "G10-018-P",
+          "G10-018-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "已從圖二工作表重算 GHGSat，另算假設盛行率 1% 的情境。",
+    "summary": "十二顆衛星面對同一類受控排放，卻不一定拍到影像或能穿過雲層。圖二將真值、判讀與缺測並列，足以重新計算條件靈敏度和整體可判讀比例。",
+    "researchQuestion": "92% 的靈敏度能保證九成警報都是真的嗎？",
+    "whyFrontier": "把無影像當成陰性會混合取樣和演算法誤差。反過來，僅看可判讀影像也可能高估全年監測能力。",
+    "prerequisites": [
+      "條件機率",
+      "缺測機制",
+      "遙測反演"
+    ],
+    "formalism": {
+      "equation": "P(+報∣真排)=P(可判∣真排)×TPR可判",
+      "notation": [
+        "TP、FN 是真排放的命中和漏報。",
+        "TN、FP 是空白對照的正確排除和誤報。"
+      ],
+      "assumptions": [
+        "未判讀不會報陽。",
+        "同一事件可能供多隊分析。"
+      ],
+      "interpretation": "可判率也要以真排放為分母，只有整體可判率時不能直接相乘。"
+    },
+    "derivation": [
+      {
+        "title": "固定比較單位",
+        "equation": "N=47+8+4+1+42+5=107",
+        "reason": "圖二 GHGSat 列有四種判讀結果、42 次雲遮與 5 次未排拍或無影像。",
+        "assumptions": [
+          "只算此隊此衛星。"
+        ],
+        "sourceIds": [
+          "G10-018-F"
+        ]
+      },
+      {
+        "title": "量出覆蓋",
+        "equation": "C=(47+8+4+1)/107=56.07%",
+        "reason": "可判讀六十筆，含對照。",
+        "assumptions": [
+          "其餘篩選欄為零。"
+        ],
+        "sourceIds": [
+          "G10-018-F"
+        ]
+      },
+      {
+        "title": "條件靈敏度",
+        "equation": "TPR=47/(47+4)=92.16%",
+        "reason": "只看可判讀且真的排放者。",
+        "assumptions": [
+          "以計量真值分類。"
+        ],
+        "sourceIds": [
+          "G10-018-F",
+          "G10-018-S"
+        ]
+      },
+      {
+        "title": "條件誤報率",
+        "equation": "FPR=1/(8+1)=11.11%",
+        "reason": "空白分母僅九筆，少一次誤報就會歸零。",
+        "assumptions": [
+          "排除缺測。"
+        ],
+        "sourceIds": [
+          "G10-018-F"
+        ]
+      },
+      {
+        "title": "換到低盛行率場景",
+        "equation": "PPV=πTPR/[πTPR+(1−π)FPR]",
+        "reason": "若可判樣本僅 1% 有排放，陽性預測值約 7.7%。",
+        "assumptions": [
+          "教學外推，假設兩條件率可搬移。"
+        ],
+        "sourceIds": [
+          "G10-018-P",
+          "G10-018-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "試驗含 481 次排放和 265 次空白。",
+        "limits": "已大致知道源位置，無法直接推廣到全球盲搜。",
+        "evidenceLevel": "abstract",
+        "sourceIds": [
+          "G10-018-P"
+        ]
+      },
+      {
+        "claim": "GHGSat 列可判 60/107，命中 47/51。",
+        "limits": "兩比率的分母不同，缺測中的真值須另接事件表。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-018-F"
+        ]
+      }
+    ],
+    "methods": [
+      "單盲驗證",
+      "混淆矩陣",
+      "缺測分層"
+    ],
+    "openQuestions": [
+      {
+        "question": "用共同過境事件配對後，專用衛星的優勢還有多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-018-P",
+          "G10-018-F"
+        ]
+      },
+      {
+        "question": "依季節與雲量加權，全年被觀察到的排放質量有多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-018-P",
+          "G10-018-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重建雲遮前後的靈敏度",
+      "inputs": "圖二工作表與揭盲事件表",
+      "baseline": "完整案例比率",
+      "compute": "隨附核算用 Python 3 標準函式庫。以下延伸實作另需所列資料與相應分析工具。 本題已實際讀取期刊圖二試算表。執行 python3 check.py 檔案路徑 可核對原列，省略路徑則以內附數字離線計算。",
+      "scope": "已從圖二工作表重算 GHGSat，另算假設盛行率 1% 的情境。未重跑影像反演。",
+      "expectedOutcome": "報出條件和全年兩種估計的差距。",
+      "steps": [
+        "按事件連接真值",
+        "保留未判原因",
+        "分雲量估條件率",
+        "依過境日整群重抽"
+      ],
+      "diagnostics": [
+        "真值接合率",
+        "各層空白數"
+      ],
+      "deliverables": [
+        "分層矩陣",
+        "覆蓋曲線"
+      ]
+    },
+    "sources": [
+      {
+        "id": "G10-018-P",
+        "type": "paper",
+        "title": "Evaluating space-based methane detection through a one-year blind test",
+        "url": "https://doi.org/10.1038/s41586-026-11115-0",
+        "authors": [
+          "Frances E. Reuland",
+          "Taylor Adams 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.1038/s41586-026-11115-0",
+        "status": "Nature 期刊論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀摘要的樣本設計與定位條件，逐格數據取圖二附表。"
+      },
+      {
+        "id": "G10-018-I",
+        "type": "institution",
+        "title": "Satellites detect methane emissions in large-scale test",
+        "url": "https://news.stanford.edu/stories/2026/10/satellites-methane-emissions-test",
+        "authors": [
+          "Stanford University"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "機構研究介紹",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對盲測場域與參與團隊。"
+      },
+      {
+        "id": "G10-018-D",
+        "type": "dataset",
+        "title": "Large-Scale Controlled Methane Releases for Satellite-Based Detection and Emission Quantification of Point-Sources",
+        "url": "https://doi.org/10.25740/qh001qt3946",
+        "authors": [
+          "Reuland, Frances 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.25740/qh001qt3946",
+        "status": "作者公開資料紀錄",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "查已揭盲的釋放事件與條件，供逐事件分析。"
+      },
+      {
+        "id": "G10-018-F",
+        "type": "dataset",
+        "title": "Source Data Fig. 2 — team and satellite outcomes",
+        "url": "https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41586-026-11115-0/MediaObjects/41586_2026_11115_MOESM5_ESM.xlsx",
+        "authors": [
+          "Frances E. Reuland",
+          "Taylor Adams 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "期刊原圖資料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "實讀首張工作表 GHGSat 列，保留未取得影像與雲遮欄。"
+      },
+      {
+        "id": "G10-018-S",
+        "type": "supplement",
+        "title": "Supplementary information — satellite blind test",
+        "url": "https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41586-026-11115-0/MediaObjects/41586_2026_11115_MOESM1_ESM.pdf",
+        "authors": [
+          "Frances E. Reuland",
+          "Taylor Adams 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "期刊補充材料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "查儀器組別與試驗定義。"
+      }
+    ],
+    "tags": [
+      "甲烷",
+      "遙測",
+      "單盲試驗",
+      "選擇偏差"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-018-P",
+        "purpose": "讀摘要的樣本設計與定位條件，逐格數據取圖二附表。"
+      },
+      {
+        "sourceId": "G10-018-I",
+        "purpose": "核對盲測場域與參與團隊。"
+      },
+      {
+        "sourceId": "G10-018-D",
+        "purpose": "查已揭盲的釋放事件與條件，供逐事件分析。"
+      },
+      {
+        "sourceId": "G10-018-F",
+        "purpose": "實讀首張工作表 GHGSat 列，保留未取得影像與雲遮欄。"
+      },
+      {
+        "sourceId": "G10-018-S",
+        "purpose": "查儀器組別與試驗定義。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "92% 的靈敏度能保證九成警報都是真的嗎？",
+      "answer": "警報可信度還依賴排放盛行率與空白誤報率。",
+      "reasoning": [
+        "GHGSat 有 107 筆，其中 60 筆可判。",
+        "可判且確有排放的 51 筆中命中 47 筆，空白 9 筆中誤報 1 筆。",
+        "若兩條件率不變而可判樣本中僅 1% 真有排放，警報中約 7.7% 為真。"
+      ],
+      "boundary": "雲遮可能同時改變可判率和樣本分布。",
+      "recallQuestion": "哪個欄位不能直接併到 FN？",
+      "recallAnswer": "雲遮，因其中可能含空白且沒有判讀。",
+      "sourceIds": [
+        "G10-018-P",
+        "G10-018-F"
+      ]
+    }
+  },
+  {
+    "id": "G10-019",
+    "collectionId": "G10",
+    "title": "最熱的岩石行星為何可能比稍冷的鄰居更有大氣？",
+    "titleEn": "An Evolving Cosmic Shoreline and Sandbar Bounding the Rocky Airless Valley",
+    "focusDisciplineId": "E06",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E06",
+      "E05",
+      "M07"
+    ],
+    "institutionKey": "ni2026-021",
+    "institutionIds": [
+      "ni2026-021"
+    ],
+    "institutionName": "史丹佛大學",
+    "institutionRelation": "Nguyen 與 Schaefer 等在史丹佛研究行星內部與大氣的耦合演化。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-021",
+        "relation": "Nguyen 與 Schaefer 等在史丹佛研究行星內部與大氣的耦合演化。",
+        "sourceIds": [
+          "G10-019-P",
+          "G10-019-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "已積分作者稿式一至四的比例歷史，採五十億年比較窗。",
+    "summary": "岩漿可把揮發物留在內部，並持續補給表面。稍冷行星凝固時若大量釋氣，恰逢強烈高能輻照，就可能先耗盡庫存。更冷處逃逸變弱，形成兩道邊界。",
+    "researchQuestion": "如何讓強照射行星保有可見氣體？",
+    "whyFrontier": "今日照度相同的行星可以有不同的高能曝曬史。把凝固時刻與恆星飽和期放在同一時間軸上，比單比逃逸速度更有判別力。",
+    "prerequisites": [
+      "質量守恆",
+      "冪律積分",
+      "行星熱演化"
+    ],
+    "formalism": {
+      "equation": "d(A+M)/dt=−L",
+      "notation": [
+        "A、M 是大氣與內部揮發物質量，L 是逃逸率。",
+        "f 是 XUV 對總輻射比，s 是飽和期。"
+      ],
+      "assumptions": [
+        "封閉兩庫，忽略外來補給。",
+        "下列積分只比較比例歷史。"
+      ],
+      "interpretation": "相同總損失可對應不同可見大氣量。"
+    },
+    "derivation": [
+      {
+        "title": "消去內部交換",
+        "equation": "Ȧ=Q−L，Ṁ=−Q",
+        "reason": "淨釋氣 Q 改變暴露在外的比例，相加後相消。",
+        "assumptions": [
+          "固體與熔體合併為內庫。"
+        ],
+        "sourceIds": [
+          "G10-019-P",
+          "G10-019-F"
+        ]
+      },
+      {
+        "title": "記錄曝曬史",
+        "equation": "f=f₀ min[1,(t/s)^β]",
+        "reason": "飽和期後比例下降，M 與 G 星代表值同為 β=−1.23。",
+        "assumptions": [
+          "t>0，依作者代表星型。"
+        ],
+        "sourceIds": [
+          "G10-019-F"
+        ]
+      },
+      {
+        "title": "無因次積分",
+        "equation": "J(T)=∫f dt/f₀=s[1+((T/s)^(1+β)−1)/(1+β)]",
+        "reason": "在 s 分段，後段換元 t/s。",
+        "assumptions": [
+          "T≥s 且 β≠−1。"
+        ],
+        "sourceIds": [
+          "G10-019-F"
+        ]
+      },
+      {
+        "title": "對照星型",
+        "equation": "J_M(5)/J_G(5)≈6.55",
+        "reason": "代入 1 與 0.1 Gyr，得到高能比例累積的差距。",
+        "assumptions": [
+          "5 Gyr 是比較窗，未乘總光度。"
+        ],
+        "sourceIds": [
+          "G10-019-F"
+        ]
+      },
+      {
+        "title": "接回逃逸",
+        "equation": "L≈ηπR³F_XUV/(GMₚ)",
+        "reason": "以截獲功率乘效率 η，除以單位質量束縛能。大氣供應不足時這個估算會失準。",
+        "assumptions": [
+          "教學能量限制式，固定半徑且忽略潮汐位勢修正。"
+        ],
+        "sourceIds": [
+          "G10-019-P",
+          "G10-019-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "耦合模型預測熱端補氣與冷端低逃逸之間有稀薄大氣帶。",
+        "limits": "邊界受初始庫存與熱史影響。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-019-P",
+          "G10-019-F"
+        ]
+      },
+      {
+        "claim": "作者對 M、G 型代理星採相同飽和比例 0.001，飽和時間相差十倍。",
+        "limits": "這組參數未涵蓋星型內散布。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-019-F"
+        ]
+      }
+    ],
+    "methods": [
+      "恆星演化軌跡",
+      "揮發物收支",
+      "逃逸尺度分析"
+    ],
+    "openQuestions": [
+      {
+        "question": "用同齡行星系同時約束兩個邊界，能否分離初始庫存與潮汐加熱？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-019-P",
+          "G10-019-F"
+        ]
+      },
+      {
+        "question": "若凝固晚於高能飽和期，邊界對溶解度定律的依賴會減弱嗎？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-019-P",
+          "G10-019-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "比較凝固和曝曬排序",
+      "inputs": "作者恆星參數、光度軌跡與溶解度定律",
+      "baseline": "固定總光度的積分",
+      "compute": "隨附核算用 Python 3 標準函式庫。以下延伸實作另需所列資料與相應分析工具。",
+      "scope": "已積分作者稿式一至四的比例歷史，採五十億年比較窗。未重跑行星演化。",
+      "expectedOutcome": "量化固定光度近似在不同星型的偏差。",
+      "steps": [
+        "重算分段積分",
+        "插入光度軌跡",
+        "掃描凝固時刻",
+        "追蹤內外庫與逃逸"
+      ],
+      "diagnostics": [
+        "收支閉合",
+        "縮半時間步"
+      ],
+      "deliverables": [
+        "曝曬曲線",
+        "末態壓力圖"
+      ]
+    },
+    "sources": [
+      {
+        "id": "G10-019-P",
+        "type": "paper",
+        "title": "An Evolving Cosmic Shoreline and Sandbar Bounding the Rocky Airless Valley",
+        "url": "https://doi.org/10.3847/2041-8213/ae9743",
+        "authors": [
+          "Barron K. Nguyen",
+          "Laura K. Schaefer 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.3847/2041-8213/ae9743",
+        "status": "The Astrophysical Journal Letters 期刊論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀兩道邊界及潮汐維持熔融的條件。"
+      },
+      {
+        "id": "G10-019-I",
+        "type": "institution",
+        "title": "Why some planets have theory-defying atmospheres - Stanford Doerr School of Sustainability",
+        "url": "https://sustainability.stanford.edu/news/why-some-planets-have-theory-defying-atmospheres/",
+        "authors": [
+          "Stanford University"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "機構研究介紹",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對團隊及岩漿海解釋。"
+      },
+      {
+        "id": "G10-019-F",
+        "type": "preprint",
+        "title": "An Evolving Cosmic Shoreline and Sandbar Bounding the Rocky Airless Valley",
+        "url": "https://arxiv.org/html/2608.23912v1",
+        "authors": [
+          "Barron K. Nguyen",
+          "Laura K. Schaefer 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "作者稿",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "查式一至四的飽和比、持續時間與衰減指數。"
+      },
+      {
+        "id": "G10-019-D",
+        "type": "paper",
+        "title": "The Cosmic Shoreline: The Evidence that Escape Determines which Planets Have Atmospheres, and What This May Mean for Proxima Centauri B",
+        "url": "https://doi.org/10.3847/1538-4357/aa6e80",
+        "authors": [
+          "Kevin J. Zahnle",
+          "David C. Catling"
+        ],
+        "year": 2017,
+        "date": null,
+        "doi": "10.3847/1538-4357/aa6e80",
+        "status": "ApJ 前期研究",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "對照單一經驗邊界的觀測動機。"
+      }
+    ],
+    "tags": [
+      "岩漿海",
+      "大氣逃逸",
+      "系外行星",
+      "潮汐"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-019-P",
+        "purpose": "讀兩道邊界及潮汐維持熔融的條件。"
+      },
+      {
+        "sourceId": "G10-019-I",
+        "purpose": "核對團隊及岩漿海解釋。"
+      },
+      {
+        "sourceId": "G10-019-F",
+        "purpose": "查式一至四的飽和比、持續時間與衰減指數。"
+      },
+      {
+        "sourceId": "G10-019-D",
+        "purpose": "對照單一經驗邊界的觀測動機。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "如何讓強照射行星保有可見氣體？",
+      "answer": "熔體儲存並持續釋氣，讓小氣庫在逃逸時仍有補給。",
+      "reasoning": [
+        "岩漿把揮發物分配在熔體與大氣兩個庫中。",
+        "凝固若碰上高能輻照強的時段，集中釋氣可讓更多庫存暴露。",
+        "比較行星時要同時對齊熔融史和高能曝曬史。"
+      ],
+      "boundary": "可見氣體不等於高總留存率。",
+      "recallQuestion": "為何積分 f 還不能算每平方米吸收能量？",
+      "recallAnswer": "須逐時乘總光度再除以軌道球面積，另處理吸收率。",
+      "sourceIds": [
+        "G10-019-P",
+        "G10-019-F"
+      ]
+    }
+  },
+  {
+    "id": "G10-020",
+    "collectionId": "G10",
+    "title": "事件總數比背景多，為何暗物質的最佳擬合仍是零？",
+    "titleEn": "Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment",
+    "focusDisciplineId": "P08",
+    "group": "物理",
+    "disciplineIds": [
+      "P08",
+      "E05",
+      "M06"
+    ],
+    "institutionKey": "ni2026-021",
+    "institutionIds": [
+      "ni2026-021"
+    ],
+    "institutionName": "史丹佛大學",
+    "institutionRelation": "LZ 合作團隊含史丹佛 KIPAC 與 SLAC，期刊作者名單列多機構共同成果。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-021",
+        "relation": "LZ 合作團隊含史丹佛 KIPAC 與 SLAC，期刊作者名單列多機構共同成果。",
+        "sourceIds": [
+          "G10-020-P",
+          "G10-020-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "已核算表一總量差距及近似標準化殘差。",
+    "summary": "液氙每筆交互作用提供光與電荷訊息。若多出的事件落在背景占優勢的位置，總數略高仍可與零訊號相容。讀表一時要先把新資料與合併曝光分開。",
+    "researchQuestion": "總數偏高就應得到正訊號嗎？",
+    "whyFrontier": "極弱訊號受背景形狀及校正不確定性限制。只用事件總量會抹去最能區分兩種反沖的資訊。",
+    "prerequisites": [
+      "卜瓦松過程",
+      "概似比",
+      "核反沖"
+    ],
+    "formalism": {
+      "equation": "ℓ=−(s+b)+Σᵢ ln[s f(xᵢ)+b g(xᵢ)]",
+      "notation": [
+        "s、b 為預期訊號、背景數，f、g 為正規化形狀。",
+        "x 為事件觀測向量。"
+      ],
+      "assumptions": [
+        "示意單組資料。",
+        "實際需多組分與外部約束。"
+      ],
+      "interpretation": "每筆事件的作用由局部密度比決定。"
+    },
+    "derivation": [
+      {
+        "title": "只看總數",
+        "equation": "N=1220，b₀=1210±91",
+        "reason": "表一的預期值對應 3.3 噸年新資料。",
+        "assumptions": [
+          "使用擬合前預期。"
+        ],
+        "sourceIds": [
+          "G10-020-F"
+        ]
+      },
+      {
+        "title": "估算偏離",
+        "equation": "z≈(N−b₀)/√(b₀+91²)≈0.103",
+        "reason": "把計數與獨立背景預估的變異相加，十筆差距很小。",
+        "assumptions": [
+          "高計數常態近似，僅作量級診斷。"
+        ],
+        "sourceIds": [
+          "G10-020-F"
+        ]
+      },
+      {
+        "title": "保留形狀",
+        "equation": "λ(x)=sf(x)+bg(x)",
+        "reason": "把各小格獨立計數的概似相乘，再令格寬趨零，得到延伸概似。",
+        "assumptions": [
+          "事件獨立，各密度積分為一。"
+        ],
+        "sourceIds": [
+          "G10-020-F"
+        ]
+      },
+      {
+        "title": "檢查邊界斜率",
+        "equation": "∂ℓ/∂s(0)=−1+Σ f(xᵢ)/(bg(xᵢ))",
+        "reason": "若斜率非正，固定背景下的凹函數在 s≥0 的最大值就在零。",
+        "assumptions": [
+          "樣本處 g>0。"
+        ],
+        "sourceIds": [
+          "G10-020-F"
+        ]
+      },
+      {
+        "title": "剖除干擾參數",
+        "equation": "qσ=−2 ln[L(σ,θ̂σ)/L(σ̂,θ̂)]",
+        "reason": "逐質量把截面 σ 映成訊號數，再重新最佳化背景 θ。",
+        "assumptions": [
+          "正式區間還需校準抽樣分布並施加檢驗力限制。"
+        ],
+        "sourceIds": [
+          "G10-020-P",
+          "G10-020-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "新資料表一最佳擬合總期望為 1203，觀察 1220。",
+        "limits": "受約束擬合不必等於觀察總數。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-020-F"
+        ]
+      },
+      {
+        "claim": "作者稿合併 4.2 噸年，自旋無關上限最低約 2.1×10⁻⁴⁸ cm²，出現在 36 GeV/c²。",
+        "limits": "90% 信賴上限依暗暈與散射假設，無法由表一直接算出。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-020-F"
+        ]
+      }
+    ],
+    "methods": [
+      "液氙雙訊號",
+      "延伸概似",
+      "限制曲線"
+    ],
+    "openQuestions": [
+      {
+        "question": "把六組合併成一組後，中位預期上限損失多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-020-P",
+          "G10-020-F"
+        ]
+      },
+      {
+        "question": "背景尾端的形狀擾動會使哪些質量的區間覆蓋率偏低？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-020-P",
+          "G10-020-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "量化事件形狀的資訊增益",
+      "inputs": "表一與各類事件模板，若無完整模板須標模擬",
+      "baseline": "單箱計數模型",
+      "compute": "隨附核算用 Python 3 標準函式庫。以下延伸實作另需所列資料與相應分析工具。",
+      "scope": "已核算表一總量差距及近似標準化殘差。未重建合作團隊的信賴區間。",
+      "expectedOutcome": "分開曝光增加和分類資訊的貢獻。",
+      "steps": [
+        "固定質量",
+        "產生分組模擬",
+        "比較合併和分組概似",
+        "以多次抽樣檢查覆蓋"
+      ],
+      "diagnostics": [
+        "邊界解比例",
+        "覆蓋率"
+      ],
+      "deliverables": [
+        "上限分布",
+        "模板敏感度表"
+      ]
+    },
+    "sources": [
+      {
+        "id": "G10-020-P",
+        "type": "paper",
+        "title": "Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment",
+        "url": "https://doi.org/10.1103/4dyc-z8zf",
+        "authors": [
+          "J. Aalbers",
+          "D. S. Akerib 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": "10.1103/4dyc-z8zf",
+        "status": "Physical Review Letters 期刊論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀合併曝光的質量依賴上限。"
+      },
+      {
+        "id": "G10-020-I",
+        "type": "institution",
+        "title": "LZ experiment sets new record in search for dark matter",
+        "url": "https://www6.slac.stanford.edu/news/2024-08-28-lz-experiment-sets-new-record-search-dark-matter",
+        "authors": [
+          "SLAC"
+        ],
+        "year": 2024,
+        "date": null,
+        "doi": null,
+        "status": "機構研究介紹",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對 SLAC 參與及首次公布時間，數字依論文。"
+      },
+      {
+        "id": "G10-020-F",
+        "type": "preprint",
+        "title": "Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment",
+        "url": "https://arxiv.org/abs/2410.17036",
+        "authors": [
+          "J. Aalbers",
+          "D. S. Akerib 等"
+        ],
+        "year": 2024,
+        "date": null,
+        "doi": "10.48550/arXiv.2410.17036",
+        "status": "合作團隊作者稿",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對表一 WS2024 背景與圖五合併限制。"
+      },
+      {
+        "id": "G10-020-D",
+        "type": "paper",
+        "title": "First Dark Matter Search Results from the LUX-ZEPLIN (LZ) Experiment",
+        "url": "https://doi.org/10.1103/PhysRevLett.131.041002",
+        "authors": [
+          "J. Aalbers 等"
+        ],
+        "year": 2023,
+        "date": null,
+        "doi": "10.1103/PhysRevLett.131.041002",
+        "status": "PRL 早期曝光",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "確認合併樣本含早期資料，避免當成獨立實驗。"
+      }
+    ],
+    "tags": [
+      "暗物質",
+      "LZ",
+      "液氙",
+      "輪廓概似"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-020-P",
+        "purpose": "讀合併曝光的質量依賴上限。"
+      },
+      {
+        "sourceId": "G10-020-I",
+        "purpose": "核對 SLAC 參與及首次公布時間，數字依論文。"
+      },
+      {
+        "sourceId": "G10-020-F",
+        "purpose": "核對表一 WS2024 背景與圖五合併限制。"
+      },
+      {
+        "sourceId": "G10-020-D",
+        "purpose": "確認合併樣本含早期資料，避免當成獨立實驗。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "總數偏高就應得到正訊號嗎？",
+      "answer": "若新增事件的訊號對背景密度比很低，概似仍會偏好零。",
+      "reasoning": [
+        "新資料有 1220 筆，擬合前背景預期 1210±91。",
+        "差十筆相對背景不確定性很小，事件位置仍有額外資訊。",
+        "同樣一筆事件，落在訊號密度高而背景密度低的區域才更能提高訊號概似。"
+      ],
+      "boundary": "計數近似不能替代正式上限。",
+      "recallQuestion": "把 f 設成 g 會怎樣？",
+      "recallAnswer": "形狀判別力消失，資料只約束總強度。",
+      "sourceIds": [
+        "G10-020-P",
+        "G10-020-F"
+      ]
+    }
+  },
+  {
+    "id": "G10-021",
+    "collectionId": "G10",
+    "title": "電池沒有短路，內部仍可能長滿枝晶嗎？",
+    "titleEn": "Dendrite initiation and deflection in biaxially stressed solid electrolytes",
+    "focusDisciplineId": "C05",
+    "group": "化學",
+    "disciplineIds": [
+      "C05",
+      "P01",
+      "C03"
+    ],
+    "institutionKey": "ni2026-021",
+    "institutionIds": [
+      "ni2026-021"
+    ],
+    "institutionName": "史丹佛大學",
+    "institutionRelation": "Cui 等署名史丹佛機械工程與 SLAC–Stanford Battery Center 等單位。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-021",
+        "relation": "Cui 等署名史丹佛機械工程與 SLAC–Stanford Battery Center 等單位。",
+        "sourceIds": [
+          "G10-021-P",
+          "G10-021-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "已按補充圖 S21 核算理想通電時間與初段電量。",
+    "summary": "雙軸壓縮改變裂隙容易張開的方向。石榴石電解質內可以出現大量橫向枝晶而未形成跨厚度導通，讓研究者有機會追蹤長循環後內部沉積的位置。",
+    "researchQuestion": "無短路如何與大量枝晶並存？",
+    "whyFrontier": "若以短路時間代替成核時間，會把方向改變誤判為成核減少。分別觀察起點、取向與連通性可檢驗這兩種解釋。",
+    "prerequisites": [
+      "應力張量",
+      "線彈性斷裂",
+      "電流積分"
+    ],
+    "formalism": {
+      "equation": "σₙ=nᵀσn=−p sin²θ",
+      "notation": [
+        "p 為正的面內壓力，θ 是裂面法向 n 與厚度軸夾角。",
+        "張力為正。"
+      ],
+      "assumptions": [
+        "均勻等雙軸平面應力。",
+        "忽略殘應力和局部孔隙集中。"
+      ],
+      "interpretation": "法向沿厚度的裂面受到最少閉合力，對應沿面內展開。"
+    },
+    "derivation": [
+      {
+        "title": "建立方向座標",
+        "equation": "σ=diag(−p,−p,0)",
+        "reason": "把厚度設為 z，兩個橫向主應力相同。",
+        "assumptions": [
+          "教學理想化，省略堆疊壓力。"
+        ],
+        "sourceIds": [
+          "G10-021-P",
+          "G10-021-F"
+        ]
+      },
+      {
+        "title": "投影閉合力",
+        "equation": "σₙ=−p(1−n_z²)",
+        "reason": "垂直裂面承受完整閉合力，水平裂面在此模型下不受面內壓力閉合。",
+        "assumptions": [
+          "n 是單位向量。"
+        ],
+        "sourceIds": [
+          "G10-021-P",
+          "G10-021-F"
+        ]
+      },
+      {
+        "title": "估張開驅動",
+        "equation": "KⅠ≈Y max(0,P+σₙ)√(πa)",
+        "reason": "內壓 P 與法向牽引相加。等長裂縫 a 在不同方向可跨過不同成長門檻。",
+        "assumptions": [
+          "同幾何因子 Y，忽略剪切。"
+        ],
+        "sourceIds": [
+          "G10-021-P",
+          "G10-021-F"
+        ]
+      },
+      {
+        "title": "對齊電量尺度",
+        "equation": "Δt=3600q/j",
+        "reason": "圖 S21 末階半循環 q=1 mAh/cm²、j=100 mA/cm²，理想通電 36 秒。",
+        "assumptions": [
+          "恆流，扣除休止。"
+        ],
+        "sourceIds": [
+          "G10-021-F"
+        ]
+      },
+      {
+        "title": "重算初段累積量",
+        "equation": "Q=3×100×2×0.05=30 mAh/cm²",
+        "reason": "三段各百個完整循環，來回都計入絕對通量。",
+        "assumptions": [
+          "只算 S21a 最初三段，淨轉移另計。"
+        ],
+        "sourceIds": [
+          "G10-021-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者在受壓樣本觀察枝晶轉向，極端循環後在晶界交點和孔隙看到孤立沉積。",
+        "limits": "材料與載荷特定，不能外推所有電解質。",
+        "evidenceLevel": "abstract",
+        "sourceIds": [
+          "G10-021-P"
+        ]
+      },
+      {
+        "claim": "圖 S16 展示 130 MPa 樣本傾斜枝晶，S21 記錄 330 MPa 樣本分階循環。",
+        "limits": "兩圖條件不完全相同，不能單憑兩點擬合臨界壓力。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-021-F"
+        ]
+      }
+    ],
+    "methods": [
+      "雙軸應力投影",
+      "截面顯微分析",
+      "電量積分"
+    ],
+    "openQuestions": [
+      {
+        "question": "控制累積電量後，連通率和起點密度何者對應力最敏感？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-021-P",
+          "G10-021-F"
+        ]
+      },
+      {
+        "question": "三維連通分析會把多少看似孤立的沉積重新判為表面延伸？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-021-P",
+          "G10-021-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "比較方向與連通性",
+      "inputs": "補充截面、循環曲線及有條件取得的三維分割",
+      "baseline": "按循環次數直接比較",
+      "compute": "隨附核算用 Python 3 標準函式庫。以下延伸實作另需所列資料與相應分析工具。",
+      "scope": "已按補充圖 S21 核算理想通電時間與初段電量。未重新分割顯微影像。",
+      "expectedOutcome": "把傳播方向與成核數目的效應拆開。",
+      "steps": [
+        "積分絕對電流",
+        "按電量配對影像",
+        "盲標起點和角度",
+        "對照三維連通"
+      ],
+      "diagnostics": [
+        "標註一致率",
+        "切面方向敏感度"
+      ],
+      "deliverables": [
+        "角度分布",
+        "連通率對電量圖"
+      ]
+    },
+    "sources": [
+      {
+        "id": "G10-021-P",
+        "type": "paper",
+        "title": "Dendrite initiation and deflection in biaxially stressed solid electrolytes",
+        "url": "https://doi.org/10.1038/s41586-026-10734-x",
+        "authors": [
+          "Teng Cui",
+          "Sunny Wang 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.1038/s41586-026-10734-x",
+        "status": "Nature 期刊論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀摘要的內部起點證據及材料範圍，數據依補充圖。"
+      },
+      {
+        "id": "G10-021-I",
+        "type": "institution",
+        "title": "Giving solid-state batteries a squeeze keeps them from short-circuiting",
+        "url": "https://www6.slac.stanford.edu/news/2026-08-28-giving-solid-state-batteries-squeeze-keeps-them-short-circuiting",
+        "authors": [
+          "SLAC"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "機構研究介紹",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對史丹佛合作與受壓方向。"
+      },
+      {
+        "id": "G10-021-D",
+        "type": "dataset",
+        "title": "Dendrite initiation and deflection in biaxially stressed solid electrolytes",
+        "url": "https://doi.org/10.5281/zenodo.20373114",
+        "authors": [
+          "Cui, Teng 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.5281/zenodo.20373114",
+        "status": "作者公開資料紀錄",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "查作者封存的圖表資料及可用檔案。"
+      },
+      {
+        "id": "G10-021-F",
+        "type": "supplement",
+        "title": "Supplementary information — biaxially stressed solid electrolytes",
+        "url": "https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41586-026-10734-x/MediaObjects/41586_2026_10734_MOESM1_ESM.pdf",
+        "authors": [
+          "Teng Cui",
+          "Sunny Wang 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "期刊補充材料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "實讀圖 S16 的傾斜截面和 S21 的階梯循環圖說。"
+      }
+    ],
+    "tags": [
+      "固態電池",
+      "石榴石",
+      "枝晶",
+      "斷裂力學"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-021-P",
+        "purpose": "讀摘要的內部起點證據及材料範圍，數據依補充圖。"
+      },
+      {
+        "sourceId": "G10-021-I",
+        "purpose": "核對史丹佛合作與受壓方向。"
+      },
+      {
+        "sourceId": "G10-021-D",
+        "purpose": "查作者封存的圖表資料及可用檔案。"
+      },
+      {
+        "sourceId": "G10-021-F",
+        "purpose": "實讀圖 S16 的傾斜截面和 S21 的階梯循環圖說。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "無短路如何與大量枝晶並存？",
+      "answer": "只要裂隙以橫向展開為主，就可能尚無跨兩電極的連通路徑。",
+      "reasoning": [
+        "雙軸面內壓力較難直接閉合平行電極的裂面。",
+        "枝晶若沿這些面展開，數量多也可能未貫穿厚度。",
+        "比較樣本應同時記錄累積通量、起點與三維連通性。"
+      ],
+      "boundary": "二維切面會漏掉離面連接。",
+      "recallQuestion": "哪一種裂面受面內壓縮閉合最多？",
+      "recallAnswer": "法向位於面內、裂面垂直於電極面的那一類。",
+      "sourceIds": [
+        "G10-021-P",
+        "G10-021-F"
+      ]
+    }
+  },
+  {
+    "id": "G10-022",
+    "collectionId": "G10",
+    "title": "把激子分給兩個分量，轉變溫度為何約減半？",
+    "titleEn": "Two-component exciton condensates in an electron–hole bilayer",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "P05",
+      "P04"
+    ],
+    "institutionKey": "ni2026-025",
+    "institutionIds": [
+      "ni2026-025"
+    ],
+    "institutionName": "加州大學柏克萊分校",
+    "institutionRelation": "Qi 等署名柏克萊物理系與勞倫斯柏克萊國家實驗室。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-025",
+        "relation": "Qi 等署名柏克萊物理系與勞倫斯柏克萊國家實驗室。",
+        "sourceIds": [
+          "G10-022-P",
+          "G10-022-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "已用作者稿式一重算單、雙分量溫標。",
+    "summary": "電子與電洞分居兩層，配對後仍有不同自旋與谷組合。光學偏振隨磁場的相變配合密度掃描，支持兩分量凝聚。低密度相界提供一個可計算的交叉檢查。",
+    "researchQuestion": "轉變溫度減半就能證明兩分量嗎？",
+    "whyFrontier": "激子可在相位失序後繼續束縛。比較單分量與雙分量的相位剛度，能把配對能與集體相干分開。",
+    "prerequisites": [
+      "二維相位場",
+      "渦旋解縛",
+      "量子統計"
+    ],
+    "formalism": {
+      "equation": "kBT≈1.3ℏ²n/(gm)",
+      "notation": [
+        "n 為總面密度，m 為激子質量。",
+        "g 是等佔據分量數。"
+      ],
+      "assumptions": [
+        "低密度近似。",
+        "忽略分量間鎖相對剛度的修正。"
+      ],
+      "interpretation": "數值係數取作者引用的稀薄氣體估計，無法只靠量綱固定。"
+    },
+    "derivation": [
+      {
+        "title": "算相位梯度成本",
+        "equation": "E/A=ℏ²nₛ(∇φ)²/(2m)",
+        "reason": "由超流速度 ℏ∇φ/m 代入動能，得剛度尺度。",
+        "assumptions": [
+          "緩變相位，nₛ 為單分量超流密度。"
+        ],
+        "sourceIds": [
+          "G10-022-F"
+        ]
+      },
+      {
+        "title": "引入渦旋條件",
+        "equation": "kBT=πℏ²nₛ(T⁻)/(2m)",
+        "reason": "BKT 普適跳躍用轉變前的重整化剛度。",
+        "assumptions": [
+          "單一獨立相位自由度。"
+        ],
+        "sourceIds": [
+          "G10-022-F"
+        ]
+      },
+      {
+        "title": "換成可量密度",
+        "equation": "kBT₁≈1.3ℏ²n/m",
+        "reason": "作者採用的稀薄氣體係數已包含總密度與超流密度差異。",
+        "assumptions": [
+          "此為近似輸入。"
+        ],
+        "sourceIds": [
+          "G10-022-F"
+        ]
+      },
+      {
+        "title": "分配粒子",
+        "equation": "n₁=n₂=n/2 ⇒ T₂≈T₁/2",
+        "reason": "兩個等質量分量各有一半相位剛度尺度。",
+        "assumptions": [
+          "等佔據且轉變近似同步。"
+        ],
+        "sourceIds": [
+          "G10-022-F"
+        ]
+      },
+      {
+        "title": "測試外推",
+        "equation": "n=5×10¹⁵ m⁻² ⇒ T₁≈5.75 K，T₂≈2.87 K",
+        "reason": "以自由電子質量代入，雙分量估值仍超過實測相界頂端約 1.8 K。",
+        "assumptions": [
+          "此密度已超出圖四低密度吻合區，刻意用作外推檢查。"
+        ],
+        "sourceIds": [
+          "G10-022-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者稿圖四的雙分量斜率在低於約 0.2×10¹² cm⁻² 時吻合較好。",
+        "limits": "斜率也受質量不確定性影響。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-022-F"
+        ]
+      },
+      {
+        "claim": "升高密度後相界轉為次線性，靠近莫特區最高約 1.8 K。",
+        "limits": "失去相干不必伴隨配對瓦解。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-022-F"
+        ]
+      }
+    ],
+    "methods": [
+      "磁圓二色性",
+      "雙層載子調控",
+      "相界尺度擬合"
+    ],
+    "openQuestions": [
+      {
+        "question": "獨立量測有效質量後，低密度斜率能多強地排除單分量？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-022-P",
+          "G10-022-F"
+        ]
+      },
+      {
+        "question": "輕微打破兩分量等佔據，偏振導數會出現兩個可分辨的溫度轉折嗎？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-022-P",
+          "G10-022-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重建稀薄端相界",
+      "inputs": "圖四溫度掃描與密度校正",
+      "baseline": "單分量固定斜率",
+      "compute": "隨附核算用 Python 3 標準函式庫。以下延伸實作另需所列資料與相應分析工具。",
+      "scope": "已用作者稿式一重算單、雙分量溫標。未重抽相界。",
+      "expectedOutcome": "找出等分近似何時開始高估。",
+      "steps": [
+        "擷取各密度偏振曲線",
+        "以分段回歸求轉折",
+        "限稀薄端比較兩斜率",
+        "逐步提高截斷密度"
+      ],
+      "diagnostics": [
+        "擬合窗漂移",
+        "有效質量敏感度"
+      ],
+      "deliverables": [
+        "相界疊圖",
+        "斜率區間"
+      ]
+    },
+    "sources": [
+      {
+        "id": "G10-022-P",
+        "type": "paper",
+        "title": "Two-component exciton condensates in an electron–hole bilayer",
+        "url": "https://doi.org/10.1038/s41586-026-10636-y",
+        "authors": [
+          "Ruishi Qi",
+          "Qize Li 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.1038/s41586-026-10636-y",
+        "status": "Nature 期刊論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀低場相、高場極化及相界判據。"
+      },
+      {
+        "id": "G10-022-I",
+        "type": "institution",
+        "title": "Scientists Reveal Hidden Structure of a Quantum Fluid",
+        "url": "https://physics.berkeley.edu/news/scientists-reveal-hidden-structure-quantum-fluid",
+        "authors": [
+          "UC Berkeley"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "機構研究介紹",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對柏克萊光學團隊。"
+      },
+      {
+        "id": "G10-022-F",
+        "type": "preprint",
+        "title": "Observation of two-component exciton condensates in an excitonic insulator",
+        "url": "https://arxiv.org/pdf/2603.15443",
+        "authors": [
+          "Ruishi Qi",
+          "Qize Li 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "作者稿，篇名與期刊稍異",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "查式一和圖四的質量、密度及兩條尺度。"
+      },
+      {
+        "id": "G10-022-D",
+        "type": "institution",
+        "title": "Scientists Reveal Hidden Structure of a Quantum Fluid",
+        "url": "https://newscenter.lbl.gov/2026/08/04/scientists-reveal-hidden-structure-of-a-quantum-fluid/",
+        "authors": [
+          "Lawrence Berkeley National Laboratory"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "共同機構報導",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "交叉確認雙層結構和實驗分工。"
+      }
+    ],
+    "tags": [
+      "激子凝聚",
+      "BKT",
+      "莫特轉變",
+      "雙層"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-022-P",
+        "purpose": "讀低場相、高場極化及相界判據。"
+      },
+      {
+        "sourceId": "G10-022-I",
+        "purpose": "核對柏克萊光學團隊。"
+      },
+      {
+        "sourceId": "G10-022-F",
+        "purpose": "查式一和圖四的質量、密度及兩條尺度。"
+      },
+      {
+        "sourceId": "G10-022-D",
+        "purpose": "交叉確認雙層結構和實驗分工。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "轉變溫度減半就能證明兩分量嗎？",
+      "answer": "等分密度可預測這個斜率，還要用磁場偏振和質量排除其他解釋。",
+      "reasoning": [
+        "相干轉變取決於相位剛度，激子還束縛時也可能失序。",
+        "兩個等佔據分量各分到一半密度，稀薄端斜率約減半。",
+        "向高密度外推會高估相界，需另查交互作用。"
+      ],
+      "boundary": "強交互作用或相位鎖定會破壞簡單等分。",
+      "recallQuestion": "若只把有效質量加倍，單分量斜率呢？",
+      "recallAnswer": "同樣減半，所以需要獨立質量約束。",
+      "sourceIds": [
+        "G10-022-P",
+        "G10-022-F"
+      ]
+    }
+  },
+  {
+    "id": "G10-023",
+    "collectionId": "G10",
+    "title": "只亮數週的 AT 2024wpp，能量帳如何超過 10⁵¹ erg？",
+    "titleEn": "The Most Luminous Known Fast Blue Optical Transient AT 2024wpp: Unprecedented Evolution and Properties in the Ultraviolet to the Near-infrared",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "P04",
+      "M06"
+    ],
+    "institutionKey": "ni2026-025",
+    "institutionIds": [
+      "ni2026-025"
+    ],
+    "institutionName": "加州大學柏克萊分校",
+    "institutionRelation": "LeBaron、Margutti 等列柏克萊天文系及暫現源研究中心。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-025",
+        "relation": "LeBaron、Margutti 等列柏克萊天文系及暫現源研究中心。",
+        "sourceIds": [
+          "G10-023-P",
+          "G10-023-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "已重算作者稿表一能量差、占比與平均光度。",
+    "summary": "亮度峰值無法代替輻射總能。作者把紫外到近紅外的熱連續譜與軟 X 光分列，在共同時間窗估計能量。讀表一會遇到一個值得保留的小差額。",
+    "researchQuestion": "把表一兩個分量相加就精確等於引擎能量嗎？",
+    "whyFrontier": "用不同測光組合、時間插值與吸收修正，可能改變推定的能量來源。先核對定義和積分，再討論中心引擎。",
+    "prerequisites": [
+      "黑體輻射",
+      "光度距離",
+      "數值積分"
+    ],
+    "formalism": {
+      "equation": "E=∫₂⁴⁵(L熱+L軟X)dt",
+      "notation": [
+        "L 為源端光度，標示端點以日計。",
+        "E 以 erg 計，積分須換秒。"
+      ],
+      "assumptions": [
+        "採各向同性等效光度。",
+        "兩分量能帶及吸收修正要一致。"
+      ],
+      "interpretation": "這是指定時間窗的輻射帳，機械動能和未觀測輻射另計。"
+    },
+    "derivation": [
+      {
+        "title": "反演光球",
+        "equation": "L熱=4πR²σT⁴",
+        "reason": "多色測光給色溫 T 與有效半徑 R，溫度誤差以四次方進入。",
+        "assumptions": [
+          "球對稱黑體近似。"
+        ],
+        "sourceIds": [
+          "G10-023-F"
+        ]
+      },
+      {
+        "title": "固定時鐘",
+        "equation": "dt源=dt觀/(1+z)",
+        "reason": "時間膨脹必須在積分前處理，已校正的時標勿重除。",
+        "assumptions": [
+          "採單一源紅移 z。"
+        ],
+        "sourceIds": [
+          "G10-023-F"
+        ]
+      },
+      {
+        "title": "對齊頻段",
+        "equation": "L引擎=L軟X+L_UVOIR",
+        "reason": "圖八以 0.3–10 keV 軟 X 光加熱連續譜定義觀測代理。",
+        "assumptions": [
+          "不能再加包含同一能帶的寬頻 X 光。"
+        ],
+        "sourceIds": [
+          "G10-023-F"
+        ]
+      },
+      {
+        "title": "檢查表列差額",
+        "equation": "1.11+0.028=1.138，1.15−1.138=0.012",
+        "reason": "以 10⁵¹ erg 計，Swift 單獨黑體與軟 X 光相加略低於表列引擎值。",
+        "assumptions": [
+          "只比較刊列中心值，尚未確定差額來源。"
+        ],
+        "sourceIds": [
+          "G10-023-F"
+        ]
+      },
+      {
+        "title": "求窗平均",
+        "equation": "⟨L⟩=1.15×10⁵¹/(43×86400)≈3.10×10⁴⁴ erg/s",
+        "reason": "短時窗內仍有極高平均光度，給能源模型一項積分限制。",
+        "assumptions": [
+          "取表一 2 至 45 日。"
+        ],
+        "sourceIds": [
+          "G10-023-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者稿表一軟 X 光約 2.8×10⁴⁹ erg，約占表列引擎總量 2.43%。",
+        "limits": "不可據此排除被吸收再處理的高能輻射。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-023-F"
+        ]
+      },
+      {
+        "claim": "表列引擎能量約 1.15×10⁵¹ erg，已超過十的五十一次方。",
+        "limits": "各列共用測光，差額顯著性不能用獨立誤差假設判斷。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-023-F"
+        ]
+      }
+    ],
+    "methods": [
+      "多波段測光",
+      "黑體擬合",
+      "能量積分"
+    ],
+    "openQuestions": [
+      {
+        "question": "固定同一組時間節點後，Swift 單獨擬合與完整測光能解釋多少差額？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-023-P",
+          "G10-023-F"
+        ]
+      },
+      {
+        "question": "容許非球形光球時，總能下限對視角多敏感？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-023-P",
+          "G10-023-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "稽核表一積分",
+      "inputs": "圖五和圖八測光、紅移及消光",
+      "baseline": "表列中心值直接相加",
+      "compute": "隨附核算用 Python 3 標準函式庫。以下延伸實作另需所列資料與相應分析工具。",
+      "scope": "已重算作者稿表一能量差、占比與平均光度。差額原因待以原測光查證。",
+      "expectedOutcome": "列出差額能否由光度定義或積分網格解釋。",
+      "steps": [
+        "標準化源端時標",
+        "分別擬合兩種黑體曲線",
+        "同網格積分",
+        "共同抽樣消光和距離"
+      ],
+      "diagnostics": [
+        "能帶重疊",
+        "時間空隙插值偏差"
+      ],
+      "deliverables": [
+        "累積能量曲線",
+        "差額分解"
+      ]
+    },
+    "sources": [
+      {
+        "id": "G10-023-P",
+        "type": "paper",
+        "title": "The Most Luminous Known Fast Blue Optical Transient AT 2024wpp: Unprecedented Evolution and Properties in the Ultraviolet to the Near-infrared",
+        "url": "https://doi.org/10.3847/2041-8213/ae2910",
+        "authors": [
+          "Natalie LeBaron",
+          "Raffaella Margutti 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.3847/2041-8213/ae2910",
+        "status": "The Astrophysical Journal Letters 期刊論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀快速衰減、黑體半徑與能源限制。"
+      },
+      {
+        "id": "G10-023-I",
+        "type": "institution",
+        "title": "What's powering these mysterious, bright blue cosmic flashes? Astronomers find a clue. - Berkeley News",
+        "url": "https://news.berkeley.edu/2025/12/16/whats-powering-these-mysterious-bright-blue-cosmic-flashes-astronomers-find-a-clue/",
+        "authors": [
+          "UC Berkeley"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": null,
+        "status": "機構研究介紹",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對柏克萊團隊與多波段合作。"
+      },
+      {
+        "id": "G10-023-F",
+        "type": "preprint",
+        "title": "The Most Luminous Known Fast Blue Optical Transient AT 2024wpp: Unprecedented Evolution and Properties in the Ultraviolet to the Near-infrared",
+        "url": "https://arxiv.org/html/2509.00951v1",
+        "authors": [
+          "Natalie LeBaron",
+          "Raffaella Margutti 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": null,
+        "status": "作者稿第一版",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀圖五、圖八與表一，保留 Swift-only 標籤。"
+      },
+      {
+        "id": "G10-023-D",
+        "type": "paper",
+        "title": "The Most Luminous Known Fast Blue Optical Transient AT 2024wpp: Unprecedented Evolution and Properties in the X-Rays and Radio",
+        "url": "https://doi.org/10.3847/2041-8213/ae0b4d",
+        "authors": [
+          "Nayana A. J.",
+          "Raffaella Margutti 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": "10.3847/2041-8213/ae0b4d",
+        "status": "ApJL 配套論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "查高能和射電觀測，避免重算相同光子。"
+      }
+    ],
+    "tags": [
+      "AT2024wpp",
+      "快速藍色暫現源",
+      "輻射能",
+      "黑體"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-023-P",
+        "purpose": "讀快速衰減、黑體半徑與能源限制。"
+      },
+      {
+        "sourceId": "G10-023-I",
+        "purpose": "核對柏克萊團隊與多波段合作。"
+      },
+      {
+        "sourceId": "G10-023-F",
+        "purpose": "讀圖五、圖八與表一，保留 Swift-only 標籤。"
+      },
+      {
+        "sourceId": "G10-023-D",
+        "purpose": "查高能和射電觀測，避免重算相同光子。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "把表一兩個分量相加就精確等於引擎能量嗎？",
+      "answer": "用列出的中心值還差 1.2×10⁴⁹ erg，應追查光度曲線與積分設定。",
+      "reasoning": [
+        "先固定爆發後第 2 至 45 日，再分開黑體與軟 X 光。",
+        "作者稿表一兩列相加為 1.138×10⁵¹ erg，引擎列為 1.15×10⁵¹ erg。",
+        "核對 Swift 單獨擬合與完整光度曲線，才能解釋差額。"
+      ],
+      "boundary": "此差額沒有獨立新輻射分量的證據。",
+      "recallQuestion": "可否再加寬頻 X 光？",
+      "recallAnswer": "須先扣掉與軟 X 光重疊的能量。",
+      "sourceIds": [
+        "G10-023-P",
+        "G10-023-F"
+      ]
+    }
+  },
+  {
+    "id": "G10-024",
+    "collectionId": "G10",
+    "title": "一個金屬中心能產生接近二的 Hill 斜率嗎？",
+    "titleEn": "Multigas adsorption with single-site cooperativity in a metal–organic framework",
+    "focusDisciplineId": "C03",
+    "group": "化學",
+    "disciplineIds": [
+      "C03",
+      "C05",
+      "P04"
+    ],
+    "institutionKey": "ni2026-025",
+    "institutionIds": [
+      "ni2026-025"
+    ],
+    "institutionName": "加州大學柏克萊分校",
+    "institutionRelation": "Carsch 等的跨機構研究包含柏克萊化學團隊與勞倫斯柏克萊國家實驗室。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-025",
+        "relation": "Carsch 等的跨機構研究包含柏克萊化學團隊與勞倫斯柏克萊國家實驗室。",
+        "sourceIds": [
+          "G10-024-P",
+          "G10-024-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "已由論文擬合值推算條件式單佔比例及雙佔容量對應的中心密度。",
+    "summary": "CoMe-MFU-4l 的強位點等溫線有陡峭轉折。把一個中心分成空、單佔、雙佔三態，就能問第二次結合是否受第一次促進，並預測單佔中間態在轉折處應有多少。",
+    "researchQuestion": "Hill 係數 1.8 表示一個位點裝 1.8 顆嗎？",
+    "whyFrontier": "經驗 Hill 曲線和逐次結合模型都能擬合資料。要區分機制，可另測中間態占比，讓光譜提供獨立限制。",
+    "prerequisites": [
+      "巨正則系綜",
+      "平衡常數",
+      "對數導數"
+    ],
+    "formalism": {
+      "equation": "Z=1+K₁a+K₁K₂a²",
+      "notation": [
+        "a 為無因次活度，K₁、K₂ 為含簡併度的逐次平衡常數。",
+        "θ 為平均佔據除以二。"
+      ],
+      "assumptions": [
+        "單一均質強位點。",
+        "先扣弱吸附背景，忽略跨位點交互作用。"
+      ],
+      "interpretation": "中間項權重愈小，轉折愈接近空與雙佔之間的切換。"
+    },
+    "derivation": [
+      {
+        "title": "求平均佔據",
+        "equation": "2θ=∂lnZ/∂ln a",
+        "reason": "微分會把每個權重乘上分子數，再以 Z 正規化。",
+        "assumptions": [
+          "最多兩顆。"
+        ],
+        "sourceIds": [
+          "G10-024-F",
+          "G10-024-S"
+        ]
+      },
+      {
+        "title": "定位半滿點",
+        "equation": "θ=1/2 ⇒ K₁K₂a²=1",
+        "reason": "平均一顆要求空態與雙佔等機率，單佔機率仍未知。",
+        "assumptions": [
+          "三態模型。"
+        ],
+        "sourceIds": [
+          "G10-024-F",
+          "G10-024-S"
+        ]
+      },
+      {
+        "title": "轉成變異",
+        "equation": "∂(2θ)/∂ln a=Var(N)",
+        "reason": "第二次微分給粒子數漲落，空與雙佔交替會增大漲落。",
+        "assumptions": [
+          "固定溫度與結合常數。"
+        ],
+        "sourceIds": [
+          "G10-024-F",
+          "G10-024-S"
+        ]
+      },
+      {
+        "title": "求局部斜率",
+        "equation": "nH=∂ln[θ/(1−θ)]/∂ln a=2Var(N)=2(1−p₁)",
+        "reason": "在半滿點，只有空與雙佔對偏離均值一顆的平方有貢獻。",
+        "assumptions": [
+          "p₁ 為單佔機率。"
+        ],
+        "sourceIds": [
+          "G10-024-F",
+          "G10-024-S"
+        ]
+      },
+      {
+        "title": "反推可檢驗數字",
+        "equation": "p₁≈1−1.8/2=0.10",
+        "reason": "若全域擬合斜率可近似局部斜率，半滿時單佔約一成，可用獨立光譜檢查。",
+        "assumptions": [
+          "編者推論，非實測物種比例。"
+        ],
+        "sourceIds": [
+          "G10-024-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "作者報告強位點 Hill 係數 1.8，飽和量 5.70 mmol/g。",
+        "limits": "經驗斜率並非粒子數。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-024-F"
+        ]
+      },
+      {
+        "claim": "逐次結合模型也能解釋等溫線，作者另以光譜支持反應次序。",
+        "limits": "多種位點混合會改變局部斜率與物種比例的關係。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-024-F"
+        ]
+      }
+    ],
+    "methods": [
+      "配分函數",
+      "等溫線比較",
+      "光譜物種判別"
+    ],
+    "openQuestions": [
+      {
+        "question": "以光譜獨立估算的單佔占比，與斜率推論相容嗎？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-024-P",
+          "G10-024-F"
+        ]
+      },
+      {
+        "question": "允許結合能分布後，逐次模型對留出溫度的預測是否仍較佳？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-024-P",
+          "G10-024-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "用等溫線預測物種比例",
+      "inputs": "圖二資料點和圖 S9 擬合參數",
+      "baseline": "Hill 經驗式",
+      "compute": "隨附核算用 Python 3 標準函式庫。以下延伸實作另需所列資料與相應分析工具。",
+      "scope": "已由論文擬合值推算條件式單佔比例及雙佔容量對應的中心密度。未重擬光譜。",
+      "expectedOutcome": "找出不同機制預測分歧最大的佔據區。",
+      "steps": [
+        "擷取強位點曲線",
+        "聯合擬合弱背景",
+        "求半滿局部斜率",
+        "以光譜分量交叉檢查"
+      ],
+      "diagnostics": [
+        "背景敏感度",
+        "溫度留出誤差"
+      ],
+      "deliverables": [
+        "物種比例曲線",
+        "斜率區間"
+      ]
+    },
+    "sources": [
+      {
+        "id": "G10-024-P",
+        "type": "paper",
+        "title": "Multigas adsorption with single-site cooperativity in a metal–organic framework",
+        "url": "https://doi.org/10.1126/science.ady2607",
+        "authors": [
+          "Kurtis M. Carsch",
+          "Henry Z. H. Jiang 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": "10.1126/science.ady2607",
+        "status": "Science 期刊論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀可逆協同作用與不同氣體的對照。"
+      },
+      {
+        "id": "G10-024-I",
+        "type": "institution",
+        "title": "Breakthrough material captures industrial gases twice as efficiently",
+        "url": "https://chemistry.berkeley.edu/news/breakthrough-material-captures-industrial-gases-twice-efficiently",
+        "authors": [
+          "UC Berkeley"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": null,
+        "status": "機構研究介紹",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對柏克萊化學團隊與材料名稱。"
+      },
+      {
+        "id": "G10-024-F",
+        "type": "paper",
+        "title": "Multigas adsorption with single-site cooperativity in a metal–organic framework",
+        "url": "https://perssongroup.lbl.gov/papers/carsch-et-al-2025-science.pdf",
+        "authors": [
+          "Kurtis M. Carsch",
+          "Henry Z. H. Jiang 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": "10.1126/science.ady2607",
+        "status": "研究團隊典藏全文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀圖二、等溫線擬合段及圖四的自由能解釋。"
+      },
+      {
+        "id": "G10-024-D",
+        "type": "institution",
+        "title": "Multigas adsorption with single-site cooperativity in a metal–organic framework",
+        "url": "https://www.nist.gov/publications/multigas-adsorption-single-site-cooperativity-metal-organic-framework",
+        "authors": [
+          "NIST"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": null,
+        "status": "合作機構書目與摘要",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對作者、化學證據與出版資訊。"
+      },
+      {
+        "id": "G10-024-S",
+        "type": "supplement",
+        "title": "Supplementary materials — single-site cooperativity",
+        "url": "https://www.montana.edu/stadiegroup/documents/OOTSI.pdf",
+        "authors": [
+          "Kurtis M. Carsch",
+          "Henry Z. H. Jiang 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": null,
+        "status": "補充材料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "查第三節統計力學、圖 S9 和表 S3 的替代擬合。"
+      }
+    ],
+    "tags": [
+      "金屬有機框架",
+      "協同吸附",
+      "Hill係數",
+      "配分函數"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-024-P",
+        "purpose": "讀可逆協同作用與不同氣體的對照。"
+      },
+      {
+        "sourceId": "G10-024-I",
+        "purpose": "核對柏克萊化學團隊與材料名稱。"
+      },
+      {
+        "sourceId": "G10-024-F",
+        "purpose": "讀圖二、等溫線擬合段及圖四的自由能解釋。"
+      },
+      {
+        "sourceId": "G10-024-D",
+        "purpose": "核對作者、化學證據與出版資訊。"
+      },
+      {
+        "sourceId": "G10-024-S",
+        "purpose": "查第三節統計力學、圖 S9 和表 S3 的替代擬合。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "Hill 係數 1.8 表示一個位點裝 1.8 顆嗎？",
+      "answer": "它描述曲線斜率。簡化三態模型反而把斜率連到半滿時的單佔機率。",
+      "reasoning": [
+        "半滿代表平均一顆，空與雙佔等機率。",
+        "單佔愈少，數目漲落愈大，等溫線也愈陡。",
+        "若 1.8 可代表局部斜率，模型預測半滿時約一成中心單佔，能以光譜檢驗。"
+      ],
+      "boundary": "須先分離弱吸附並確認位點均質。",
+      "recallQuestion": "若半滿時全部位點都是單佔，局部斜率是多少？",
+      "recallAnswer": "理想極限的粒子數變異為零，所以斜率也趨零。",
+      "sourceIds": [
+        "G10-024-P",
+        "G10-024-F"
+      ]
+    }
+  },
+  {
+    "id": "G10-025",
+    "collectionId": "G10",
+    "title": "沙漠夜間吸入二氧化碳，隔天還留得住嗎？",
+    "titleEn": "Thermally driven CO2 adsorption/desorption and its effect on soil respiration",
+    "focusDisciplineId": "E03",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E03",
+      "X04",
+      "C03"
+    ],
+    "institutionKey": "ni2026-025",
+    "institutionIds": [
+      "ni2026-025"
+    ],
+    "institutionName": "加州大學柏克萊分校",
+    "institutionRelation": "Abramova 等署名柏克萊環境科學、政策與管理系，整合莫哈維沙漠監測與礦物資料。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-025",
+        "relation": "Abramova 等署名柏克萊環境科學、政策與管理系，整合莫哈維沙漠監測與礦物資料。",
+        "sourceIds": [
+          "G10-025-P",
+          "G10-025-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "已核算圖三容量的碳質量換算及兩種材料的量級比。",
+    "summary": "乾土冷卻時礦物表面可暫存二氧化碳，升溫後再釋出。把各深度的吸附庫存變化與上下邊界通量同時記帳，便能檢查夜間負通量是否需要額外的生物吸收。",
+    "researchQuestion": "夜間負通量能當成長期碳匯嗎？",
+    "whyFrontier": "溫度和濃度波動隨深度延遲，造成同溫異通量的迴圈。漏掉暫存項會讓生物呼吸的溫度敏感度出現偏差。",
+    "prerequisites": [
+      "控制體積",
+      "吸附等溫線",
+      "有限差分"
+    ],
+    "formalism": {
+      "equation": "F頂−F底=B−d(S+G)/dt",
+      "notation": [
+        "兩通量均以上向為正，B 是層內淨產生。",
+        "S、G 是每平方米吸附與氣相庫存。"
+      ],
+      "assumptions": [
+        "忽略側向輸送和溶解庫。",
+        "聚焦乾土。"
+      ],
+      "interpretation": "當吸附增加快於生物產生與底部輸入，表面通量可轉負。"
+    },
+    "derivation": [
+      {
+        "title": "離散深度",
+        "equation": "S=ΣρᵢΔzᵢ q(Tᵢ,pᵢ)",
+        "reason": "乾土體積密度乘厚度給面積上的乾質量，再乘單位質量吸附量。",
+        "assumptions": [
+          "各層以代表溫壓近似。"
+        ],
+        "sourceIds": [
+          "G10-025-F"
+        ]
+      },
+      {
+        "title": "分開驅動",
+        "equation": "dq/dt=q_T Ṫ+q_p ṗ",
+        "reason": "降溫造成的吸附可被氣相分壓下降抵消。",
+        "assumptions": [
+          "局部接近平衡，含水率近固定。"
+        ],
+        "sourceIds": [
+          "G10-025-F"
+        ]
+      },
+      {
+        "title": "轉換容量",
+        "equation": "1 μmol/g=1 mmol/kg≈12.011 mg C/kg",
+        "reason": "圖三跨約 70°C 的變化量換成碳質量，不能用 CO₂ 全分子量計碳。",
+        "assumptions": [
+          "僅為實驗溫跨容量。"
+        ],
+        "sourceIds": [
+          "G10-025-F"
+        ]
+      },
+      {
+        "title": "恢復方向",
+        "equation": "F吸附貢獻≈−(S下一時−S此時)/3600",
+        "reason": "圖五為比較而翻轉吸附符號，庫存增加對向上通量是負貢獻。",
+        "assumptions": [
+          "每小時差分，以秒計。"
+        ],
+        "sourceIds": [
+          "G10-025-F"
+        ]
+      },
+      {
+        "title": "跨日閉合",
+        "equation": "∫日(F頂−F底−B)dt=−Δ(S+G)",
+        "reason": "若日末氣相和表面庫存回到起點，暫存對全天積分相消。",
+        "assumptions": [
+          "相同起訖庫存須實測。"
+        ],
+        "sourceIds": [
+          "G10-025-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "圖三約 0.2 kPa 下，莫哈維土樣約 1.2 μmol/g，蒙脫石可達約 6 μmol/g。",
+        "limits": "礦物組成、脫氣與含水狀態影響外推。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-025-F"
+        ]
+      },
+      {
+        "claim": "文中乾熱月份的吸附與通量散度比較報告 R²=0.78。",
+        "limits": "相關仍容許氣相儲存和生物項，雨後未納入該解釋。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-025-F"
+        ]
+      }
+    ],
+    "methods": [
+      "分層碳收支",
+      "等溫吸附",
+      "時序通量比較"
+    ],
+    "openQuestions": [
+      {
+        "question": "加入氣相庫存後，圖五的日內殘差還與升降溫方向相關嗎？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-025-P",
+          "G10-025-F"
+        ]
+      },
+      {
+        "question": "以土壤濕度分層，乾季擬合在哪個含水範圍失去預測力？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-025-P",
+          "G10-025-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重建零至二十五厘米的逐時收支",
+      "inputs": "野外序列與等溫線",
+      "baseline": "只用生物溫度響應",
+      "compute": "隨附核算用 Python 3 標準函式庫。以下延伸實作另需所列資料與相應分析工具。",
+      "scope": "已核算圖三容量的碳質量換算及兩種材料的量級比。未重建逐時通量或 R²。",
+      "expectedOutcome": "分辨日內暫存與跨日淨交換。",
+      "steps": [
+        "對齊時區和深度",
+        "內插溫壓及吸附量",
+        "逐時差分並核對符號",
+        "留出完整月份比較"
+      ],
+      "diagnostics": [
+        "跨日閉合誤差",
+        "降雨後殘差"
+      ],
+      "deliverables": [
+        "逐時通量帳",
+        "日內遲滯圖"
+      ]
+    },
+    "sources": [
+      {
+        "id": "G10-025-P",
+        "type": "paper",
+        "title": "Thermally driven CO2 adsorption/desorption and its effect on soil respiration",
+        "url": "https://doi.org/10.1126/sciadv.aed9979",
+        "authors": [
+          "Anna Abramova",
+          "Jennifer Mills 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.1126/sciadv.aed9979",
+        "status": "Science Advances 期刊論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀乾熱月份的通量比較及雨後限制。"
+      },
+      {
+        "id": "G10-025-I",
+        "type": "institution",
+        "title": "UC Berkeley Scientists Find a Carbon Cycle Hiding in Desert Minerals",
+        "url": "https://vcresearch.berkeley.edu/news/uc-berkeley-scientists-find-carbon-cycle-hiding-desert-minerals",
+        "authors": [
+          "UC Berkeley"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "機構研究介紹",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對研究團隊、沙漠場址與研究問題。"
+      },
+      {
+        "id": "G10-025-F",
+        "type": "paper",
+        "title": "Thermally driven CO2 adsorption/desorption and its effect on soil respiration",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13600216/",
+        "authors": [
+          "Anna Abramova",
+          "Jennifer Mills 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.1126/sciadv.aed9979",
+        "status": "PMC 開放全文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "查圖三容量、圖五符號及補圖 S16 所述擬合。"
+      },
+      {
+        "id": "G10-025-D",
+        "type": "dataset",
+        "title": "MojaveCarbon Climosequence",
+        "url": "https://www.hydroshare.org/resource/d01662d827f34170a5fd3589e468d06b/",
+        "authors": [
+          "G. E. Maurer 等"
+        ],
+        "year": 2019,
+        "date": null,
+        "doi": null,
+        "status": "HydroShare 野外資料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "依原文資料聲明追溯 2017–2019 年氣象和土壤感測序列。"
+      },
+      {
+        "id": "G10-025-L",
+        "type": "dataset",
+        "title": "Gas Adsorption Isotherms and BET Surface Area Data for the Mojave Desert Soils and Clays Minerals",
+        "url": "https://doi.org/10.5281/zenodo.19226405",
+        "authors": [
+          "A. Abramova 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.5281/zenodo.19226405",
+        "status": "Zenodo 實驗資料",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "依原文文獻 28 追溯吸附等溫線與表面積。"
+      }
+    ],
+    "tags": [
+      "土壤呼吸",
+      "二氧化碳",
+      "礦物吸附",
+      "碳收支"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-025-P",
+        "purpose": "讀乾熱月份的通量比較及雨後限制。"
+      },
+      {
+        "sourceId": "G10-025-I",
+        "purpose": "核對研究團隊、沙漠場址與研究問題。"
+      },
+      {
+        "sourceId": "G10-025-F",
+        "purpose": "查圖三容量、圖五符號及補圖 S16 所述擬合。"
+      },
+      {
+        "sourceId": "G10-025-D",
+        "purpose": "依原文資料聲明追溯 2017–2019 年氣象和土壤感測序列。"
+      },
+      {
+        "sourceId": "G10-025-L",
+        "purpose": "依原文文獻 28 追溯吸附等溫線與表面積。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "夜間負通量能當成長期碳匯嗎？",
+      "answer": "要追蹤整日與跨季庫存及底部通量，暫存的碳可能白天就釋出。",
+      "reasoning": [
+        "夜間冷卻可讓礦物表面增加吸附，暫時拉低向上通量。",
+        "白天回暖可能釋回同一批碳。",
+        "只有上下邊界通量和庫存變化相互核對後，才能估計淨產生。"
+      ],
+      "boundary": "潮濕時水會競爭吸附位置。",
+      "recallQuestion": "吸附增加在向上通量帳上是哪個符號？",
+      "recallAnswer": "負，因氣相中的碳轉入表面庫。",
+      "sourceIds": [
+        "G10-025-P",
+        "G10-025-F"
+      ]
+    }
+  },
+  {
+    "id": "G10-026",
+    "collectionId": "G10",
+    "title": "3I/ATLAS 的 0.1 瓦上限，在哪些條件下成立？",
+    "titleEn": "Breakthrough Listen Observations of 3I/ATLAS with the Green Bank Telescope at 1–12 GHz",
+    "focusDisciplineId": "E05",
+    "group": "地球與行星",
+    "disciplineIds": [
+      "E05",
+      "X06",
+      "M06"
+    ],
+    "institutionKey": "ni2026-025",
+    "institutionIds": [
+      "ni2026-025"
+    ],
+    "institutionName": "加州大學柏克萊分校",
+    "institutionRelation": "柏克萊 Breakthrough Listen 團隊公開 Green Bank 觀測報告及各頻段資料。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-025",
+        "relation": "柏克萊 Breakthrough Listen 團隊公開 Green Bank 觀測報告及各頻段資料。",
+        "sourceIds": [
+          "G10-026-P",
+          "G10-026-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "已按式一與二核算理想效率下的功率範圍。",
+    "summary": "望遠鏡對著星際天體和鄰近天空交替觀測，在 1–12 GHz 搜尋窄線。沒有留下可靠候選後，要把地球收到的最小積分通量換成天體距離上的等效各向同性功率。",
+    "researchQuestion": "能把 0.1 W 套到所有頻帶嗎？",
+    "whyFrontier": "同一個數字容易掩蓋接收頻段、積分時間與訊號型態。用原文兩端的系統等效流量密度計算，可看出摘要量級的適用範圍。",
+    "prerequisites": [
+      "輻射計方程",
+      "頻譜密度",
+      "反平方定律"
+    ],
+    "formalism": {
+      "equation": "P等效=4πd²·10⁻²⁶·q S系 √[Δν/(nτ)]/β",
+      "notation": [
+        "d 是距離，q 是訊雜比門檻，S系 單位 Jy。",
+        "Δν 是頻道寬，n 是偏振數，τ 是秒數，β 是效率。"
+      ],
+      "assumptions": [
+        "未解析且持續的窄線。",
+        "噪聲獨立，略去頻帶邊緣差異。"
+      ],
+      "interpretation": "換算後的瓦數是方向上通量的等效表達，並非直接量到源端總功率。"
+    },
+    "derivation": [
+      {
+        "title": "求頻道雜訊",
+        "equation": "σ=S系/√(nτΔν)",
+        "reason": "獨立時間和偏振樣本的平均降低熱雜訊。",
+        "assumptions": [
+          "白雜訊近似。"
+        ],
+        "sourceIds": [
+          "G10-026-F"
+        ]
+      },
+      {
+        "title": "轉成線積分",
+        "equation": "F線=qσΔν/β",
+        "reason": "未解析線被整個頻道平均，須乘回頻道寬。",
+        "assumptions": [
+          "β 包含頻率漂移損失。"
+        ],
+        "sourceIds": [
+          "G10-026-F"
+        ]
+      },
+      {
+        "title": "消去假設線寬",
+        "equation": "S線=F線/δν線，P=4πd²S線δν線×10⁻²⁶",
+        "reason": "只要線未解析，換成積分功率後假設線寬相消。",
+        "assumptions": [
+          "1 Jy=10⁻²⁶ W m⁻² Hz⁻¹。"
+        ],
+        "sourceIds": [
+          "G10-026-F"
+        ]
+      },
+      {
+        "title": "代入原文",
+        "equation": "q=16，n=2，τ=300 s，Δν=2.8 Hz",
+        "reason": "每次指向單獨計時，不能把鄰近天區的時間也算進目標積分。",
+        "assumptions": [
+          "依作者式一。"
+        ],
+        "sourceIds": [
+          "G10-026-F"
+        ]
+      },
+      {
+        "title": "檢查頻帶落差",
+        "equation": "d=1.8 au，S系=10–15 Jy ⇒ P≈0.100–0.149 W",
+        "reason": "摘要的 0.1 W 對應較靈敏端，若 β 小於一，門檻按 1/β 增加。",
+        "assumptions": [
+          "以 β=1 作理想核算。"
+        ],
+        "sourceIds": [
+          "G10-026-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "天區交替篩選後有九個事件，作者檢視後均歸於射頻干擾。",
+        "limits": "結論限於觀測時段及搜尋範圍。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-026-F"
+        ]
+      },
+      {
+        "claim": "報告以約 0.1 W 表達連續窄線的等效功率限制。",
+        "limits": "間歇、寬頻或衰減嚴重的訊號需另算。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-026-P",
+          "G10-026-F"
+        ]
+      }
+    ],
+    "methods": [
+      "射電頻譜",
+      "輻射計方程",
+      "天區交替觀測"
+    ],
+    "openQuestions": [
+      {
+        "question": "逐頻帶估計實際雜訊後，有多少有效頻寬達到摘要所列量級？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-026-P",
+          "G10-026-F"
+        ]
+      },
+      {
+        "question": "若把間歇性納入時窗模型，單次訪問對重複短暫天文訊號的涵蓋率是多少？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-026-P",
+          "G10-026-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "重建逐頻帶靈敏度",
+      "inputs": "GBT 公開頻譜與六次掃描標頭",
+      "baseline": "β=1 的輻射計估算",
+      "compute": "隨附核算用 Python 3 標準函式庫。以下延伸實作另需所列資料與相應分析工具。",
+      "scope": "已按式一與二核算理想效率下的功率範圍。未重跑公開頻譜搜尋。",
+      "expectedOutcome": "列出可達門檻的頻寬占比。",
+      "steps": [
+        "讀取頻寬與曝光",
+        "分離目標與鄰區",
+        "估各段穩健雜訊",
+        "將不確定度傳到等效功率"
+      ],
+      "diagnostics": [
+        "有效曝光",
+        "非高斯尾端"
+      ],
+      "deliverables": [
+        "頻帶靈敏度圖",
+        "缺測頻率表"
+      ]
+    },
+    "sources": [
+      {
+        "id": "G10-026-P",
+        "type": "paper",
+        "title": "Breakthrough Listen Observations of 3I/ATLAS with the Green Bank Telescope at 1–12 GHz",
+        "url": "https://doi.org/10.3847/2515-5172/ae3083",
+        "authors": [
+          "Ben Jacobson-Bell",
+          "Steve Croft 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": "10.3847/2515-5172/ae3083",
+        "status": "Research Notes of the AAS 期刊論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀 2025 年十二月十八日觀測的非偵測結論。"
+      },
+      {
+        "id": "G10-026-I",
+        "type": "institution",
+        "title": "Breakthrough Listen observations of interstellar object 3I/ATLAS",
+        "url": "https://seti.berkeley.edu/atlas/",
+        "authors": [
+          "UC Berkeley"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": null,
+        "status": "機構研究介紹",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對望遠鏡、頻帶和公開掃描編號。"
+      },
+      {
+        "id": "G10-026-F",
+        "type": "preprint",
+        "title": "Breakthrough Listen Observations of 3I/ATLAS with the Green Bank Telescope at 1–12 GHz",
+        "url": "https://seti.berkeley.edu/atlas/Breakthrough_Listen_Observations_of_3I_Atlas_with_the_GBT.pdf",
+        "authors": [
+          "Ben Jacobson-Bell",
+          "Steve Croft 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": null,
+        "status": "柏克萊典藏作者稿",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "查式一、二與圖一，分開候選數和靈敏度。"
+      },
+      {
+        "id": "G10-026-D",
+        "type": "dataset",
+        "title": "Green Bank Telescope observations of 3I/ATLAS",
+        "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/",
+        "authors": [
+          "Breakthrough Listen"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": null,
+        "status": "公開觀測檔案目錄",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "對照計畫頁挑選 L、S、C、X 各頻段的六次掃描。"
+      },
+      {
+        "id": "G10-026-A",
+        "type": "preprint",
+        "title": "Breakthrough Listen Observations of 3I/ATLAS with the Green Bank Telescope at 1–12 GHz",
+        "url": "https://arxiv.org/abs/2512.19763",
+        "authors": [
+          "Ben Jacobson-Bell",
+          "Steve Croft 等"
+        ],
+        "year": 2025,
+        "date": null,
+        "doi": "10.48550/arXiv.2512.19763",
+        "status": "作者稿索引",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "供核對稿次，與典藏報告屬同一研究。"
+      }
+    ],
+    "tags": [
+      "星際彗星",
+      "3I/ATLAS",
+      "射電天文",
+      "非偵測上限"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-026-P",
+        "purpose": "讀 2025 年十二月十八日觀測的非偵測結論。"
+      },
+      {
+        "sourceId": "G10-026-I",
+        "purpose": "核對望遠鏡、頻帶和公開掃描編號。"
+      },
+      {
+        "sourceId": "G10-026-F",
+        "purpose": "查式一、二與圖一，分開候選數和靈敏度。"
+      },
+      {
+        "sourceId": "G10-026-D",
+        "purpose": "對照計畫頁挑選 L、S、C、X 各頻段的六次掃描。"
+      },
+      {
+        "sourceId": "G10-026-A",
+        "purpose": "供核對稿次，與典藏報告屬同一研究。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "能把 0.1 W 套到所有頻帶嗎？",
+      "answer": "接收雜訊和效率都影響門檻，應逐頻帶列出可達功率。",
+      "reasoning": [
+        "以每次 300 秒和兩個偏振估計熱雜訊。",
+        "把未解析窄線的頻道平均乘回頻寬，再用 1.8 天文單位換算功率。",
+        "即使效率為一，原文接收雜訊範圍仍對應約 0.100 至 0.149 W。"
+      ],
+      "boundary": "沒有候選只限制本次觀測可見的訊號。",
+      "recallQuestion": "其他條件不變，積分時間變四倍呢？",
+      "recallAnswer": "熱雜訊主導時功率門檻減半。",
+      "sourceIds": [
+        "G10-026-P",
+        "G10-026-F"
+      ]
+    }
+  },
+  {
+    "id": "G10-027",
+    "collectionId": "G10",
+    "title": "長程密度波消失後，如何追蹤仍存在的短程激子關聯？",
+    "titleEn": "Short-range excitonic correlations and enhanced excitonic susceptibility in 1T-TiSe2",
+    "focusDisciplineId": "P07",
+    "group": "物理",
+    "disciplineIds": [
+      "P07",
+      "C04",
+      "P03"
+    ],
+    "institutionKey": "ni2026-025",
+    "institutionIds": [
+      "ni2026-025"
+    ],
+    "institutionName": "加州大學柏克萊分校",
+    "institutionRelation": "Zong、Lin 等的研究包含柏克萊化學系與勞倫斯柏克萊國家實驗室合作。",
+    "institutionLinks": [
+      {
+        "id": "ni2026-025",
+        "relation": "Zong、Lin 等的研究包含柏克萊化學系與勞倫斯柏克萊國家實驗室合作。",
+        "sourceIds": [
+          "G10-027-P",
+          "G10-027-I"
+        ]
+      }
+    ],
+    "checkedOn": "2026-12-06",
+    "level": "博士／研究",
+    "status": "已按圖四泵浦值核算兩組低背景極限比。",
+    "summary": "在 1T-TiSe₂ 中，局部電子與電洞仍可能相關，即使跨層的長程相位已失序。作者追蹤 Se 4p 空穴產生的初始時間，對照泵浦能量面密度和溫度，檢驗屏蔽加速的解釋。",
+    "researchQuestion": "為何不能直接把兩條初始時間相除檢驗平方根律？",
+    "whyFrontier": "晶格畸變和電子關聯可以共存。局部核層訊號與長程有序指標對空間尺度的敏感度不同，可用來檢查兩種機制各自能解釋多少。",
+    "prerequisites": [
+      "電漿頻率",
+      "時間解析光譜",
+      "非線性回歸"
+    ],
+    "formalism": {
+      "equation": "t初=τ₀+A/√(n熱+αF)",
+      "notation": [
+        "F 是泵浦能量面密度，α 換算光生載子。",
+        "n熱 是背景載子，A 吸收有效質量和介電因子。"
+      ],
+      "assumptions": [
+        "用單一屏蔽時間近似。",
+        "固定溫度比較時視 α 為常數。"
+      ],
+      "interpretation": "先扣除常數時間，再檢查平方根標度。溫度掃描還要考慮背景載子。"
+    },
+    "derivation": [
+      {
+        "title": "計入光生載子",
+        "equation": "n總=n熱+αF",
+        "reason": "低階近似把吸收光子數轉成可移動載子數。",
+        "assumptions": [
+          "忽略吸收飽和。"
+        ],
+        "sourceIds": [
+          "G10-027-F"
+        ]
+      },
+      {
+        "title": "估屏蔽頻率",
+        "equation": "ω²≈n總e²/(ε₀εᵣm*)",
+        "reason": "集體電荷位移受到回復力，頻率隨密度平方根增加。",
+        "assumptions": [
+          "有效介質的長波尺度。"
+        ],
+        "sourceIds": [
+          "G10-027-F"
+        ]
+      },
+      {
+        "title": "換成反應時間",
+        "equation": "t初−τ₀∝1/ω",
+        "reason": "屏蔽加快可縮短空穴產生時間，圖四 d 擬合含約 25 fs 偏移。",
+        "assumptions": [
+          "不把偏移單獨指認為某個散射過程。"
+        ],
+        "sourceIds": [
+          "G10-027-F"
+        ]
+      },
+      {
+        "title": "取低背景極限",
+        "equation": "R=(t低−τ₀)/(t高−τ₀)≈√(2.0/0.2)=3.162",
+        "reason": "這是用圖四 e 常用泵浦對推得的預測，總時間比因偏移而更小。",
+        "assumptions": [
+          "忽略熱載子，F 單位 mJ/cm²。"
+        ],
+        "sourceIds": [
+          "G10-027-F"
+        ]
+      },
+      {
+        "title": "處理例外點",
+        "equation": "R₃₅₀≈√(1.1/0.2)=2.345",
+        "reason": "350 K 高檔實為 1.1，若照用 2.0 會製造額外溫度偏差。",
+        "assumptions": [
+          "同樣僅算低背景極限，實際熱載子會壓低比值。"
+        ],
+        "sourceIds": [
+          "G10-027-F"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "claim": "圖四顯示高於有序轉變仍有依泵浦強度變化的快速響應。",
+        "limits": "局部關聯不保證三維長程相干。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-027-F"
+        ]
+      },
+      {
+        "claim": "低泵浦下初始時間隨溫度非單調，高泵浦下溫度依賴較弱。",
+        "limits": "作者以載子屏蔽和激子關聯解讀，仍容許晶格共同參與。",
+        "evidenceLevel": "full-text",
+        "sourceIds": [
+          "G10-027-P",
+          "G10-027-F"
+        ]
+      }
+    ],
+    "methods": [
+      "超快核層吸收",
+      "瞬態屏蔽尺度",
+      "跨溫度擬合"
+    ],
+    "openQuestions": [
+      {
+        "question": "容許介電常數隨溫度變化後，仍需要多少額外的激子響應增強？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-027-P",
+          "G10-027-F"
+        ]
+      },
+      {
+        "question": "用遠離轉變區的資料固定時間偏移，能否預測轉變附近的低泵浦極小值？",
+        "kind": "editorial-proposal",
+        "sourceIds": [
+          "G10-027-P",
+          "G10-027-F"
+        ]
+      }
+    ],
+    "reproduction": {
+      "title": "分開熱背景和泵浦效應",
+      "inputs": "Dryad 瞬態吸收、圖四條件和儀器響應",
+      "baseline": "扣偏移後的純平方根律",
+      "compute": "隨附核算用 Python 3 標準函式庫。以下延伸實作另需所列資料與相應分析工具。",
+      "scope": "已按圖四泵浦值核算兩組低背景極限比。屬模型預測，未重新擬合瞬態光譜。",
+      "expectedOutcome": "判定哪些溫度需要超出純光生載子尺度的解釋。",
+      "steps": [
+        "逐點核對泵浦",
+        "卷積擬合初始時間",
+        "比較有無熱背景",
+        "留出轉變區驗證"
+      ],
+      "diagnostics": [
+        "偏移與背景共變",
+        "350 K 例外點影響"
+      ],
+      "deliverables": [
+        "殘差熱圖",
+        "參數區間"
+      ]
+    },
+    "sources": [
+      {
+        "id": "G10-027-P",
+        "type": "paper",
+        "title": "Short-range excitonic correlations and enhanced excitonic susceptibility in 1T-TiSe2",
+        "url": "https://doi.org/10.1038/s41567-026-03423-z",
+        "authors": [
+          "Alfred Zong",
+          "Sheng-Chih Lin 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.1038/s41567-026-03423-z",
+        "status": "Nature Physics 期刊論文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "讀短程關聯與轉變附近的響應增強。"
+      },
+      {
+        "id": "G10-027-I",
+        "type": "institution",
+        "title": "Study Catches a Quantum Material Transforming in Real Time, Revealing What Drives Its Shift",
+        "url": "https://vcresearch.berkeley.edu/news/study-catches-quantum-material-transforming-real-time-revealing-what-drives-its-shift",
+        "authors": [
+          "UC Berkeley"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": null,
+        "status": "機構研究介紹",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "核對柏克萊團隊與超快吸收方法。"
+      },
+      {
+        "id": "G10-027-D",
+        "type": "dataset",
+        "title": "Data from: Core-level signature of long-range density-wave order and short-range excitonic correlations probed by attosecond broadband spectroscopy",
+        "url": "https://doi.org/10.5061/dryad.cc2fqz6n8",
+        "authors": [
+          "Zong, Alfred 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.5061/dryad.cc2fqz6n8",
+        "status": "作者公開資料紀錄",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "Dryad 題名沿用研究早期表述，可循資料核對吸收曲線。"
+      },
+      {
+        "id": "G10-027-F",
+        "type": "paper",
+        "title": "Short-range excitonic correlations and enhanced excitonic susceptibility in 1T-TiSe2",
+        "url": "https://www.nature.com/articles/s41567-026-03423-z.pdf",
+        "authors": [
+          "Alfred Zong",
+          "Sheng-Chih Lin 等"
+        ],
+        "year": 2026,
+        "date": null,
+        "doi": "10.1038/s41567-026-03423-z",
+        "status": "期刊全文",
+        "verifiedOn": "2026-12-06",
+        "verificationScope": "查圖四 d、e 的時間偏移、兩種泵浦與 350 K 例外。"
+      }
+    ],
+    "tags": [
+      "TiSe₂",
+      "激子",
+      "電荷密度波",
+      "超快光譜"
+    ],
+    "readingPath": [
+      {
+        "sourceId": "G10-027-P",
+        "purpose": "讀短程關聯與轉變附近的響應增強。"
+      },
+      {
+        "sourceId": "G10-027-I",
+        "purpose": "核對柏克萊團隊與超快吸收方法。"
+      },
+      {
+        "sourceId": "G10-027-D",
+        "purpose": "Dryad 題名沿用研究早期表述，可循資料核對吸收曲線。"
+      },
+      {
+        "sourceId": "G10-027-F",
+        "purpose": "查圖四 d、e 的時間偏移、兩種泵浦與 350 K 例外。"
+      }
+    ],
+    "knowledgeCard": {
+      "question": "為何不能直接把兩條初始時間相除檢驗平方根律？",
+      "answer": "要扣掉時間偏移，確認實際泵浦，並估背景載子的貢獻。",
+      "reasoning": [
+        "圖四擬合含約 25 fs 的常數時間，直接取比會壓低差異。",
+        "忽略熱載子時，扣除偏移的時間比約為泵浦比的平方根。",
+        "一般兩檔預測約 3.16，350 K 因高檔下調而變成約 2.35。"
+      ],
+      "boundary": "簡化電漿尺度未包含完整能帶與儀器卷積。",
+      "recallQuestion": "熱載子遠多於光生載子時，比值趨近多少？",
+      "recallAnswer": "若其他參數相同，兩個分母趨同，比值接近一。",
+      "sourceIds": [
+        "G10-027-P",
+        "G10-027-F"
+      ]
+    }
+  }
+]

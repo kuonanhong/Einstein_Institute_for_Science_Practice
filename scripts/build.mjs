@@ -32,7 +32,7 @@ with ZipFile('exports/xiaoguo-knowledge-cards.zip','w') as z:
         z.writestr(ZipInfo(name), (Path('exports/xiaoguo-cards')/name).read_bytes(), compress_type=ZIP_DEFLATED)
 `],{cwd:root,input:JSON.stringify(cardFiles)});
 const anthology=ds=>ds.map(d=>R.markdown(d,data.practiceResults,data.originalReproductions)).join('\n\n---\n\n');
-for(const {id,label} of data.globalCollections){
+for(const {id,label,seminars=[]} of data.globalCollections){
   const dossiers=globalDossiers.filter(d=>d.collectionId===id);
   const site='https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/';
   const readingList=dossiers.map(d=>{
@@ -52,7 +52,9 @@ for(const {id,label} of data.globalCollections){
     questionNumbers:d.openQuestions.flatMap((question,i)=>question.sourceIds.includes(source.id)?[i+1]:[])
   })));
   write(`exports/global-${id}-sources.csv`,C.csv(references,['dossierId','dossierTitle','institution','id','type','title','authors','year','date','doi','url','status','verificationScope','verifiedOn','derivationSteps','resultNumbers','questionNumbers']));
-  write(`exports/global-${id}.md`,'# 全球前沿'+label+' · 博士級論文導讀\n\n'+anthology(dossiers));
+  const discussions=seminars.map(s=>`## ${s.question}\n\n${s.prompt}\n\n`+
+    s.ids.map(key=>`- [${dossiers.find(d=>d.id===key).title}](${site}#/frontier/${key})`).join('\n')+'\n\n').join('');
+  write(`exports/global-${id}.md`,'# 全球前沿'+label+' · 博士級論文導讀\n\n'+discussions+anthology(dossiers));
 }
 write('sources/global-frontier/manifest.json',JSON.stringify({schemaVersion:1,checkedOn:data.updatedAt,records:data.sourceArchives},null,2)+'\n');
 write('sources/global-frontier/README.md','# 全球前沿：本機來源材料\n\n本包只保存各題 manifest 記錄的公開材料、來源中繼資料與原創查閱筆記；各輯的數值核對範圍與執行方式見逐題清單。逐題清單記錄授權、固定版本與節錄範圍。\n\n[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；MIT／Apache 程式授權全文隨相應目錄保存。其他權利聲明以原來源為準。\n\n'+globalDossiers.map(d=>`## ${d.id} ${d.title}\n\n${d.sources.filter(s=>['paper','preprint'].includes(s.type)).map(s=>`${s.authors.join(', ')}. [${s.title}](${s.url}). ${s.year}.`).join('\n\n')}\n\n[材料清單與 SHA-256](${d.id}/manifest.json)\n`).join('\n'));

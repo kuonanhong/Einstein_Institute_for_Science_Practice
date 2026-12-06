@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-025",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-025/check.py",
+      "sha256": "a2bbc3b715edf0f34446c21d8dd1be7123f7121be0caa8cb0f15f6463732e3ca"
+    },
+    "summary": "已核算圖三容量的碳質量換算及兩種材料的量級比。"
+  },
+  "notes": [
+    "已核算圖三容量的碳質量換算及兩種材料的量級比。未重建逐時通量或 R²。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

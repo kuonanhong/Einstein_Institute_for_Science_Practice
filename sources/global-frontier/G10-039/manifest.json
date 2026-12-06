@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-039",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-039/check.py",
+      "sha256": "b0451610146d2e8d121e618d2ad1de97b5b4ffe2b60a7a7f8286d3266858c4a8"
+    },
+    "summary": "由圖 2、3 近似值核算聲功率比例與兩階有效電荷。"
+  },
+  "notes": [
+    "核對圖 2 功率與共振頻率、圖 3 集體電流平台及圖 4 的功率依賴。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "power fraction 0.095 approximate fC 1.689 1.689"
+  ]
+}

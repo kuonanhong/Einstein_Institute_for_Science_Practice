@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-027",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-027/check.py",
+      "sha256": "1e94cfed32e4b0fe1deb81641816902c01372ba6ca660f5e01abfba4bb27f94e"
+    },
+    "summary": "已按圖四泵浦值核算兩組低背景極限比。"
+  },
+  "notes": [
+    "已按圖四泵浦值核算兩組低背景極限比。屬模型預測，未重新擬合瞬態光譜。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

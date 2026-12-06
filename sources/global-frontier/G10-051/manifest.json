@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-051",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-051/check.py",
+      "sha256": "489e4af97f7337ff02688efc515074478444b8de8efce1fe73e7196e4a0a53c0"
+    },
+    "summary": "熱能約 25.85 meV。二能階給出約 81.9%，比 15 T 的原文多約 18.8 個百分點。原文兩場相差 7.52 個百分點。"
+  },
+  "notes": [
+    "圖 2 磁阻、圖 3 散射、圖 4 佔據分布及補表 S5。39 meV 是 15 T 下文中討論的最低激發尺度下界。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

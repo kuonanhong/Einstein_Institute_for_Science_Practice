@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-045",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-045/check.py",
+      "sha256": "020f0dab536579fd597a010c6112bd33ab281bb192451f521401abead9bb183f"
+    },
+    "summary": "平均等待約 234 ms，模型給出 366 ms 內成功約 79.1%，平均剩餘相干約 0.610。"
+  },
+  "notes": [
+    "圖 3 短距離多工、圖 4 記憶相干、圖 6 長光纖。勿把短距離計數率代入長距離結果。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

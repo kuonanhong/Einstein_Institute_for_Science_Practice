@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-021",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-021/check.py",
+      "sha256": "7d61207b1afcea552b1f2407f08854b724a8d4c78aac261ebd344604dc109166"
+    },
+    "summary": "已按補充圖 S21 核算理想通電時間與初段電量。"
+  },
+  "notes": [
+    "已按補充圖 S21 核算理想通電時間與初段電量。未重新分割顯微影像。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

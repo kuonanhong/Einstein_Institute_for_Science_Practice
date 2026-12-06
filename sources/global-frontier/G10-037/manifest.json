@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-037",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-037/check.py",
+      "sha256": "f9d1ee16785879d5b5c1a91ab1c866aa400fea8f6a8be39049c6394f0a515bfb"
+    },
+    "summary": "由圖 4 正文上界重算兩軌重輕能量比，另測試純輕漏量情境。"
+  },
+  "notes": [
+    "核對圖 4 D 至 F 及正文對第 2、3 軌的輕離子能量上界與質量分辨限制。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "2 heavy lower bound, ratio bound, missing light threshold (limiting case) 0.86 6.1429 0.72\n3 heavy lower bound, ratio bound, missing light threshold (limiting case) 0.68 2.125 0.36"
+  ]
+}

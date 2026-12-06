@@ -4,6 +4,500 @@
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；MIT／Apache 程式授權全文隨相應目錄保存。其他權利聲明以原來源為準。
 
+## G10-001 從同一方向觀察奈米棒，怎麼區分整群傾斜與排列鬆散？
+
+Lilian Magermans, Marcello Bonetti, Thierry Gacoin, Jongwook Kim. [Orientation tomography of lanthanide-doped nanoprobes by polarization-resolved micro-spectroscopy](https://doi.org/10.1038/s41467-026-78323-0). 2026.
+
+Jeongmo Kim, Reinaldo Chacón, Zijun Wang, Eric Larquet 等. [Measuring 3D orientation of nanocrystals via polarized luminescence of rare-earth dopants](https://doi.org/10.1038/s41467-021-22158-4). 2021.
+
+Valentina Curcio, Luis A. Alemán-Castañeda, Thomas G. Brown, Sophie Brasselet 等. [Birefringent Fourier filtering for single molecule coordinate and height super-resolution imaging with dithering and orientation](https://doi.org/10.1038/s41467-020-19064-6). 2020.
+
+[材料清單與 SHA-256](G10-001/manifest.json)
+
+## G10-002 北太平洋持續強降水變多，怎麼判斷冬季噴流的改變有多少來自事件頻率？
+
+Gwendal Rivière, Sébastien Fromang, Sebastian Schemm. [Tropical origins of the recent trends in Northern Hemisphere wintertime jet streams](https://doi.org/10.1038/s41467-026-74980-3). 2026.
+
+Russell Blackport, John C. Fyfe. [Climate models fail to capture strengthening wintertime North Atlantic jet and impacts on Europe](https://doi.org/10.1126/sciadv.abn3112). 2022.
+
+Masahiro Watanabe, Sarah M. Kang, Matthew Collins, Yen-Ting Hwang 等. [Possible shift in controls of the tropical Pacific surface warming pattern](https://doi.org/10.1038/s41586-024-07452-7). 2024.
+
+[材料清單與 SHA-256](G10-002/manifest.json)
+
+## G10-003 碳奈米管量子位元的 Ramsey 相干只維持 228 奈秒，多少可以歸因於能量弛豫？
+
+H Riechert, S Annabi, A Peugeot, H Duprez 等. [The carbon nanotube gatemon qubit](https://doi.org/10.1038/s41467-025-62283-y). 2025.
+
+T. W. Larsen, K. D. Petersson, F. Kuemmeth, T. S. Jespersen 等. [Semiconductor-Nanowire-Based Superconducting Qubit](https://doi.org/10.1103/PhysRevLett.115.127001). 2015.
+
+Joel I-Jan Wang, Daniel Rodan-Legrain, Landry Bretheau, Daniel L. Campbell 等. [Coherent control of a hybrid superconducting circuit made with graphene-based van der Waals heterostructures](https://doi.org/10.1038/s41565-018-0329-2). 2019.
+
+[材料清單與 SHA-256](G10-003/manifest.json)
+
+## G10-004 為何只在 750 kHz 設計的彈性波導，能在更寬頻帶維持八字形路徑？
+
+Charles Dorn, Vignesh Kannan, Ute Drechsler, Dennis M. Kochmann. [Graded phononic metamaterials based on scalable microfabrication and design](https://doi.org/10.1038/s41467-026-69888-x). 2026.
+
+Charles Dorn, Dennis M. Kochmann. [Conformally graded metamaterials for elastic wave guidance](https://doi.org/10.1016/j.eml.2023.102091). 2023.
+
+Charles Dorn, Dennis M. Kochmann. [Ray theory for elastic wave propagation in graded metamaterials](https://doi.org/10.1016/j.jmps.2022.105049). 2022.
+
+[材料清單與 SHA-256](G10-004/manifest.json)
+
+## G10-005 泰坦南極雲頂四年下降百餘公里，能把這個速度解讀成冰晶沉降速度嗎？
+
+Bruno de Batz de Trenquelléon, Pascal Rannou, Sébastien Lebonnois, Sandrine Vinatier. [Origin, evolution, and fate of Titan’s polar clouds](https://doi.org/10.1038/s41467-025-66955-7). 2025.
+
+C. A. Griffith, P. Penteado, P. Rannou, R. Brown 等. [Evidence for a Polar Ethane Cloud on Titan](https://doi.org/10.1126/science.1128245). 2006.
+
+N. A. Teanby, M. Sylvestre, J. Sharkey, C. A. Nixon 等. [Seasonal Evolution of Titan's Stratosphere During the Cassini Mission](https://doi.org/10.1029/2018GL081401). 2019.
+
+[材料清單與 SHA-256](G10-005/manifest.json)
+
+## G10-006 光腔把鉺離子的衰減加快 95 倍，為什麼仍要實測核自旋讀出錯誤？
+
+Alexander Ulanowski, Johannes Früh, Fabian Salamon, Adrian Holzäpfel 等. [Cavity-enhanced optical readout and control of nuclear spin qubits](https://doi.org/10.1038/s41467-026-77060-8). 2026.
+
+C. M. Knaut, A. Suleymanzade, Y.-C. Wei, D. R. Assumpcao 等. [Entanglement of nanophotonic quantum memory nodes in a telecom network](https://doi.org/10.1038/s41586-024-07252-z). 2024.
+
+Marianne Le Dantec, Miloš Rančić, Sen Lin, Eric Billaud 等. [Twenty-three–millisecond electron spin coherence of erbium ions in a natural-abundance crystal](https://doi.org/10.1126/sciadv.abj9786). 2021.
+
+[材料清單與 SHA-256](G10-006/manifest.json)
+
+## G10-007 氮化硼奈米管的相干時間延長三百倍，應該拿哪兩個時間相比？
+
+Roberto Rizzato, Andrea Alberdi Hidalgo, Linyan Nie, Elena Blundo 等. [Quantum sensing with spin defects in boron nitride nanotubes](https://doi.org/10.1038/s41467-025-67538-2). 2025.
+
+Hannah L. Stern, Qiushi Gu, John Jarman, Simone Eizagirre Barker 等. [Room-temperature optically detected magnetic resonance of single defects in hexagonal boron nitride](https://doi.org/10.1038/s41467-022-28169-z). 2022.
+
+Hannah L. Stern, Carmem M. Gilardoni, Qiushi Gu, Simone Eizagirre Barker 等. [A quantum coherent spin in hexagonal boron nitride at ambient conditions](https://doi.org/10.1038/s41563-024-01887-z). 2024.
+
+[材料清單與 SHA-256](G10-007/manifest.json)
+
+## G10-008 兩顆不同量子點完成傳態時，為什麼要把保真度和每秒成功次數一起讀？
+
+Alessandro Laneve, Giuseppe Ronco, Mattia Beccaceci, Paolo Barigelli 等. [Quantum teleportation with dissimilar quantum dots over a hybrid quantum network](https://doi.org/10.1038/s41467-025-65911-9). 2025.
+
+R. M. Stevenson, J. Nilsson, A. J. Bennett, J. Skiba-Szymanska 等. [Quantum teleportation of laser-generated photons with an entangled-light-emitting diode](https://doi.org/10.1038/ncomms3859). 2013.
+
+Marcus Reindl, Daniel Huber, Christian Schimpf, Saimon F. Covre da Silva 等. [All-photonic quantum teleportation using on-demand solid-state quantum emitters](https://doi.org/10.1126/sciadv.aau1255). 2018.
+
+[材料清單與 SHA-256](G10-008/manifest.json)
+
+## G10-009 海洋恢復變慢時，為什麼還是很難推算環流跨過臨界點的年份？
+
+Maya Ben-Yami, Andreas Morr, Sebastian Bathiany, Niklas Boers. [Uncertainties too large to predict tipping times of major Earth system components from historical data](https://doi.org/10.1126/sciadv.adl4841). 2024.
+
+Marten Scheffer, Jordi Bascompte, William A. Brock, Victor Brovkin 等. [Early-warning signals for critical transitions](https://doi.org/10.1038/nature08227). 2009.
+
+Peter Ditlevsen, Susanne Ditlevsen. [Warning of a forthcoming collapse of the Atlantic meridional overturning circulation](https://doi.org/10.1038/s41467-023-39810-w). 2023.
+
+[材料清單與 SHA-256](G10-009/manifest.json)
+
+## G10-010 上游出現熱浪後，下游一週內也變熱的機率該怎麼讀？
+
+Mingzhao Wang, Yu Huang, Christian L E Franzke, Naiming Yuan 等. [Evidence for preferred propagating terrestrial heatwave pathways due to Rossby wave activity](https://doi.org/10.1038/s41467-025-60104-w). 2025.
+
+Kai Kornhuber, Corey Lesk, Carl F. Schleussner, Jonas Jägermeyr 等. [Risks of synchronized low yields are underestimated in climate and crop model projections](https://doi.org/10.1038/s41467-023-38906-7). 2023.
+
+Yang Wang, Avi Gozolchiani, Yosef Ashkenazy, Yehiel Berezin 等. [Dominant Imprint of Rossby Waves in the Climate Network](https://doi.org/10.1103/PhysRevLett.111.138501). 2013.
+
+[材料清單與 SHA-256](G10-010/manifest.json)
+
+## G10-011 平均電場為零的壓縮真空，如何在金屬尖端留下高能電子平台？
+
+Jonas Heimerl, Andrei Rasputnyi, Jonathan Pölloth, Stefan Meier 等. [Quantum light drives electrons strongly at metal needle tips](https://doi.org/10.1038/s41567-025-03087-1). 2025.
+
+Markus Schenk, Michael Krüger, Peter Hommelhoff. [Strong-Field Above-Threshold Photoemission from Sharp Metal Tips](https://doi.org/10.1103/PhysRevLett.105.257601). 2010.
+
+Michael Krüger, Markus Schenk, Peter Hommelhoff. [Attosecond control of electrons emitted from a nanoscale metal tip](https://doi.org/10.1038/nature10196). 2011.
+
+[材料清單與 SHA-256](G10-011/manifest.json)
+
+## G10-012 同一場曼德勒地震，淺層影像看見較慢破裂，怎麼能與深部超剪切傳播並存？
+
+Thomas Ulrich, Xiaoyu Zou, Mathilde Marchandon, Nico Schliwa 等. [On predictability of slip, rupture geometry, and speed of the 2025 M7.8 Mandalay, Myanmar, earthquake](https://doi.org/10.1038/s41467-026-77203-x). 2026.
+
+Shengji Wei, Xin Wang, Chenglong Li, Hongyu Zeng 等. [Supershear rupture sustained through a thick fault zone in the 2025 M w 7.8 Mandalay earthquake](https://doi.org/10.1126/science.adz2101). 2025.
+
+Felipe Vera, Angela Carrillo-Ponce, Silvia Crosetto, Ehsan Kosari 等. [Supershear Rupture Along the Sagaing Fault Seismic Gap: The 2025 Myanmar Earthquake](https://doi.org/10.1785/0320250025). 2025.
+
+[材料清單與 SHA-256](G10-012/manifest.json)
+
+## G10-013 同一個二硫化鉬角落，為什麼換一個效率分母，最佳激發波段就反轉？
+
+Olivier Henrotte, Seryio Saris, Franz Gröbmeyer, Christoph G Gruber 等. [Spatially resolved photocatalytic active sites and quantum efficiency in a 2D semiconductor](https://doi.org/10.1038/s41467-025-62284-x). 2025.
+
+Teng-Xiang Huang, Bin Dong, Seth L. Filbrun, Aisha Ahmad Okmi 等. [Single-molecule photocatalytic dynamics at individual defects in two-dimensional layered materials](https://doi.org/10.1126/sciadv.abj4452). 2021.
+
+Diana Y. Qiu, Felipe H. da Jornada, Steven G. Louie. [Optical Spectrum of MoS 2 : Many-Body Effects and Diversity of Exciton States](https://doi.org/10.1103/PhysRevLett.111.216805). 2013.
+
+[材料清單與 SHA-256](G10-013/manifest.json)
+
+## G10-014 熔岩表面保存的細灰，能代表噴口真正排出的粒徑分布嗎？
+
+Jingwei Zhang, Hugh Tuffen, Fabian B. Wadsworth, Jamie I. Farquharson 等. [Sustained ash emission during lava effusion is a hidden volcanic hazard of silicic eruptions](https://doi.org/10.1038/s41467-026-76464-w). 2026.
+
+C. Ian Schipper, Jonathan M. Castro, Hugh Tuffen, Mike R. James 等. [Shallow vent architecture during hybrid explosive–effusive activity at Cordón Caulle (Chile, 2011–12): Evidence from direct observations and pyroclast textures](https://doi.org/10.1016/j.jvolgeores.2013.06.005). 2013.
+
+D. Bertin, L. E. Lara, D. Basualto, Á. Amigo 等. [High effusion rates of the Cordón Caulle 2011–2012 eruption (Southern Andes) and their relation with the quasi‐harmonic tremor](https://doi.org/10.1002/2015GL064624). 2015.
+
+[材料清單與 SHA-256](G10-014/manifest.json)
+
+## G10-015 全球碳收支修訂後，為何表中各欄相加與公布殘差差了 0.08 GtC/年？
+
+Pierre Friedlingstein, Corinne Le Quéré, Michael O’Sullivan, Judith Hauck 等. [Emerging climate impact on carbon sinks in a consolidated carbon budget](https://doi.org/10.1038/s41586-025-09802-5). 2026.
+
+Nicolas Gruber, Dominic Clement, Brendan R. Carter, Richard A. Feely 等. [The oceanic sink for anthropogenic CO 2 from 1994 to 2007](https://doi.org/10.1126/science.aau5153). 2019.
+
+Lea Dorgeist, Clemens Schwingshackl, Selma Bultan, Julia Pongratz. [A consistent budgeting of terrestrial carbon fluxes](https://doi.org/10.1038/s41467-024-51126-x). 2024.
+
+[材料清單與 SHA-256](G10-015/manifest.json)
+
+## G10-016 聽見一顆聲子消失以前，能問幾次奇偶性？
+
+Takuma Makihara, Erik Szakiel 等. [Quantum jumps of sound](https://doi.org/10.1126/science.aeh7535). 2026.
+
+Takuma Makihara, Erik Szakiel 等. [Quantum jumps of sound](https://arxiv.org/pdf/2610.10714). 2026.
+
+[材料清單與 SHA-256](G10-016/manifest.json)
+
+## G10-017 氧端吸收在數飛秒內衰減，能否唯一辨認電荷遷移？
+
+Taran Driver, Zhaoheng Guo 等. [Attosecond response of molecules to impulsive ionization](https://doi.org/10.1038/s41567-026-03360-x). 2026.
+
+Taran Driver, Zhaoheng Guo 等. [Attosecond response of molecules to impulsive ionization](https://escholarship.org/content/qt9042s753/qt9042s753.pdf). 2026.
+
+[材料清單與 SHA-256](G10-017/manifest.json)
+
+## G10-018 衛星抓到九成甲烷排放，為何仍要追問分母？
+
+Frances E. Reuland, Taylor Adams 等. [Evaluating space-based methane detection through a one-year blind test](https://doi.org/10.1038/s41586-026-11115-0). 2026.
+
+[材料清單與 SHA-256](G10-018/manifest.json)
+
+## G10-019 最熱的岩石行星為何可能比稍冷的鄰居更有大氣？
+
+Barron K. Nguyen, Laura K. Schaefer 等. [An Evolving Cosmic Shoreline and Sandbar Bounding the Rocky Airless Valley](https://doi.org/10.3847/2041-8213/ae9743). 2026.
+
+Barron K. Nguyen, Laura K. Schaefer 等. [An Evolving Cosmic Shoreline and Sandbar Bounding the Rocky Airless Valley](https://arxiv.org/html/2608.23912v1). 2026.
+
+Kevin J. Zahnle, David C. Catling. [The Cosmic Shoreline: The Evidence that Escape Determines which Planets Have Atmospheres, and What This May Mean for Proxima Centauri B](https://doi.org/10.3847/1538-4357/aa6e80). 2017.
+
+[材料清單與 SHA-256](G10-019/manifest.json)
+
+## G10-020 事件總數比背景多，為何暗物質的最佳擬合仍是零？
+
+J. Aalbers, D. S. Akerib 等. [Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment](https://doi.org/10.1103/4dyc-z8zf). 2025.
+
+J. Aalbers, D. S. Akerib 等. [Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment](https://arxiv.org/abs/2410.17036). 2024.
+
+J. Aalbers 等. [First Dark Matter Search Results from the LUX-ZEPLIN (LZ) Experiment](https://doi.org/10.1103/PhysRevLett.131.041002). 2023.
+
+[材料清單與 SHA-256](G10-020/manifest.json)
+
+## G10-021 電池沒有短路，內部仍可能長滿枝晶嗎？
+
+Teng Cui, Sunny Wang 等. [Dendrite initiation and deflection in biaxially stressed solid electrolytes](https://doi.org/10.1038/s41586-026-10734-x). 2026.
+
+[材料清單與 SHA-256](G10-021/manifest.json)
+
+## G10-022 把激子分給兩個分量，轉變溫度為何約減半？
+
+Ruishi Qi, Qize Li 等. [Two-component exciton condensates in an electron–hole bilayer](https://doi.org/10.1038/s41586-026-10636-y). 2026.
+
+Ruishi Qi, Qize Li 等. [Observation of two-component exciton condensates in an excitonic insulator](https://arxiv.org/pdf/2603.15443). 2026.
+
+[材料清單與 SHA-256](G10-022/manifest.json)
+
+## G10-023 只亮數週的 AT 2024wpp，能量帳如何超過 10⁵¹ erg？
+
+Natalie LeBaron, Raffaella Margutti 等. [The Most Luminous Known Fast Blue Optical Transient AT 2024wpp: Unprecedented Evolution and Properties in the Ultraviolet to the Near-infrared](https://doi.org/10.3847/2041-8213/ae2910). 2026.
+
+Natalie LeBaron, Raffaella Margutti 等. [The Most Luminous Known Fast Blue Optical Transient AT 2024wpp: Unprecedented Evolution and Properties in the Ultraviolet to the Near-infrared](https://arxiv.org/html/2509.00951v1). 2025.
+
+Nayana A. J., Raffaella Margutti 等. [The Most Luminous Known Fast Blue Optical Transient AT 2024wpp: Unprecedented Evolution and Properties in the X-Rays and Radio](https://doi.org/10.3847/2041-8213/ae0b4d). 2025.
+
+[材料清單與 SHA-256](G10-023/manifest.json)
+
+## G10-024 一個金屬中心能產生接近二的 Hill 斜率嗎？
+
+Kurtis M. Carsch, Henry Z. H. Jiang 等. [Multigas adsorption with single-site cooperativity in a metal–organic framework](https://doi.org/10.1126/science.ady2607). 2025.
+
+Kurtis M. Carsch, Henry Z. H. Jiang 等. [Multigas adsorption with single-site cooperativity in a metal–organic framework](https://perssongroup.lbl.gov/papers/carsch-et-al-2025-science.pdf). 2025.
+
+[材料清單與 SHA-256](G10-024/manifest.json)
+
+## G10-025 沙漠夜間吸入二氧化碳，隔天還留得住嗎？
+
+Anna Abramova, Jennifer Mills 等. [Thermally driven CO2 adsorption/desorption and its effect on soil respiration](https://doi.org/10.1126/sciadv.aed9979). 2026.
+
+Anna Abramova, Jennifer Mills 等. [Thermally driven CO2 adsorption/desorption and its effect on soil respiration](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600216/). 2026.
+
+[材料清單與 SHA-256](G10-025/manifest.json)
+
+## G10-026 3I/ATLAS 的 0.1 瓦上限，在哪些條件下成立？
+
+Ben Jacobson-Bell, Steve Croft 等. [Breakthrough Listen Observations of 3I/ATLAS with the Green Bank Telescope at 1–12 GHz](https://doi.org/10.3847/2515-5172/ae3083). 2025.
+
+Ben Jacobson-Bell, Steve Croft 等. [Breakthrough Listen Observations of 3I/ATLAS with the Green Bank Telescope at 1–12 GHz](https://seti.berkeley.edu/atlas/Breakthrough_Listen_Observations_of_3I_Atlas_with_the_GBT.pdf). 2025.
+
+Ben Jacobson-Bell, Steve Croft 等. [Breakthrough Listen Observations of 3I/ATLAS with the Green Bank Telescope at 1–12 GHz](https://arxiv.org/abs/2512.19763). 2025.
+
+[材料清單與 SHA-256](G10-026/manifest.json)
+
+## G10-027 長程密度波消失後，如何追蹤仍存在的短程激子關聯？
+
+Alfred Zong, Sheng-Chih Lin 等. [Short-range excitonic correlations and enhanced excitonic susceptibility in 1T-TiSe2](https://doi.org/10.1038/s41567-026-03423-z). 2026.
+
+Alfred Zong, Sheng-Chih Lin 等. [Short-range excitonic correlations and enhanced excitonic susceptibility in 1T-TiSe2](https://www.nature.com/articles/s41567-026-03423-z.pdf). 2026.
+
+[材料清單與 SHA-256](G10-027/manifest.json)
+
+## G10-028 兩條長基線如何拆解微中子的物質效應與 CP 相位
+
+T2K Collaboration, NOvA Collaboration. [Joint neutrino oscillation analysis from the T2K and NOvA experiments](https://doi.org/10.1038/s41586-025-09599-3). 2025.
+
+T2K Collaboration, NOvA Collaboration. [arXiv 2510.19888 · 兩條長基線如何拆解微中子的物質效應與 CP 相位](https://arxiv.org/pdf/2510.19888). 2025.
+
+T2K Collaboration. [Constraint on the matter–antimatter symmetry-violating phase in neutrino oscillations](https://doi.org/10.1038/s41586-020-2177-0). 2020.
+
+[材料清單與 SHA-256](G10-028/manifest.json)
+
+## G10-029 從龍宮黏土的交換電荷反推母體流體
+
+Takahiro Kawai, Keisuke Fukushi, Tomohiro Ohno, Hiroki Suga 等. [Reconstructing the aqueous environment of the Ryugu parent body through the speciation of multiple elements](https://doi.org/10.1038/s41467-026-78348-5). 2026.
+
+T. Nakamura 等. [Formation and evolution of carbonaceous asteroid Ryugu: Direct evidence from returned samples](https://doi.org/10.1126/science.abn8671). 2022.
+
+[材料清單與 SHA-256](G10-029/manifest.json)
+
+## G10-030 早期巨型棒旋星系的解析度帳本
+
+Hideki Umehata, Charles C Steidel, Ian Smail, Mark Swinbank 等. [ADF22-WEB: A giant barred spiral starburst galaxy in the z = 3.1 SSA22 protocluster core](https://doi.org/10.1093/pasj/psaf010). 2025.
+
+Hideki Umehata, Charles C Steidel, Ian Smail, Mark Swinbank 等. [arXiv 2410.22155 · 早期巨型棒旋星系的解析度帳本](https://arxiv.org/pdf/2410.22155). 2024.
+
+[材料清單與 SHA-256](G10-030/manifest.json)
+
+## G10-031 南海海槽的八張鎖固圖有多少獨立資訊
+
+Yusuke Yokota, Shun-ichi Watanabe, Koya Nagae, Yuto Nakamura 等. [Decadal seafloor geodesy reveals constantly locked areas and temporal changes in the slip deficit rate along the Nankai Trough](https://doi.org/10.1186/s40623-026-02472-1). 2026.
+
+Y. Yokota 等. [Seafloor geodetic constraints on interplate coupling of the Nankai Trough megathrust zone](https://doi.org/10.1038/nature17632). 2016.
+
+[材料清單與 SHA-256](G10-031/manifest.json)
+
+## G10-032 毫米海嘯能否用同一個震源倍率解釋
+
+Osamu Sandanbata, Tatsuhiko Saito. [Segmented Trapdoor Fault in Kita‐Ioto Caldera, Japan: Insights From Millimeter Tsunami Waves Captured by an Array Network of Ocean Bottom Pressure Gauges](https://doi.org/10.1029/2024JB029755). 2024.
+
+O. Sandanbata、T. Saito. [Quantifying Magma Overpressure Beneath a Submarine Caldera: A Mechanical Modeling Approach to Tsunamigenic Trapdoor Faulting Near Kita-Ioto Island, Japan](https://doi.org/10.1029/2023JB027917). 2024.
+
+[材料清單與 SHA-256](G10-032/manifest.json)
+
+## G10-033 岩芯的年代倒置如何揭露看不見的搬運層
+
+Akiko Omura, Yusuke Yokoyama, Shoko Hirabayashi, Yosuke Miyairi 等. [Sequential high-density radiocarbon dating to detect invisible event layers in marine sediments](https://doi.org/10.1017/RDC.2026.10255). 2026.
+
+T. J. Heaton 等. [Marine20—The Marine Radiocarbon Age Calibration Curve (0–55,000 cal BP)](https://doi.org/10.1017/RDC.2020.68). 2020.
+
+M. Stuiver、H. A. Polach. [Discussion: Reporting of ¹⁴C Data](https://doi.org/10.1017/S0033822200003672). 1977.
+
+[材料清單與 SHA-256](G10-033/manifest.json)
+
+## G10-034 超級神岡的太陽微中子精度由什麼限制
+
+K. Abe 等, Super-Kamiokande Collaboration. [Solar neutrino measurements using the full data period of Super-Kamiokande-IV](https://doi.org/10.1103/PhysRevD.109.092001). 2024.
+
+K. Abe 等, Super-Kamiokande Collaboration. [arXiv 2312.12907 · 超級神岡的太陽微中子精度由什麼限制](https://arxiv.org/pdf/2312.12907). 2023.
+
+K. Abe 等. [First Indication of Terrestrial Matter Effects on Solar Neutrino Oscillation](https://doi.org/10.1103/PhysRevLett.112.091805). 2014.
+
+[材料清單與 SHA-256](G10-034/manifest.json)
+
+## G10-035 黑洞鐵線紅翼需要哪一種光譜模型
+
+Taiki Kawamuro, Satoshi Yamada, Hirofumi Noda, Yoshiyuki Inoue 等. [XRISM Time-resolved Fe Kα Spectroscopy of NGC 4395: Time-variable Inner-disk Emission](https://doi.org/10.3847/2041-8213/ae796e). 2026.
+
+Taiki Kawamuro, Satoshi Yamada, Hirofumi Noda, Yoshiyuki Inoue 等. [arXiv 2606.21180 · 黑洞鐵線紅翼需要哪一種光譜模型](https://arxiv.org/pdf/2606.21180). 2026.
+
+W. Cash. [Parameter estimation in astronomy through application of the likelihood ratio](https://doi.org/10.1086/156922). 1979.
+
+[材料清單與 SHA-256](G10-035/manifest.json)
+
+## G10-036 圓規座星系的鐵線光回聲如何約束三維位置
+
+Aiko Miyamoto, Taiki Kawamuro, Hirokazu Odaka, Takuma Izumi 等. [Possible time-variable iron-Kα emission in the circumnuclear region of the Circinus galaxy](https://doi.org/10.1093/pasj/psag002). 2026.
+
+Aiko Miyamoto, Taiki Kawamuro, Hirokazu Odaka, Takuma Izumi 等. [arXiv 2601.13660 · 圓規座星系的鐵線光回聲如何約束三維位置](https://arxiv.org/pdf/2601.13660). 2026.
+
+[材料清單與 SHA-256](G10-036/manifest.json)
+
+## G10-037 磁暴時地球來源重離子掌握了多少環電流能量
+
+Naritoshi Kitamura, Kazuhiro Yamamoto, Shoichiro Yokota, Satoshi Kasahara 等. [Extreme dominance of Earth-origin heavy ions in the intense ring current near the Earth during the May 2024 super geomagnetic storm](https://doi.org/10.1126/sciadv.aee1069). 2026.
+
+Y. Obana 等. [Extreme O⁺ enrichment in the deep inner magnetosphere: the May 2024 geomagnetic storm](https://doi.org/10.1186/s40623-026-02452-5). 2026.
+
+[材料清單與 SHA-256](G10-037/manifest.json)
+
+## G10-038 磁力線變慢時如何推估氧離子富集
+
+Yuki Obana, Naritoshi Kitamura, Atsuki Shinbori, Kazuhiro Yamamoto 等. [Extreme O⁺ enrichment in the deep inner magnetosphere: the May 2024 geomagnetic storm](https://doi.org/10.1186/s40623-026-02452-5). 2026.
+
+N. Kitamura 等. [Extreme dominance of Earth-origin heavy ions in the intense ring current near the Earth during the May 2024 super geomagnetic storm](https://doi.org/10.1126/sciadv.aee1069). 2026.
+
+[材料清單與 SHA-256](G10-038/manifest.json)
+
+## G10-039 聲波如何把電荷密度波鎖在電流平台
+
+Koji Fujiwara, Takuya Kawada, Natsumi Nikaido, Jihoon Park 等. [Observation of Shapiro Steps in the Charge Density Wave State Induced by Strain on a Piezoelectric Substrate](https://doi.org/10.1103/p1nh-f6gn). 2025.
+
+Koji Fujiwara, Takuya Kawada, Natsumi Nikaido, Jihoon Park 等. [arXiv 2511.09888 · 聲波如何把電荷密度波鎖在電流平台](https://arxiv.org/pdf/2511.09888). 2025.
+
+S. Shapiro. [Josephson Currents in Superconducting Tunneling: The Effect of Microwaves and Other Observations](https://doi.org/10.1103/PhysRevLett.11.80). 1963.
+
+[材料清單與 SHA-256](G10-039/manifest.json)
+
+## G10-040 固定粒子數如何縮小多觀測量估計的成本界
+
+Yuki Koizumi, Kaito Wada, Wataru Mizukami, Nobuyuki Yoshioka. [Faster Quantum Algorithm for Multiple Observables Estimation](https://doi.org/10.1103/4c6g-zx6c). 2026.
+
+Yuki Koizumi, Kaito Wada, Wataru Mizukami, Nobuyuki Yoshioka. [arXiv 2505.00697 · 固定粒子數如何縮小多觀測量估計的成本界](https://arxiv.org/pdf/2505.00697). 2025.
+
+W. J. Huggins 等. [Nearly Optimal Quantum Algorithm for Estimating Multiple Expectation Values](https://doi.org/10.1103/PhysRevLett.129.240501). 2022.
+
+[材料清單與 SHA-256](G10-040/manifest.json)
+
+## G10-041 過冷水的局部結構能把溫度排得多準
+
+Kohei Yoshikawa, Kokoro Shikata, Kang Kim, Nobuyuki Matubayasi. [Machine learning evaluation of structural descriptors for supercooled water](https://doi.org/10.1038/s42004-026-02097-1). 2026.
+
+J. R. Errington、P. G. Debenedetti. [Relationship between structural order and the anomalies of liquid water](https://doi.org/10.1038/35053024). 2001.
+
+[材料清單與 SHA-256](G10-041/manifest.json)
+
+## G10-042 霍爾電荷為何會隨頻率回到量子化值？
+
+Li Y, Chen J, Wang R 等. [Observation of quantized charge accumulation in a quantum anomalous Hall system](https://doi.org/10.1038/s41467-026-78306-1). 2026.
+
+Rui Yu, Wei Zhang, Hai-Jun Zhang 等. [Quantized Anomalous Hall Effect in Magnetic Topological Insulators](https://doi.org/10.1126/science.1187485). 2010.
+
+Cui-Zu Chang, Jinsong Zhang, Xiao Feng 等. [Experimental Observation of the Quantum Anomalous Hall Effect in a Magnetic Topological Insulator](https://doi.org/10.1126/science.1234414). 2013.
+
+[材料清單與 SHA-256](G10-042/manifest.json)
+
+## G10-043 把量子糾錯碼放進三維空間，邏輯容量與碼距怎麼一起縮放？
+
+Li X, Lin TC, Wills A 等. [Almost optimal geometrically local quantum LDPC codes in any dimension](https://doi.org/10.1038/s41467-026-69031-w). 2026.
+
+A.Yu. Kitaev. [Fault-tolerant quantum computation by anyons](https://doi.org/10.1016/s0003-4916(02)00018-0). 2003.
+
+H. Bombin, M. A. Martin-Delgado. [Topological Quantum Distillation](https://doi.org/10.1103/physrevlett.97.180501). 2006.
+
+[材料清單與 SHA-256](G10-043/manifest.json)
+
+## G10-044 縮短光子泵浦晶片時，怎麼區分共振轉移與沿途跟隨？
+
+Wu JL, Xiao KH, Ni X 等. [Superadiabatic topological pumping on photonic chips](https://doi.org/10.1038/s41467-025-67693-6). 2025.
+
+Xiang Ni, Simon Yves, Alex Krasnok 等. [Topological Metamaterials](https://doi.org/10.1021/acs.chemrev.2c00800). 2023.
+
+Gui-Geng Liu, Subhaskar Mandal, Xiang Xi 等. [Photonic axion insulator](https://doi.org/10.1126/science.adr5234). 2025.
+
+[材料清單與 SHA-256](G10-044/manifest.json)
+
+## G10-045 十二公里離子光子連線，記憶等得到成功訊號嗎？
+
+Cui ZB, Wang ZQ, Lai PC 等. [Metropolitan-scale ion-photon entanglement via a quantum network node with hybrid multiplexing enhancements](https://doi.org/10.1038/s41467-025-67311-5). 2025.
+
+D. Main, P. Drmota, D. P. Nadlinger 等. [Distributed quantum computing across an optical network link](https://doi.org/10.1038/s41586-024-08404-x). 2025.
+
+L.-M. Duan, M. D. Lukin, J. I. Cirac 等. [Long-distance quantum communication with atomic ensembles and linear optics](https://doi.org/10.1038/35106500). 2001.
+
+[材料清單與 SHA-256](G10-045/manifest.json)
+
+## G10-046 三個複本徵值相遇，怎樣證明只有一個本徵向量？
+
+Chen YY, Li K, Zhang L 等. [Quantum tomography of a third-order exceptional point in a dissipative trapped ion](https://doi.org/10.1038/s41467-025-62573-5). 2025.
+
+Liang Feng, Zi Jing Wong, Ren-Min Ma 等. [Single-mode laser by parity-time symmetry breaking](https://doi.org/10.1126/science.1258479). 2014.
+
+Hossein Hodaei, Mohammad-Ali Miri, Matthias Heinrich 等. [Parity-time–symmetric microring lasers](https://doi.org/10.1126/science.1258480). 2014.
+
+[材料清單與 SHA-256](G10-046/manifest.json)
+
+## G10-047 光子晶片量到的頻峰，何時可以解讀成能隙？
+
+Zhai C, Sun J, Huang J 等. [Generalised quantum computational spectroscopy on a quantum chip](https://doi.org/10.1038/s41467-026-74936-7). 2026.
+
+Alfred Zong, Bailey R. Nebgen, Sheng-Chih Lin 等. [Emerging ultrafast techniques for studying quantum materials](https://doi.org/10.1038/s41578-022-00530-0). 2023.
+
+F. J. García de Abajo. [Optical excitations in electron microscopy](https://doi.org/10.1103/revmodphys.82.209). 2010.
+
+[材料清單與 SHA-256](G10-047/manifest.json)
+
+## G10-048 從動量峰辨認維度跨越時，有限視窗會製造什麼偏差？
+
+Tian J, Yu Z, Liu J 等. [Probing universal phase diagram of dimensional crossover with an atomic quantum simulator](https://doi.org/10.1038/s41467-026-71881-3). 2026.
+
+Eric Akkermans. [Statistical Mechanics and Quantum Fields on Fractals](https://doi.org/10.1090/conm/601/11962). 2013.
+
+Anuradha Jagannathan. [The Fibonacci quasicrystal: Case study of hidden dimensions and multifractality](https://doi.org/10.1103/revmodphys.93.045001). 2021.
+
+[材料清單與 SHA-256](G10-048/manifest.json)
+
+## G10-049 八公分薄膜的靜壓靈敏度如何約束面張力？
+
+Zhao G, Zheng Y, Liu C 等. [Highly sensitive microphones based on large freestanding reduced graphene oxide membranes](https://doi.org/10.1038/s41467-026-72771-4). 2026.
+
+Young Hoon Jung, Seong Kwang Hong, Hee Seung Wang 等. [Flexible Piezoelectric Acoustic Sensors and Machine Learning for Speech Processing](https://doi.org/10.1002/adma.201904020). 2019.
+
+Hengyu Guo, Xianjie Pu, Jie Chen 等. [A highly sensitive, self-powered triboelectric auditory sensor for social robotics and hearing aids](https://doi.org/10.1126/scirobotics.aat2516). 2018.
+
+[材料清單與 SHA-256](G10-049/manifest.json)
+
+## G10-050 森林遇熱又遇旱，怎麼判斷兩種逆境彼此放大？
+
+Qiao X, Zscheischler J, Loreau M 等. [Biodiversity buffers forest ecosystems from compound climate extremes](https://doi.org/10.1038/s41467-026-75370-5). 2026.
+
+Lidong Mo, Constantin M. Zohner, Peter B. Reich 等. [Integrated global assessment of the natural forest carbon potential](https://doi.org/10.1038/s41586-023-06723-z). 2023.
+
+Sebastiaan Luyssaert, E. -Detlef Schulze, Annett Börner 等. [Old-growth forests as global carbon sinks](https://doi.org/10.1038/nature07276). 2008.
+
+[材料清單與 SHA-256](G10-050/manifest.json)
+
+## G10-051 室溫下最低朗道帶仍佔多數，單看能隙夠嗎？
+
+Tang N, Li S, Liu Y 等. [Phonon-scattering-induced linear magnetoresistance in the quantum limit up to room temperature](https://doi.org/10.1038/s41467-026-71665-9). 2026.
+
+K. S. Novoselov, Z. Jiang, Y. Zhang 等. [Room-Temperature Quantum Hall Effect in Graphene](https://doi.org/10.1126/science.1137201). 2007.
+
+Nana Shumiya, Md Shafayat Hossain, Jia-Xin Yin 等. [Evidence of a room-temperature quantum spin Hall edge state in a higher-order topological insulator](https://doi.org/10.1038/s41563-022-01304-3). 2022.
+
+[材料清單與 SHA-256](G10-051/manifest.json)
+
+## G10-052 冰川末端接湖或入海，如何把對數迴歸讀回流速？
+
+Mallalieu J, Carrivick JL, Huss M 等. [Global-scale variability of glacier velocity and mass loss across terminus environments](https://doi.org/10.1038/s41467-026-78654-y). 2026.
+
+W. W. Immerzeel, A. F. Lutz, M. Andrade 等. [Importance and vulnerability of the world’s water towers](https://doi.org/10.1038/s41586-019-1822-y). 2019.
+
+Sarah C. Fell, Jonathan L. Carrivick, Lee E. Brown. [The Multitrophic Effects of Climate Change and Glacier Retreat in Mountain Rivers](https://doi.org/10.1093/biosci/bix107). 2017.
+
+[材料清單與 SHA-256](G10-052/manifest.json)
+
+## G10-053 量子點可以循環散射幾百次，連續讀出百次還剩多少自旋？
+
+Koong ZX, Haeusler U, Kaspari JM 等. [Coherent control of quantum-dot spins with cyclic optical transitions](https://doi.org/10.1038/s41467-026-74590-z). 2026.
+
+H. J. Kimble. [The quantum internet](https://doi.org/10.1038/nature07127). 2008.
+
+Stephan Ritter, Christian Nölleke, Carolin Hahn 等. [An elementary quantum network of single atoms in optical cavities](https://doi.org/10.1038/nature11023). 2012.
+
+[材料清單與 SHA-256](G10-053/manifest.json)
+
 ## G09-001 伴星最暗時的幾個測點，怎麼縮小中子星質量的誤差？
 
 Roger W. Romani, Maya Beleznay, Alexei V. Filippenko, Thomas G. Brink, WeiKang Zheng. [PSR J0952-0607: Tightening a Record-high Neutron Star Mass](https://doi.org/10.3847/1538-4357/ae28c5). 2026.

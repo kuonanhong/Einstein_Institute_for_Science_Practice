@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-049",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-049/check.py",
+      "sha256": "1a509834878e2fc910aff4cc5a8278f60ec5423ce0d7d96098be841bef86c8b2"
+    },
+    "summary": "徑厚比為百萬。條件推算的張力在中心與平均讀出下分別為 0.8 與 0.4 N/m。"
+  },
+  "notes": [
+    "圖 1 幾何模型、圖 3b 壓差位移斜率、圖 4 動態訊噪。先查量的是中心或面積平均。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

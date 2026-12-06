@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-044",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-044/check.py",
+      "sha256": "3d06a99a8dd84edd6ee34bf867367ec9dc94bcef452639ee5e426796349302d0"
+    },
+    "summary": "理想共振對照在 40、60 mm 的轉移率分別為 1、0.5。"
+  },
+  "notes": [
+    "圖 1 邊緣模與基底、圖 2 的 40 和 60 mm 樣品、圖 3 波長掃描。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

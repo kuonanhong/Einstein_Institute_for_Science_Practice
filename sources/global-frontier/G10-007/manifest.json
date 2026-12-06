@@ -1,0 +1,25 @@
+{
+  "dossierId": "G10-007",
+  "checkedOn": "2026-12-06",
+  "files": [
+    {
+      "path": "sources/global-frontier/G10-007/table1.csv",
+      "sha256": "20a9936cfb082755d0e4d89139bb252f97bd082727e456da8e21ebc4b4c2a911",
+      "url": "https://doi.org/10.1038/s41467-025-67538-2",
+      "license": "原文表 1 依 CC BY 4.0 改編，https://creativecommons.org/licenses/by/4.0/ 。",
+      "description": "Roberto Rizzato、Andrea Alberdi Hidalgo、Linyan Nie、Elena Blundo 等，表 1。擷取脈衝數、相干時間及其標準差、衰減擬合 R²，並標記固定伸展指數的列。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-007/check.py",
+      "sha256": "93ce01a453a48c4cc00925da4ec08b80f816efe61388e88b3d3dd1b5c9dd61ba"
+    },
+    "summary": "讀取原文表 1 的 11 列，實際重擬兩組等權對數斜率並核算時間比。未重擬原始回波。 程式輸出 全表對數斜率 0.7971，僅伸展指數自由擬合 8 列為 0.7838，首末時間比 263.80。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "將本題材料存於同一目錄，執行 python3 check.py。讀取原文表 1 的 11 列，實際重擬兩組等權對數斜率並核算時間比。未重擬原始回波。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

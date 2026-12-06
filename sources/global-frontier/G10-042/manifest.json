@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-042",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-042/check.py",
+      "sha256": "61be0398532000a7b60fe5ca928f5d274a37cd2a5c92f777e3672f0d7642710c"
+    },
+    "summary": "單極點外推得到 τ 約 12.3 ms，高頻同相約 0.9993。"
+  },
+  "notes": [
+    "圖 1 的感應電場、圖 3 耗散擬合、圖 4 低耗散頻掃。下列用集總漏電近似。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-016",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-016/check.py",
+      "sha256": "75608c31f75479649d256eb5ff0452247aac372b56bd5cd730394d1b385d4305"
+    },
+    "summary": "已核算聲子奇偶等待時間、兩種壽命的循環數及指數近似。"
+  },
+  "notes": [
+    "已核算表 S1 與圖 S6 尺度，尚未重估軌跡。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

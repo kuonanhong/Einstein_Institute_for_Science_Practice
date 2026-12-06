@@ -1,0 +1,25 @@
+{
+  "dossierId": "G10-015",
+  "checkedOn": "2026-12-06",
+  "files": [
+    {
+      "path": "sources/global-frontier/G10-015/table1.csv",
+      "sha256": "d3d151ab2a512c8d864f3c236be4ac607407767bbb524c494f317d5f0ce73156",
+      "url": "https://doi.org/10.1038/s41586-025-09802-5",
+      "license": "原文表 1 依 CC BY 4.0 改編，https://creativecommons.org/licenses/by/4.0/ 。",
+      "description": "Pierre Friedlingstein、Corinne Le Quéré、Michael O’Sullivan、Judith Hauck 等，表 1。取兩版預算的已取整中心值，單位 GtC/年。原表標準差見全文。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-015/check.py",
+      "sha256": "bfbc0f9f2b639ffb13c0d4ef2a393da5c39a8c2d93b8bd259e4bb04c4133bbe2"
+    },
+    "summary": "以原文表 1 兩版已取整中心值重算淨陸匯、收支殘差並與印刷值比較。未重跑全球碳循環模型。 程式輸出 GCB2024 淨陸匯 2.1、殘差 -0.5（原表 -0.4），This study 淨陸匯 1.5、殘差 -0.1（原表 -0.02），單位 GtC/年。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "將本題材料存於同一目錄，執行 python3 check.py。以原文表 1 兩版已取整中心值重算淨陸匯、收支殘差並與印刷值比較。未重跑全球碳循環模型。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

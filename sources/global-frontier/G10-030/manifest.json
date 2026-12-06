@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-030",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-030/check.py",
+      "sha256": "b35073b27896947b2af5ae4ab92a53cd3972d409aa6311ae2a5227449a54d2fb"
+    },
+    "summary": "把表 1 七個波束換成 kpc 雙軸與高斯有效面積。"
+  },
+  "notes": [
+    "核對作者稿表 1 七種合成波束、角尺度及旋轉盤結果。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "kpc, kpc, kpc² 1.7549 1.2971 2.5792\nkpc, kpc, kpc² 7.0196 6.4092 50.9777\nkpc, kpc, kpc² 0.5951 0.4731 0.319\nkpc, kpc, kpc² 1.6023 1.526 2.7705\nkpc, kpc, kpc² 0.3205 0.3205 0.1164\nkpc, kpc, kpc² 0.6028 0.6028 0.4117\nkpc, kpc, kpc² 24.6449 19.4565 543.3206"
+  ]
+}

@@ -251,6 +251,11 @@
     "dossierIds": [
       "D-E02",
       "B01-006",
+      "G10-047",
+      "G10-048",
+      "G10-049",
+      "G10-050",
+      "G10-051",
       "G09-045",
       "G09-046",
       "G09-047",
@@ -264,9 +269,12 @@
     "disciplineIds": [
       "E02",
       "X01",
-      "E05",
-      "P07",
       "X05",
+      "P04",
+      "P01",
+      "L04",
+      "P07",
+      "E05",
       "X04",
       "E06",
       "X02"
@@ -301,6 +309,86 @@
             "id": "B01-006-I",
             "url": "https://www.aais.pku.edu.cn/",
             "title": "北京大学前沿交叉学科研究院"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-047",
+        "relation": "原文作者列有 State Key Laboratory for Mesoscopic Physics, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。",
+        "sources": [
+          {
+            "id": "G10-047-A",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13486694/",
+            "title": "Generalised quantum computational spectroscopy on a quantum chip（公開全文）"
+          },
+          {
+            "id": "G10-047-I",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42443169/",
+            "title": "北京大學｜原文署名與機構"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-048",
+        "relation": "原文作者列有 State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China。此處按共同署名歸類。",
+        "sources": [
+          {
+            "id": "G10-048-A",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254326/",
+            "title": "Probing universal phase diagram of dimensional crossover with an atomic quantum simulator（公開全文）"
+          },
+          {
+            "id": "G10-048-I",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41986368/",
+            "title": "北京大學｜原文署名與機構"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-049",
+        "relation": "原文作者列有 State Key Lab for Mesoscopic Physics, Frontiers Science Centre for Nano-optoelectronics, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。",
+        "sources": [
+          {
+            "id": "G10-049-A",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13357591/",
+            "title": "Highly sensitive microphones based on large freestanding reduced graphene oxide membranes（公開全文）"
+          },
+          {
+            "id": "G10-049-I",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42091605/",
+            "title": "北京大學｜原文署名與機構"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-050",
+        "relation": "原文作者列有 Institute of Ecology, College of Urban and Environmental Science and Key Laboratory for Earth Surface Processes of the Ministry of Education, Peking University, Beijing, China。此處按共同署名歸類。",
+        "sources": [
+          {
+            "id": "G10-050-A",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13486676/",
+            "title": "Biodiversity buffers forest ecosystems from compound climate extremes（公開全文）"
+          },
+          {
+            "id": "G10-050-I",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42443190/",
+            "title": "北京大學｜原文署名與機構"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-051",
+        "relation": "原文作者列有 International Center for Quantum Materials, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。",
+        "sources": [
+          {
+            "id": "G10-051-A",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13249866/",
+            "title": "Phonon-scattering-induced linear magnetoresistance in the quantum limit up to room temperature（公開全文）"
+          },
+          {
+            "id": "G10-051-I",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41980978/",
+            "title": "北京大學｜原文署名與機構"
           }
         ]
       },
@@ -498,6 +586,11 @@
     "dossierIds": [
       "D-M05",
       "B01-008",
+      "G10-042",
+      "G10-043",
+      "G10-044",
+      "G10-045",
+      "G10-046",
       "G09-040",
       "G09-041",
       "G09-042",
@@ -513,10 +606,12 @@
       "M05",
       "X02",
       "P07",
+      "X05",
+      "P03",
+      "P05",
       "X01",
       "E05",
       "E06",
-      "P03",
       "X04"
     ],
     "evidence": [
@@ -544,6 +639,86 @@
             "id": "B01-008-I",
             "url": "https://www.au.tsinghua.edu.cn/info/1062/3677.htm",
             "title": "清华大学自动化系生命基础模型实验室合作发表人工智能细胞大模型"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-042",
+        "relation": "原文作者列有 State Key Laboratory of Low Dimensional Quantum Physics, Department of Physics, Tsinghua University, Beijing, People’s Republic of China。此處按共同署名歸類。",
+        "sources": [
+          {
+            "id": "G10-042-A",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13816906/",
+            "title": "Observation of quantized charge accumulation in a quantum anomalous Hall system（公開全文）"
+          },
+          {
+            "id": "G10-042-I",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43108110/",
+            "title": "清華大學（北京）｜原文署名與機構"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-043",
+        "relation": "原文作者列有 Department of Computer Science and Technology, Tsinghua University, Beijing, People’s Republic of China。此處按共同署名歸類。",
+        "sources": [
+          {
+            "id": "G10-043-A",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12982749/",
+            "title": "Almost optimal geometrically local quantum LDPC codes in any dimension（公開全文）"
+          },
+          {
+            "id": "G10-043-I",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41644532/",
+            "title": "清華大學（北京）｜原文署名與機構"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-044",
+        "relation": "原文作者列有 State Key Laboratory of Precision Measurement Technology and Instruments, Department of Precision Instrument, Tsinghua University, Beijing, China。此處按共同署名歸類。",
+        "sources": [
+          {
+            "id": "G10-044-A",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12847713/",
+            "title": "Superadiabatic topological pumping on photonic chips（公開全文）"
+          },
+          {
+            "id": "G10-044-I",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41457153/",
+            "title": "清華大學（北京）｜原文署名與機構"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-045",
+        "relation": "原文作者列有 Center for Quantum Information, Institute for Interdisciplinary Information Sciences, Tsinghua University, Beijing, China。此處按共同署名歸類。",
+        "sources": [
+          {
+            "id": "G10-045-A",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12820163/",
+            "title": "Metropolitan-scale ion-photon entanglement via a quantum network node with hybrid multiplexing enhancements（公開全文）"
+          },
+          {
+            "id": "G10-045-I",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41353254/",
+            "title": "清華大學（北京）｜原文署名與機構"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-046",
+        "relation": "原文作者列有 Center for Quantum Information, Institute for Interdisciplinary Information Sciences, Tsinghua University, Beijing, PR China。此處按共同署名歸類。",
+        "sources": [
+          {
+            "id": "G10-046-A",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12343828/",
+            "title": "Quantum tomography of a third-order exceptional point in a dissipative trapped ion（公開全文）"
+          },
+          {
+            "id": "G10-046-I",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40796773/",
+            "title": "清華大學（北京）｜原文署名與機構"
           }
         ]
       },
@@ -1102,6 +1277,13 @@
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
       "B01-016",
+      "G10-028",
+      "G10-029",
+      "G10-030",
+      "G10-031",
+      "G10-032",
+      "G10-033",
+      "G10-034",
       "G09-028",
       "G09-029",
       "G09-030",
@@ -1116,11 +1298,13 @@
     ],
     "disciplineIds": [
       "X05",
+      "P08",
+      "E06",
       "E05",
+      "E02",
+      "E01",
       "E04",
       "P07",
-      "P08",
-      "E02",
       "C06"
     ],
     "evidence": [
@@ -1137,6 +1321,118 @@
             "id": "B01-016-I",
             "url": "https://www.t.u-tokyo.ac.jp/en/press/pr2025-11-26-002",
             "title": "Resolving the dilemma between hardware scale and computational speed in fault-tolerant quantum computers"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-028",
+        "relation": "東京大學宇宙線研究所參與 T2K 與超級神岡，聯合結果同時使用美國 NOvA。",
+        "sources": [
+          {
+            "id": "G10-028-P",
+            "url": "https://doi.org/10.1038/s41586-025-09599-3",
+            "title": "Joint neutrino oscillation analysis from the T2K and NOvA experiments"
+          },
+          {
+            "id": "G10-028-I",
+            "url": "https://www.icrr.u-tokyo.ac.jp/en/news/17245/",
+            "title": "T2K 與 NOvA 首次聯合分析（東京大學宇宙線研究所）"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-029",
+        "relation": "東京大學理學系研究科的 Kawai 等研究隼鳥二號帶回的龍宮樣本。",
+        "sources": [
+          {
+            "id": "G10-029-P",
+            "url": "https://doi.org/10.1038/s41467-026-78348-5",
+            "title": "Reconstructing the aqueous environment of the Ryugu parent body through the speciation of multiple elements"
+          },
+          {
+            "id": "G10-029-I",
+            "url": "https://www.s.u-tokyo.ac.jp/en/press/11258/",
+            "title": "The sodium and chlorine on Ryugu exist in an adsorbed state, not as salt."
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-030",
+        "relation": "東京大學理學部介紹共同研究者 Kotaro Kohno參與的 SSA22 星系研究。",
+        "sources": [
+          {
+            "id": "G10-030-P",
+            "url": "https://doi.org/10.1093/pasj/psaf010",
+            "title": "ADF22-WEB: A giant barred spiral starburst galaxy in the z = 3.1 SSA22 protocluster core"
+          },
+          {
+            "id": "G10-030-I",
+            "url": "https://www.s.u-tokyo.ac.jp/en/press/10733/",
+            "title": "A \"Giant Spiral\" Discovered 11.5 Billion Light-Years Away"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-031",
+        "relation": "東京大學生產技術研究所 Yokota 等分析日本陸上與海底定位資料。",
+        "sources": [
+          {
+            "id": "G10-031-P",
+            "url": "https://doi.org/10.1186/s40623-026-02472-1",
+            "title": "Decadal seafloor geodesy reveals constantly locked areas and temporal changes in the slip deficit rate along the Nankai Trough"
+          },
+          {
+            "id": "G10-031-I",
+            "url": "https://www.iis.u-tokyo.ac.jp/en/news/5081/",
+            "title": "Unlocking a new frontier in earthquake preparation: new seafloor data reveals ‘locking state’ variability - Institute of Industrial Science, the University of Tokyo"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-032",
+        "relation": "東京大學地震研究所 Sandanbata 團隊使用 DONET 海底壓力紀錄研究北硫黃島附近海底破火山口。",
+        "sources": [
+          {
+            "id": "G10-032-P",
+            "url": "https://doi.org/10.1029/2024JB029755",
+            "title": "Segmented Trapdoor Fault in Kita‐Ioto Caldera, Japan: Insights From Millimeter Tsunami Waves Captured by an Array Network of Ocean Bottom Pressure Gauges"
+          },
+          {
+            "id": "G10-032-I",
+            "url": "https://www.eri.u-tokyo.ac.jp/en/research/6579/",
+            "title": "Segmented trapdoor fault in a submarine caldera revealed with milli-meter tsunami waveform record – Earthquake Research Institute, the University of Tokyo"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-033",
+        "relation": "東京大學團隊在熊野灘岩芯進行高密度放射性碳定年。",
+        "sources": [
+          {
+            "id": "G10-033-P",
+            "url": "https://doi.org/10.1017/RDC.2026.10255",
+            "title": "Sequential high-density radiocarbon dating to detect invisible event layers in marine sediments"
+          },
+          {
+            "id": "G10-033-I",
+            "url": "https://www.u-tokyo.ac.jp/focus/en/press/z0508_00482.html",
+            "title": "Underwater record of “hidden” disasters discovered | The University of Tokyo"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-034",
+        "relation": "東京大學宇宙線研究所神岡團隊參與 Super-Kamiokande 國際合作。作者單位見原文，實驗頁介紹觀測設施。",
+        "sources": [
+          {
+            "id": "G10-034-P",
+            "url": "https://doi.org/10.1103/PhysRevD.109.092001",
+            "title": "Solar neutrino measurements using the full data period of Super-Kamiokande-IV"
+          },
+          {
+            "id": "G10-034-I",
+            "url": "https://www-sk.icrr.u-tokyo.ac.jp/en/sk/",
+            "title": "Super-Kamiokande 實驗介紹"
           }
         ]
       },
@@ -1655,6 +1951,12 @@
     "dossierIds": [
       "D-P03",
       "B01-021",
+      "G10-016",
+      "G10-017",
+      "G10-018",
+      "G10-019",
+      "G10-020",
+      "G10-021",
       "G09-001",
       "G09-002",
       "G09-003",
@@ -1671,8 +1973,13 @@
     "disciplineIds": [
       "P03",
       "M06",
-      "E05",
+      "X05",
+      "C04",
       "E03",
+      "E06",
+      "P08",
+      "C05",
+      "E05",
       "P04",
       "E02",
       "P05",
@@ -1708,6 +2015,102 @@
             "id": "B01-021-I",
             "url": "https://profiles.stanford.edu/emmanuel-candes?tab=bio",
             "title": "Emmanuel Candes — Stanford Profiles"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-016",
+        "relation": "Makihara 等署名史丹佛，利用超導量子位元追蹤機械模式。",
+        "sources": [
+          {
+            "id": "G10-016-P",
+            "url": "https://doi.org/10.1126/science.aeh7535",
+            "title": "Quantum jumps of sound"
+          },
+          {
+            "id": "G10-016-I",
+            "url": "https://news.stanford.edu/stories/2026/09/first-real-time-quantum-jump-sound",
+            "title": "Researchers observe first real-time quantum jump in sound"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-017",
+        "relation": "Driver 等列 Stanford PULSE、SLAC 與史丹佛應用物理等合作單位。",
+        "sources": [
+          {
+            "id": "G10-017-P",
+            "url": "https://doi.org/10.1038/s41567-026-03360-x",
+            "title": "Attosecond response of molecules to impulsive ionization"
+          },
+          {
+            "id": "G10-017-I",
+            "url": "https://news.stanford.edu/stories/2026/08/movie-first-steps-chemical-reaction",
+            "title": "Researchers make movie of the first steps in a chemical reaction"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-018",
+        "relation": "Reuland 等的史丹佛團隊設計亞利桑那單盲試驗，分開計量排放與團隊判讀。",
+        "sources": [
+          {
+            "id": "G10-018-P",
+            "url": "https://doi.org/10.1038/s41586-026-11115-0",
+            "title": "Evaluating space-based methane detection through a one-year blind test"
+          },
+          {
+            "id": "G10-018-I",
+            "url": "https://news.stanford.edu/stories/2026/10/satellites-methane-emissions-test",
+            "title": "Satellites detect methane emissions in large-scale test"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-019",
+        "relation": "Nguyen 與 Schaefer 等在史丹佛研究行星內部與大氣的耦合演化。",
+        "sources": [
+          {
+            "id": "G10-019-P",
+            "url": "https://doi.org/10.3847/2041-8213/ae9743",
+            "title": "An Evolving Cosmic Shoreline and Sandbar Bounding the Rocky Airless Valley"
+          },
+          {
+            "id": "G10-019-I",
+            "url": "https://sustainability.stanford.edu/news/why-some-planets-have-theory-defying-atmospheres/",
+            "title": "Why some planets have theory-defying atmospheres - Stanford Doerr School of Sustainability"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-020",
+        "relation": "LZ 合作團隊含史丹佛 KIPAC 與 SLAC，期刊作者名單列多機構共同成果。",
+        "sources": [
+          {
+            "id": "G10-020-P",
+            "url": "https://doi.org/10.1103/4dyc-z8zf",
+            "title": "Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment"
+          },
+          {
+            "id": "G10-020-I",
+            "url": "https://www6.slac.stanford.edu/news/2024-08-28-lz-experiment-sets-new-record-search-dark-matter",
+            "title": "LZ experiment sets new record in search for dark matter"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-021",
+        "relation": "Cui 等署名史丹佛機械工程與 SLAC–Stanford Battery Center 等單位。",
+        "sources": [
+          {
+            "id": "G10-021-P",
+            "url": "https://doi.org/10.1038/s41586-026-10734-x",
+            "title": "Dendrite initiation and deflection in biaxially stressed solid electrolytes"
+          },
+          {
+            "id": "G10-021-I",
+            "url": "https://www6.slac.stanford.edu/news/2026-08-28-giving-solid-state-batteries-squeeze-keeps-them-short-circuiting",
+            "title": "Giving solid-state batteries a squeeze keeps them from short-circuiting"
           }
         ]
       },
@@ -1923,6 +2326,7 @@
     "dossierIds": [
       "D-P01",
       "B01-022",
+      "G10-052",
       "G09-003",
       "G07-005",
       "G04-007"
@@ -1930,6 +2334,7 @@
     "disciplineIds": [
       "P01",
       "X02",
+      "X04",
       "E03",
       "P05",
       "E06"
@@ -1964,6 +2369,22 @@
             "id": "B01-022-A",
             "url": "https://arxiv.org/html/2405.19101v2",
             "title": "Poseidon: Efficient Foundation Models for PDEs"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-052",
+        "relation": "原文作者列有 Laboratory of Hydraulics, Hydrology and Glaciology (VAW), ETH Zurich, Zurich, Switzerland。此處按共同署名歸類。",
+        "sources": [
+          {
+            "id": "G10-052-A",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13694695/",
+            "title": "Global-scale variability of glacier velocity and mass loss across terminus environments（公開全文）"
+          },
+          {
+            "id": "G10-052-I",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42919840/",
+            "title": "蘇黎世聯邦理工學院｜原文署名與機構"
           }
         ]
       },
@@ -2105,6 +2526,12 @@
     "dossierIds": [
       "D-P06",
       "B01-025",
+      "G10-022",
+      "G10-023",
+      "G10-024",
+      "G10-025",
+      "G10-026",
+      "G10-027",
       "G09-001",
       "G09-007",
       "G09-008",
@@ -2121,9 +2548,11 @@
     "disciplineIds": [
       "P06",
       "M06",
-      "E05",
-      "L06",
       "P07",
+      "E05",
+      "C03",
+      "E03",
+      "L06",
       "X01",
       "E02",
       "E06",
@@ -2160,6 +2589,102 @@
             "id": "B01-025-A",
             "url": "https://arxiv.org/html/2301.09633v4",
             "title": "Prediction-Powered Inference"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-022",
+        "relation": "Qi 等署名柏克萊物理系與勞倫斯柏克萊國家實驗室。",
+        "sources": [
+          {
+            "id": "G10-022-P",
+            "url": "https://doi.org/10.1038/s41586-026-10636-y",
+            "title": "Two-component exciton condensates in an electron–hole bilayer"
+          },
+          {
+            "id": "G10-022-I",
+            "url": "https://physics.berkeley.edu/news/scientists-reveal-hidden-structure-quantum-fluid",
+            "title": "Scientists Reveal Hidden Structure of a Quantum Fluid"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-023",
+        "relation": "LeBaron、Margutti 等列柏克萊天文系及暫現源研究中心。",
+        "sources": [
+          {
+            "id": "G10-023-P",
+            "url": "https://doi.org/10.3847/2041-8213/ae2910",
+            "title": "The Most Luminous Known Fast Blue Optical Transient AT 2024wpp: Unprecedented Evolution and Properties in the Ultraviolet to the Near-infrared"
+          },
+          {
+            "id": "G10-023-I",
+            "url": "https://news.berkeley.edu/2025/12/16/whats-powering-these-mysterious-bright-blue-cosmic-flashes-astronomers-find-a-clue/",
+            "title": "What's powering these mysterious, bright blue cosmic flashes? Astronomers find a clue. - Berkeley News"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-024",
+        "relation": "Carsch 等的跨機構研究包含柏克萊化學團隊與勞倫斯柏克萊國家實驗室。",
+        "sources": [
+          {
+            "id": "G10-024-P",
+            "url": "https://doi.org/10.1126/science.ady2607",
+            "title": "Multigas adsorption with single-site cooperativity in a metal–organic framework"
+          },
+          {
+            "id": "G10-024-I",
+            "url": "https://chemistry.berkeley.edu/news/breakthrough-material-captures-industrial-gases-twice-efficiently",
+            "title": "Breakthrough material captures industrial gases twice as efficiently"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-025",
+        "relation": "Abramova 等署名柏克萊環境科學、政策與管理系，整合莫哈維沙漠監測與礦物資料。",
+        "sources": [
+          {
+            "id": "G10-025-P",
+            "url": "https://doi.org/10.1126/sciadv.aed9979",
+            "title": "Thermally driven CO2 adsorption/desorption and its effect on soil respiration"
+          },
+          {
+            "id": "G10-025-I",
+            "url": "https://vcresearch.berkeley.edu/news/uc-berkeley-scientists-find-carbon-cycle-hiding-desert-minerals",
+            "title": "UC Berkeley Scientists Find a Carbon Cycle Hiding in Desert Minerals"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-026",
+        "relation": "柏克萊 Breakthrough Listen 團隊公開 Green Bank 觀測報告及各頻段資料。",
+        "sources": [
+          {
+            "id": "G10-026-P",
+            "url": "https://doi.org/10.3847/2515-5172/ae3083",
+            "title": "Breakthrough Listen Observations of 3I/ATLAS with the Green Bank Telescope at 1–12 GHz"
+          },
+          {
+            "id": "G10-026-I",
+            "url": "https://seti.berkeley.edu/atlas/",
+            "title": "Breakthrough Listen observations of interstellar object 3I/ATLAS"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-027",
+        "relation": "Zong、Lin 等的研究包含柏克萊化學系與勞倫斯柏克萊國家實驗室合作。",
+        "sources": [
+          {
+            "id": "G10-027-P",
+            "url": "https://doi.org/10.1038/s41567-026-03423-z",
+            "title": "Short-range excitonic correlations and enhanced excitonic susceptibility in 1T-TiSe2"
+          },
+          {
+            "id": "G10-027-I",
+            "url": "https://vcresearch.berkeley.edu/news/study-catches-quantum-material-transforming-real-time-revealing-what-drives-its-shift",
+            "title": "Study Catches a Quantum Material Transforming in Real Time, Revealing What Drives Its Shift"
           }
         ]
       },
@@ -2384,12 +2909,14 @@
     "dossierIds": [
       "D-P01",
       "D-E06",
+      "G10-053",
       "G09-051",
       "G06-007"
     ],
     "disciplineIds": [
       "P01",
       "E06",
+      "X05",
       "E05",
       "M06"
     ],
@@ -2418,6 +2945,22 @@
             "id": "E06-I",
             "url": "https://www.cam.ac.uk/stories/strongest-hints-of-biological-activity",
             "title": "Strongest hints yet of biological activity outside the solar system"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-053",
+        "relation": "原文作者列有 Cavendish Laboratory, University of Cambridge, Cambridge, United Kingdom。此處按共同署名歸類。",
+        "sources": [
+          {
+            "id": "G10-053-A",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13444142/",
+            "title": "Coherent control of quantum-dot spins with cyclic optical transitions（公開全文）"
+          },
+          {
+            "id": "G10-053-I",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42343074/",
+            "title": "劍橋大學｜原文署名與機構"
           }
         ]
       },
@@ -3591,6 +4134,11 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G10-006",
+      "G10-007",
+      "G10-008",
+      "G10-009",
+      "G10-010",
       "G09-018",
       "G09-019",
       "G09-020",
@@ -3602,17 +4150,97 @@
       "G01-005"
     ],
     "disciplineIds": [
-      "P05",
       "X05",
       "P07",
-      "E03",
       "E04",
+      "E03",
+      "P05",
       "E02",
       "X06",
       "P08",
       "X01"
     ],
     "evidence": [
+      {
+        "dossierId": "G10-006",
+        "relation": "Alexander Ulanowski、Johannes Früh 等署名 TUM 物理系與慕尼黑量子科技中心。",
+        "sources": [
+          {
+            "id": "G10-006-P",
+            "url": "https://doi.org/10.1038/s41467-026-77060-8",
+            "title": "Cavity-enhanced optical readout and control of nuclear spin qubits"
+          },
+          {
+            "id": "G10-006-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13526025/",
+            "title": "作者與機構署名 · Cavity-enhanced optical readout and control of nuclear spin qubits"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-007",
+        "relation": "Roberto Rizzato、Andrea Alberdi Hidalgo 等署名 TUM 自然科學學院化學系。",
+        "sources": [
+          {
+            "id": "G10-007-P",
+            "url": "https://doi.org/10.1038/s41467-025-67538-2",
+            "title": "Quantum sensing with spin defects in boron nitride nanotubes"
+          },
+          {
+            "id": "G10-007-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12722255/",
+            "title": "作者與機構署名 · Quantum sensing with spin defects in boron nitride nanotubes"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-008",
+        "relation": "Lukas Hanschke 署名 TUM 計算、資訊與科技學院。混合網路實驗由跨校團隊在羅馬進行。",
+        "sources": [
+          {
+            "id": "G10-008-P",
+            "url": "https://doi.org/10.1038/s41467-025-65911-9",
+            "title": "Quantum teleportation with dissimilar quantum dots over a hybrid quantum network"
+          },
+          {
+            "id": "G10-008-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12624018/",
+            "title": "作者與機構署名 · Quantum teleportation with dissimilar quantum dots over a hybrid quantum network"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-009",
+        "relation": "Maya Ben-Yami、Andreas Morr 等署名 TUM 工程與設計學院地球系統模擬團隊。",
+        "sources": [
+          {
+            "id": "G10-009-P",
+            "url": "https://doi.org/10.1126/sciadv.adl4841",
+            "title": "Uncertainties too large to predict tipping times of major Earth system components from historical data"
+          },
+          {
+            "id": "G10-009-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11296338/",
+            "title": "作者與機構署名 · Uncertainties too large to predict tipping times of major Earth system components from historical data"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-010",
+        "relation": "Mingzhao Wang、Yu Huang 等署名 TUM 工程與設計學院地球系統模擬團隊。",
+        "sources": [
+          {
+            "id": "G10-010-P",
+            "url": "https://doi.org/10.1038/s41467-025-60104-w",
+            "title": "Evidence for preferred propagating terrestrial heatwave pathways due to Rossby wave activity"
+          },
+          {
+            "id": "G10-010-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12095606/",
+            "title": "作者與機構署名 · Evidence for preferred propagating terrestrial heatwave pathways due to Rossby wave activity"
+          }
+        ]
+      },
       {
         "dossierId": "G09-018",
         "relation": "Michael Knap 列 TUM 自然科學學院物理系。這是與里德堡原子實驗團隊合作的研究。",
@@ -4046,6 +4674,13 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G10-035",
+      "G10-036",
+      "G10-037",
+      "G10-038",
+      "G10-039",
+      "G10-040",
+      "G10-041",
       "G09-034",
       "G09-035",
       "G09-036",
@@ -4058,13 +4693,127 @@
       "G01-008"
     ],
     "disciplineIds": [
+      "E05",
+      "P02",
       "P07",
       "X05",
-      "C04",
       "C03",
+      "C04",
       "P06"
     ],
     "evidence": [
+      {
+        "dossierId": "G10-035",
+        "relation": "大阪大學理學研究科川室太希等結合 XRISM 與 NuSTAR 研究 NGC 4395。",
+        "sources": [
+          {
+            "id": "G10-035-P",
+            "url": "https://doi.org/10.3847/2041-8213/ae796e",
+            "title": "XRISM Time-resolved Fe Kα Spectroscopy of NGC 4395: Time-variable Inner-disk Emission"
+          },
+          {
+            "id": "G10-035-I",
+            "url": "https://resou.osaka-u.ac.jp/ja/research/2026/20260709_1",
+            "title": "＼銀河の“最深部”の動きをX線で追う！／ ブラックホール時空に振り回される物質たち - ResOU"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-036",
+        "relation": "大阪大學理學研究科宮本愛子、川室太希等比較圓規座星系的空間分區光譜。",
+        "sources": [
+          {
+            "id": "G10-036-P",
+            "url": "https://doi.org/10.1093/pasj/psag002",
+            "title": "Possible time-variable iron-Kα emission in the circumnuclear region of the Circinus galaxy"
+          },
+          {
+            "id": "G10-036-I",
+            "url": "https://resou.osaka-u.ac.jp/ja/research/2026/20260302_1",
+            "title": "超巨大ブラックホール周辺のX線エコーで 銀河中心の構造を解明 - ResOU"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-037",
+        "relation": "大阪大學理學研究科横田勝一郎參與 Kitamura 等的 Arase 環電流研究。",
+        "sources": [
+          {
+            "id": "G10-037-P",
+            "url": "https://doi.org/10.1126/sciadv.aee1069",
+            "title": "Extreme dominance of Earth-origin heavy ions in the intense ring current near the Earth during the May 2024 super geomagnetic storm"
+          },
+          {
+            "id": "G10-037-I",
+            "url": "https://resou.osaka-u.ac.jp/ja/research/2026/20260627_1",
+            "title": "巨大磁気嵐発達のカギは圧倒的な割合の地球起源重イオン - ResOU"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-038",
+        "relation": "九州大學 Obana 與大阪大學理學研究科横田勝一郎等結合地面磁力計及 Arase 衛星。",
+        "sources": [
+          {
+            "id": "G10-038-P",
+            "url": "https://doi.org/10.1186/s40623-026-02452-5",
+            "title": "Extreme O⁺ enrichment in the deep inner magnetosphere: the May 2024 geomagnetic storm"
+          },
+          {
+            "id": "G10-038-I",
+            "url": "https://resou.osaka-u.ac.jp/ja/research/2026/20260618_1",
+            "title": "巨大磁気嵐が地球大気由来の酸素イオンを宇宙へ大量輸送 - ResOU"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-039",
+        "relation": "大阪大學物理團隊藤原浩司、高田真太郎、新見康洋等研究 NbSe₃ 的集體輸運。",
+        "sources": [
+          {
+            "id": "G10-039-P",
+            "url": "https://doi.org/10.1103/p1nh-f6gn",
+            "title": "Observation of Shapiro Steps in the Charge Density Wave State Induced by Strain on a Piezoelectric Substrate"
+          },
+          {
+            "id": "G10-039-I",
+            "url": "https://resou.osaka-u.ac.jp/ja/research/2025/20251217_1",
+            "title": "音波が誘起する量子化電流 - ResOU"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-040",
+        "relation": "大阪大學量子情報・量子生命研究中心水上渉與東京大學、慶應義塾大學研究者共同提出演算法。",
+        "sources": [
+          {
+            "id": "G10-040-P",
+            "url": "https://doi.org/10.1103/4c6g-zx6c",
+            "title": "Faster Quantum Algorithm for Multiple Observables Estimation"
+          },
+          {
+            "id": "G10-040-I",
+            "url": "https://resou.osaka-u.ac.jp/ja/research/2026/20260227_5",
+            "title": "対称性による量子測定アルゴリズムの加速を発見 - ResOU"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-041",
+        "relation": "大阪大學基礎工學研究科吉川航平、四方志、金鋼、松林伸幸研究過冷水的分子結構描述量。",
+        "sources": [
+          {
+            "id": "G10-041-P",
+            "url": "https://doi.org/10.1038/s42004-026-02097-1",
+            "title": "Machine learning evaluation of structural descriptors for supercooled water"
+          },
+          {
+            "id": "G10-041-I",
+            "url": "https://resou.osaka-u.ac.jp/ja/research/2026/20260706_1",
+            "title": "水の水素結合ネットワークから人工知能が温度を読み解いた！ - ResOU"
+          }
+        ]
+      },
       {
         "dossierId": "G09-034",
         "relation": "大阪大學 Yasuhiro Niimi 團隊與校內理論組、京都大學、東邦大學、復旦大學及東京大學等合作研究 Bi/Ni 雙層超導環。",
@@ -4425,6 +5174,11 @@
     "scopedProfileComplete": false,
     "fullInstitutionReviewComplete": false,
     "dossierIds": [
+      "G10-011",
+      "G10-012",
+      "G10-013",
+      "G10-014",
+      "G10-015",
       "G09-023",
       "G09-024",
       "G09-025",
@@ -4436,17 +5190,100 @@
       "G01-006"
     ],
     "disciplineIds": [
-      "X05",
+      "P03",
       "E02",
+      "C03",
+      "E01",
+      "X04",
+      "X05",
       "P06",
       "E03",
       "C05",
-      "E01",
       "P05",
       "E05",
       "P07"
     ],
     "evidence": [
+      {
+        "dossierId": "G10-011",
+        "relation": "Peter Hommelhoff 署名 LMU 物理學院，研究由跨機構團隊合作。",
+        "sources": [
+          {
+            "id": "G10-011-P",
+            "url": "https://doi.org/10.1038/s41567-025-03087-1",
+            "title": "Quantum light drives electrons strongly at metal needle tips"
+          },
+          {
+            "id": "G10-011-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695628/",
+            "title": "作者與機構署名 · Quantum light drives electrons strongly at metal needle tips"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-012",
+        "relation": "Thomas Ulrich、Mathilde Marchandon 等署名 LMU 地球與環境科學系。",
+        "sources": [
+          {
+            "id": "G10-012-P",
+            "url": "https://doi.org/10.1038/s41467-026-77203-x",
+            "title": "On predictability of slip, rupture geometry, and speed of the 2025 M7.8 Mandalay, Myanmar, earthquake"
+          },
+          {
+            "id": "G10-012-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13669319/",
+            "title": "作者與機構署名 · On predictability of slip, rupture geometry, and speed of the 2025 M7.8 Mandalay, Myanmar, earthquake"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-013",
+        "relation": "Olivier Henrotte、Seryio Saris 等署名 LMU 物理學院慕尼黑奈米研究所。",
+        "sources": [
+          {
+            "id": "G10-013-P",
+            "url": "https://doi.org/10.1038/s41467-025-62284-x",
+            "title": "Spatially resolved photocatalytic active sites and quantum efficiency in a 2D semiconductor"
+          },
+          {
+            "id": "G10-013-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12297338/",
+            "title": "作者與機構署名 · Spatially resolved photocatalytic active sites and quantum efficiency in a 2D semiconductor"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-014",
+        "relation": "Fabian B. Wadsworth 署名 LMU 地球與環境科學系。",
+        "sources": [
+          {
+            "id": "G10-014-P",
+            "url": "https://doi.org/10.1038/s41467-026-76464-w",
+            "title": "Sustained ash emission during lava effusion is a hidden volcanic hazard of silicic eruptions"
+          },
+          {
+            "id": "G10-014-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13547391/",
+            "title": "作者與機構署名 · Sustained ash emission during lava effusion is a hidden volcanic hazard of silicic eruptions"
+          }
+        ]
+      },
+      {
+        "dossierId": "G10-015",
+        "relation": "Clemens Schwingshackl、Julia Pongratz 等署名 LMU 地理學系。",
+        "sources": [
+          {
+            "id": "G10-015-P",
+            "url": "https://doi.org/10.1038/s41586-025-09802-5",
+            "title": "Emerging climate impact on carbon sinks in a consolidated carbon budget"
+          },
+          {
+            "id": "G10-015-I",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12727495/",
+            "title": "作者與機構署名 · Emerging climate impact on carbon sinks in a consolidated carbon budget"
+          }
+        ]
+      },
       {
         "dossierId": "G09-023",
         "relation": "Immanuel Bloch 同列 LMU 物理學院。研究結合馬克斯普朗克量子光學研究所等機構的冷原子工作。",

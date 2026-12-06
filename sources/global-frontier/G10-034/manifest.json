@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-034",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-034/check.py",
+      "sha256": "b6074f852df21c7f3574d43ab49c902667a525962b8112f2a3b0d73b4f86c3cf"
+    },
+    "summary": "核對表 I 總天數、第四期淨率及條件式曝光收益。"
+  },
+  "notes": [
+    "核對作者稿摘要的訊號與通量誤差、表 I 四期有效天數和反沖電子門檻。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "days 5805 events/day 22.0347 sigma now, doubled 0.04237924020083418 0.04120679555607303 gain 0.02767"
+  ]
+}

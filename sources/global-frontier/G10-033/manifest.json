@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-033",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-033/check.py",
+      "sha256": "a0187062e5fdc63339555db8d54880b65cc861877d2df88574719651cc9d7bb9"
+    },
+    "summary": "逐對計算表 1 頂部八片的傳統碳年差與分析誤差。"
+  },
+  "notes": [
+    "逐列核對表 1 最上方八段 F¹⁴C、誤差及校正年代欄。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "boundary cm, years, SE, z 0.5 253.5 42.2 6.01\nboundary cm, years, SE, z 1.0 -201.9 42.3 -4.77\nboundary cm, years, SE, z 1.5 62.8 40.6 1.55\nboundary cm, years, SE, z 2.0 343.3 41.0 8.37\nboundary cm, years, SE, z 2.5 -45.9 41.8 -1.1\nboundary cm, years, SE, z 3.0 486.6 46.6 10.44\nboundary cm, years, SE, z 3.5 -383.1 46.3 -8.28"
+  ]
+}

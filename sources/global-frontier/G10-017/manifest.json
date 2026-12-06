@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-017",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-017/check.py",
+      "sha256": "6d1dbd4ce1d68081115b8e26e2f3d7d74835773cd56b898ff6d4c31bb98bb158"
+    },
+    "summary": "已核算圖四經驗衰減項的半衰時間與五飛秒殘餘幅度。"
+  },
+  "notes": [
+    "只核算原文包絡的半衰與振幅，未重新擬合量測。",
+    "程式中的常數與算例可逐行查閱。原論文、作者稿與資料請循導讀的來源連結取得。"
+  ]
+}

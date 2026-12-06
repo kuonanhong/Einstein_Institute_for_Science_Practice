@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-047",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-047/check.py",
+      "sha256": "fa4c7e976b92e2c4b92c689cd5e908df5e48c49d18d527cd4572e859289f7ee9"
+    },
+    "summary": "偏半格時最近格振幅約 0.637，偏整格時趨近零。"
+  },
+  "notes": [
+    "圖 1 的受控演化、圖 3 兩自旋基準、圖 4 開放與週期系統。對照有限時間平均留下的非對角項。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

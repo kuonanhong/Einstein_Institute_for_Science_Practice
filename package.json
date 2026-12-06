@@ -1,6 +1,6 @@
 {
   "name": "einstein-science-academy",
-  "version": "4.9.0",
+  "version": "4.10.0",
   "private": true,
   "description": "愛因斯坦理科實踐學院：可離線使用的理學知識庫與 GitHub Pages 網站",
   "scripts": {

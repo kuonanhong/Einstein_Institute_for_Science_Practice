@@ -1,0 +1,25 @@
+{
+  "dossierId": "G10-010",
+  "checkedOn": "2026-12-06",
+  "files": [
+    {
+      "path": "sources/global-frontier/G10-010/table1.csv",
+      "sha256": "1b3f36b467b5bfd87c77866341fb102f22c9fa08c0c97c6e1bb17b3d01cb45ca",
+      "url": "https://doi.org/10.1038/s41467-025-60104-w",
+      "license": "原文表 1 依 CC BY 4.0 改編，https://creativecommons.org/licenses/by/4.0/ 。",
+      "description": "Mingzhao Wang、Yu Huang、Christian L E Franzke、Naiming Yuan 等，表 1。將四條路徑由欄轉列，分離樣本數與百分比。"
+    }
+  ],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-010/check.py",
+      "sha256": "bbeab72f80544c624ea1abfaa4c34e8c4242783a7ffafb1e6d85fc54b6f69262"
+    },
+    "summary": "以原文表 1 四列重算樣本總數及兩種傳播型平均。未重建網絡或圖 5 的條件機率。 程式輸出 路徑樣本數合計 506，等權 59.875%，依樣本數加權約 59.653%。"
+  },
+  "notes": [
+    "本院依期刊全文撰寫導讀，保留原文連結與獨立 Python 標準庫算例。",
+    "將本題材料存於同一目錄，執行 python3 check.py。以原文表 1 四列重算樣本總數及兩種傳播型平均。未重建網絡或圖 5 的條件機率。",
+    "完整研究的後續檢驗設計見導讀。"
+  ]
+}

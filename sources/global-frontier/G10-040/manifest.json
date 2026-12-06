@@ -1,0 +1,17 @@
+{
+  "dossierId": "G10-040",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-040/check.py",
+      "sha256": "bdf2933ec4f2e586bde5ff979a2df56201daaff7f6cd038935ea606b82b81c3d"
+    },
+    "summary": "用自訂八模式兩粒子例子逐態枚舉，驗算定理 1 的範數因子。"
+  },
+  "notes": [
+    "核對作者稿式 3 至 5、定理 1 的逐項均方誤差、態製備查詢模型及對稱扇區假設。",
+    "學院獨立撰寫的 Python 驗算只使用程式內列明的數值。完整觀測或實驗分析請循原始來源。",
+    "dimensions 256 28 sqrt factor ratio 2.0"
+  ]
+}

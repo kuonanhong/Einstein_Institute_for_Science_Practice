@@ -1,8 +1,22 @@
 # 愛因斯坦理科實踐學院 · 全球前沿研究與 GitHub 發布版
 
-Einstein Science Academy — Frontiers of Science · **4.9.0 / 2026-12-05**
+Einstein Science Academy — Frontiers of Science · **4.10.0 / 2026-12-06**
 
 以原始論文、核心推導、未解問題及可執行實作建立理學知識體系。網站、研究資料、實作紀錄與匯出文件由同一批來源建置。
+
+## 第十輯 · 53 篇博士級論文導讀
+
+[線上閱讀與七組跨論文討論](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/global/G10) · [閱讀清單](exports/global-G10-papers.csv) · [逐篇來源與引用位置](exports/global-G10-sources.csv) · [全輯 Markdown](exports/global-G10.md) · [小郭知識卡](exports/xiaoguo-knowledge-cards.zip)
+
+本輯新增 53 篇不同主論文，涵蓋指定九校、蘇黎世聯邦理工與劍橋。依收錄版本計，2026 年有 34 篇、2025 年有 16 篇、2024 年有 3 篇。共整理 270 步推導、258 筆逐篇來源紀錄、106 個未解或延伸問題，以及 53 張自測卡。全站累計 261 份研究檔案，含 184 篇全球前沿導讀與 138 張網頁知識卡。
+
+### 從三篇可以動手檢查的研究開始
+
+1. [史丹佛參與的甲烷衛星盲測](exports/dossiers/G10-018.md)把成功辨識、漏報、雲遮與缺測分開。先寫出分母，再問衛星能在多少次排放時提供可用判讀。
+2. [慕尼黑工業大學參與的奈米管研究](exports/dossiers/G10-007.md)提供 11 列相干時間。改變納入的擬合條件，檢查斜率和延長倍率各自回答什麼問題。
+3. [蘇黎世聯邦理工參與的冰川研究](exports/dossiers/G10-052.md)附[獨立重擬程式](sources/global-frontier/G10-052/refit.R)。圖 1 的數量和面積占比吻合，圖 4a 的兩項流速係數仍有差距。公開資料缺少原篩選需要的兩個像素計數欄位。
+
+每篇附可執行的局部核算或教學算例。來源紀錄包含同一研究的不同版本、機構署名、延伸論文與資料程式，依用途分列。各篇已查讀和已執行的範圍見[方法說明](docs/global-frontier-methodology.md)。
 
 ## 第九輯 · 55 篇博士級論文導讀
 

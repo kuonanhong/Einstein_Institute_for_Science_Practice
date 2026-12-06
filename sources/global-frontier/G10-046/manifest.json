@@ -1,0 +1,16 @@
+{
+  "dossierId": "G10-046",
+  "checkedOn": "2026-12-06",
+  "files": [],
+  "exercise": {
+    "script": {
+      "path": "sources/global-frontier/G10-046/check.py",
+      "sha256": "5833d6c71e606a71cb6207882ec4c8b5990ba16138d1cc5fe462d2c1ccebcf14"
+    },
+    "summary": "擾動放大千倍，標準形的譜半徑放大十倍。沿連續分支三圈才復原。"
+  },
+  "notes": [
+    "圖 1 譜、圖 2 態、圖 3 淬火。另讀文末內禀 Liouvillian 例外點的討論。",
+    "以 Python 3 執行 check.py。輸入與比較條件寫在程式中。"
+  ]
+}

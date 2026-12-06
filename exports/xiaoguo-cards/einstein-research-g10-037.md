@@ -12,6 +12,19 @@
 
 能量是數量乘平均單粒能量。即使觀測到重離子能量占優，也要另量平均能量才知道粒子數比例。
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-037) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-037.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-037.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-037.vtt)
+
+- 0:00 研究問題
+- 0:20 研究證據
+- 0:40 逐步推導
+- 2:15 數值核對
+- 2:38 證據限制
+- 2:42 延伸研究
+- 2:50 自我測驗
+- 3:06 解答與來源
+
 ## 研究與證據
 
 大阪大學理學研究科横田勝一郎參與 Kitamura 等的 Arase 環電流研究。
@@ -25,6 +38,59 @@
 2. 按粒子能量積分
 
 3. 對未量能段做最不利估計
+
+## 公式與成立條件
+
+1. 從通量到密度
+
+   dnₛ=jₛ(E,Ω)dE dΩ/vₛ(E)
+
+   穿越面積的速率要除粒速才成局部數密度。
+
+   條件　方向微分通量採垂直入射面定義
+
+2. 按能量加權
+
+   Uₛ=∫E dnₛ=nₛ⟨E⟩ₛ
+
+   兩粒子群即使數量相同，能量貢獻也可能不同。
+
+   條件　先把每電荷能量換成粒子能量
+
+3. 封閉分組
+
+   h=1−ℓ
+
+   把氫與氦合為 ℓ，其餘量測成分合為 h。
+
+   條件　分母與圖 4 相同
+
+4. 界定優勢
+
+   h/ℓ>(1−b)/b
+
+   由 ℓ 小於 b 得兩軌比值下界約 6.14 與 2.125。
+
+   條件　輕成分為正，採報告的近似界限
+
+5. 壓力測試
+
+   h′=h/(1+u)
+
+   若另有相對已量能量為 u 的純輕成分，降到一半需 u≥2h−1。
+
+   條件　漏量全分給輕離子的極端假設
+
+## 未解與延伸問題
+
+- 若未覆蓋能段偏向質子，至少還要漏掉多少能量才會推翻重離子過半？（編者延伸）
+- 把冷電漿平均質量與高能通量在相同磁殼配對，兩者上升有沒有時間差？（編者延伸）
+
+## 重算範圍
+
+已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。
+
+正常模式下部分氮氧訊號無法分離，合併重成分仍可檢查能量優勢。 來源歸類有物理假設，不能逐粒追蹤來源。
 
 ## 可以推到哪裡
 
@@ -46,6 +112,9 @@ https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/sources/glo
 
 Naritoshi Kitamura, Kazuhiro Yamamoto, Shoichiro Yokota, Satoshi Kasahara 等. Extreme dominance of Earth-origin heavy ions in the intense ring current near the Earth during the May 2024 super geomagnetic storm (2026)。Science Advances 原始研究。核對圖 4 D 至 F 及正文對第 2、3 軌的輕離子能量上界與質量分辨限制。
 https://doi.org/10.1126/sciadv.aee1069
+
+大阪大學. 巨大磁気嵐発達のカギは圧倒的な割合の地球起源重イオン - ResOU (2026)。校方研究說明。大阪大學理學研究科横田勝一郎參與 Kitamura 等的 Arase 環電流研究。
+https://resou.osaka-u.ac.jp/ja/research/2026/20260627_1
 
 Naritoshi Kitamura, Kazuhiro Yamamoto, Shoichiro Yokota, Satoshi Kasahara 等. 開放全文 · 磁暴時地球來源重離子掌握了多少環電流能量 (2026)。同篇公開版本。與主文同一研究，供定位公式與圖表。核對圖 4 D 至 F 及正文對第 2、3 軌的輕離子能量上界與質量分辨限制。
 https://pmc.ncbi.nlm.nih.gov/articles/PMC13308607/

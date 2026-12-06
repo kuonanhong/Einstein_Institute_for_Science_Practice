@@ -12,6 +12,19 @@
 
 壽命決定一次激發後的等待尺度。判斷核自旋要看亮態與暗態光子數分布重疊多少，還要計入製備不純、收光損失和讀出期間的翻轉。
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-006) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-006.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-006.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-006.vtt)
+
+- 0:00 研究問題
+- 0:25 研究證據
+- 0:55 逐步推導
+- 2:40 數值核對
+- 3:37 證據限制
+- 3:53 延伸研究
+- 4:02 自我測驗
+- 4:18 解答與來源
+
 ## 研究與證據
 
 Alexander Ulanowski、Johannes Früh 等署名 TUM 物理系與慕尼黑量子科技中心。
@@ -25,6 +38,59 @@ Alexander Ulanowski、Johannes Früh 等署名 TUM 物理系與慕尼黑量子�
 2. 再問同一輪激發能否維持原核自旋。若中途翻轉，亮暗兩群就會混合。
 
 3. 最後把門檻放回兩張實測直方圖。只有同時知道兩種錯誤，才知道讀出可否可靠使用。
+
+## 公式與成立條件
+
+1. 由存活機率求速率比
+
+   p(t)=exp(−Γt)，Γc/Γ₀=τ₀/τc=95
+
+   對 dp/dt=−Γp 積分，令 p=e⁻¹ 讀出 τ。兩個數字需用相同時間單位。
+
+   條件　以單一有效指數描述激發態衰減。
+
+2. 估算腔增加的通道
+
+   β增=(Γc−Γ₀)/Γc=1−1/95
+
+   把原來所有通道的速率扣除，約 98.95% 歸於新增衰減。還要乘逃逸與收集效率才能估計可用訊號。
+
+   條件　原通道速率維持不變，增量全歸腔耦合。
+
+3. 把暗計數換成事件數
+
+   λ=43.9 s⁻¹ × ΣⱼΔtⱼ
+
+   累加各次開窗時間才得到期望背景。平均一筆暗計數需累積開窗約 22.78 ms。
+
+   條件　暗計數平穩，另有殘餘螢光時需額外建模。
+
+4. 推導純背景誤判率
+
+   P(K≥5∣D)=1−exp(−λ) Σᵢ₌₀⁴ λⁱ/i!
+
+   把零至四筆的 Poisson 機率由一扣除，可作為純儀器背景基準。若尾端過厚，可改用含自旋跳轉的隱藏狀態模型。
+
+   條件　只在暗態沒有其他光源且計數獨立時成立。
+
+5. 由兩張直方圖選門檻
+
+   F(h)=min{P(K≥h∣B),P(K<h∣D)}
+
+   門檻升高會減少假亮，卻增加漏亮。依正文較小成功率的定義，逐一比較整數 h 並於留出序列驗證。
+
+   條件　兩類標記依製備程序指定，保留製備失誤對整體結果的影響。
+
+## 未解與延伸問題
+
+- 在固定總量測時間下，依即時計數提早停止可否提高較差類別的成功率？（編者延伸）
+- 若腔共振漂移與翻轉同時存在，加入獨立共振紀錄能否分離兩種誤差？（編者延伸）
+
+## 重算範圍
+
+以公開壽命及暗計數率換算速率比、條件式新增占比與一筆背景的平均開窗時間。未重擬讀出保真度。 其餘研究流程尚待執行。
+
+每序列用 110 個激發脈衝，至少 5 筆計數判為亮態。作者報告讀出保真度約 91±2%，另用動態解耦使核自旋相干超過 0.2 s。 製備誤差未扣除。比較圖說與正文時須分列兩態成功率、平均值和較小值。
 
 ## 可以推到哪裡
 
@@ -55,5 +121,8 @@ https://doi.org/10.1038/s41586-024-07252-z
 
 Marianne Le Dantec, Miloš Rančić, Sen Lin, Eric Billaud 等. Twenty-three–millisecond electron spin coherence of erbium ions in a natural-abundance crystal (2021)。Science Advances · 延伸文獻。由主文參考資料第 42 筆追溯，核對原文引用脈絡與 Crossref 書目。此處只用於延伸閱讀。
 https://doi.org/10.1126/sciadv.abj9786
+
+. mediaTUM 鉺核自旋量測資料。論文所列公開入口。依主文資料或程式可用性聲明定位。未驗收外部檔案，版本與授權以典藏為準。
+https://doi.org/10.14459/2026mp1851784
 
 完整推導與未解問題 https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/frontier/G10-006

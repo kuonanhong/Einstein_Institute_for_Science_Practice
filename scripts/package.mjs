@@ -3,6 +3,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {validate} from './validate.mjs';
+import {lectureFiles} from './lectures.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const data=validate();
 if(!fs.existsSync(path.join(root,'dist/index.html')))throw new Error('Run npm run build first');
@@ -20,6 +21,9 @@ for namepart in allowed:
     p=root/namepart
     if p.is_dir(): shutil.copytree(p,dest/namepart,ignore=shutil.ignore_patterns('__pycache__','*.pyc','.DS_Store'))
     elif p.exists(): shutil.copy2(p,dest/namepart)
+for file in ${JSON.stringify(lectureFiles(data.researchDossiers))}:
+    (dest/file).parent.mkdir(parents=True,exist_ok=True)
+    shutil.copy2(root/file,dest/file)
 for image in ['batch01-v4-desktop.jpg','batch01-v4-mobile.jpg','global-v4.1-desktop.jpg','global-v4.1-mobile.jpg']:
     p=root/'artifacts'/image
     if p.exists():

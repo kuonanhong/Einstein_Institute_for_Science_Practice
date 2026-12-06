@@ -35,3 +35,41 @@
 .edition-filters .search-wrap { flex: 1 1 240px; min-width: 0; }
 .edition-filters select { max-width: 100%; min-width: 0; }
 .edition-filters output { color: var(--forest); font-size: .92rem; }
+
+/* Lecture players share one layout on the card and in the full research guide. */
+[data-nav="videos"][hidden], .lecture-status[hidden] { display: none; }
+.lecture-badge {
+  display: inline-flex; align-items: center; gap: .45rem; align-self: flex-start;
+  padding: .42rem .75rem; border-radius: 1.2rem; background: #e2efeb;
+  color: #144e47; font-size: .85rem; font-weight: 600; text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+.lecture-badge:hover, .lecture-badge:focus-visible { text-decoration: underline; }
+.lecture-heading, .lecture-links { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1rem; }
+.lecture-heading { margin-bottom: .9rem; }
+.lecture .lecture-heading h2 { margin: 0; }
+.lecture-heading span { font-size: .92rem; color: var(--muted); }
+.lecture-heading a { margin-left: auto; }
+.lecture video {
+  display: block; width: 100%; max-height: 70vh; aspect-ratio: 16/9;
+  object-fit: contain; border-radius: .65rem; background: #122829;
+}
+.lecture .lecture-chapters {
+  list-style: none; margin: 1rem 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap: .45rem;
+}
+.lecture .lecture-chapters li { margin: 0; padding: 0; min-width: 0; }
+.lecture-chapters button {
+  width: 100%; height: 100%; min-height: 44px; padding: .6rem .8rem; border: 1px solid var(--line);
+  border-radius: .45rem; background: white; color: #173e3c; cursor: pointer;
+  display: flex; gap: .8rem; text-align: left; font: inherit; font-size: .92rem;
+  line-height: 1.55; overflow-wrap: anywhere;
+}
+.lecture-chapters button span { flex-shrink: 0; font-variant-numeric: tabular-nums; font-weight: 600; }
+.lecture-chapters button:hover { border-color: #246057; }
+.lecture-chapters button[aria-current="true"] { background: #174d47; border-color: #174d47; color: white; }
+.lecture-chapters button:focus-visible { outline: 3px solid #ad6504; outline-offset: 2px; }
+.lecture-links { padding-block: .4rem; }
+.lecture .lecture-status { padding: .6rem .8rem; background: #fff2da; color: #623800; }
+@media print { .lecture video, .lecture-status, .lecture-chapters { display: none !important; } }
+.knowledge-detail .card-formula{padding:1rem;background:#edf5f4;color:#133a41;border-left:4px solid #08726e;overflow-wrap:anywhere;white-space:pre-wrap}

@@ -66,6 +66,19 @@ Orientation tomography of lanthanide-doped nanoprobes by polarization-resolved m
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-001) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-001.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-001.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-001.vtt)
+
+- 0:00 研究問題
+- 0:25 研究證據
+- 0:56 逐步推導
+- 2:34 數值核對
+- 3:20 證據限制
+- 3:33 延伸研究
+- 3:42 自我測驗
+- 3:58 解答與來源
+
 ## 研究問題
 
 從同一方向觀察奈米棒，怎麼區分整群傾斜與排列鬆散？
@@ -254,6 +267,19 @@ Tropical origins of the recent trends in Northern Hemisphere wintertime jet stre
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-002) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-002.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-002.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-002.vtt)
+
+- 0:00 研究問題
+- 0:25 研究證據
+- 1:09 逐步推導
+- 2:53 數值核對
+- 3:41 證據限制
+- 3:56 延伸研究
+- 4:05 自我測驗
+- 4:24 解答與來源
+
 ## 研究問題
 
 北太平洋持續強降水變多，怎麼判斷冬季噴流的改變有多少來自事件頻率？
@@ -437,6 +463,19 @@ The carbon nanotube gatemon qubit
 
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-003) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-003.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-003.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-003.vtt)
+
+- 0:00 研究問題
+- 0:28 研究證據
+- 1:02 逐步推導
+- 2:49 數值核對
+- 3:38 證據限制
+- 3:53 延伸研究
+- 4:01 自我測驗
+- 4:13 解答與來源
 
 ## 研究問題
 
@@ -622,6 +661,19 @@ Graded phononic metamaterials based on scalable microfabrication and design
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-004) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-004.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-004.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-004.vtt)
+
+- 0:00 研究問題
+- 0:26 研究證據
+- 0:57 逐步推導
+- 2:39 數值核對
+- 3:38 證據限制
+- 3:54 延伸研究
+- 4:02 自我測驗
+- 4:16 解答與來源
+
 ## 研究問題
 
 為何只在 750 kHz 設計的彈性波導，能在更寬頻帶維持八字形路徑？
@@ -805,6 +857,19 @@ Origin, evolution, and fate of Titan’s polar clouds
 
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-005) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-005.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-005.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-005.vtt)
+
+- 0:00 研究問題
+- 0:25 研究證據
+- 1:01 逐步推導
+- 2:45 數值核對
+- 3:41 證據限制
+- 3:55 延伸研究
+- 4:04 自我測驗
+- 4:22 解答與來源
 
 ## 研究問題
 
@@ -994,6 +1059,19 @@ Cavity-enhanced optical readout and control of nuclear spin qubits
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-006) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-006.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-006.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-006.vtt)
+
+- 0:00 研究問題
+- 0:25 研究證據
+- 0:55 逐步推導
+- 2:40 數值核對
+- 3:37 證據限制
+- 3:53 延伸研究
+- 4:02 自我測驗
+- 4:18 解答與來源
+
 ## 研究問題
 
 光腔把鉺離子的衰減加快 95 倍，為什麼仍要實測核自旋讀出錯誤？
@@ -1177,6 +1255,19 @@ Quantum sensing with spin defects in boron nitride nanotubes
 機構 ni2026-083：Roberto Rizzato、Andrea Alberdi Hidalgo 等署名 TUM 自然科學學院化學系。 [1](<https://doi.org/10.1038/s41467-025-67538-2>) [2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC12722255/>)
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-007) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-007.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-007.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-007.vtt)
+
+- 0:00 研究問題
+- 0:24 研究證據
+- 1:00 逐步推導
+- 2:48 數值核對
+- 3:35 證據限制
+- 3:52 延伸研究
+- 4:00 自我測驗
+- 4:16 解答與來源
 
 ## 研究問題
 
@@ -1362,6 +1453,19 @@ Quantum teleportation with dissimilar quantum dots over a hybrid quantum network
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-008) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-008.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-008.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-008.vtt)
+
+- 0:00 研究問題
+- 0:27 研究證據
+- 1:04 逐步推導
+- 2:51 數值核對
+- 3:47 證據限制
+- 4:09 延伸研究
+- 4:18 自我測驗
+- 4:32 解答與來源
+
 ## 研究問題
 
 兩顆不同量子點完成傳態時，為什麼要把保真度和每秒成功次數一起讀？
@@ -1541,6 +1645,19 @@ Uncertainties too large to predict tipping times of major Earth system component
 機構 ni2026-083：Maya Ben-Yami、Andreas Morr 等署名 TUM 工程與設計學院地球系統模擬團隊。 [1](<https://doi.org/10.1126/sciadv.adl4841>) [2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC11296338/>)
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-009) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-009.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-009.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-009.vtt)
+
+- 0:00 研究問題
+- 0:24 研究證據
+- 0:56 逐步推導
+- 2:39 數值核對
+- 3:36 證據限制
+- 3:53 延伸研究
+- 4:00 自我測驗
+- 4:14 解答與來源
 
 ## 研究問題
 
@@ -1730,6 +1847,19 @@ Evidence for preferred propagating terrestrial heatwave pathways due to Rossby w
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-010) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-010.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-010.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-010.vtt)
+
+- 0:00 研究問題
+- 0:21 研究證據
+- 0:57 逐步推導
+- 2:46 數值核對
+- 3:32 證據限制
+- 3:50 延伸研究
+- 3:57 自我測驗
+- 4:12 解答與來源
+
 ## 研究問題
 
 上游出現熱浪後，下游一週內也變熱的機率該怎麼讀？
@@ -1914,6 +2044,19 @@ Quantum light drives electrons strongly at metal needle tips
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-011) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-011.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-011.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-011.vtt)
+
+- 0:00 研究問題
+- 0:24 研究證據
+- 0:56 逐步推導
+- 2:45 數值核對
+- 3:36 證據限制
+- 3:54 延伸研究
+- 4:02 自我測驗
+- 4:17 解答與來源
+
 ## 研究問題
 
 平均電場為零的壓縮真空，如何在金屬尖端留下高能電子平台？
@@ -2093,6 +2236,19 @@ On predictability of slip, rupture geometry, and speed of the 2025 M7.8 Mandalay
 機構 ni2026-105：Thomas Ulrich、Mathilde Marchandon 等署名 LMU 地球與環境科學系。 [1](<https://doi.org/10.1038/s41467-026-77203-x>) [2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC13669319/>)
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-012) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-012.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-012.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-012.vtt)
+
+- 0:00 研究問題
+- 0:27 研究證據
+- 0:56 逐步推導
+- 2:40 數值核對
+- 3:38 證據限制
+- 3:54 延伸研究
+- 4:02 自我測驗
+- 4:16 解答與來源
 
 ## 研究問題
 
@@ -2282,6 +2438,19 @@ Spatially resolved photocatalytic active sites and quantum efficiency in a 2D se
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-013) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-013.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-013.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-013.vtt)
+
+- 0:00 研究問題
+- 0:25 研究證據
+- 0:58 逐步推導
+- 2:39 數值核對
+- 3:30 證據限制
+- 3:47 延伸研究
+- 3:55 自我測驗
+- 4:12 解答與來源
+
 ## 研究問題
 
 同一個二硫化鉬角落，為什麼換一個效率分母，最佳激發波段就反轉？
@@ -2465,6 +2634,19 @@ Sustained ash emission during lava effusion is a hidden volcanic hazard of silic
 機構 ni2026-105：Fabian B. Wadsworth 署名 LMU 地球與環境科學系。 [1](<https://doi.org/10.1038/s41467-026-76464-w>) [2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC13547391/>)
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-014) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-014.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-014.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-014.vtt)
+
+- 0:00 研究問題
+- 0:22 研究證據
+- 0:55 逐步推導
+- 2:42 數值核對
+- 3:34 證據限制
+- 3:53 延伸研究
+- 4:01 自我測驗
+- 4:14 解答與來源
 
 ## 研究問題
 
@@ -2650,6 +2832,19 @@ Emerging climate impact on carbon sinks in a consolidated carbon budget
 狀態：已查讀期刊全文並執行局部數值核對。完整研究列為後續實作。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-015) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-015.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-015.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-015.vtt)
+
+- 0:00 研究問題
+- 0:27 研究證據
+- 0:59 逐步推導
+- 2:46 數值核對
+- 3:40 證據限制
+- 3:59 延伸研究
+- 4:06 自我測驗
+- 4:21 解答與來源
+
 ## 研究問題
 
 全球碳收支修訂後，為何表中各欄相加與公布殘差差了 0.08 GtC/年？
@@ -2834,6 +3029,19 @@ Quantum jumps of sound
 狀態：已核算聲子奇偶等待時間、兩種壽命的循環數及指數近似。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-016) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-016.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-016.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-016.vtt)
+
+- 0:00 研究問題
+- 0:20 研究證據
+- 0:40 逐步推導
+- 2:09 數值核對
+- 2:30 證據限制
+- 2:34 延伸研究
+- 2:42 自我測驗
+- 2:57 解答與來源
+
 ## 研究問題
 
 為何 175 輪和 54 輪都合理？
@@ -3013,6 +3221,19 @@ Attosecond response of molecules to impulsive ionization
 狀態：已核算圖四經驗衰減項的半衰時間與五飛秒殘餘幅度。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-017) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-017.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-017.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-017.vtt)
+
+- 0:00 研究問題
+- 0:23 研究證據
+- 0:40 逐步推導
+- 2:07 數值核對
+- 2:29 證據限制
+- 2:34 延伸研究
+- 2:40 自我測驗
+- 2:52 解答與來源
+
 ## 研究問題
 
 6.8 fs 能直接當作電子相干壽命嗎？
@@ -3191,6 +3412,19 @@ Evaluating space-based methane detection through a one-year blind test
 機構 ni2026-021：Reuland 等的史丹佛團隊設計亞利桑那單盲試驗，分開計量排放與團隊判讀。 [1](<https://doi.org/10.1038/s41586-026-11115-0>) [2](<https://news.stanford.edu/stories/2026/10/satellites-methane-emissions-test>)
 狀態：已從圖二工作表重算 GHGSat，另算假設盛行率 1% 的情境。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-018) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-018.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-018.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-018.vtt)
+
+- 0:00 研究問題
+- 0:23 研究證據
+- 0:40 逐步推導
+- 2:10 數值核對
+- 2:32 證據限制
+- 2:36 延伸研究
+- 2:43 自我測驗
+- 2:55 解答與來源
 
 ## 研究問題
 
@@ -3376,6 +3610,19 @@ An Evolving Cosmic Shoreline and Sandbar Bounding the Rocky Airless Valley
 狀態：已積分作者稿式一至四的比例歷史，採五十億年比較窗。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-019) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-019.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-019.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-019.vtt)
+
+- 0:00 研究問題
+- 0:22 研究證據
+- 0:39 逐步推導
+- 2:13 數值核對
+- 2:36 證據限制
+- 2:39 延伸研究
+- 2:48 自我測驗
+- 3:01 解答與來源
+
 ## 研究問題
 
 如何讓強照射行星保有可見氣體？
@@ -3554,6 +3801,19 @@ Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (L
 機構 ni2026-021：LZ 合作團隊含史丹佛 KIPAC 與 SLAC，期刊作者名單列多機構共同成果。 [1](<https://doi.org/10.1103/4dyc-z8zf>) [2](<https://www6.slac.stanford.edu/news/2024-08-28-lz-experiment-sets-new-record-search-dark-matter>)
 狀態：已核算表一總量差距及近似標準化殘差。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-020) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-020.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-020.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-020.vtt)
+
+- 0:00 研究問題
+- 0:21 研究證據
+- 0:38 逐步推導
+- 2:11 數值核對
+- 2:39 證據限制
+- 2:42 延伸研究
+- 2:48 自我測驗
+- 2:59 解答與來源
 
 ## 研究問題
 
@@ -3734,6 +3994,19 @@ Dendrite initiation and deflection in biaxially stressed solid electrolytes
 狀態：已按補充圖 S21 核算理想通電時間與初段電量。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-021) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-021.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-021.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-021.vtt)
+
+- 0:00 研究問題
+- 0:19 研究證據
+- 0:36 逐步推導
+- 2:09 數值核對
+- 2:36 證據限制
+- 2:40 延伸研究
+- 2:47 自我測驗
+- 2:59 解答與來源
+
 ## 研究問題
 
 無短路如何與大量枝晶並存？
@@ -3912,6 +4185,19 @@ Two-component exciton condensates in an electron–hole bilayer
 機構 ni2026-025：Qi 等署名柏克萊物理系與勞倫斯柏克萊國家實驗室。 [1](<https://doi.org/10.1038/s41586-026-10636-y>) [2](<https://physics.berkeley.edu/news/scientists-reveal-hidden-structure-quantum-fluid>)
 狀態：已用作者稿式一重算單、雙分量溫標。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-022) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-022.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-022.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-022.vtt)
+
+- 0:00 研究問題
+- 0:20 研究證據
+- 0:39 逐步推導
+- 2:13 數值核對
+- 2:30 證據限制
+- 2:36 延伸研究
+- 2:43 自我測驗
+- 2:56 解答與來源
 
 ## 研究問題
 
@@ -4092,6 +4378,19 @@ The Most Luminous Known Fast Blue Optical Transient AT 2024wpp: Unprecedented Ev
 狀態：已重算作者稿表一能量差、占比與平均光度。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-023) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-023.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-023.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-023.vtt)
+
+- 0:00 研究問題
+- 0:25 研究證據
+- 0:41 逐步推導
+- 2:19 數值核對
+- 2:39 證據限制
+- 2:44 延伸研究
+- 2:53 自我測驗
+- 3:05 解答與來源
+
 ## 研究問題
 
 把表一兩個分量相加就精確等於引擎能量嗎？
@@ -4270,6 +4569,19 @@ Multigas adsorption with single-site cooperativity in a metal–organic framewor
 機構 ni2026-025：Carsch 等的跨機構研究包含柏克萊化學團隊與勞倫斯柏克萊國家實驗室。 [1](<https://doi.org/10.1126/science.ady2607>) [2](<https://chemistry.berkeley.edu/news/breakthrough-material-captures-industrial-gases-twice-efficiently>)
 狀態：已由論文擬合值推算條件式單佔比例及雙佔容量對應的中心密度。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-024) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-024.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-024.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-024.vtt)
+
+- 0:00 研究問題
+- 0:23 研究證據
+- 0:44 逐步推導
+- 2:17 數值核對
+- 2:39 證據限制
+- 2:43 延伸研究
+- 2:49 自我測驗
+- 3:03 解答與來源
 
 ## 研究問題
 
@@ -4455,6 +4767,19 @@ Thermally driven CO2 adsorption/desorption and its effect on soil respiration
 狀態：已核算圖三容量的碳質量換算及兩種材料的量級比。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-025) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-025.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-025.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-025.vtt)
+
+- 0:00 研究問題
+- 0:19 研究證據
+- 0:37 逐步推導
+- 2:13 數值核對
+- 2:32 證據限制
+- 2:36 延伸研究
+- 2:43 自我測驗
+- 2:56 解答與來源
+
 ## 研究問題
 
 夜間負通量能當成長期碳匯嗎？
@@ -4638,6 +4963,19 @@ Breakthrough Listen Observations of 3I/ATLAS with the Green Bank Telescope at 1�
 機構 ni2026-025：柏克萊 Breakthrough Listen 團隊公開 Green Bank 觀測報告及各頻段資料。 [1](<https://doi.org/10.3847/2515-5172/ae3083>) [2](<https://seti.berkeley.edu/atlas/>)
 狀態：已按式一與二核算理想效率下的功率範圍。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-026) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-026.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-026.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-026.vtt)
+
+- 0:00 研究問題
+- 0:23 研究證據
+- 0:42 逐步推導
+- 2:18 數值核對
+- 2:36 證據限制
+- 2:41 延伸研究
+- 2:49 自我測驗
+- 3:01 解答與來源
 
 ## 研究問題
 
@@ -4823,6 +5161,19 @@ Short-range excitonic correlations and enhanced excitonic susceptibility in 1T-T
 狀態：已按圖四泵浦值核算兩組低背景極限比。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-027) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-027.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-027.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-027.vtt)
+
+- 0:00 研究問題
+- 0:22 研究證據
+- 0:42 逐步推導
+- 2:20 數值核對
+- 2:40 證據限制
+- 2:46 延伸研究
+- 2:53 自我測驗
+- 3:07 解答與來源
+
 ## 研究問題
 
 為何不能直接把兩條初始時間相除檢驗平方根律？
@@ -5001,6 +5352,19 @@ Joint neutrino oscillation analysis from the T2K and NOvA experiments
 機構 ni2026-016：東京大學宇宙線研究所參與 T2K 與超級神岡，聯合結果同時使用美國 NOvA。 [1](<https://doi.org/10.1038/s41586-025-09599-3>) [2](<https://www.icrr.u-tokyo.ac.jp/en/news/17245/>)
 狀態：已核算指定推論。用兩種排序的中心值與兩條基線核算第一次真空極值能量。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-028) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-028.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-028.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-028.vtt)
+
+- 0:00 研究問題
+- 0:24 研究證據
+- 0:40 逐步推導
+- 2:13 數值核對
+- 2:39 證據限制
+- 2:47 延伸研究
+- 2:57 自我測驗
+- 3:10 解答與來源
 
 ## 研究問題
 
@@ -5186,6 +5550,19 @@ Reconstructing the aqueous environment of the Ryugu parent body through the spec
 狀態：已核算指定推論。逐項重算表 1 的層間離子庫存，並回代電荷平衡。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-029) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-029.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-029.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-029.vtt)
+
+- 0:00 研究問題
+- 0:21 研究證據
+- 0:37 逐步推導
+- 2:04 數值核對
+- 2:26 證據限制
+- 2:31 延伸研究
+- 2:40 自我測驗
+- 2:55 解答與來源
+
 ## 研究問題
 
 為什麼把鈣的交換當量百分比直接當作離子百分比會誤讀小行星的水？
@@ -5366,6 +5743,19 @@ ADF22-WEB: A giant barred spiral starburst galaxy in the z = 3.1 SSA22 protoclus
 機構 ni2026-016：東京大學理學部介紹共同研究者 Kotaro Kohno參與的 SSA22 星系研究。 [1](<https://doi.org/10.1093/pasj/psaf010>) [2](<https://www.s.u-tokyo.ac.jp/en/press/10733/>)
 狀態：已核算指定推論。把表 1 七個波束換成 kpc 雙軸與高斯有效面積。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-030) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-030.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-030.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-030.vtt)
+
+- 0:00 研究問題
+- 0:22 研究證據
+- 0:41 逐步推導
+- 2:12 數值核對
+- 2:36 證據限制
+- 2:42 延伸研究
+- 2:49 自我測驗
+- 3:03 解答與來源
 
 ## 研究問題
 
@@ -5553,6 +5943,19 @@ Decadal seafloor geodesy reveals constantly locked areas and temporal changes in
 狀態：已核算指定推論。重建論文時間窗，另以年度白噪音假設計算斜率相關。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-031) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-031.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-031.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-031.vtt)
+
+- 0:00 研究問題
+- 0:21 研究證據
+- 0:37 逐步推導
+- 2:12 數值核對
+- 2:39 證據限制
+- 2:45 延伸研究
+- 2:53 自我測驗
+- 3:08 解答與來源
+
 ## 研究問題
 
 滑動四年窗連續出現鎖固變化，需要幾次獨立觀測才能支持？
@@ -5739,6 +6142,19 @@ Segmented Trapdoor Fault in Kita‐Ioto Caldera, Japan: Insights From Millimeter
 狀態：已核算指定推論。以圖 4 峰值擬合單一倍率，檢查殘差正交。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-032) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-032.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-032.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-032.vtt)
+
+- 0:00 研究問題
+- 0:21 研究證據
+- 0:38 逐步推導
+- 2:14 數值核對
+- 2:34 證據限制
+- 2:39 延伸研究
+- 2:46 自我測驗
+- 3:00 解答與來源
+
 ## 研究問題
 
 兩次事件在兩個測網的疊加振幅都變大，就能說斷層只改變滑移量嗎？
@@ -5923,6 +6339,19 @@ Sequential high-density radiocarbon dating to detect invisible event layers in m
 機構 ni2026-016：東京大學團隊在熊野灘岩芯進行高密度放射性碳定年。 [1](<https://doi.org/10.1017/RDC.2026.10255>) [2](<https://www.u-tokyo.ac.jp/focus/en/press/z0508_00482.html>)
 狀態：已核算指定推論。逐對計算表 1 頂部八片的傳統碳年差與分析誤差。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-033) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-033.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-033.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-033.vtt)
+
+- 0:00 研究問題
+- 0:21 研究證據
+- 0:36 逐步推導
+- 2:14 數值核對
+- 2:34 證據限制
+- 2:40 延伸研究
+- 2:49 自我測驗
+- 3:01 解答與來源
 
 ## 研究問題
 
@@ -6115,6 +6544,19 @@ Solar neutrino measurements using the full data period of Super-Kamiokande-IV
 狀態：已核算指定推論。核對表 I 總天數、第四期淨率及條件式曝光收益。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-034) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-034.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-034.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-034.vtt)
+
+- 0:00 研究問題
+- 0:20 研究證據
+- 0:37 逐步推導
+- 2:17 數值核對
+- 2:47 證據限制
+- 2:54 延伸研究
+- 3:03 自我測驗
+- 3:17 解答與來源
+
 ## 研究問題
 
 第四期累積六萬多個訊號後，再多一倍觀測時間能改善多少通量精度？
@@ -6296,6 +6738,19 @@ XRISM Time-resolved Fe Kα Spectroscopy of NGC 4395: Time-variable Inner-disk Em
 狀態：已核算指定推論。由表 1 十列 C 與自由度重算資訊準則，逐列比對刊列值。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-035) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-035.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-035.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-035.vtt)
+
+- 0:00 研究問題
+- 0:21 研究證據
+- 0:35 逐步推導
+- 2:14 數值核對
+- 2:45 證據限制
+- 2:52 延伸研究
+- 3:01 自我測驗
+- 3:15 解答與來源
+
 ## 研究問題
 
 資料明顯偏好增加寬線，是否也同樣精確地選出了發射盤外半徑？
@@ -6475,6 +6930,19 @@ Possible time-variable iron-Kα emission in the circumnuclear region of the Circ
 機構 ni2026-094：大阪大學理學研究科宮本愛子、川室太希等比較圓規座星系的空間分區光譜。 [1](<https://doi.org/10.1093/pasj/psag002>) [2](<https://resou.osaka-u.ac.jp/ja/research/2026/20260302_1>)
 狀態：已核算指定推論。用表 2 前兩期中心值核算東西雙比與隱含連續譜比。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-036) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-036.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-036.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-036.vtt)
+
+- 0:00 研究問題
+- 0:21 研究證據
+- 0:36 逐步推導
+- 2:16 數值核對
+- 2:44 證據限制
+- 2:50 延伸研究
+- 2:58 自我測驗
+- 3:12 解答與來源
 
 ## 研究問題
 
@@ -6656,6 +7124,19 @@ Extreme dominance of Earth-origin heavy ions in the intense ring current near th
 狀態：已核算指定推論。由圖 4 正文上界重算兩軌重輕能量比，另測試純輕漏量情境。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-037) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-037.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-037.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-037.vtt)
+
+- 0:00 研究問題
+- 0:20 研究證據
+- 0:40 逐步推導
+- 2:15 數值核對
+- 2:38 證據限制
+- 2:42 延伸研究
+- 2:50 自我測驗
+- 3:06 解答與來源
+
 ## 研究問題
 
 為何不能把重離子占環電流能量的比例直接當作氧離子數量比例？
@@ -6836,6 +7317,19 @@ Extreme O⁺ enrichment in the deep inner magnetosphere: the May 2024 geomagneti
 機構 ni2026-094：九州大學 Obana 與大阪大學理學研究科横田勝一郎等結合地面磁力計及 Arase 衛星。 [1](<https://doi.org/10.1186/s40623-026-02452-5>) [2](<https://resou.osaka-u.ac.jp/ja/research/2026/20260618_1>)
 狀態：已核算指定推論。用正文密度區間推算固定場形頻率，再以刻意錯配示範物理界限。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-038) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-038.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-038.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-038.vtt)
+
+- 0:00 研究問題
+- 0:21 研究證據
+- 0:36 逐步推導
+- 2:10 數值核對
+- 2:44 證據限制
+- 2:51 延伸研究
+- 2:59 自我測驗
+- 3:15 解答與來源
 
 ## 研究問題
 
@@ -7023,6 +7517,19 @@ Observation of Shapiro Steps in the Charge Density Wave State Induced by Strain 
 狀態：已核算指定推論。由圖 2、3 近似值核算聲功率比例與兩階有效電荷。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-039) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-039.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-039.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-039.vtt)
+
+- 0:00 研究問題
+- 0:22 研究證據
+- 0:38 逐步推導
+- 2:11 數值核對
+- 2:41 證據限制
+- 2:47 延伸研究
+- 2:55 自我測驗
+- 3:10 解答與來源
+
 ## 研究問題
 
 兩階平台相差約半微安，如何檢驗它們是否對應相同的每週期輸運電荷？
@@ -7203,6 +7710,19 @@ Faster Quantum Algorithm for Multiple Observables Estimation
 機構 ni2026-094：大阪大學量子情報・量子生命研究中心水上渉與東京大學、慶應義塾大學研究者共同提出演算法。 [1](<https://doi.org/10.1103/4c6g-zx6c>) [2](<https://resou.osaka-u.ac.jp/ja/research/2026/20260227_5>)
 狀態：已核算指定推論。用自訂八模式兩粒子例子逐態枚舉，驗算定理 1 的範數因子。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-040) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-040.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-040.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-040.vtt)
+
+- 0:00 研究問題
+- 0:20 研究證據
+- 0:36 逐步推導
+- 2:32 數值核對
+- 2:58 證據限制
+- 3:05 延伸研究
+- 3:14 自我測驗
+- 3:28 解答與來源
 
 ## 研究問題
 
@@ -7395,6 +7915,19 @@ Machine learning evaluation of structural descriptors for supercooled water
 狀態：已核算指定推論。換算表 1 後三個 AUC 下界的每千對逆序當量，另用自訂平手分數核對秩公式。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-041) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-041.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-041.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-041.vtt)
+
+- 0:00 研究問題
+- 0:20 研究證據
+- 0:42 逐步推導
+- 2:38 數值核對
+- 3:08 證據限制
+- 3:16 延伸研究
+- 3:26 自我測驗
+- 3:40 解答與來源
+
 ## 研究問題
 
 用水分子結構分辨兩個溫度時，AUC 達 0.991 究竟保證什麼？
@@ -7585,6 +8118,19 @@ Observation of quantized charge accumulation in a quantum anomalous Hall system
 狀態：查讀公開全文指定段落，已執行局部數值核對。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-042) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-042.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-042.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-042.vtt)
+
+- 0:00 研究問題
+- 0:19 研究證據
+- 0:58 逐步推導
+- 2:23 數值核對
+- 2:38 證據限制
+- 2:46 延伸研究
+- 2:53 自我測驗
+- 3:04 解答與來源
+
 ## 研究問題
 
 磁場振幅相同，低頻測得較少電荷，是否代表拓樸量子化消失？
@@ -7768,6 +8314,19 @@ Almost optimal geometrically local quantum LDPC codes in any dimension
 機構 ni2026-008：原文作者列有 Department of Computer Science and Technology, Tsinghua University, Beijing, People’s Republic of China。此處按共同署名歸類。 [2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC12982749/>) [3](<https://pubmed.ncbi.nlm.nih.gov/41644532/>)
 狀態：查讀公開全文指定段落，已執行局部數值核對。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-043) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-043.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-043.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-043.vtt)
+
+- 0:00 研究問題
+- 0:23 研究證據
+- 1:01 逐步推導
+- 2:51 數值核對
+- 3:13 證據限制
+- 3:26 延伸研究
+- 3:34 自我測驗
+- 3:49 解答與來源
 
 ## 研究問題
 
@@ -7965,6 +8524,19 @@ Superadiabatic topological pumping on photonic chips
 狀態：查讀公開全文指定段落，已執行局部數值核對。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-044) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-044.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-044.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-044.vtt)
+
+- 0:00 研究問題
+- 0:23 研究證據
+- 1:05 逐步推導
+- 2:33 數值核對
+- 2:49 證據限制
+- 3:02 延伸研究
+- 3:10 自我測驗
+- 3:23 解答與來源
+
 ## 研究問題
 
 在單一長度量到近乎完全的邊緣轉移，足以判定傳輸穩健嗎？
@@ -8148,6 +8720,19 @@ Metropolitan-scale ion-photon entanglement via a quantum network node with hybri
 機構 ni2026-008：原文作者列有 Center for Quantum Information, Institute for Interdisciplinary Information Sciences, Tsinghua University, Beijing, China。此處按共同署名歸類。 [2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC12820163/>) [3](<https://pubmed.ncbi.nlm.nih.gov/41353254/>)
 狀態：查讀公開全文指定段落，已執行局部數值核對。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-045) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-045.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-045.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-045.vtt)
+
+- 0:00 研究問題
+- 0:24 研究證據
+- 1:08 逐步推導
+- 2:28 數值核對
+- 2:54 證據限制
+- 3:06 延伸研究
+- 3:13 自我測驗
+- 3:27 解答與來源
 
 ## 研究問題
 
@@ -8337,6 +8922,19 @@ Quantum tomography of a third-order exceptional point in a dissipative trapped i
 狀態：查讀公開全文指定段落，已執行局部數值核對。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-046) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-046.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-046.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-046.vtt)
+
+- 0:00 研究問題
+- 0:22 研究證據
+- 1:08 逐步推導
+- 2:30 數值核對
+- 2:47 證據限制
+- 2:58 延伸研究
+- 3:07 自我測驗
+- 3:20 解答與來源
+
 ## 研究問題
 
 三條譜線重合為何不足以認定三階例外點？
@@ -8524,6 +9122,19 @@ Generalised quantum computational spectroscopy on a quantum chip
 機構 ni2026-006：原文作者列有 State Key Laboratory for Mesoscopic Physics, School of Physics, Peking University, Beijing, China。此處按共同署名歸類。 [2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC13486694/>) [3](<https://pubmed.ncbi.nlm.nih.gov/42443169/>)
 狀態：查讀公開全文指定段落，已執行局部數值核對。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-047) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-047.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-047.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-047.vtt)
+
+- 0:00 研究問題
+- 0:22 研究證據
+- 1:01 逐步推導
+- 2:31 數值核對
+- 2:50 證據限制
+- 3:00 延伸研究
+- 3:07 自我測驗
+- 3:21 解答與來源
 
 ## 研究問題
 
@@ -8713,6 +9324,19 @@ Probing universal phase diagram of dimensional crossover with an atomic quantum 
 狀態：查讀公開全文指定段落，已執行局部數值核對。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-048) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-048.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-048.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-048.vtt)
+
+- 0:00 研究問題
+- 0:23 研究證據
+- 1:06 逐步推導
+- 2:26 數值核對
+- 2:45 證據限制
+- 2:57 延伸研究
+- 3:04 自我測驗
+- 3:16 解答與來源
+
 ## 研究問題
 
 中央動量窗內的粒子比例下降，是否足以判定某方向失去量子相干？
@@ -8901,6 +9525,19 @@ Highly sensitive microphones based on large freestanding reduced graphene oxide 
 狀態：查讀公開全文指定段落，已執行局部數值核對。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-049) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-049.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-049.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-049.vtt)
+
+- 0:00 研究問題
+- 0:22 研究證據
+- 1:01 逐步推導
+- 2:23 數值核對
+- 2:45 證據限制
+- 2:59 延伸研究
+- 3:05 自我測驗
+- 3:21 解答與來源
+
 ## 研究問題
 
 大口徑薄膜的高位移響應，能直接推知麥克風頻寬嗎？
@@ -9084,6 +9721,19 @@ Biodiversity buffers forest ecosystems from compound climate extremes
 機構 ni2026-006：原文作者列有 Institute of Ecology, College of Urban and Environmental Science and Key Laboratory for Earth Surface Processes of the Ministry of Education, Peking University, Beijing, China。此處按共同署名歸類。 [2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC13486676/>) [3](<https://pubmed.ncbi.nlm.nih.gov/42443190/>)
 狀態：查讀公開全文指定段落，已執行局部數值核對。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-050) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-050.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-050.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-050.vtt)
+
+- 0:00 研究問題
+- 0:25 研究證據
+- 1:11 逐步推導
+- 2:36 數值核對
+- 3:02 證據限制
+- 3:15 延伸研究
+- 3:22 自我測驗
+- 3:39 解答與來源
 
 ## 研究問題
 
@@ -9278,6 +9928,19 @@ Phonon-scattering-induced linear magnetoresistance in the quantum limit up to ro
 狀態：查讀公開全文指定段落，已執行局部數值核對。
 查核：2026-12-06
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-051) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-051.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-051.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-051.vtt)
+
+- 0:00 研究問題
+- 0:20 研究證據
+- 1:08 逐步推導
+- 2:37 數值核對
+- 3:04 證據限制
+- 3:17 延伸研究
+- 3:25 自我測驗
+- 3:40 解答與來源
+
 ## 研究問題
 
 最低激發能大於熱能，能否直接算出最低朗道帶的載子比例？
@@ -9466,6 +10129,19 @@ Global-scale variability of glacier velocity and mass loss across terminus envir
 機構 ni2026-022：原文作者列有 Laboratory of Hydraulics, Hydrology and Glaciology (VAW), ETH Zurich, Zurich, Switzerland。此處按共同署名歸類。 [2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC13694695/>) [3](<https://pubmed.ncbi.nlm.nih.gov/42919840/>)
 狀態：已從公開逐冰川資料重算圖 1，圖 4a 獨立重擬有差距。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-052) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-052.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-052.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-052.vtt)
+
+- 0:00 研究問題
+- 0:23 研究證據
+- 1:12 逐步推導
+- 3:13 數值核對
+- 4:13 證據限制
+- 4:42 延伸研究
+- 4:50 自我測驗
+- 5:04 解答與來源
 
 ## 研究問題
 
@@ -9696,6 +10372,19 @@ Coherent control of quantum-dot spins with cyclic optical transitions
 機構 ni2026-027：原文作者列有 Cavendish Laboratory, University of Cambridge, Cambridge, United Kingdom。此處按共同署名歸類。 [2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC13444142/>) [3](<https://pubmed.ncbi.nlm.nih.gov/42343074/>)
 狀態：查讀公開全文指定段落，已執行局部數值核對。
 查核：2026-12-06
+
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-053) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-053.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-053.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-053.vtt)
+
+- 0:00 研究問題
+- 0:25 研究證據
+- 0:55 逐步推導
+- 2:22 數值核對
+- 2:44 證據限制
+- 2:58 延伸研究
+- 3:06 自我測驗
+- 3:21 解答與來源
 
 ## 研究問題
 

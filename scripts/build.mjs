@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {createRequire} from 'node:module';
 import {execFileSync} from 'node:child_process';
 import {validate} from './validate.mjs';
+import {lectureFiles} from './lectures.mjs';
 const require=createRequire(import.meta.url), C=require('../assets/core.js');
 const R=require('../assets/research-core.js');
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -35,12 +36,14 @@ const anthology=ds=>ds.map(d=>R.markdown(d,data.practiceResults,data.originalRep
 for(const {id,label,seminars=[]} of data.globalCollections){
   const dossiers=globalDossiers.filter(d=>d.collectionId===id);
   const site='https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/';
+  const hasLectures=dossiers.some(d=>d.lecture);
   const readingList=dossiers.map(d=>{
     const paper=d.sources.find(s=>['paper','preprint'].includes(s.type));
     return {
       id:d.id,institution:d.institutionName,year:paper.year,paper:paper.title,authors:paper.authors,
       doi:paper.doi,url:paper.url,question:d.researchQuestion,guide:site+'#/frontier/'+d.id,
       card:d.knowledgeCard?site+'#/cards/'+d.id:'',check:d.reproduction.tableCheck?.summary,
+      ...(hasLectures?{video:d.lecture?new URL(d.lecture.url,site).href:'',transcript:d.lecture?site+d.lecture.transcript:'',captions:d.lecture?site+d.lecture.captions:''}:{}),
       steps:d.derivation.length,references:d.sources.length
     };
   });
@@ -106,6 +109,11 @@ with ZipFile('exports/global-source-materials.zip','w',ZIP_DEFLATED) as z:
 const dist=path.join(root,'dist');fs.rmSync(dist,{recursive:true,force:true});fs.mkdirSync(dist,{recursive:true});
 for(const name of ['index.html','.nojekyll','assets','data','docs','exports','practices','reproductions','reports','sources','README.md']){
   const source=path.join(root,name);if(fs.existsSync(source))fs.cpSync(source,path.join(dist,name),{recursive:true,filter:p=>!p.includes('__pycache__')&&!p.endsWith('.pyc')});
+}
+// Publish only listed companions and same-site videos, never unrelated local media.
+for(const file of lectureFiles(data.researchDossiers)){
+  fs.mkdirSync(path.dirname(path.join(dist,file)),{recursive:true});
+  fs.copyFileSync(path.join(root,file),path.join(dist,file));
 }
 for(const name of ['batch01-v4-desktop.jpg','batch01-v4-mobile.jpg','global-v4.1-desktop.jpg','global-v4.1-mobile.jpg']){
   const source=path.join(root,'artifacts',name);

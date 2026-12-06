@@ -3,6 +3,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createRequire} from 'node:module';
 import {loadResearch} from './validate-research.mjs';
+import {attachLectures} from './lectures.mjs';
 const require=createRequire(import.meta.url);
 const C=require('../assets/core.js');
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -33,7 +34,8 @@ export function validate() {
   const template=read('research-template');
   if(template.isTemplate!==true)fail('Research template must be marked as a template');
   const research=loadResearch(disciplines,institutions);
-  return {schemaVersion:5,version:'4.10.0',updatedAt:'2026-12-06',title:'愛因斯坦理科實踐學院',lineAccount:'@530pgchc',disciplines,institutions,resources,rankingSources,...research};
+  attachLectures(root,research.researchDossiers);
+  return {schemaVersion:5,version:'4.11.0',updatedAt:'2026-12-06',title:'愛因斯坦理科實踐學院',lineAccount:'@530pgchc',disciplines,institutions,resources,rankingSources,...research};
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
   const data=validate();

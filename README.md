@@ -1,8 +1,16 @@
 # 愛因斯坦理科實踐學院 · 全球前沿研究與 GitHub 發布版
 
-Einstein Science Academy — Frontiers of Science · **4.10.0 / 2026-12-06**
+Einstein Science Academy — Frontiers of Science · **4.11.0 / 2026-12-06**
 
 以原始論文、核心推導、未解問題及可執行實作建立理學知識體系。網站、研究資料、實作紀錄與匯出文件由同一批來源建置。
+
+## 小郭論文影音導讀
+
+[觀看全部 53 部影片](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/videos) · [小郭知識卡](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards) · [製作與核對方法](docs/lecture-production.md)
+
+第十輯每篇一部，共約 3 小時 22 分鐘。影片使用中文合成旁白和繁體中文字幕，配合原始論文的問題、公式、成立條件與核算結果逐步講解。可直接跳到推導或自我測驗，另有逐字稿和字幕可下載。知識卡 ZIP 收錄文字與影片連結，完整離線網站另含 MP4。
+
+可從[衛星甲烷盲測](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-018)、[三維量子糾錯碼](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-043)或[冰川流速重擬](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-052)開始。
 
 ## 第十輯 · 53 篇博士級論文導讀
 

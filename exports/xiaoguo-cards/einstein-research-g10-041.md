@@ -12,6 +12,19 @@
 
 0.991 表示成對排序極佳。它沒有指定單一決策門檻，也無法告訴你溫度預測誤差是幾度。
 
+## 影音導讀
+
+[分章播放](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/#/cards/G10-041) · [影片 MP4](<https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-041.mp4>) · [繁中逐字稿](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-041.md) · [字幕 VTT](https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/lectures/G10-041.vtt)
+
+- 0:00 研究問題
+- 0:20 研究證據
+- 0:42 逐步推導
+- 2:38 數值核對
+- 3:08 證據限制
+- 3:16 延伸研究
+- 3:26 自我測驗
+- 3:40 解答與來源
+
 ## 研究與證據
 
 大阪大學基礎工學研究科吉川航平、四方志、金鋼、松林伸幸研究過冷水的分子結構描述量。
@@ -25,6 +38,67 @@
 2. 用正負樣本對理解面積
 
 3. 另查跨軌跡泛化
+
+## 公式與成立條件
+
+1. 排序鄰距
+
+   Δⱼ=rⱼ₊₁−rⱼ
+
+   先將氧鄰距由小到大排列，殼層間空隙會形成較大間隔。
+
+   條件　使用一致的鄰域截斷與外側鄰居
+
+2. 量化離散
+
+   VΔ=Σ(Δⱼ−平均Δ)²/n
+
+   用間隔方差說明 LSI 的物理直覺。只加總中心化偏差必為零，實作須核對平方慣例。
+
+   條件　作為方差型描述量，n 為間隔數
+
+3. 轉為成對分數
+
+   h(a,b)=1[a>b]+½1[a=b]
+
+   每一正負樣本對產生一個秩比較。
+
+   條件　正類高分方向固定
+
+4. 連到 ROC 面積
+
+   Â=Σᵢⱼh(sᵢ⁺,sⱼ⁻)/(n₊n₋)
+
+   依負類分數逐一掃門檻，平均正類勝率即經驗 ROC 面積。
+
+   條件　平手線性內插
+
+5. 解讀補數
+
+   1−Â=(逆序數+平手數/2)/(n₊n₋)
+
+   因此 0.991 的下界對應每千對至多約九個逆序當量。
+
+   條件　使用論文報告精度，換算尺度非樣本數
+
+6. 檢查可識別量
+
+   AUC(g∘s)=AUC(s)
+
+   嚴格遞增轉換保持次序，機率校準和固定門檻準確率卻可能改變。
+
+   條件　g 嚴格遞增
+
+## 未解與延伸問題
+
+- 若以整條獨立軌跡為測試單位，LSI 在最接近的溫度對仍保持原有排序嗎？（編者延伸）
+- 在另一水模型中匹配密度和殼層分離後，剩餘分類能力能否預測熱容峰？（編者延伸）
+
+## 重算範圍
+
+已完成的部分為上列數值核算。下列步驟是從研究資料進一步複核的設計。
+
+ζ 的最低 AUC 報為 0.842，殼層分離是理解兩種描述量的共同線索。 辨識溫度不能單獨證明存在液液相界。
 
 ## 可以推到哪裡
 
@@ -46,6 +120,9 @@ https://kuonanhong.github.io/Einstein_Institute_for_Science_Practice/sources/glo
 
 Kohei Yoshikawa, Kokoro Shikata, Kang Kim, Nobuyuki Matubayasi. Machine learning evaluation of structural descriptors for supercooled water (2026)。Communications Chemistry 原始研究。核對 TIP4P/2005 模擬條件、表 1 後的 LSI 與 ζ 分類下界及 ROC-AUC 定義。
 https://doi.org/10.1038/s42004-026-02097-1
+
+大阪大學. 水の水素結合ネットワークから人工知能が温度を読み解いた！ - ResOU (2026)。校方研究說明。大阪大學基礎工學研究科吉川航平、四方志、金鋼、松林伸幸研究過冷水的分子結構描述量。
+https://resou.osaka-u.ac.jp/ja/research/2026/20260706_1
 
 Kohei Yoshikawa, Kokoro Shikata, Kang Kim, Nobuyuki Matubayasi. 開放全文 · 過冷水的局部結構能把溫度排得多準 (2026)。同篇公開版本。與主文同一研究，供定位公式與圖表。核對 TIP4P/2005 模擬條件、表 1 後的 LSI 與 ζ 分類下界及 ROC-AUC 定義。
 https://pmc.ncbi.nlm.nih.gov/articles/PMC13338221/
